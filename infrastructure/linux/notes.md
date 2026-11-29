@@ -1486,3 +1486,19 @@ journalctl -u 서비스명
 </details>
 
 ---
+
+<!-- devtrack-draft-id: f975899f-9480-41ad-82c2-4c5acf123bf0 -->
+<details>
+<summary><strong>의외로 알려지지 않은 리눅스의 꿀팁.</strong></summary>
+
+sudo를 깜빡 잊고 권한 오류가 뜨면  
+
+`sudo !!`만 입력하면 돼요.  
+
+바로 직전 명령어에 sudo를 붙여서 그대로 다시 실행해 줍니다.  
+
+긴 명령어를 다시 입력할 필요가 없어요.  
+
+</details>
+
+---

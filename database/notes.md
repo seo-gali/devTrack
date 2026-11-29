@@ -1525,3 +1525,17 @@ SQL은 화려하지 않지만 배신하지 않는다.
 </details>
 
 ---
+
+<!-- devtrack-draft-id: 4bfd12b3-e861-426c-8ca1-62923910d9c8 -->
+<details>
+<summary><strong>UPDATE 전에 SELECT.</strong></summary>
+
+운영이나 검증 DB를 직접 건드릴 때,  
+갑자기 UPDATE나 DELETE를 쓰지 않고  
+먼저 같은 WHERE 절로 SELECT를 날려 건수를 확인하는 습관.  
+
+이건, 오랫동안 사고를 피해 온 생존 본능인 것 같습니다.  
+
+</details>
+
+---

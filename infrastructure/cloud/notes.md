@@ -350,3 +350,121 @@ AZ → 장애 대책용 거점
 
 ---
 
+
+<!-- devtrack-draft-id: f14ceae6-ac99-4c50-88ae-92b5c9257b40 -->
+<details>
+<summary><strong>AWS 완전 로드맵: 2027년, 아무것도 몰라도 클라우드 엔지니어가 되는 길</strong></summary>
+
+AWS를 처음부터 배워야 한다면, 나는 정확히 이 순서로 배울 것이다:  
+
+1. 클라우드 기초  
+→ 클라우드 컴퓨팅 기본 개념  
+→ 리전 및 가용 영역  
+→ 공동 책임 모델  
+
+2. 리눅스 필수 지식  
+→ 리눅스 명령어  
+→ 파일 권한  
+→ SSH 및 셸 스크립팅  
+
+3. 네트워킹 기초  
+→ IP 주소 지정 및 CIDR  
+→ DNS, HTTP/HTTPS  
+→ TCP와 UDP 및 라우팅  
+
+4. AWS 핵심 서비스  
+→ EC2 → 컴퓨팅  
+→ S3 → 스토리지  
+→ IAM → 권한  
+→ RDS → 데이터베이스  
+
+5. AWS 네트워킹  
+→ VPC 및 서브넷  
+→ 라우팅 테이블 및 NAT 게이트웨이  
+→ 보안 그룹 및 네트워크 ACL  
+
+6. 서버리스 아키텍처  
+→ AWS Lambda  
+→ API Gateway  
+→ DynamoDB  
+→ SQS 및 EventBridge  
+
+7. 확장성 및 가용성  
+→ 애플리케이션 로드 밸런서  
+→ EC2 오토 스케일링  
+→ 다중 가용 영역 배포  
+→ Route 53 및 CloudFront  
+
+8. 컨테이너  
+→ 도커 기초  
+→ Amazon ECS 및 Fargate  
+→ Amazon ECR  
+→ 쿠버네티스 기초 및 EKS  
+
+9. 코드형 인프라  
+→ 테라폼  
+→ 클라우드포메이션  
+→ AWS CDK  
+→ Git 및 GitHub  
+
+10. CI/CD 및 자동화  
+→ CodePipeline  
+→ CodeBuild  
+→ GitHub Actions  
+→ 자동화된 배포  
+
+11. 보안 및 모니터링  
+→ IAM 최소 권한 원칙  
+→ CloudWatch 및 CloudTrail  
+→ KMS 및 Secrets Manager  
+→ AWS Budgets 및 Cost Explorer  
+
+12. 실전 프로젝트  
+→ 3계층 웹 애플리케이션 배포  
+→ 서버리스 REST API 구축  
+→ CI/CD 파이프라인 생성  
+→ 고가용성 애플리케이션 설계  
+→ 인프라 배포 자동화  
+
+최종 점검 목록:  
+
+✅ AWS에 애플리케이션 배포하기  
+
+✅ 네트워킹 및 보안 이해하기  
+
+✅ 확장 가능한 아키텍처 구축하기  
+
+✅ 배포 자동화하기  
+
+✅ 장애 모니터링 및 문제 해결하기  
+
+✅ GitHub에 프로젝트 문서화하기  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 2f49ba8d-d051-4215-b3dc-2b931dbf3231 -->
+<details>
+<summary><strong>지금부터 혼자 SaaS를 만든다면, 나는 Cloudflare를 중심으로 이런 구성으로 만들 것이다.</strong></summary>
+
+・서버 → Workers  
+・데이터베이스 → D1  
+・파일 저장 → R2  
+・캐시 → KV  
+・정기 실행 → Cron Triggers  
+・비동기 처리 → Queues  
+・이메일 발송 → Email Sending  
+・도메인 등록 → Registrar  
+・이미지 전송·최적화 → Images  
+・동영상 전송 → Stream  
+
+SaaS 운영에 필요한 인프라의 대부분이 Cloudflare만으로 거의 무료로 해결된다.  
+
+혼자 자신의 제품을 만드는 진입 장벽이 극적으로 낮아지고 있다.  
+
+![clip-20261129-225405-722.png](../../assets/drafts/27018d2e-f8f9-492c-b83c-906c36ef20c5.png)  
+
+</details>
+
+---

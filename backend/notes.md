@@ -2855,3 +2855,163 @@ SQLite의 병렬 쓰기 잠금 데드락을 피하는 핵심은 읽기와 쓰기
 </details>
 
 ---
+
+<!-- devtrack-draft-id: e0b60256-abab-411c-85e6-63e49d2c94ee -->
+<details>
+<summary><strong>모든 소프트웨어 엔지니어가 알아야 할 백엔드 아키텍처 10가지</strong></summary>
+
+1. 모놀리식 아키텍처  
+    
+    애플리케이션의 모든 구성 요소를 하나의 단위로 묶어 배포합니다.
+    
+    가장 적합한 경우: 스타트업, MVP, 소규모 애플리케이션.
+    
+    자료: https://microservices.io/patterns/monolithic.html
+    
+2. 모듈형 모놀리스  
+    
+    배포 가능한 단일 애플리케이션을 독립적이고 명확하게 정의된 비즈니스 모듈로 나눕니다.
+    
+    가장 적합한 경우: 분산 시스템의 복잡성 없이 성장하는 애플리케이션.
+    
+    자료: https://github.com/kgrzybek/modular-monolith-with-ddd
+    
+3. 마이크로서비스 아키텍처  
+    
+    비즈니스 역량을 중심으로 구성되며, 독립적이고 느슨하게 결합된 서비스들로 이루어집니다.
+    
+    가장 적합한 경우: 독립적인 확장과 배포가 필요한 대규모 플랫폼.
+    
+    자료: https://microservices.io/patterns/
+    
+4. 이벤트 기반 아키텍처  
+    
+    구성 요소가 이벤트를 생성하고 소비하며 비동기적으로 통신합니다.
+    
+    가장 적합한 경우: 실시간 처리, 알림, 분산 워크플로.
+    
+    자료: https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven
+    
+5. 서버리스 아키텍처  
+    
+    애플리케이션 로직이 관리형 온디맨드 인프라에서 실행되며, 기반 서버를 직접 관리하지 않습니다.
+    
+    가장 적합한 경우: 변동성이 큰 워크로드, 자동화, 이벤트 처리.
+    
+    자료: https://serverlessland.com
+    
+6. 계층형 아키텍처  
+    
+    애플리케이션 로직을 프레젠테이션, 비즈니스, 데이터 접근, 영속성 계층으로 분리합니다.
+    
+    가장 적합한 경우: 전통적인 엔터프라이즈 애플리케이션.
+    
+    자료: https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier
+    
+7. 헥사고날 아키텍처  
+    
+    포트와 어댑터를 사용해 비즈니스 로직을 외부 의존성으로부터 분리합니다.
+    
+    가장 적합한 경우: 유지보수와 테스트가 용이하고 느슨하게 결합된 애플리케이션.
+    
+    자료: https://alistair.cockburn.us/hexagonal-architecture/
+    
+8. 클린 아키텍처  
+    
+    의존성이 안쪽을 향하도록 비즈니스 규칙을 중심으로 소프트웨어를 구성합니다.
+    
+    가장 적합한 경우: 복잡하고 장기적으로 운영되는 비즈니스 애플리케이션.
+    
+    자료: https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
+    
+9. CQRS 아키텍처  
+    
+    서로 다른 모델을 사용해 읽기 작업과 쓰기 작업을 분리합니다.
+    
+    가장 적합한 경우: 읽기와 쓰기의 워크로드 비중이 비대칭인 시스템.
+    
+    자료: https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs
+    
+10. 이벤트 소싱  
+    
+    현재 상태만 저장하는 대신, 상태 변경을 불변의 이벤트 시퀀스로 저장합니다.
+    
+    가장 적합한 경우: 금융 시스템, 감사, 과거 상태 재구성.
+    
+
+추가 학습 자료:  
+
+- 시스템 설계 입문서 - http://github.com/donnemartin/system-design-primer  
+- Azure 아키텍처 센터 - http://learn.microsoft.com/en-us/azure/architecture/  
+- AWS 빌더 라이브러리 - http://aws.amazon.com/builders-library/  
+- 아키텍처 패턴 - http://martinfowler.com  
+- 분산 시스템 - http://pdos.csail.mit.edu/6.824/  
+
+좋은 엔지니어는 아키텍처 패턴을 알고 있습니다.  
+
+훌륭한 엔지니어는 언제 사용하고, 언제 조합하고, 언제 피해야 하는지 알고 있습니다.  
+
+과도하게 설계하지 마세요. 유행이 아닌 요구사항에 맞춰 구축하세요.  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: ed8521f5-cd5c-4e12-a67e-d7a43a4cc582 -->
+<details>
+<summary><strong>학습 자료를 활용해 만들어 볼 백엔드 엔지니어링 프로젝트 10가지.</strong></summary>
+
+기본적인 CRUD 애플리케이션 만드는 건 그만하세요. 진짜 엔지니어링을 배울 수 있는 시스템을 만들기 시작하세요.  
+
+1. URL 단축기  
+배울 내용: 해싱, Redis, 데이터베이스 인덱싱, 리다이렉션, 수평 확장.  
+자료: http://github.com/donnemartin/system-design-primer  
+
+2. 분산 속도 제한기  
+배울 내용: 토큰 버킷, 슬라이딩 윈도우, Redis, 원자적 연산, Lua 스크립팅.  
+자료: http://redis.io/learn  
+
+3. 실시간 채팅 시스템  
+배울 내용: WebSockets, 접속 상태 관리, Pub/Sub, 메시지 영속성, 전달 보장.  
+자료: http://socket.io/docs/v4/  
+
+4. 결제 처리 시스템  
+배울 내용: 멱등성, 웹훅, 트랜잭션 관리, 대사, 장애 복구.  
+자료: http://docs.stripe.com  
+
+5. 분산 알림 서비스  
+배울 내용: 메시지 큐, 이벤트 집계, 푸시 알림, 재시도, 아웃박스 패턴.  
+자료: http://microservices.io/patterns/  
+
+6. 직접 만드는 데이터베이스 엔진  
+배울 내용: B-트리, LSM 트리, WAL, 버퍼 풀, 인덱싱, 스토리지 엔진.  
+자료: http://cstack.github.io/db_tutorial/  
+
+7. 분산 작업 스케줄러  
+배울 내용: 워커 풀, 분산 락, 우선순위 큐, 스케줄링, 내결함성.  
+자료: http://temporal.io  
+
+8. API 게이트웨이  
+배울 내용: 요청 라우팅, 인증, 속도 제한, 로드 밸런싱, 서킷 브레이커.  
+자료: http://envoyproxy.io/docs/  
+
+9. 직접 만드는 메시지 브로커  
+배울 내용: TCP 소켓, 메시지 영속성, 확인 응답, Pub/Sub, 컨슈머 그룹.  
+자료: http://kafka.apache.org/documentation/  
+
+10. 컨테이너 런타임  
+배울 내용: Linux 네임스페이스, cgroups, 프로세스 격리, 파일 시스템, OCI 명세.  
+자료: http://github.com/opencontainers/runtime-spec  
+
+이 프로젝트들을 단순히 만드는 데 그치지 마세요.  
+
+→ 아키텍처 문서를 작성하세요.  
+→ 처리량과 지연 시간을 벤치마크하세요.  
+→ 운영 환경의 장애를 시뮬레이션하세요.  
+→ 관측 가능성을 구현하세요.  
+→ 엔지니어링 상의 트레이드오프를 문서화하세요.  
+→ 모든 것을 GitHub에 공개하세요.  
+
+</details>
+
+---
