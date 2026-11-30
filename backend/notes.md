@@ -3015,3 +3015,31 @@ SQLite의 병렬 쓰기 잠금 데드락을 피하는 핵심은 읽기와 쓰기
 </details>
 
 ---
+
+<!-- devtrack-draft-id: 989dd216-8e7f-4166-a967-b7191b4a34b9 -->
+<details>
+<summary><strong>Spring Boot에 내장된 Tomcat을 바꿀 수 있나요?</strong></summary>
+
+Jetty나 Undertow로 바꿀 수 있습니다. 차이는 못 느꼈습니다.  
+
+"차이를 느끼지 못했다"는 게 사실 꽤 정상적인 일이에요. 대부분의 비즈니스 병목 현상은 데이터베이스와 다운스트림 호출에서 발생하고, Web 컨테이너에서는 발생하지 않거든요.  
+
+어떻게 바꾸나:  
+
+① spring-boot-starter-web 의존성에서 spring-boot-starter-tomcat을 exclude 처리하세요.  
+
+② spring-boot-starter-jetty나 spring-boot-starter-undertow를 도입하세요. Spring Boot가 자동으로 새로운 컨테이너를 조립해줄 거예요.  
+
+어떻게 선택하나:  
+
+① Tomcat: 기본 옵션, 생태계가 가장 성숙하고 대부분의 시나리오에서 충분히 쓸모 있어요.  
+
+② Jetty, Undertow: 더 가벼워서 메모리 사용량과 장기 연결 성능 비교에 자주 사용돼요. 버전 주의하세요. Spring Boot 4에서는 Undertow를 더 이상 지원하지 않으니, 바꾸기 전에 호환성부터 확인하세요.  
+
+컨테이너를 바꾸기 전에, 먼저 파라미터를 조정하는 게 더 가치 있어요. 예를 들어 server.tomcat.threads.max(기본값 200), 연결 수, 타임아웃 등을 조정하고, 압축 테스트 데이터를 통해 말하세요.  
+
+tomcat starter를 제외하고 jetty나 undertow starter를 도입하면 돼요. 하지만 컨테이너를 바꿀 때는 압축 테스트 데이터로 뒷받침해야 하고, 대부분의 경우 스레드 수와 타임아웃을 잘 조정하는 게 컨테이너를 바꾸는 것보다 더 큰 이득을 가져다줘요.  
+
+</details>
+
+---

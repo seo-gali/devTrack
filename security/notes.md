@@ -1758,3 +1758,38 @@ OpenAI API Key, Claude API Key, 그리고 각종 Proxy 제공자의 API Key 등 
 </details>
 
 ---
+
+<!-- devtrack-draft-id: 0be3af14-5f38-45ab-9039-cd1877bbcf87 -->
+<details>
+<summary><strong>RSA-2048이 어느 한 연구소에서 해독됐다면, 사이버 팬데믹에 대비하세요</strong></summary>
+
+내일 무너진다면:  
+
+- 기존 TLS 인증서 대부분(여전히 엄청난 수가 RSA 사용)  
+- ECC가 아닌 PGP/GPG 키  
+- 여전히 RSA를 사용하는 SSH 호스트 및 사용자 키  
+- 소프트웨어 업데이트용 코드 서명 인증서  
+- S/MIME 이메일  
+- 문서 서명(Adobe, DocuSign 등)  
+- 수많은 기업 VPN, HSM, 스마트카드  
+- 구형 정부/금융 PKI  
+
+비트코인, 최신 SSH, Signal, 그리고 이미 ECDSA/EdDSA를 사용하는 것들은 대부분 살아남습니다.  
+
+우려되는 것은 서비스와 인프라가 업그레이드되는 동안 발생하는 장기적인 후유증과 경제적 가치의 손실입니다.  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: e5230230-4e92-49c0-b01e-0e99b2702b19 -->
+<details>
+<summary><strong>Codex에 이거 넘겼더니 보안 검사가 엄청 잘 풀렸어</strong></summary>
+
+- API 키가 코드에 남아 있을 것 같다 → “키 값은 가리고, 키를 직접 입력한 파일명과 줄 번호를 알려 줘”  
+- 비공개 사진이 다른 사람에게도 보일 것 같다 → “비공개 사진의 저장 위치를 보여 줘. 공개 설정은 어디서 확인하지?”  
+- AI가 확인 없이 데이터를 지울 것 같다 → “삭제나 외부 전송 전에 사용자 승인을 요청하는 부분을 보여 줘”  
+
+</details>
+
+---

@@ -1255,3 +1255,23 @@ https://www.inflearn.com/course/container-security-a?partners=bec7867c35894d3f89
 </details>
 
 ---
+
+<!-- devtrack-draft-id: 80d7704a-4de1-4225-9b19-2afe14527717 -->
+<details>
+<summary><strong>GitHub Actions 무료 한도가 점점 부족해지고 있어요.</strong></summary>
+
+프로젝트가 많아지면 빌드와 배포를 할 때마다 한도를 소모하게 되더라고요.  
+
+최근에는 직접 CI/CD 서비스를 구축해서 프로젝트의 빌드와 자동 배포를 맡기려고 해요.  
+
+다들 어떻게 해결하시나요? 자체 호스팅 GitHub Actions Runner를 쓰시나요, 아니면 Jenkins, Woodpecker CI 같은 도구를 쓰시나요?  
+
+개인 개발자에게 적합하고 유지 관리 비용이 낮은 방안이 있으면 추천해 주세요.  
+
+forgejo나 gitea를 직접 구축하고 runner를 몇 개 띄우면 충분해  
+
+보통 회사는 자체적으로 쓸 때 직접 구축하는 경우가 많고, 개인 개발자라면 GitLab을 직접 구축해야 합니다. 그리고 CPU 성능이 높은 빌드 서버를 하나 붙여 놓아야 합니다.  
+
+</details>
+
+---

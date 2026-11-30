@@ -712,3 +712,13 @@ AI 에이전트가 더 독립적이고 작업을 실행할 수 있는 능력을 
 </details>
 
 ---
+
+<!-- devtrack-draft-id: 7c788757-6e4e-4c7f-b60e-f38ddfa655c6 -->
+<details>
+<summary><strong>내 Dockerfile을 검토하고 레이어 캐싱에 맞게 최적화해 줘.</strong></summary>
+
+작은 변경 때문에 전체 재빌드가 강제되지 않도록 무효화를 최소화해 줘  
+
+</details>
+
+---
