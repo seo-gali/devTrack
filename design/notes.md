@@ -1451,3 +1451,127 @@ AI에 그대로 보낼 수 있는 "앱의 작은 움직임 16선"을 샘플과 �
 </details>
 
 ---
+
+<!-- devtrack-draft-id: 76e0a2a5-0a58-4717-afe0-6d02210afba2 -->
+<details>
+<summary><strong>디자인 팁 🧑‍🤝‍🧑: 확인을 위해 누르고 있는 버튼은 천천히 채워지고 빠르게 비워져야 합니다.</strong></summary>
+
+```jsx
+.𝚑𝚘𝚕𝚍 .𝚘𝚟𝚎𝚛𝚕𝚊𝚢 {
+  𝚌𝚕𝚒𝚙-𝚙𝚊𝚝𝚑: 𝚒𝚗𝚜𝚎𝚝(𝟶 𝟷𝟶𝟶% 𝟶 𝟶);
+  𝚝𝚛𝚊𝚗𝚜𝚒𝚝𝚒𝚘𝚗: 𝚌𝚕𝚒𝚙-𝚙𝚊𝚝𝚑 𝟸𝟶𝟶𝚖𝚜 𝚎𝚊𝚜𝚎-𝚘𝚞𝚝;
+}
+
+.𝚑𝚘𝚕𝚍:𝚊𝚌𝚝𝚒𝚟𝚎 .𝚘𝚟𝚎𝚛𝚕𝚊𝚢 {
+  𝚌𝚕𝚒𝚙-𝚙𝚊𝚝𝚑: 𝚒𝚗𝚜𝚎𝚝(𝟶);
+  𝚝𝚛𝚊𝚗𝚜𝚒𝚝𝚒𝚘𝚗: 𝚌𝚕𝚒𝚙-𝚙𝚊𝚝𝚑 𝟸𝚜 𝚕𝚒𝚗𝚎𝚊𝚛;
+}
+```
+
+![SaveTwitter.Net_2DIlatg_76RtOmCc_(720p).gif](../assets/drafts/5419d305-792d-4bf4-94b2-3a0eabae3f83.gif)  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: f1a2fdff-a618-4070-a6db-2c707b002659 -->
+<details>
+<summary><strong>CSS 팁: 자바스크립트 없이 페이지 전환을 애니메이션으로.</strong></summary>
+
+```jsx
+@view-transition {
+  navigation: auto;
+}
+```
+
+두 페이지 모두에 추가하면 링크를 클릭할 때마다 크로스페이드됩니다.  
+
+이미지에 두 페이지에서 같은 `view-transition-name`을 주면 한 이미지에서 다른 이미지로 형태가 변합니다.  
+
+![SaveTwitter.Net_ilT5XA74DsqJbQ8c_(720p).gif](../assets/drafts/a9889f84-ef17-462a-96ec-beb07dc34d30.gif)  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 6498aa92-f161-4e3a-853f-0cf3e193bab5 -->
+<details>
+<summary><strong>설명하다 이름이 생각 안 나서 '그 밑에서 올라오는 창 있잖아요' 해본 사람? 그럴 때 찾는 무료 한글 UI 사전 460개!! 저장해두고 보세용</strong></summary>
+
+이름은 UI Pattern Atlas  
+깃허브 ydj515란 분이 만들었고 MIT예요  
+
+뭐가 있냐면,  
+항목마다 데모가 붙어있어서 460개를 전부 움직이는 걸로 볼수 있어요  
+컴포넌트 200개, 상황별 화면 113개  
+UX 심리랑 다크 패턴, 디자인 스타일, 헷갈리는 UI 비교도 따로 있어요  
+
+이름을 잘 몰라도 돼요  
+한글 이름이나 생긴 모양으로 검색이 돼요. '확인 창' '토글' 이런 식으로  
+
+항목을 열면 직접 눌러보는 데모가 있고  
+언제 쓰고 언제 쓰면 안 되는지, 대신 뭘 쓰는지, 접근성에서 챙길 것까지 적혀있어요  
+컴포넌트는 React 코드 파일째 복사해 갈 수도 있어요 (React 19, Tailwind v4)  
+
+어디에 써먹냐면,  
+시안 설명할 때 용어가 자꾸 막히는 주니어 디자이너  
+화면에 뭘 넣을지 고르는 중인 기획자  
+AI한테 '그거 만들어줘' 대신 정확한 이름을 말하고 싶은 바이브 코더  
+
+특히 디자이너 입장에선 바텀시트랑 드로어처럼 비슷한 것들 이름을 맞춰놓고 얘기할수 있어서 편해요!  
+
+https://ui-pattern-atlas.pages.dev/  
+
+![clip-20261201-202619-941.png](../assets/drafts/201df8e4-d859-4fc5-aa84-2a9f4fc0efd1.png)  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 2e517227-a7ed-4399-82d0-54411e77f3f8 -->
+<details>
+<summary><strong>훌륭한 앱을 만드는 핵심은 훌륭한 디자인 시스템이다</strong></summary>
+
+그게 바로 모든 제품을 만드는 핵심입니다. 이제 이것은 사람과 기계 모두가 읽을 수 있어야 합니다.  
+
+![clip-20261201-203211-794.png](../assets/drafts/e7672b4d-58eb-4ea0-9544-9095f118b1b9.png)  
+
+![clip-20261201-203228-982.png](../assets/drafts/c34c9224-046c-4502-955e-573c63abf643.png)  
+
+![clip-20261201-203234-937.png](../assets/drafts/deee687f-3b5d-4040-9249-ba2e7a4744b2.png)  
+
+![clip-20261201-203242-062.png](../assets/drafts/070d7fe3-c087-4787-83c6-59ad416b48d5.png)  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 3e80a78a-075f-4d9d-92de-1702b32dbf09 -->
+<details>
+<summary><strong>솔직히 말해서 프로덕션에 배포되기 전에 보안 버그를 잡는 건 빠르게 출시할 때 가장 큰 골칫거리 중 하나야.</strong></summary>
+
+지금은 AI로 코드를 배포하는 게 엄청 빠르잖아, 그게 위험한 코드를 실수로 병합하기도 훨씬 쉽게 만들어. 예를 들어 이런 거:  
+
+- 노출된 SQL 쿼리나 인젝션 버그  
+- 숨겨진 인증 및 세션 결함  
+- 수동으로 분류해야 하는 시끄러운 보안 스캐너 경고들  
+
+업데이트된 Claude Security 플러그인이 GitHub Action으로 실행되면, Claude가 풀 리퀘스트를 자동으로 스캔하고, 실제 문제를 실시간으로 검증하며, 병합 전에 바로 커밋할 수 있는 코드 수정 사항까지 제공해.  
+
+이게 왜 좋은 거냐면?  
+
+- 나쁜 코드가 배포되기 전에 취약한 PR을 자동으로 차단  
+- PR 리뷰 안에서 바로 원클릭 패치 제안  
+- 시끄러운 SARIF 스캐너 결과를 실제 문제로 필터링하고 수정 순서대로 정리  
+- 터미널에서 멀티 에이전트 검증 스캔이 실시간으로 진행되는 걸 지켜볼 수 있음  
+
+주의: 현재 유료 플랜/API에서 베타 버전으로 운영 중이고, 토큰을 많이 소모하며 GitHub Action은 API/클라우드 인증이 필요해 (구독 로그인 아님).  
+
+사용하려면:  
+
+1. Claude Code에서 플러그인 설치: /plugin install claude-security@claude-plugins-official  
+2. 터미널에서 /claude-security 실행하거나 GitHub Actions 워크플로에 추가  
+
+</details>
+
+---

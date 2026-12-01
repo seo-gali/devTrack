@@ -3043,3 +3043,79 @@ tomcat starter를 제외하고 jetty나 undertow starter를 도입하면 돼요.
 </details>
 
 ---
+
+<!-- devtrack-draft-id: 0aa7bde6-8430-407a-ac82-03ece743b38c -->
+<details>
+<summary><strong>CORS - 교차 출처 리소스 공유</strong></summary>
+
+CORS는 브라우저가 한 출처에서 실행 중인 JavaScript가 다른 출처의 리소스에 접근하는 것을 허용할지 제어합니다.  
+
+출처는 다음 세 가지로 구성됩니다:  
+
+- 프로토콜 (HTTP/HTTPS)  
+- 도메인 (호스트 이름)  
+- 포트  
+
+예를 들어:  
+
+- http://localhost:3000  
+- http://localhost:8080  
+
+포트가 다르기 때문에 이들은 서로 다른 출처입니다.  
+
+이제 React 애플리케이션이 다음과 같은 요청을 한다고 가정해 봅시다:  
+
+```jsx
+fetch("http://localhost:8080/api/users");
+```
+
+하지만 백엔드가 CORS를 통해 이 교차 출처 접근을 허용하지 않으면, 브라우저는 JavaScript가 응답에 접근하는 것을 차단합니다.  
+
+다음과 같은 오류가 표시될 수 있습니다:  
+
+'http://localhost:3000' 출처에서  
+'http://localhost:8080/api/users'에 대한 fetch 접근이 CORS 정책에 의해 차단되었습니다.  
+
+Spring Boot 백엔드에서 이를 어떻게 해결할까요?  
+CORS를 구성할 수 있습니다:  
+
+```jsx
+@Configuration
+
+public class CorsConfig {
+
+    @Bean
+    public WebMvcConfigurer corsConfigurer() {
+        return new WebMvcConfigurer() {
+            
+@Override
+
+            public void addCorsMappings(
+                    CorsRegistry registry) {
+
+                registry.addMapping("/api/**")
+                    .allowedOrigins(
+                        "http://localhost:3000")
+                    .allowedMethods(
+                        "GET", "POST", "PUT", "DELETE");
+            }
+        };
+    }
+}
+```
+
+여기서 allowedOrigins()는 http://localhost:3000에서 오는 요청을 허용하도록 Spring에 지시합니다.  
+
+Spring은 CORS 응답 헤더를 처리하고 다음과 같은 헤더를 보냅니다:  
+
+```jsx
+Access-Control-Allow-Origin: http://localhost:3000
+```
+
+이제 브라우저는 이 헤더를 확인하고, 프론트엔드 출처가 허용된 것을 확인한 뒤 JavaScript가 응답에 접근하도록 허용합니다.  
+
+CORS가 바로 이렇게 작동합니다!  
+
+</details>
+
+---

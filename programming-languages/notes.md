@@ -699,3 +699,15 @@ WHERE를 빼먹은 UPDATE로 평생 잊지 못하게 됨.
 </details>
 
 ---
+
+<!-- devtrack-draft-id: 7036a5df-793b-4fae-a1ad-78168eb6d3f1 -->
+<details>
+<summary><strong>한 사람이 레딧에서 클로드 코드가 편집하는 파일은 메모장에서 열어서 수정할 수 있다는 걸 알아냈어</strong></summary>
+
+토큰 하나도 안 쓰고 버튼 색을 바꾸는 거  
+
+우린 이걸 프로그래밍이라고 불렀어  
+
+</details>
+
+---

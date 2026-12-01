@@ -4055,3 +4055,156 @@ Claude한테 WiFi 빠르게 해달라고 하면 어떻게 될까요?
 </details>
 
 ---
+
+<!-- devtrack-draft-id: d4642bab-e371-42a9-a677-79b028df6a62 -->
+<details>
+<summary><strong>앤트로픽 팀이 쓰는 클로드 설정 7개 무료 공개됨</strong></summary>
+
+7개 다 깔아봤자 무겁기만 하고 오히려 헷갈림  
+실전에 바로 써먹을 핵심 3개만 따로 추려봤음  
+
+1. claude-code-playground (별 1,395개)  
+DevRel 팀이 실제 쓰는 CLAUDE.md와 훅, 설정 모음임  
+
+2. skills (별 20.2만 개)부터가 진짜 핵심임  
+
+문서나 엑셀, PDF 만들 때 쓰는 공식 스킬 묶음임  
+
+3. launch-your-agent (별 1,553개)  
+아이디어만 답하면 전용 에이전트를 알아서 띄워줌  
+
+나머지 4개는 플러그인이나 튜토리얼이라  
+필요할 때 하나씩만 꺼내 봐도 충분함  
+
+안내문에도 정답지가 아닌 팀 실험이라 적혀있음  
+통복붙 말고 내 규칙 2~3줄만 떼어 오는 게 핵심임  
+
+핵심 3개 공식 깃허브 링크  
+1. claude-code-playground: https://github.com/anthropics/claude-code-playground  
+2. skills: https://github.com/anthropics/skills  
+3. launch-your-agent: https://github.com/anthropics/launch-your-agent  
+
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: fc45a9c6-83ff-45af-8f34-2653e2fdf369 -->
+<details>
+<summary><strong>디자인 엔지니어링 팁</strong></summary>
+
+- 모달이 스크롤을 잠그면 스크롤바가 사라지고 페이지 전체가 옆으로 튀어 버림  
+- `html에 scrollbar-gutter: stable`을 추가하면 공간이 계속 확보되어 아무것도 움직이지 않음  
+
+![SaveTwitter.Net_eY_ccpVknBGlnsdX_(374p).gif](../../assets/drafts/8ff955cd-dd9b-4ff6-8eb8-e210c6c72cb1.gif)  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: e33c6294-9273-4175-9bba-dd6e331562a3 -->
+<details>
+<summary><strong>클로드 MCP 뭐부터 붙일지 티어 총정리</strong></summary>
+
+1. S티어는 Claude in Chrome임. 커넥터가 없는 사이트도 내 크롬에서 로그인된 채로 대신 눌러 줘서, 웬만한 일은 이걸로 끝남.  
+
+2. S티어 하나 더는 Gmail과 구글 드라이브임. 클로드 공식 인기 커넥터 맨 앞의 둘인데, 메일 찾고 첨부 문서 읽고 답장 초안까지 끝남.  
+
+3. A티어는 국가법령정보 MCP임. 법 조문이 들어간 글은 AI가 기억으로 쓰면 틀리기 쉬운데, 조문 원문을 바로 가져와 확인해 줌.  
+
+4. 노션 쓰는 사람이면 노션도 A티어임. 노션이 직접 운영하는 MCP라 무료 요금제에서도 붙고, 회의록과 할 일을 대화창에서 바로 정리함.  
+
+5. X 하는 사람한테는 Typefully가 A티어임. 클로드가 쓴 글을 초안함에 넣어 주기만 하고 게시는 내가 직접 하니 복붙이 사라짐.  
+
+6. B티어는 슬랙, 피그마, 카카오 PlayMCP임. 앞의 둘은 회사가 쓰면 바로 A로 올라가고, PlayMCP는 한국은행 통계와 공시를 붙이기 편함.  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 5321ebe5-f9cc-41b8-bddf-42456c5911b8 -->
+<details>
+<summary><strong>이제 코드 합치기 전에 AI가 보안 구멍부터 잡아 줌</strong></summary>
+
+* 클로드 코드용 'Claude Security' 플러그인을 깃허브 액션으로 돌려서 PR 속 취약점을 찾을 수 있음  
+* 찾은 문제는 실시간으로 분류하고 지켜볼 수도 있다고 함  
+에이전트가 짠 코드를 에이전트가 지키는 구조가 점점 현실이 됨  
+
+Claude Code용 Claude Security 플러그인을 GitHub Action으로 실행할 수 있습니다. 이 플러그인은 풀 리퀘스트의 취약점을 검토하고, 커밋할 수 있는 수정 방안을 제안하며, 병합을 차단할 수도 있습니다.  
+
+또한 스캐너 발견 항목을 분류하고, 공격 표면을 줄이며, 스캔 과정을 실시간으로 확인할 수 있습니다.  
+
+플러그인은 유료 플랜, Claude API, 클라우드 제공업체에서 베타 버전입니다. 스캔은 많은 토큰을 사용할 수 있으며, GitHub Action은 구독 로그인에 지원되지 않습니다.  
+
+/plugin install claude-security@claude-plugins-official  
+
+![clip-20261201-201502-385.png](../../assets/drafts/a083fe01-ffb8-49c1-8d5a-9dddf0ef74ae.png)  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: c4ee3786-9416-4281-b028-457eda72d636 -->
+<details>
+<summary><strong>클로드 글쓰기 AI 티 지우는 10가지 핵심 팁 &amp; 프롬프트 예시</strong></summary>
+
+1. 평소 직접 쓴 글 10개 정도 먼저 입력하기  
+2. 자주 쓰는 단어와 문장 길이 파악시키기  
+
+3. 운영 중인 SNS 링크 연동해 내 말투 학습시키기  
+"이 글들을 분석해서 내가 자주 쓰는 단어, 말투, 문장 길이, 전개 방식을 파악해 줘. 앞으로 글 쓸 때 내 표현을 최대한 유지해 줘."  
+
+4. 억지로 멋있는 말이나 교훈 덧붙이지 말기  
+5. 마지막 문장은 힘 빼고 담백하게 끝내기  
+ "억지로 멋있는 말을 만들거나 교훈을 덧붙이지 마. 마지막 문장은 힘주지 말고 내가 평소 말하는 것처럼 담백하게 마쳐줘."  
+
+6. 스크롤 멈추게 할 첫 문장 후킹 강화하기 "전체 글의 목적과 흐름은 유지한 상태에서, 사람들이 스크롤을 멈출 수 있게 첫 문장의 후킹 요소를 더 강화해 줘."  
+
+7. 불필요한 비유나 추상적인 표현 제거하기  
+8. 초등학생도 이해할 만큼 직관적으로 쓰기  
+"불필요한 비유나 추상적인 표현은 빼줘. 초등학생도 이해할 수 있을 만큼 최대한 직관적이고 쉬운 문장으로 작성해 줘."  
+
+9. 글의 주제와 핵심 메시지는 내가 먼저 정하기  
+10. 처음부터 끝까지 AI에게 전적으로 맡기지 말기  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: bf75dbf7-a4a5-4339-8163-d72247bd7cbb -->
+<details>
+<summary><strong>백엔드 엔지니어라면 누구나 알아야 할 API 설계 핵심 개념 10가지</strong></summary>
+
+1. API 버전 관리  
+기존 클라이언트를 깨뜨리지 않으면서 API를 발전시키기. URI, 헤더, 미디어 타입 기반 버전 관리를 알아보세요.  
+
+2. 멱등성  
+요청이 재시도될 때 중복 결제, 주문, 트랜잭션이 발생하지 않도록 하기.  
+
+3. 속도 제한  
+토큰 버킷, 리키 버킷, 슬라이딩 윈도우 알고리즘을 사용해 과도한 트래픽으로부터 API를 보호하기.  
+
+4. 페이지네이션  
+대용량 데이터를 효율적으로 처리하기 위해 오프셋 기반, 커서 기반, 키셋 페이지네이션을 이해하기.  
+
+5. 인증 및 권한 부여  
+OAuth 2.0, OpenID Connect, JWT, RBAC, 리소스 수준 접근 제어를 알아보기.  
+
+6. API 캐싱  
+ETags, Cache-Control, 조건부 요청, 캐시 무효화, 분산 캐싱을 이해하기.  
+
+7. 오류 처리  
+적절한 HTTP 상태 코드, 표준화된 오류 응답, 상관관계 ID를 사용하기.  
+
+8. 비동기 API 설계  
+메시지 큐, 백그라운드 워커, 웹훅, 폴링을 사용해 오래 걸리는 작업을 처리하기.  
+
+9. API 계약  
+OpenAPI, 스키마 검증, 계약 테스트, 하위 호환성을 알아보기.  
+
+10. API 통신 방식  
+REST, GraphQL, gRPC, WebSockets, Server-Sent Events를 언제 사용해야 하는지 이해하기.  
+
+</details>
+
+---
