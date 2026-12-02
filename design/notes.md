@@ -1603,3 +1603,106 @@ https://ui-pattern-atlas.pages.dev/
 </details>
 
 ---
+
+<!-- devtrack-draft-id: b2196a0d-d0f3-423d-b8c4-7c46e61a176f -->
+<details>
+<summary><strong>느린 네트워크에서 레이아웃 이동을 점검하는 프롬프트</strong></summary>
+
+"앱의 모든 페이지를 느린 연결과 캐시 비활성화 상태로 로드하세요. 모바일과 데스크톱 너비에서요.  
+
+모든 레이아웃 이동을 기록하세요: 폰트, 이미지, 또는 데이터가 도착할 때 콘텐츠가 점프하는 경우, 클릭 직전에 이동하는 버튼, 숫자가 업데이트될 때 너비가 변하는 텍스트.  
+
+그 다음 주요 흐름을 클릭하며 진행하고, 로드 시뿐만 아니라 상호작용 후에도 이동이 발생하는지 확인하세요. 각각의 원인을 고치세요, 증상이 아니라. 공간을 예약하고, 크기를 설정하며, 표 형식 숫자를 사용하고, 스켈레톤을 대체하는 콘텐츠와 동일한 크기로 유지하세요.  
+
+각 수정마다 이전과 이후 비디오를 녹화해서 점프가 사라진 걸 확인할 수 있게 해주고, 무엇을 변경했는지 왜 변경했는지 목록으로 보내주세요."  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 3a7017b5-19bc-4590-b28b-608423465716 -->
+<details>
+<summary><strong>혼란은 줄이고, 선택은 명확하게, 온보딩은 더 잘</strong></summary>
+
+Before -> After  
+
+![clip-20261202-222501-019.png](../assets/drafts/5c9a90b7-f21b-4803-8809-8e5a3bdaa965.png)  
+
+![image.png](../assets/drafts/f3c94df4-151e-4782-92ed-8072a00f1696.png)  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 218dbb2f-5a7d-4003-a578-37edd9cc2c3c -->
+<details>
+<summary><strong>농담은 그만하고, 진짜 진부한 디자인 요소 목록은 이거야:</strong></summary>
+
+- 제목 위 작은 텍스트  
+- 펄스 아이콘  
+- 빛나는 텍스트  
+- 섹션 이름 짓기  
+- 섹션 구분선  
+- 세리프체와 산세리프체 섞어 쓰기  
+- 이모지  
+- Lucide 아이콘  
+- 빽빽한 텍스트 덩어리  
+- 보라색 그라데이션  
+- 기능 소개 카드 세 개  
+- 허울뿐인 히어로 대시보드  
+- 색상 이름을 "잉크", "종이", "불씨"로 짓기  
+- Sarah Chen, Marcus Chen 같은 이름  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: f6c1db1e-97ec-44b2-88a2-1be7a5b0b79a -->
+<details>
+<summary><strong>리퀴드 글래스는 이렇게 보여야 해.</strong></summary>
+
+액체 유리는 신중하게 적용할 때 놀라운 결과를 만들어낼 수 있습니다.  
+
+![clip-20261202-223428-512.png](../assets/drafts/c598d911-9517-4b64-94c8-d82ed6115e10.png)  
+
+![clip-20261202-223433-079.png](../assets/drafts/29f5b978-b996-4206-87ba-6665ae29196c.png)  
+
+![clip-20261202-223438-461.png](../assets/drafts/f272637b-64fb-4844-88ba-ae0dcc516eda.png)  
+
+![clip-20261202-223443-156.png](../assets/drafts/b8d58d82-13d6-43e0-bf48-2d42a0361502.png)  
+
+![clip-20261202-223453-252.png](../assets/drafts/cdfff533-72ab-4e78-b43a-ce27a860acf9.png)  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: ab3e415d-8d02-4abe-85ba-935e08d698da -->
+<details>
+<summary><strong>UI의 품질 인상을 엄청나게 높여주는 간단한 CSS 팁</strong></summary>
+
+모달을 열었을 때 페이지가 옆으로 살짝 튀는 거 있잖아요? 짜증나죠..  
+
+스크롤바가 사라지면서 레이아웃에 공간이 생기기 때문에 그래요  
+
+`scrollbar-gutter: stable`은 스크롤바가 없어도 그 공간을 미리 확보해 줘요  
+
+잘 만든 인터페이스와 그냥 작동만 하는 인터페이스를 가르는 건 바로 이런 작은 디테일이에요  
+
+![tweet_2127737682042212799.gif](../assets/drafts/ec4f44a9-80ed-4496-a445-2fe40583fb52.gif)  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 8ba2a731-4d4a-44f3-9956-3915ccbd9b04 -->
+<details>
+<summary><strong>버튼을 빠르게 클릭하거나 요소를 빠르게 클릭하면 그 옆에 있는 텍스트나 이미지가 선택되어 웹사이트가 버그 있는 것처럼 보일 수 있습니다.</strong></summary>
+
+해결 방법: user-select: none;  
+
+![tweet_2128131339291668713.gif](../assets/drafts/4df0566d-423d-4898-a168-723210ac1f59.gif)  
+
+</details>
+
+---
