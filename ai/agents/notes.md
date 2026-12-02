@@ -4223,3 +4223,14 @@ https://copybook.page/t/rewrite-the-roadmap-with-estimates-divided-by-30
 </details>
 
 ---
+
+
+---
+
+<!-- devtrack-draft-id: d17117fc-07dd-465d-b4ad-ce200f7c1f94 -->
+<details>
+<summary><strong>Effort를 올린다고 토큰값이 비싸지고, AI가 똑똑해지는 게 아닙니다.</strong></summary>
+
+그냥 추론 컴퓨트를 더 줄 뿐입니다. 더 오래 생각한다는, 더 나은 퀄리티일 거라는 보장도 없습니다.
+
+</details>
