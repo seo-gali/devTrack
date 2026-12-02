@@ -1575,3 +1575,31 @@ https://ui-pattern-atlas.pages.dev/
 </details>
 
 ---
+
+<!-- devtrack-draft-id: 647778ec-f16f-4437-a402-d73d3a1e9699 -->
+<details>
+<summary><strong>하늘 그라데이션 팔레트</strong></summary>
+
+![clip-20261201-221513-556.png](../assets/drafts/c0888f82-a1d8-44b2-9ae3-28229f4f1525.png)  
+
+![clip-20261201-221516-996.png](../assets/drafts/242682ea-828e-4e8d-9d46-c49e5ba3e4e0.png)  
+
+![clip-20261201-221519-990.png](../assets/drafts/266eaafe-13f6-403c-911a-09a731cb85e8.png)  
+
+![clip-20261201-221523-211.png](../assets/drafts/15eb0848-c011-429d-be85-9e804e5364d2.png)  
+
+![clip-20261201-221526-351.png](../assets/drafts/44030fb0-3198-49d1-934d-6e9634b941b4.png)  
+
+![clip-20261201-221529-757.png](../assets/drafts/bde67a09-fc6f-484d-9c33-02159f06e199.png)  
+
+![clip-20261201-221532-903.png](../assets/drafts/17a6e6a9-cbf5-442d-9636-9d902ed82c52.png)  
+
+![clip-20261201-221537-021.png](../assets/drafts/015b504b-98d6-47fc-9c5f-0b7d7e4d85c1.png)  
+
+![clip-20261201-221542-139.png](../assets/drafts/0064517c-2d97-43e6-a442-b88d8266142c.png)  
+
+![clip-20261201-221545-085.png](../assets/drafts/b90bb92c-2e22-452d-941d-312c7b3034aa.png)  
+
+</details>
+
+---
