@@ -1706,3 +1706,47 @@ Before -> After
 </details>
 
 ---
+
+<!-- devtrack-draft-id: c6ae51a2-7b89-4a0f-8d38-6ba711dacd10 -->
+<details>
+<summary><strong>테크 업계에서 진짜 취향이 있는 회사들</strong></summary>
+
+제품 디자인 참여하기 좋은 목록  
+
+![clip-20261203-225249-879.png](../assets/drafts/5e1660ae-b024-40cc-ad50-9e1c9eaef753.png)  
+
+![clip-20261203-225329-661.png](../assets/drafts/fabd27ff-8b88-4e7c-8db4-9603de4a5541.png)  
+
+![clip-20261203-225421-186.png](../assets/drafts/75a2ad4a-cecd-4a16-b16c-aa4ab3ca16d9.png)  
+
+![clip-20261203-225426-451.png](../assets/drafts/5abfac23-9b01-4683-b531-0f9c4a84044b.png)  
+
+![clip-20261203-225431-150.png](../assets/drafts/ff8d810b-a4ea-483b-8ef6-acd456d9b5be.png)  
+
+![clip-20261203-225448-540.png](../assets/drafts/2e897819-e202-4e46-881c-fd103a14dd8c.png)  
+
+![clip-20261203-225452-276.png](../assets/drafts/e7bfef3e-ed99-4966-b6b8-a746be57583f.png)  
+
+![clip-20261203-225500-374.png](../assets/drafts/af781402-4965-4702-9f84-2a8bcc4bb7a6.png)  
+
+![clip-20261203-225505-762.png](../assets/drafts/b93ae819-d1ac-4e41-98d2-26819c0ce6cd.png)  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: b6450619-077a-4222-be1f-a669a40314f6 -->
+<details>
+<summary><strong>텍스트를 항상 끝부분에서 자르지 마세요. CSS로 사용할 수 있는 텍스트 잘림 방식은 세 가지입니다.</strong></summary>
+
+1. 채팅 기록처럼 끝부분을 자르는 방식  
+2. 파일 이름이나 설명처럼 가운데 부분을 자르는 방식  
+3. 변경된 파일을 표시할 때처럼 끝부분을 자르는 방식  
+
+사용 사례에 맞게 활용하세요.  
+
+![tweet_2128451792451129829.gif](../assets/drafts/e111f396-f03d-4ea2-bc5b-c3e649f71e4f.gif)  
+
+</details>
+
+---
