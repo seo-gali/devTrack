@@ -468,3 +468,32 @@ SaaS 운영에 필요한 인프라의 대부분이 Cloudflare만으로 거의 �
 </details>
 
 ---
+
+---
+
+<!-- devtrack-draft-id: 9dff0b43-af0c-4783-83a0-2641f00139a0 -->
+<details>
+<summary><strong>Anthropic이 Claude Platform용 Terraform 프로바이더를 공개 베타로 출시했습니다</strong></summary>
+
+> 워크스페이스, 멤버, 관리형 에이전트를 코드로 정의
+> 모든 변경 사항을 terraform plan으로 검토
+> 삭제 보호가 기본적으로 활성화됨
+
+Anthropic이 공식 Terraform 프로바이더(`anthropics/anthropic`)를 공개 베타로 출시했습니다. 이제 팀들은 나머지 인프라와 함께 Claude Managed Agents, 샌드박스, 워크스페이스, 접근 제어를 코드로 정의할 수 있습니다.
+
+흥미로운 점은 AI 에이전트 구성도 이제 클라우드 인프라와 같은 엔지니어링 수명 주기를 따를 수 있게 됐다는 것입니다. 버전 관리, 풀 리퀘스트, 계획 검토, 통제된 배포가 그 과정입니다. AgentOps가 DevOps와 수렴하기 시작하고 있습니다.
+
+또한 익숙한 DevSecOps 원칙도 함께 도입됩니다. Terraform 상태와 계획에는 시스템 프롬프트, 도구 스키마, MCP 서버 URL이 평문으로 저장되므로, 상태를 보호하고 시크릿을 제대로 관리하는 것이 첫날부터 에이전트 아키텍처의 일부가 됩니다.
+
+Claude 관리형 에이전트
+- 환경 및 볼트
+- 스킬 및 메모리 저장소
+- 배포
+
+관리자 API
+- 서비스 계정 및 워크로드 ID 페더레이션
+- 고객 관리형 암호화 키
+
+![tweet_2128621163396088106.gif](../../assets/drafts/bb0e3a32-f540-4ed9-9cdd-33fec410a93f.gif)
+
+</details>

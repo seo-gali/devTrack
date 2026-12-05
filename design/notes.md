@@ -1750,3 +1750,35 @@ Before -> After
 </details>
 
 ---
+
+---
+
+<!-- devtrack-draft-id: 74343f63-6472-4a44-8931-eff14334e063 -->
+<details>
+<summary><strong>CSS 팁: 모바일에서 전체 화면 섹션에 100vh를 쓰지 마세요.</strong></summary>
+
+```jsx
+.hero {
+min-height: 100dvh;
+}
+```
+
+100vh는 브라우저 툴바를 무시해서 하단 버튼이 그 아래에 가려집니다. dvh는 실제로 보이는 높이를 따릅니다. 모든 최신 브라우저에서 동작합니다.
+
+![tweet_2128848144243081642.gif](../assets/drafts/16cef26e-016c-440f-b79d-6c25342b54e9.gif)
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: c24c20ac-c385-4a0b-983c-7ce2ce393763 -->
+<details>
+<summary><strong>디자인 엔지니어링 팁: 버튼 터치 영역은 항상 더 크게 만들어라</strong></summary>
+
+타겟을 키우고 아이콘은 그대로 둬
+
+`::after { inset: -12px }`
+
+![tweet_2128549835380842863.gif](../assets/drafts/06c158e0-5ce5-43c4-a60f-5c6c00f3be24.gif)
+
+</details>
