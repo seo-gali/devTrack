@@ -1563,3 +1563,60 @@ https://d2.naver.com/helloworld/5087915
 </details>
 
 ---
+<!-- devtrack-draft-id: ca915c3c-88f4-43a2-8d47-fc556d440188 -->
+<details>
+<summary><strong>반드시 알아야 할 LLM 파인튜닝 기법 15가지!</strong></summary>
+
+❶ LoRA
+❷ QLoRA
+❸ 프리픽스 튜닝
+❹ 어댑터 튜닝
+❺ 인스트럭션 튜닝
+❻ P-튜닝
+❼ BitFit
+❽ 소프트 프롬프트
+❾ RLHF
+❿ RLAIF
+⓫ DPO
+⓬ GRPO
+⓭ RLVR
+⓮ 멀티태스크 튜닝
+⓯ 연합 튜닝
+
+![tweet_2128737500634263570.gif](../../assets/drafts/0613395f-e478-4b35-a43e-88da059c5117.gif)
+
+</details>
+
+---
+<!-- devtrack-draft-id: 71c52a53-75a5-4003-b183-8150088b5037 -->
+<details>
+<summary><strong>RAG 유형 3가지 설명:</strong></summary>
+
+❶ 클래식 RAG → 벡터 검색으로 텍스트를 검색합니다.
+
+❷ GraphRAG → 엔티티와 관계를 찾습니다.
+
+❸ 에이전틱 RAG → 계획을 세우고, 도구를 사용하며, 검색 결과를 검증하고 개선합니다.
+
+변화의 흐름: 텍스트 → 연결된 지식 → 작업별 목표 기반 검색.
+
+![tweet_2129044765710995833.gif](../../assets/drafts/61bfa020-cbe1-4fb8-b35e-84c85354aa8d.gif)
+
+</details>
+
+---
+<!-- devtrack-draft-id: ceac48e4-2dce-4060-a16a-263cb10b6cf0 -->
+<details>
+<summary><strong>내가 이때까지 감으로 하던게 기초적인 수준의 RAG 구축이었구나?</strong></summary>
+
+솔직히 AI 사용하면서 거지 같은게 할루시네이션이잖아.. 
+그래서 신뢰도 있는 자료를 때려넣고 관련 정보를 먼저 찾아 참고하게끔 하고 있었는데
+이걸 RAG 시스템이라고 한대
+
+쉽게 생각하면 AI한테 오픈북 테스트를 시키는거라고 보면 될듯?
+
+RAG, 파인튜닝도 되게 흥미로워서 알아봐야 할 듯
+
+</details>
+
+---
