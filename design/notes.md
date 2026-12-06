@@ -1823,3 +1823,12 @@ min-height: 100dvh;
 </details>
 
 ---
+<!-- devtrack-draft-id: 3d5258f2-03f9-4a0c-af52-4afd6f526252 -->
+<details>
+<summary><strong>디자인 팁: 긴 파일 이름은 끝이 아니라 중간을 잘라서 표시하세요.</strong></summary>
+
+![tweet_2129564538362290230.gif](../assets/drafts/3f8ec755-0380-4168-9574-22b8d853ebd3.gif)
+
+</details>
+
+---

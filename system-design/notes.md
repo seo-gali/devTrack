@@ -1704,3 +1704,56 @@ LLM도 stateless입니다. 모든 호출은 새로 시작되며, 모델은 프�
 </details>
 
 ---
+<!-- devtrack-draft-id: b0a8ceba-af14-44d7-b866-2bfdf2f87ba3 -->
+<details>
+<summary><strong>대부분의 엔지니어는 이것저것 모으며 시스템 설계를 배우려 합니다.</strong></summary>
+
+카프카. 레디스. CQRS. 샤딩. 서킷 브레이커.
+
+제 생각에 패턴은 그저 답일 뿐입니다. 문제를 본 적이 없다면, 언제 쓰고 언제 빼야 하는지 알 수 없습니다.
+
+게다가 모든 패턴은 새로운 문제를 가져옵니다:
+
+→ 캐시는 오래된 데이터를 읽게 합니다.  
+→ 큐는 중복을 만듭니다.  
+→ 복제본은 지연을 만듭니다.  
+→ 사가 패턴은 보상 처리를 만듭니다.
+
+그래서 저는 다른 순서로 배웠습니다.
+
+증상부터 시작 -> 제약 조건을 찾는다 -> 그다음 패턴을 고른다.
+
+제 뉴스레터에 나온 이슈 7개를 소개합니다. 각 이슈는 문제에서 시작합니다:
+
+1. 대부분의 엔지니어는 시스템 설계를 거꾸로 배운다
+도구는 먼저, 제약 조건은 아예 배우지 않는다.  
+https://newsletter.systemdesignclassroom.com/p/most-engineers-learn-system-design-backwards
+
+2. 대부분의 시스템 설계 실수는 상자 사이에 숨어 있다
+API는 200 OK를 반환한다. 그런데도 고객은 주문을 받지 못한다.  
+https://newsletter.systemdesignclassroom.com/p/most-system-design-mistakes-hide--between-the-boxes
+
+3. 좋은 시스템 설계는 핫 패스부터 다룬다
+아무것도 추가하기 전에 시스템에 압박이 걸리는 지점을 찾아라.  
+https://newsletter.systemdesignclassroom.com/p/a-good-system-design-tackles-down-the-hot-path-first
+
+4. 429, 웹훅 폭주, 그리고 잘못된 해결책
+쏟아지는 트래픽, 그리고 맞아 보이지만 그렇지 않은 해결책.  
+https://newsletter.systemdesignclassroom.com/p/429s-webhook-storms-and-the-wrong-fix
+
+5. AI 에이전트가 방금 이중 쓰기 문제를 다시 발견했다
+새로운 주인공이 등장한 오래된 문제.  
+https://newsletter.systemdesignclassroom.com/p/ai-agents-just-rediscovered-the-dual-write-problem
+
+6. 좋은 사가 설계는 단계의 순서에서 시작한다
+단계의 순서가 곧 설계다.  
+https://newsletter.systemdesignclassroom.com/p/good-saga-design-starts-with-the-order-of-the-steps
+
+7. 가장 위험한 에이전트 메모리는 한때 정확했다
+오래된 사실은 자신만만한 잘못된 결정으로 이어진다.
+
+![clip-20261206-224326-968.png](../assets/drafts/b705a355-a712-4f7b-9349-c1d0fb6fa141.png)
+
+</details>
+
+---
