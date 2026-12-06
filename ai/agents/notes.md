@@ -4778,19 +4778,19 @@ Terminal-Bench 4의 결과는 다음과 같았다
 
 이 문제집은 14개 기술 및 실무 분야를 다룹니다.
 
-• LLM 기초 원리
-• 프롬프트 엔지니어링
-• RAG 검색 증강 생성
-• AI 에이전트와 에이전트 시스템
-• 파인튜닝과 모델 적응
-• 벡터 데이터베이스와 임베딩
-• AI 시스템 설계
-• LLMOps와 프로덕션 환경
-• 평가와 테스트
-• AI 안전과 윤리
-• 멀티모달 AI
-• AI 인프라와 확장성
-• 프로그래밍과 엔지니어링 실무
+• LLM 기초 원리  
+• 프롬프트 엔지니어링  
+• RAG 검색 증강 생성  
+• AI 에이전트와 에이전트 시스템  
+• 파인튜닝과 모델 적응  
+• 벡터 데이터베이스와 임베딩  
+• AI 시스템 설계  
+• LLMOps와 프로덕션 환경  
+• 평가와 테스트  
+• AI 안전과 윤리  
+• 멀티모달 AI  
+• AI 인프라와 확장성  
+• 프로그래밍과 엔지니어링 실무  
 • 행동 면접과 비즈니스 시나리오 분석
 
 하지만 저는 기술 개념을 단순히 외우기보다는 그중 시나리오 문제에 주목하는 편이 더 좋다고 생각합니다.
@@ -4835,6 +4835,7 @@ GitHub 오픈소스 문제집:
 
 https://github.com/amitshekhariitbhu/ai-engineering-interview-questions
 
+
 </details>
 
 ---
@@ -4842,10 +4843,10 @@ https://github.com/amitshekhariitbhu/ai-engineering-interview-questions
 <details>
 <summary><strong>이것이 AI 에이전트 스택입니다.</strong></summary>
 
-LangChain = 에이전트 구축
-↓
-LangGraph = 에이전트 오케스트레이션
-↓
+LangChain = 에이전트 구축  
+↓  
+LangGraph = 에이전트 오케스트레이션  
+↓  
 Langfuse = 에이전트 관찰 및 평가
 
 구축. 오케스트레이션. 모니터링.
@@ -4857,12 +4858,12 @@ Langfuse = 에이전트 관찰 및 평가
 <details>
 <summary><strong>이것이 AI 에이전트 생태계입니다.</strong></summary>
 
-MCP = AI를 도구에 연결
-↓
-LangChain = 에이전트 로직 구축
-↓
-LangGraph = 에이전트 실행 제어
-↓
+MCP = AI를 도구에 연결  
+↓  
+LangChain = 에이전트 로직 구축  
+↓  
+LangGraph = 에이전트 실행 제어  
+↓  
 Langfuse = 에이전트 성능 측정
 
 연결. 구축. 제어. 평가.

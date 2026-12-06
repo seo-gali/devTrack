@@ -1567,20 +1567,20 @@ https://d2.naver.com/helloworld/5087915
 <details>
 <summary><strong>반드시 알아야 할 LLM 파인튜닝 기법 15가지!</strong></summary>
 
-❶ LoRA
-❷ QLoRA
-❸ 프리픽스 튜닝
-❹ 어댑터 튜닝
-❺ 인스트럭션 튜닝
-❻ P-튜닝
-❼ BitFit
-❽ 소프트 프롬프트
-❾ RLHF
-❿ RLAIF
-⓫ DPO
-⓬ GRPO
-⓭ RLVR
-⓮ 멀티태스크 튜닝
+❶ LoRA  
+❷ QLoRA  
+❸ 프리픽스 튜닝  
+❹ 어댑터 튜닝  
+❺ 인스트럭션 튜닝  
+❻ P-튜닝  
+❼ BitFit  
+❽ 소프트 프롬프트  
+❾ RLHF  
+❿ RLAIF  
+⓫ DPO  
+⓬ GRPO  
+⓭ RLVR  
+⓮ 멀티태스크 튜닝  
 ⓯ 연합 튜닝
 
 ![tweet_2128737500634263570.gif](../../assets/drafts/0613395f-e478-4b35-a43e-88da059c5117.gif)
@@ -1609,8 +1609,8 @@ https://d2.naver.com/helloworld/5087915
 <details>
 <summary><strong>내가 이때까지 감으로 하던게 기초적인 수준의 RAG 구축이었구나?</strong></summary>
 
-솔직히 AI 사용하면서 거지 같은게 할루시네이션이잖아.. 
-그래서 신뢰도 있는 자료를 때려넣고 관련 정보를 먼저 찾아 참고하게끔 하고 있었는데
+솔직히 AI 사용하면서 거지 같은게 할루시네이션이잖아..  
+그래서 신뢰도 있는 자료를 때려넣고 관련 정보를 먼저 찾아 참고하게끔 하고 있었는데  
 이걸 RAG 시스템이라고 한대
 
 쉽게 생각하면 AI한테 오픈북 테스트를 시키는거라고 보면 될듯?
