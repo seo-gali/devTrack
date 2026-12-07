@@ -1942,3 +1942,39 @@ AI 인터랙션 디자인
 </details>
 
 ---
+<!-- devtrack-draft-id: 83eec045-9769-4af7-ba0b-9167cf609d0e -->
+<details>
+<summary><strong>𝙳𝙴𝚂𝙸𝙶𝙽.𝚖𝚍를 구할 수 있는 최고의 웹사이트 모음, </strong></summary>
+
+- http://shadcn.io/design
+- http://designmd.app
+- http://oh-my-design.kr
+- http://designmdpro.app
+- http://webdesignhot.com/design.md
+- http://designmd.co
+- http://opendesignmd.com
+- http://inspomcp.dev
+- http://freedesignmd.com
+- http://styles.refero.design
+- http://designmd.me
+- http://open-design.ai
+- http://designmd.supply
+- http://aura.build
+- http://neuform.ai
+- http://design-md.hyperbrowser.ai
+- http://typeui.sh
+
+</details>
+
+---
+<!-- devtrack-draft-id: c9150fb4-438b-4e85-9602-b9709ce08835 -->
+<details>
+<summary><strong>홈페이지 메뉴 퀄리티 확 올리는 16가지 방법</strong></summary>
+
+렌딩페이지랑 동일하게 효과 이름 + 간단한 프롬프트 넣으시면 됩니다.
+
+![tweet_2129854424390512906_01.gif](../assets/drafts/adab2dbf-493a-447f-9cc0-1e1bae4820af.gif)
+
+</details>
+
+---

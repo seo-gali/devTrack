@@ -355,3 +355,54 @@ https://github.com/windmill-labs/windmill
 </details>
 
 ---
+<!-- devtrack-draft-id: efa46ae0-194d-49ab-b1d8-ed8b5a772ca0 -->
+<details>
+<summary><strong>AI 사용 한도에 걸려 멈추는 분들을 위한, 사용량을 줄이고 측정하는 GitHub 도구 9선.</strong></summary>
+
+Claude Code·Codex용. 스타 28만 개 이상(12/6 기준).
+
+■줄이기
+
+01 / JuliusBrussee/caveman(12.5만 스타)  
+AI의 답변을 짧게 만들어, 읽어 들이는 출력도 줄인다. 작성자의 측정에 따르면, Claude Code의 작업 전반에서 비용이 42.9% 줄었다(32개 작업).  
+https://github.com/JuliusBrussee/caveman
+
+02 / rtk-ai/rtk(8.9만 스타)  
+테스트 결과·변경 사항·로그를 AI가 읽기 전에 압축한다. README에 따르면 명령 출력이 최대 90% 줄어든다. git status라면 40줄이 3줄 요약으로 바뀐다.  
+https://github.com/rtk-ai/rtk
+
+03 / oraios/serena(3.2만 스타)  
+코드를 문자 검색이 아니라 함수나 클래스 단위로 찾아 수정할 수 있게 한다. 파일을 넘나드는 이름 변경처럼 여러 단계가 필요한 작업도 한 번에 끝낼 수 있다.  
+https://github.com/oraios/serena
+
+04 / drona23/claude-token-efficient(6,242스타)  
+CLAUDE.md 파일을 하나 두고, 서두나 요청하지 않은 제안을 줄이도록 한다. 작성자가 질문 5개만으로 간단히 측정한 결과 출력이 63% 줄었다. 이 파일 자체도 매번 읽히므로, 출력이 많은 작업에 적합하다.  
+https://github.com/drona23/claude-token-efficient
+
+■측정하기
+
+05 / getagentseal/codeburn(1.2만 스타)  
+npx codeburn 한 줄로, Claude Code·Codex·Cursor의 로컬 기록에서 도구별·모델별·작업별 사용 금액을 산출한다. 가입 불필요.  
+https://github.com/getagentseal/codeburn
+
+06 / junhoyeo/tokscale(5,953스타)  
+여러 AI 코딩 도구의 토큰 사용량과 비용을 터미널과 대시보드에서 한눈에 추적할 수 있다.  
+https://github.com/junhoyeo/tokscale
+
+07 / Javis603/token-monitor(4,131스타)  
+56개 이상의 AI 코딩 도구 사용량과 한도를 한 화면에. 여러 PC에서 동기화할 수 있고, 메뉴 막대나 화면 가장자리에도 표시할 수 있다.  
+https://github.com/Javis603/token-monitor
+
+08 / matt1398/claude-devtools(4,060스타)  
+Claude Code의 기록에서 연 파일·도구 호출·한 번의 왕복마다 토큰 내역을 보여 준다. 무엇이 한도를 잡아먹고 있는지 파악하는 용도.  
+https://github.com/matt1398/claude-devtools
+
+09 / phuryn/claude-usage(2,342스타)  
+Claude Code와 Codex의 로컬 기록에서 토큰 수·세션·예상 API 요금을 표시한다. Python 표준 기능만으로 동작한다.  
+https://github.com/phuryn/claude-usage
+
+먼저 설치한다면 05로 ‘어디서 쓰고 있는지’를 확인한 뒤, 02와 01로 줄이는 순서를 권한다. 먼저 측정해 두지 않으면, 사용량을 줄이는 도구가 효과가 있었는지 알 수 없다.
+
+</details>
+
+---

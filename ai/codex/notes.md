@@ -2968,3 +2968,34 @@ GitHub와 커뮤니티를 둘러보니 걸린 사람이 꽤 많다. 아마 아�
 </details>
 
 ---
+<!-- devtrack-draft-id: 6fad7e36-d0bb-40f4-b892-7d23b4782f82 -->
+<details>
+<summary><strong>챗GPT가 기호에 마법을 부리는 게 아니라 '# 역할' '### 조건'처럼 덩어리를 나눠주면 지시사항이랑 본문을 안 헷갈려서 똑똑해지는 거임</strong></summary>
+
+귀찮으면 Shift+Enter로 문단만 끊어줘도 답변 퀄리티가 달라짐
+
+챗GPT 쓸 때 이 기호 모르면 반은 손해 보고 있는 거임
+
+나만 그냥 줄글로 쳤던 거 아니었음
+
+![clip-20261207-222721-297.png](../../assets/drafts/bcf8e590-456a-4b3e-86ae-9eb021be9022.png)
+
+![clip-20261207-222738-918.png](../../assets/drafts/6e223664-8081-460b-a10d-be9376de69f7.png)
+
+![clip-20261207-222744-289.png](../../assets/drafts/2f0835d6-0d6e-4140-8021-5fb0860f4744.png)
+
+![clip-20261207-222753-648.png](../../assets/drafts/e9f4a46f-81c1-416b-9a39-cedfc429c087.png)
+
+![clip-20261207-222806-440.png](../../assets/drafts/672397ca-ca43-444d-90fa-1a5de96f1412.png)
+
+![clip-20261207-222809-483.png](../../assets/drafts/e31749fd-0042-4670-a40b-ae6b4b748f08.png)
+
+![clip-20261207-222815-254.png](../../assets/drafts/1b2a7baa-9279-41f1-8adb-004e1df2e388.png)
+
+![clip-20261207-222820-166.png](../../assets/drafts/1275174d-4047-4987-a202-d7be4b235465.png)
+
+![clip-20261207-222825-343.png](../../assets/drafts/d98ee86f-4922-4084-ae5b-d00785450300.png)
+
+</details>
+
+---
