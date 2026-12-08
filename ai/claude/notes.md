@@ -5309,3 +5309,104 @@ AWS가 기업의 데이터센터 안에 전용 AI 인프라를 구축하고, 그
 </details>
 
 ---
+<!-- devtrack-draft-id: aebfc3c3-972b-46ec-93db-3ea7daf2860a -->
+<details>
+<summary><strong>제발 부탁이니 이 슬래시 명령어들을 써 보세요. 진짜로 삶이 달라질 거예요..</strong></summary>
+
+계획 및 제어  
+01 /plan: 먼저 생각하고, 나중에 수정  
+https://code.claude.com/docs/en/permission-modes  
+02 /goal: 완료될 때까지 계속 작업  
+https://code.claude.com/docs/en/goal  
+03 /effort: 추론 깊이를 높이거나 낮추기  
+https://code.claude.com/docs/en/model-config  
+04 /advisor: 두 번째 모델을 자문역으로 활용  
+https://code.claude.com/docs/en/advisor  
+05 /btw: 부수적인 질문, 대화 기록 없음  
+https://code.claude.com/docs/en/interactive-mode
+
+컨텍스트  
+06 /context: 토큰을 잡아먹는 요소 확인  
+https://code.claude.com/docs/en/context-window  
+07 /compact: 요약해서 컨텍스트 창 확보  
+https://code.claude.com/docs/en/context-window  
+08 /autocompact: 컨텍스트 압축 시점 선택  
+https://code.claude.com/docs/en/model-config  
+09 /rewind: 코드와 대화 되돌리기  
+https://code.claude.com/docs/en/checkpointing
+
+병렬 작업  
+10 /batch: 하나의 변경 사항을 여러 작업 트리에 적용  
+https://code.claude.com/docs/en/skills  
+11 /subtask: 백그라운드 하위 에이전트, 결과 반환  
+https://code.claude.com/docs/en/sub-agents  
+12 /fork: 세션을 복제해 백그라운드에서 실행  
+https://code.claude.com/docs/en/agent-view  
+13 /loop: 프롬프트를 일정 간격으로 반복  
+https://code.claude.com/docs/en/scheduled-tasks  
+14 /schedule: cron으로 클라우드 작업 예약  
+https://code.claude.com/docs/en/routines
+
+배포하기  
+15 /code-review: 버그 찾기, --fix로 수정  
+https://code.claude.com/docs/en/code-review-local  
+16 /security-review: 브랜치의 취약점 검사  
+https://code.claude.com/docs/en/commands  
+17 /simplify: 네 에이전트가 변경 사항을 정리  
+https://code.claude.com/docs/en/skills  
+18 /ship: 커밋, PR, 피드백 자동 수정  
+https://code.claude.com/docs/en/ship-command  
+19 /verify: 실제로 앱 실행  
+https://code.claude.com/docs/en/skills
+
+설정 및 관리  
+20 /init: 몇 초 만에 기본 CLAUDE.md 생성  
+https://code.claude.com/docs/en/commands  
+21 /doctor: 설정 진단 및 수정  
+https://code.claude.com/docs/en/skills  
+22 /fewer-permission-prompts: 안전한 허용 목록 자동 생성  
+https://code.claude.com/docs/en/commands  
+23 /skill-doctor: 컨텍스트를 낭비하는 스킬 확인  
+https://code.claude.com/docs/en/skills  
+24 /import: Codex, Gemini, Cursor 설정 가져오기  
+https://code.claude.com/docs/en/commands  
+25 /insights: 사용 습관에 대한 HTML 보고서  
+https://code.claude.com/docs/en/costs
+
+여기서 시작하세요: /init → /plan → /code-review
+
+</details>
+
+---
+<!-- devtrack-draft-id: 9a91deef-954e-49e8-9903-ba6df868e861 -->
+<details>
+<summary><strong>Claude Code와 Codex는 "모르겠습니다"라고 말하기 전에  confidently 지어낸 내용을 내놓습니다</strong></summary>
+
+이 문구를 넣으면 그런 일이 완전히 멈춥니다. CLAUDE.md나 AGENTS.md에 붙여넣으세요:
+
+출처가 없거나, 접근할 수 없거나, 해당 사항에 대해 아무런 언급이 없다면 그렇다고 말하세요. 마지막에는 "추측해야 했던 내용"이라는 목록을 제공해서 제가 한 번에 바로잡을 수 있게 하세요.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 4254006d-f8b8-433b-8edf-17e42f435c3d -->
+<details>
+<summary><strong>노트북 바꿀 때마다 Claude Code에 MCP 서버를 다시 붙이고 있다면 claude mcp add --web으로 http://claude.ai 계정에 붙여 두면 됨</strong></summary>
+
+이렇게 붙인 서버는 http://claude.ai 커넥터로 계정에 남아서, http://claude.ai 계정으로 로그인한 Claude Code에 알아서 들어옴
+
+claude mcp add --web notion https://mcp.notion.com/mcp
+
+- 명령을 치면 http://claude.ai가 열리고 거기서 연결을 마치면 됨
+- 이미 열어 둔 세션에선 /reload-plugins 치면 도구가 뜸
+- https 주소로 된 원격 서버만 됨
+- Pro, Max, Ultra는 v2.1.330 이상, Team, Enterprise는 v2.1.332 이상
+- 지울 땐 claude mcp remove가 아니라 http://claude.ai 커넥터 설정에서 지워야 함
+
+https://code.claude.com/docs/en/mcp
+
+![clip-20261208-220126-068.png](../../assets/drafts/e93ded76-b9ba-4e46-a5a7-63aa6a163245.png)
+
+</details>
+
+---

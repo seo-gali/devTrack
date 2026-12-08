@@ -1978,3 +1978,17 @@ AI 인터랙션 디자인
 </details>
 
 ---
+<!-- devtrack-draft-id: 64ee13e0-5f4c-4553-95ae-839779f7d0e0 -->
+<details>
+<summary><strong>아이폰 목업을 애플에서 제공하고 있다는 사실을 알고 계셨나요</strong></summary>
+
+아이폰 말고도 아이패드, 맥북 등 목업 제공중이니까 혹시 필요하시면 들어가보세요!! 
+
+https://developer.apple.com/kr/design/resources/#macos-apps
+
+
+![clip-20261208-221107-511.png](../assets/drafts/8a06e65f-f7b5-42f6-affa-71d24def4ffe.png)
+
+</details>
+
+---
