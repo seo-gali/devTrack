@@ -476,20 +476,6 @@ Docker는 기본적으로 AI 코딩 에이전트들에게 클라우드에서 독
 
 ---
 
-<!-- devtrack-draft-id: 75b16095-b244-4393-9df1-85f632b72738 -->
-<details>
-<summary><strong>Docker의 AI 코딩 에이전트를 위한 첫 번째 몇 가지 공식 스킬이 공개되었습니다:</strong></summary>
-
-https://github.com/docker/skills
-
-이 스킬들은 Docker 작업을 돕도록 설계되었으며, 컬렉션은 계속 성장할 예정입니다. 이것들이 무엇인지 그리고 설치 방법을 확인하세요:
-
-https://docs.docker.com/ai/skills
-
-</details>
-
----
-
 <!-- devtrack-draft-id: d8ccbf4b-a896-4645-bb48-c881b7313336 -->
 <details>
 <summary><strong>도커 Run 명령어가 작동하는 방식 </strong></summary>

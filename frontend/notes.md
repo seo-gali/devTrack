@@ -208,48 +208,6 @@
 
 ---
 
-<!-- devtrack-draft-id: a2d650be-fe0b-49e6-9f87-c3d61deb1e0b -->
-<details>
-<summary><strong>프론트엔드 작업을 한다면 항상 설치해야 할 유일한 MCP</strong></summary>
-
-chrome-devtools-mcp는 Claude Code가 실제 Chrome 브라우저를 제어할 수 있게 해줍니다
-
-버그 재현, 네트워크 요청 검사, 콘솔 오류 디버깅, 성능 분석, 브라우저 상호작용 자동화
-
-Claude에게 localhost:3000 열기, 버그 재현, 고장 난 부분 찾기를 요청할 수 있습니다
-
-Claude Code에 설치:
-
-/plugin marketplace add ChromeDevTools/chrome-devtools-mcp
-
-/plugin install chrome-devtools-mcp@chrome-devtools-plugins
-
-최신 업데이트로 라이브 Chrome 연결 없이 힙 스냅샷을 분석할 수 있어 오프라인에서 메모리 누수 조사가 더 쉬워졌습니다
-
-https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md
-
-</details>
-
----
-
-<!-- devtrack-draft-id: f56dca61-2ea0-4763-94c9-f95287bea3ce -->
-<details>
-<summary><strong>대박! 구글 공식: AI가 프론트엔드 코딩할 때, 기본적으로 2019년 수준에서 멈춰버림.</strong></summary>
-
-이유: 대형 모델 훈련 데이터에 레거시 된 오래된 코드가 잔뜩 채워져 있음.  
-
-해결: Chrome 스킬 팩 설치. 성공률 56% → 88%.  
-
-방법: npx modern-web-guidance 한 줄로 설치 끝, 212개 현대 웹 기능 Claude Code, Codex, Copilot, Antigravity에 먹여줌.  
-
-프로젝트 디렉토리에서 npx modern-web-guidance@latest install을 실행하세요. AGENTS.md나 CLAUDE.md에 Baseline 목표를 작성하지 않으면, 기본적으로 Widely available 기준으로 제안을 제공합니다.  
-
-https://github.com/GoogleChrome/modern-web-guidance  
-
-</details>
-
----
-
 <!-- devtrack-draft-id: 65f3a704-8e64-4953-b664-16a5088972cc -->
 <details>
 <summary><strong>HTML 팁: iframe이 콘텐츠에 맞게 크기를 키우도록 하세요.</strong></summary>

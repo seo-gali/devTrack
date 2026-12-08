@@ -125,34 +125,6 @@ The Data Engineering Handbook은
 ---
 
 
-<details>
-<summary><strong>AI 엔지니어로서 Top-k와 Top-p의 차이를 아시나요?</strong></summary>
-
-
-90%가 "둘 다 후보 잘라내는 거 아닌가요"에서 멈춥니다.  
-마트 진열대로 비유하면 끝납니다 👇
-
-A. Top-k  
-→ 무조건 상위 5개만 올리는 진열대  
-→ 1등이 압도적이든 다 고만고만하든 항상 5칸입니다  
-→ LLM 디코딩에서 확률 상위 k개만 남깁니다. 남기는 개수가 고정입니다
-
-B. Top-p  
-→ 매출 누적 90%까지만 채우는 진열대  
-→ 1등이 압도적이면 2칸, 다 비슷하면 30칸이 됩니다  
-→ LLM 디코딩에서 누적 확률이 p에 닿을 때까지만 남깁니다. 개수가 매번 달라집니다
-
-A는 개수,  
-B는 비중.
-
-Top-k는 몇 개를 남길지 미리 정하고, Top-p는 분포를 보고 몇 개를 남길지 그때그때 정합니다.
-
-![image.png](../assets/data-engineering/image-121.png)
-</details>
-
----
-
-
 <!-- devtrack-draft-id: a0d0558e-c586-4774-a8f6-9d1b84147193 -->
 <details>
 <summary><strong>기술적 해자는 이 시점에서 대부분 사라졌습니다.</strong></summary>

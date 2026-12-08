@@ -486,24 +486,6 @@ teable이라는 거 봤는데 이거 좀 웃긴 물건이더라. 겉보기엔 �
 
 
 <details>
-<summary><strong>DBeaver가 MCP 지원하면서 AI랑 DB가 직통으로 연결됨.</strong></summary>
-
-
-이제 자연어로 DB한테 말 걸면 알아서 스키마 파악하고 쿼리까지 뱉어줌. 사실상 AI가 내 전담 DBA가 되는 셈인데, 스키마 노출 범위 정할 수 있는 게 신의 한 수인 듯.
-
-MCP 지원을 설정하여 IDE의 AI 어시스턴트가 데이터베이스와 직접 연동되도록 할 수 있습니다. 스키마에 대해 물어보고 자연어로 쿼리를 생성하며, AI가 데이터베이스의 어떤 부분을 사용할지 선택할 수 있습니다.
-
-DBeaver Team Edition Web 26.0에서 설정 방법을 확인하세요 (CloudBeaver Enterprise에서도 사용할 수 있습니다) ↓
-
-https://x.com/dbeaver_news/status/2046579527166447732
-
-
-</details>
-
----
-
-
-<details>
 <summary><strong>데이터베이스 설계를 하고 계신다면, 이 도구는 저장할 가치가 있습니다.</strong></summary>
 
 
