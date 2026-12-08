@@ -732,3 +732,20 @@ NVIDIA 그래픽 카드를 사용해 성능을 높이는 버전도 있습니다.
 </details>
 
 ---
+<!-- devtrack-draft-id: 4cff48d0-a3c3-43ec-b03f-e600ad81f274 -->
+<details>
+<summary><strong>Docker Desktop에 이제 Apple의 자체 컨테이너 엔진을 기반으로 한 무료 Mac용 경쟁 제품이 등장했습니다.</strong></summary>
+
+이름은 ContainerApp이며, Swift로 작성된 Mac 네이티브 앱입니다.
+
+하나의 대시보드에서 컨테이너와 이미지를 관리하고, 로그를 확인하며, 터미널을 열 수 있습니다.
+
+CPU와 메모리 사용량은 메뉴 바에 표시됩니다.
+
+container-compose를 통해 Compose 프로젝트도 지원합니다.
+
+![clip-20261209-013954-518.png](../../assets/drafts/0a0cc64b-ef5e-43ce-8b3f-6c3a4425e77f.png)
+
+</details>
+
+---
