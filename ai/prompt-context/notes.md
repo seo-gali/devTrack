@@ -4463,3 +4463,612 @@ AI를 잘 쓰는 사람은 믿는 사람이 아니라 검증하는 사람입니�
 </details>
 
 ---
+<!-- devtrack-draft-id: 3adada10-3219-4d88-b746-7bc2d13f5e06 -->
+<details>
+<summary><strong>AI로 이것저것 개발하다 보면 어느 순간 컴퓨터 용량이 부족해지는 경우가 있음</strong></summary>
+
+다운로드한 AI 모델부터 캐시, 임시 파일, 개발 과정에서 생성된 파일까지 은근히 쌓이는 게 많음
+
+그렇다고 AI에게 무작정 필요 없는 파일을 삭제해 달라고 하기는 불안함
+
+이럴 때 사용할 수 있는 나만의 용량 분석기를 만들어 보면 어떨까 싶음
+
+Claude Code, Codex, Antigravity 중 하나와 Python만 있으면 도전해 볼 수 있는 프로젝트임
+
+만들고 싶은 기능은 간단함
+
+- 내가 지정한 폴더만 조사
+- 파일과 폴더의 절대 경로 표시
+- 용량이 큰 파일과 폴더 각각 30개 정렬
+- 캐시 및 임시 파일 후보 분류
+- 조사 결과 CSV로 저장
+- 기존 파일 삭제 및 변경 금지
+
+코딩 에이전트에 아래 프롬프트를 입력해 보세요
+
+「Python 3.12 이상과 기본 라이브러리만 사용해서 로컬 저장공간 분석기를 만들어 줘  
+사용자가 조사할 폴더를 직접 지정할 수 있게 하고 파일과 하위 폴더의 용량을 계산해 큰 순서대로 정리해 줘  
+파일과 폴더는 각각 상위 30개를 표시하고 절대 경로와 용량을 함께 보여줘  
+캐시, 빌드 결과물, 임시 파일로 추정되는 항목은 별도로 표시하되 삭제해도 안전하다고 단정하지 마  
+조사 결과는 내가 승인한 위치에 CSV 파일로 저장해 줘  
+심볼릭 링크와 정션은 따라가지 말고 접근할 수 없는 경로는 별도로 기록해 줘  
+조사 대상 파일의 삭제, 이동, 덮어쓰기, 외부 전송은 절대 금지야  
+관리자 권한과 외부 API도 사용하지 마  
+실제 파일을 조사하기 전에 크기를 알고 있는 테스트용 파일을 만들어 계산 결과가 정확한지 검증해 줘」
+
+처음에는 컴퓨터 전체보다 개발 중인 프로젝트 폴더 하나를 대상으로 테스트해 보는 것이 좋음
+
+여기서 조금씩 기능을 추가하면
+
+- 개발 프로젝트별 저장공간 비교
+- 주간 용량 변화 기록
+- 대용량 파일 발생 추적
+- 웹 대시보드 시각화
+
+이런 기능까지 갖춘 개인용 저장공간 관리 프로그램으로 발전시킬 수 있음
+
+여기서 재미있는 부분은 프로그램을 만든 이후에는 AI가 필요하지 않다는 것임
+
+파일을 조사하고 용량을 계산하는 건 Python이 처리하기 때문에 사용할 때마다 AI API 비용을 낼 필요가 없음
+
+모든 작업에 AI를 사용할 필요는 없음
+
+AI로 내가 반복하는 일을 대신해 줄 프로그램을 만드는 것도 꽤 경제적인 AI 활용법이라고 생각함
+
+</details>
+
+---
+<!-- devtrack-draft-id: 6b2766a9-698a-4b10-96ac-9840f626f7d5 -->
+<details>
+<summary><strong>여러분, 그만 쓰세요!!! 그 온갖 세세한 프롬프트는 효율을 전혀 높여주지 않고, 그저 돈만 낭비하게 할 뿐입니다!!!</strong></summary>
+
+믿으세요. 프롬프트를 80% 지워도 점수는 1점도 떨어지지 않습니다.
+
+Anthropic이 방금 Claude Code로 한 가지를 입증했습니다. 여러분이 평소 애써 쌓아 올린 규칙들은 효율을 높여주기는커녕, 전부 돈만 태우고 있다는 겁니다.
+
+Anthropic의 최신 권고에 따르면, 새 모델을 다룰 때는 접근 방식을 바꿔야 합니다:
+1. “자신의 작업을 꼼꼼히 점검하라”는 문구를 빼세요. Claude은 원래 스스로 점검합니다. 이 문장을 쓰면 비용만 23% 더 듭니다.
+2. 최종 결과만 확인하고, 단계별로 검토하지 마세요. 후자는 비용을 거의 두 배로 만듭니다.
+3. IMPORTANT, MUST, “각별히 주의하라” 같은 문구는 더 이상 쓰지 말고, effort 설정으로 바꾸세요.
+4. 토큰과 시간 예산을 넉넉히 주세요. 그렇지 않으면 중간에 포기합니다.
+5. Opus 5.5가 추론 과정을 출력하게 하지 마세요. 요청이 거부될 수 있습니다.
+6. 언제 하위 에이전트를 쓸지는 스스로 결정하게 하세요. 강제로 위임하지 마세요.
+7. 목표, 이유, 검증 기준을 명확히 설명하고, 단계별 규칙은 쓰지 마세요.
+
+지금 AI를 잘 활용하는 가장 좋은 방법은 자신의 손을 제어하고 더 이상 끼어들지 않는 것입니다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 721010d4-6ed3-4d72-8243-5d4139818f06 -->
+<details>
+<summary><strong>스타일 가이드(Style Guide) 작성 프롬프트</strong></summary>
+
+> 색상 토큰, 시맨틱 역할, 테마 전환, 타이포그래피, 컴포넌트 상태, 접근성까지 일관된 규칙으로 관리하는 디자인 시스템(Design System)
+핵심은 특정 화면의 외형을 복제하는 것이 아니라, 새로운 페이지와 기능이 추가되더라도 동일한 디자인 품질을 유지할 수 있는 규칙을 만드는 데 있습니다.
+
+```
+# UI Style Guide
+
+## 1. Design Principles
+
+- Minimal, Functional, Information-first
+- 무채색 기반의 인터페이스와 단일 Cyan 브랜드 컬러
+- 명확한 정보 위계와 정제된 타이포그래피
+- 여백, 구분선, 표면 색상 차이를 활용한 콘텐츠 구분
+- Light/Dark Theme 공통 디자인 시스템
+- 재사용 가능한 디자인 토큰과 컴포넌트
+- 콘텐츠 및 기능 확장에도 유지되는 레이아웃
+
+불필요한 Gradient, Glassmorphism, Glow, Shadow, 대형 Hero, 카드 중첩, 장식적 애니메이션을 금지합니다.
+
+## 2. Color System
+
+### Neutral Palette
+
+| Scale | Dark | Light |
+|---|---|---|
+| 100 | #080809 | #E4E4E5 |
+| 200 | #0E0E0F | #EBEBED |
+| 300 | #131314 | #F5F5F6 |
+| 400 | #161617 | #DFDFE0 |
+| 500 | #1C1C1D | #D3D3D4 |
+| 600 | #333334 | #D5D5D7 |
+| 700 | #4B4B4C | #C4C4C6 |
+| 800 | #656566 | #B9B9BA |
+| 900 | #808081 | #79797B |
+| 1000 | #9B9B9D | #4A4A4B |
+| 1100 | #B8B8BA | #323233 |
+| 1200 | #D6D6D8 | #1C1C1D |
+| 1300 | #F5F5F6 | #080809 |
+
+Neutral Scale은 밝기가 아닌 인터페이스의 깊이와 역할을 기준으로 사용합니다.
+
+### Hue Families
+
+| Scale | Brand | Success | Warning | Danger |
+|---|---|---|---|---|
+| 100 | #E6F8F8 | #AEEFBB | #FFDFAE | #FFCDC6 |
+| 200 | #19D3D3 | #44D171 | #FFBA4F | #FF8276 |
+| 300 | #00A5AE | #00B843 | #FF9800 | #FF0012 |
+| 400 | #007A88 | #007C35 | #B06800 | #C50006 |
+| 500 | #01545B | #0D3D1C | #543308 | #610D0D |
+
+### Color Roles
+
+| Role | Family |
+|---|---|
+| Primary | Brand |
+| Secondary | Neutral |
+| Accent | Brand |
+| Info | Brand |
+| Success | Success |
+| Warning | Warning |
+| Danger | Danger |
+| Tertiary | 사용하지 않음 |
+
+### Semantic Tokens
+
+| Token | Value |
+|---|---|
+| background.page | Neutral 100 |
+| surface.raised | Neutral 200 |
+| surface.overlay | Neutral 300 |
+| surface.hover | Neutral 400 |
+| surface.active | Neutral 500 |
+| border.base | Neutral 600 |
+| border.strong | Neutral 700 |
+| text.faint | Neutral 1000 |
+| text.muted | Neutral 1100 |
+| text.secondary | Neutral 1200 |
+| text.primary | Neutral 1300 |
+
+### Theme Mapping
+
+| Family | Role | Dark | Light |
+|---|---|---|---|
+| Brand | Text | 300 | 500 |
+| Brand | Quiet Text | 200 | 500 |
+| Brand | Mark | 300 | 400 |
+| Brand | Fill | 500 | 200 |
+| Success | Text | 300 | 500 |
+| Success | Quiet Text | 200 | 500 |
+| Success | Mark | 300 | 400 |
+| Success | Fill | 500 | 200 |
+| Warning | Text | 300 | #934F00 |
+| Warning | Quiet Text | 200 | #934F00 |
+| Warning | Mark | 300 | 400 |
+| Warning | Fill | 500 | 200 |
+| Danger | Text | 300 | 400 |
+| Danger | Quiet Text | 200 | 400 |
+| Danger | Mark | 300 | 400 |
+| Danger | Fill | 500 | 200 |
+
+- Primary Action은 두 테마에서 Brand 300 사용
+- Info는 Brand Family 재사용
+- 브랜드 색상은 주요 액션, 선택, 강조, 포커스에 제한적으로 사용
+- Light/Dark Theme는 동일한 Hue Family 공유
+- 테마 전환 시 Semantic Token 매핑만 변경
+- 실제 명도 대비 기준을 색상 매핑보다 우선
+
+## 3. Typography
+
+### Font Family
+
+| Role | Font |
+|---|---|
+| English | Manrope |
+| Korean | Pretendard |
+| Code / Log / Metrics | JetBrains Mono |
+| Fallback | System Sans-serif |
+
+기본 Font Stack은 `Manrope, Pretendard, sans-serif`를 사용합니다.
+
+### Font Weight
+
+| Token | Weight | Usage |
+|---|---:|---|
+| Regular | 400 | 본문, 설명 |
+| Medium | 500 | 라벨, 메뉴 |
+| Semibold | 600 | 버튼, 섹션 제목 |
+| Bold | 700 | 페이지 제목, 주요 수치 |
+
+### Typography Scale
+
+| Token | Size | Line Height | Tracking |
+|---|---:|---:|---:|
+| textXs | 10px | 14px | 0.14em |
+| textSm | 12px | 18px | 0.08em |
+| textMd | 14px | 20px | 0.02em |
+| textLg | 16px | 24px | 0.02em |
+| textXl | 18px | 28px | 0 |
+| text2xl | 20px | 30px | 0 |
+| displayXs | 24px | 32px | -0.02em |
+| displaySm | 30px | 38px | -0.02em |
+| displayMd | 36px | 44px | -0.02em |
+| displayLg | 48px | 60px | -0.02em |
+| displayXl | 60px | 72px | -0.02em |
+| display2xl | 72px | 90px | -0.02em |
+
+### Text Roles
+
+| Role | Size | Weight |
+|---|---|---:|
+| Caption | 12px | 400 |
+| Label | 12~14px | 500 |
+| Body | 14~16px | 400 |
+| Button | 14px | 600 |
+| Card Title | 16px | 600 |
+| Section Title | 18~20px | 600 |
+| Page Title | 24~36px | 700 |
+| Display Title | 48~72px | 700 |
+
+- 한글 자간은 영문과 별도로 관리
+- 한글 기본 자간은 -0.02em~0 범위에서 가독성에 맞게 적용
+- 숫자 정렬에는 `font-variant-numeric: tabular-nums` 사용
+- 10px 텍스트는 필수 정보가 아닌 보조 표시에만 사용
+
+## 4. Spacing & Shape
+
+### Spacing Scale
+
+4px 기반의 공통 간격 체계를 사용합니다.
+
+| Token | Value | Usage |
+|---|---:|---|
+| space-0 | 0px | 여백 없음 |
+| space-1 | 4px | 미세 간격 |
+| space-2 | 8px | 아이콘, 텍스트 간격 |
+| space-3 | 12px | 입력 필드 내부 |
+| space-4 | 16px | 기본 컴포넌트 |
+| space-5 | 20px | 중형 컴포넌트 |
+| space-6 | 24px | 콘텐츠 그룹 |
+| space-8 | 32px | 섹션 구분 |
+| space-10 | 40px | 콘텐츠 영역 구분 |
+| space-12 | 48px | 주요 섹션 |
+| space-16 | 64px | 페이지 영역 |
+| space-20 | 80px | 대형 레이아웃 |
+| space-24 | 96px | 대형 섹션 |
+
+### Radius Scale
+
+| Token | Value | Usage |
+|---|---:|---|
+| radius-none | 0px | 평면 영역 |
+| radius-xs | 4px | 작은 상태 요소 |
+| radius-sm | 6px | 버튼, 입력 필드 |
+| radius-md | 8px | 기본 컴포넌트 |
+| radius-lg | 12px | 카드, 패널 |
+| radius-xl | 16px | 다이얼로그 |
+| radius-2xl | 24px | 특수 컨테이너 |
+| radius-full | 9999px | 원형 요소 |
+
+### Border & Elevation
+
+| Property | Value |
+|---|---|
+| Border Width | 1px |
+| Border Base | Neutral 600 |
+| Border Strong | Neutral 700 |
+| Focus Ring | 1px Brand, 대비 부족 시 보강 |
+| Invalid Ring | Danger |
+| Default Shadow | None |
+| Overlay Shadow | 제한적 적용 |
+
+기본 표면은 그림자 없이 배경색, 테두리, 여백으로 구분합니다.
+
+## 5. Component System
+
+### Button
+
+| Size | Height | Padding X | Font | Icon |
+|---|---:|---:|---:|---:|
+| XS | 28px | 10px | 12px | 12px |
+| SM | 32px | 12px | 12px | 14px |
+| MD | 36px | 16px | 14px | 16px |
+| LG | 40px | 20px | 14px | 20px |
+| XL | 48px | 24px | 16px | 20px |
+
+기본 버튼은 MD, Radius는 6px, Font Weight는 600을 사용합니다.
+
+| Variant | Background | Foreground |
+|---|---|---|
+| Primary | Brand 300 | Dark Ink |
+| Secondary | Neutral Surface | Text Primary |
+| Outline | Transparent | Brand Text |
+| Ghost | Transparent | Text Secondary |
+| Destructive | Danger 400 | Light Ink |
+
+| State | Style |
+|---|---|
+| Default | Brand 300 |
+| Hover | Brand 200 |
+| Pressed | Brand 300 + 조작 피드백 |
+| Focus | Brand Ring |
+| Disabled | Neutral Surface |
+| Loading | 기존 크기 및 Variant 유지 |
+
+### Form
+
+| Property | Value |
+|---|---|
+| Height | 32 / 36 / 40 / 48px |
+| Default Height | 36px |
+| Padding X | 12px |
+| Radius | 6px |
+| Border | 1px |
+| Font Size | 14px |
+| Label Gap | 8px |
+| Field Gap | 16px |
+| Helper Text | 12px |
+
+- Label과 Placeholder 분리
+- Hover는 Border Strong
+- Focus는 Brand Ring
+- Invalid는 Danger Ring과 오류 메시지
+- Disabled와 Read-only 상태 구분
+
+### Card & Panel
+
+| Property | Value |
+|---|---|
+| Background | Surface Raised |
+| Border | 1px Border Base |
+| Radius | 8 / 12px |
+| Padding | 16 / 20 / 24px |
+| Content Gap | 12 / 16 / 24px |
+| Shadow | None |
+
+모든 콘텐츠를 카드로 감싸지 않습니다. 독립적인 정보 그룹에만 카드를 사용합니다.
+
+### Table
+
+| Property | Value |
+|---|---|
+| Header Height | 40px |
+| Compact Row | 36px |
+| Default Row | 44px |
+| Comfortable Row | 52px |
+| Cell Padding X | 12 / 16px |
+| Header Font | 12px / 600 |
+| Body Font | 14px / 400 |
+| Divider | 1px Border Base |
+| Hover | Surface Hover |
+| Selected | 별도 Semantic Selected Token |
+
+수치는 우측 정렬, 일반 텍스트는 좌측 정렬을 기본으로 합니다.
+
+### Status & Badge
+
+| Status | Family | Icon |
+|---|---|---|
+| Success | Success | Check |
+| Warning | Warning | Alert Triangle |
+| Danger | Danger | X |
+| Info | Brand | Info Circle |
+| Neutral | Neutral | Dot / Dash |
+
+| Property | Value |
+|---|---|
+| Height | 20 / 24 / 28px |
+| Padding X | 8px |
+| Font Size | 12px |
+| Font Weight | 500 |
+| Icon Gap | 4px |
+| Radius | 4 / 6px |
+
+상태는 색상과 함께 텍스트 또는 아이콘으로 구분합니다. 상태 배경 위의 텍스트 색상은 별도 대비 검증을 적용합니다.
+
+### Iconography
+
+| Token | Size |
+|---|---:|
+| icon-xs | 12px |
+| icon-sm | 14px |
+| icon-md | 16px |
+| icon-lg | 20px |
+| icon-xl | 24px |
+| icon-2xl | 32px |
+
+- Lucide 계열의 일관된 Outline Icon
+- 기본 Stroke Width: 1.5px
+- 강조 아이콘 Stroke Width: 2px
+- `currentColor` 기반 색상 관리
+- 아이콘과 텍스트 간격: 4 / 8px
+- Emoji를 일반 UI 아이콘으로 사용하지 않음
+
+### Chart
+
+| Role | Family |
+|---|---|
+| Live | Brand |
+| Context | Neutral |
+| Threshold | Danger |
+| Compare | Warning |
+| Positive | Success |
+
+| Property | Value |
+|---|---|
+| Axis Label | 12px |
+| Legend | 12px |
+| Tooltip | 12~14px |
+| Line Width | 1.5 / 2px |
+| Grid Width | 1px |
+| Grid Color | Neutral |
+
+차트 색상은 데이터 순번이 아닌 의미를 기준으로 지정합니다. 범례, 마커, 선 유형을 함께 사용합니다.
+
+## 6. Layout & Responsive
+
+### Layout Tokens
+
+| Property | Value |
+|---|---|
+| Header Height | 56 / 64px |
+| Sidebar Width | 240px |
+| Collapsed Sidebar | 64px |
+| Toolbar Height | 48px |
+| Mobile Page Padding | 16px |
+| Desktop Page Padding | 24 / 32px |
+| Content Gap | 16 / 24px |
+| Section Gap | 32 / 48px |
+| Grid Columns | 12 |
+| Grid Gutter | 16 / 24px |
+| Readable Content Width | 720px |
+| Standard Content Width | 1280px |
+| Wide Content Width | 1440px |
+
+관리자 화면과 데이터 중심 페이지는 필요에 따라 전체 너비를 사용합니다.
+
+### Breakpoints
+
+| Token | Width |
+|---|---:|
+| xs | 0px |
+| sm | 640px |
+| md | 768px |
+| lg | 1024px |
+| xl | 1280px |
+| 2xl | 1536px |
+
+- Grid 및 Flexbox 기반 레이아웃
+- 공통 Header, Sidebar, Toolbar의 일관된 규격 유지
+- 콘텐츠 추가에도 변경되지 않는 공통 레이아웃
+- 고정 높이보다 콘텐츠 기반 높이 우선
+- 모바일과 데스크톱에서 동일한 디자인 토큰 사용
+- 화면 너비에 따른 탐색 및 콘텐츠 배치 조정
+- 데이터 테이블의 필요한 수평 스크롤 허용
+- 중요 데이터의 임의 숨김 금지
+
+## 7. Motion
+
+### Duration
+
+| Token | Value | Usage |
+|---|---:|---|
+| motion-instant | 0ms | 즉시 변경 |
+| motion-fast | 100ms | Hover, Pressed |
+| motion-normal | 150ms | 상태 전환 |
+| motion-medium | 200ms | Dropdown, Popover |
+| motion-slow | 300ms | Dialog, Drawer |
+
+### Easing
+
+| Token | Value |
+|---|---|
+| ease-default | ease-in-out |
+| ease-enter | cubic-bezier(0, 0, 0.2, 1) |
+| ease-exit | cubic-bezier(0.4, 0, 1, 1) |
+| ease-linear | linear |
+
+- Hover, Focus, Pressed 등 상태 피드백 중심
+- 필요한 CSS 속성만 Transition 적용
+- `transition: all` 사용 금지
+- 불필요한 페이지 등장 효과, Parallax, Glow, Pulse, Floating 금지
+- 사용자 입력을 지연시키는 애니메이션 금지
+- `prefers-reduced-motion` 지원
+
+## 8. Accessibility
+
+| Target | Requirement |
+|---|---|
+| Normal Text Contrast | 4.5:1 이상 |
+| Large Text Contrast | 3:1 이상 |
+| Meaningful UI Contrast | 3:1 이상 |
+| Meaningful Graphic Contrast | 3:1 이상 |
+| Default Touch Target | 40px 이상 |
+| Compact Touch Target | 32px 이상 |
+| Focus Indicator | 1px 이상, 가시성 확보 |
+
+- WCAG 2.2 AA 기준 적용
+- 키보드 탐색 및 Focus Visible 지원
+- Tab, Arrow, Home, End, Escape 지원
+- Dialog 내부 포커스 관리 및 종료 후 복원
+- 색상만으로 상태와 의미를 전달하지 않음
+- 아이콘 전용 버튼에 접근 가능한 이름 제공
+- 명도 대비 미달 시 색상 단계와 Semantic Token 조정
+- Light/Dark Theme 모두 실제 명도 대비 검증
+
+## 9. Implementation Rules
+
+디자인 토큰은 세 계층으로 관리합니다.
+
+**Primitive → Semantic → Component**
+
+- Primitive: 색상, 폰트, 크기, 여백의 원시 값
+- Semantic: 배경, 표면, 텍스트, 상태, 액션의 역할
+- Component: 버튼, 입력 필드, 카드 등의 스타일 매핑
+
+모든 UI는 공통 CSS Custom Properties를 참조합니다.
+
+- 컴포넌트 내부 색상 하드코딩 금지
+- 임의의 Spacing, Radius, Font Size 생성 금지
+- 테마별 컴포넌트 중복 구현 금지
+- 페이지별 독립적인 디자인 규칙 생성 금지
+- 기존 기술 스택 및 공통 컴포넌트 우선 활용
+- 신규 디자인 토큰 추가 전 기존 토큰 재사용 검토
+- 정적 표현과 동적 기능의 분리
+- 콘텐츠와 표현 컴포넌트의 분리
+- 불필요한 라이브러리 및 애니메이션 의존성 추가 금지
+
+모든 페이지와 컴포넌트는 본 스타일 가이드를 공통 기준으로 사용합니다. 기능 및 콘텐츠가 확장되더라도 시각적 일관성, 가독성, 접근성, 유지보수성을 유지합니다.
+```
+
+</details>
+
+---
+<!-- devtrack-draft-id: 477dba32-ed96-4da8-a206-f6f9d25dc790 -->
+<details>
+<summary><strong>초보자도 쉽게 이해하는 AI 기초 강의, AI한테 쉽게 설명받는 법 편</strong></summary>
+
+AI한테 아직도 "쉽게 설명해줘"라고만 하시나요?
+
+요즘 AI 좀 쓴다는 분들 글에 "ASD-STE100으로 써라", "HTML로 뽑아라", "3b1b 스타일로 만들어라" 같은 낯선 단어가 자주 보입니다.
+
+용어만 어려워 보이지, 집에 똑똑한 1타 과외 선생님을 모셨다고 상상하면 10초 만에 이해됩니다.
+
+1. 과외 선생님으로 이해하는 AI 설명 4단계
+    
+    ① 글쓰기 규칙 (ASD-STE100) = 쉬운 말로만 적힌 매뉴얼
+    원래 비행기 정비 설명서처럼 오해가 생기면 안 되는 곳에서 쓰던 초간단 영어 규칙입니다. AI한테 이 규칙대로 써 달라고 하면 쓸데없는 미사여구를 빼고 읽기 편한 문장으로 딱 떨어지게 정리해 줍니다.
+    
+    ② 다이어그램과 그림 = 칠판에 그려주는 도표
+    글로 열 줄 읽어도 머리에 안 들어올 때가 많습니다. 아예 글 대신 그림이나 도표로 그려 달라고 하면 전체 구조가 한눈에 들어옵니다.
+    
+    ③ 웹페이지 (HTML) = 직접 눌러보는 학습지
+    요즘 AI는 화면을 만드는 실력이 좋아져서 "HTML로 만들어줘" 한마디면 내가 직접 버튼을 클릭하고 수치를 움직여 볼 수 있는 미니 웹페이지를 뚝딱 뽑아 줍니다.
+    
+    ④ 맞춤형 설명 영상 = 나만을 위한 1타 강사 인강
+    안드레 카파시가 제일 기대하는 단계입니다. 모르는 주제를 던지고 "이걸 설명하는 짧은 영상으로 만들어줘"라고 시켜 나만을 위한 일회용 설명 영상을 만들어 보는 방식입니다.
+    
+2. 원문에 나온 실전 용어와 요청법
+    
+    [바로 써먹는 한 줄 요청 예시]
+    
+    - 글을 읽기 쉽게 줄일 때 : "이 내용을 ASD-STE100 수준의 쉬운 문장으로 다시 정리해줘"
+    - 구조를 한눈에 볼 때 : "글 대신 한눈에 보이는 다이어그램으로 그려줘"
+    - 직접 만져보며 익힐 때 : "이 원리를 직접 눌러볼 수 있는 HTML 웹페이지로 만들어줘"
+3. 처음 시작할 때 이것만 기억하면 됩니다
+    
+    주의할 점이 하나 있습니다. 처음부터 영상이나 웹페이지까지 다 만들려고 하면 설정이 복잡해져서 금방 지칩니다.
+    
+    ① 1단계 (글과 도표): 어려운 글은 쉬운 문장으로 줄여 달라고 하거나 도표로 그려 달라고 하기
+    
+    ② 2단계 (HTML 학습지): 그래도 감이 안 오면 "HTML로 만들어줘" 해서 직접 눌러보며 이해하기
+    
+    ③ 3단계 (일회용 활용): 완벽하게 보관하려 하지 말고 내 머리에 들어오면 과감히 버리기
+    
+4. 원문에 나온 핵심 용어 정리
+    - ASD-STE100 : 항공기 정비 문서용으로 만든 쉽고 명확한 제한 영어 규칙
+    - HTML : 브라우저에서 바로 열어 버튼이나 애니메이션을 눌러볼 수 있는 웹페이지 파일 3b1b 스타일 : 수학 유튜버 ∙3Blue1Brown처럼 시각적 움직임으로 원리를 풀어주는 설명 방식
+    - 일회용 아티팩트 : 한 번 이해하려고 AI한테 뚝딱 만들게 하고 쓰고 버리는 맞춤형 웹앱이나 영상
+
+AI가 일을 대신하는 시대가 될수록, 사람의 진짜 실력은 AI가 내놓은 결과를 얼마나 빠르게 이해하고 검증하느냐에서 갈립니다.
+
+오늘부터는 긴 글과 씨름하지 말고 그림이나 웹페이지로 바꿔 달라고 한마디만 먼저 던져 보세요.
+
+![clip-20261209-202624-075.png](../../assets/drafts/ca4948e9-c73d-4740-9267-9db35fb15452.png)
+
+</details>
+
+---

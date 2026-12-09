@@ -2130,3 +2130,78 @@ AI 이미지가 어딘가 평범하게 느껴진다면 모델을 바꾸기 전�
 </details>
 
 ---
+<!-- devtrack-draft-id: d90b160c-0d4e-44bf-bedc-2fce9d3486e8 -->
+<details>
+<summary><strong>폰의 모든 vh 단위:</strong></summary>
+
+‣ vh: lvh와 같음  
+‣ svh: 툴바 펼쳐짐  
+‣ lvh: 툴바 접힘  
+‣ dvh: 툴바에 따라 변함
+
+![tweet_2130240437713838242.gif](../assets/drafts/042bf3b8-0254-4e04-bc0c-49f117836fa3.gif)
+
+</details>
+
+---
+<!-- devtrack-draft-id: 4d371038-6ebc-472e-a842-3a3a7c2e1543 -->
+<details>
+<summary><strong>피클 미니앱 디자인, 프롬프트 하나로 업그레이드해 보세요</strong></summary>
+
+UI 규칙을 피클에게 기억시켜 두면
+1. 구조·반응형·접근성부터 잡고
+2. 레퍼런스에서 색·폰트·모션을 뽑고
+3. 여백 → 접근성 → 모션 순으로 다듬어요
+
+기존 기능은 지키면서 UI만 좋아지는 거 같아요.
+```
+앞으로 HTML/CSS/JS 웹페이지나 미니앱 UI를 만들거나 개선할 때는 아래 웹디자인·UI 스킬 가이드를 기본 작업 규칙으로 기억하고 적용해 줘. (단, 기존 기능과 문구를 건드리지 않고 UI·애니메이션·사용성만 업그레이드할 때는 회귀 검증을 먼저 거쳐 유지해 줘.)
+
+[웹·UI 디자인 실행 순서]
+1. 기본 원칙: GoogleChrome/modern-web-guidance 기준으로 구조·반응형·접근성·성능을 최우선으로 잡는다.
+2. 레퍼런스 참고:
+   - UI 패턴/네이밍: https://m.blog.naver.com/PostView.naver?blogId=yutopapas&logNo=224509455744&proxyReferer=&noTrackingCode=true
+   - 레이아웃/무드: http://godly.website, http://landdding.com, http://theinternetdesigns.com
+   - 스크롤/셰이더: http://scrolltide.co
+   - 모션/컴포넌트: http://designbookmark.com/motion
+   - CTA/블록: http://cta.gallery / 아이콘: http://neaticons.com
+   (유료 템플릿·유료 에셋은 학습·참고용으로만 보고 그대로 복제·배포하지 않는다.)
+3. 스타일 추출: 특정 사이트·이미지 스타일을 요청받으면 색상·타이포·여백·보더·모션 토큰을 먼저 추출해 적용한다.
+4. 구현 후 폴리싱 순서 (ibelick/skills 기준):
+   - baseline-ui: 여백, 시각적 위계, 타이포그래피(tabular-nums 등), 정렬 다듬기
+   - fixing-accessibility: 폼, 다이얼로그, 포커스, 터치 타겟, 명도 대비 점검
+   - fixing-motion-performance: transform/opacity 중심 60fps 모션, prefers-reduced-motion 준수
+   - fixing-metadata: 웹 배포 시 title/description/OG 태그 점검 (단일 파일 미니앱은 필요 시 생략)
+   - improve-ui: 기존 정체성을 해치지 않는 선에서 디테일 감사
+   - create-design-md: 필요 시 디자인 시스템 토큰 문서화
+
+[피클 미니앱 환경 맞춤 규칙]
+- 미니앱은 외부 네트워크가 차단되므로 외부 CDN/스크립트/웹폰트 URL을 쓰지 말고 인라인 CSS/JS/SVG와 내장 폰트(Pretendard, JetBrains Mono 등)만 사용한다.
+- 모바일 세로(390px)와 데스크톱 와이드 화면 모두 가로 스크롤 없이 자연스럽게 반응형으로 동작하게 만든다.
+- 수정 완료 후에는 실제 브라우저로 라이트/다크 모드와 주요 인터랙션, 콘솔 에러 0건을 확인한 뒤 배포한다.
+```
+
+</details>
+
+---
+<!-- devtrack-draft-id: 23d673c5-a5f7-4497-b6fd-a30c1eff952a -->
+<details>
+<summary><strong>UI 디자인 팁 - 불필요한 정보 제거하기</strong></summary>
+
+추가하는 모든 요소는 기존 요소들과 경쟁하게 되고, 불필요한 정보는 인지 부하를 높입니다.
+
+각 요소가 존재해야 하는 논리적 이유를 부여하세요.
+
+✅ 중복된 요소 제거하기  
+✅ 불필요한 단어 줄이기  
+✅ 덜 중요한 정보는 점진적으로 드러내기
+
+예를 들어, 반복되는 강의명을 소제목으로 바꾸면 사람들이 각 챕터를 구분하는 데 도움이 됩니다👇
+
+어떻게 생각하시나요?
+
+![clip-20261209-203219-818.png](../assets/drafts/0a9e0b2b-e67b-45ac-80e8-3908266347d0.png)
+
+</details>
+
+---

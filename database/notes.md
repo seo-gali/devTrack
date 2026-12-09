@@ -1687,3 +1687,12 @@ AWS는 Amazon Athena를 시작으로 EMR과 Redshift에 이어 DuckDB를 중심�
 </details>
 
 ---
+<!-- devtrack-draft-id: 28e64cf8-f7fe-4237-8a2b-95ad396da662 -->
+<details>
+<summary><strong>SQL 조인 치트시트</strong></summary>
+
+![clip-20261209-185430-347.png](../assets/drafts/a347e4ca-819c-42fa-9250-bc83eb3016db.png)
+
+</details>
+
+---
