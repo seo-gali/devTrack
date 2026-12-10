@@ -754,36 +754,6 @@ https://github.com/openai/codex
 
 ---
 
-<!-- devtrack-draft-id: f513668e-23bf-42cb-82ab-2dcf9b403908 -->
-<details>
-<summary><strong>확장 가능한 RAG 아키텍처는 다음과 같습니다:</strong></summary>
-
-데이터 수집  
-↓  
-텍스트 청킹  
-↓  
-임베딩  
-↓  
-벡터 데이터베이스  
-↓  
-의미 검색  
-↓  
-프롬프트 엔지니어링  
-↓  
-LLM 생성  
-↓  
-API 통합  
-↓  
-테스트 및 모니터링  
-
-깔끔한 아키텍처는 효율적인 검색과 확장성을 촉진합니다.  
-
-![image.png](../../assets/drafts/36f54d64-f25e-45a8-9532-b48a7d5b8a3a.png)  
-
-</details>
-
----
-
 <!-- devtrack-draft-id: a13f7d9d-72e7-497d-b34b-a2333a255438 -->
 <details>
 <summary><strong>아무것도 안 했는데 C드라이브가 매일 25GB씩 사라져가고 있어. 조사해보니, </strong></summary>
