@@ -553,3 +553,26 @@ RAM, SSD, GPU를 어떻게 활용해야 속도가 올라가는지
 </details>
 
 ---
+<!-- devtrack-draft-id: 076d88da-7c5b-46bf-bc9e-1288a965f306 -->
+<details>
+<summary><strong>이제 단 3.5GB RAM으로 Qwen4-35B-A3B를 실행할 수 있다. 대부분의 휴대폰보다도 적은 메모리다.</strong></summary>
+
+LookAtMyQuant라는 이름의 새로운 압축 Qwen4 모델 모음이다.
+
+전체 모델은 69GB가 필요하며 추론 문제 263개에서 87%의 점수를 기록한다.
+
+3.5GB 버전은 85%를 기록한다. 메모리 사용량은 1/20로 줄었는데 점수는 단 2점만 낮다.
+
+어떻게 해냈을까:
+
+- 혼합 정밀도 압축에 추가 증류를 결합
+- 가장 자주 사용하는 전문가는 RAM에 유지
+- 나머지는 필요할 때 저장 장치에서 스트리밍
+
+현재 Apple Silicon Mac과 NVIDIA GPU에서 실행된다.
+
+불과 며칠 전만 해도 Qwen4에는 24GB GPU가 필요했다. 이제는 휴대폰 메모리에도 들어간다.
+
+</details>
+
+---

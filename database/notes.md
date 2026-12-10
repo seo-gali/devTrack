@@ -1696,3 +1696,18 @@ AWS는 Amazon Athena를 시작으로 EMR과 Redshift에 이어 DuckDB를 중심�
 </details>
 
 ---
+<!-- devtrack-draft-id: 21d59986-179e-4285-b231-496fcb5df30f -->
+<details>
+<summary><strong>Postgres + DuckDB + Iceberg가 Postgres를 작게 유지하는 기본 방식이 되어 가는 흐름이 보이네요 👀</strong></summary>
+
+자주 쓰는 데이터는 Postgres에 두고, 자주 쓰지 않는 데이터는 오브젝트 스토리지의 Iceberg 파일로 옮기면서도 Postgres에서 모든 데이터를 쿼리할 수 있습니다.
+
+PostgreSQL은 내 트랜잭션, 계정, 권한, 결제 및 비즈니스 정의를 관리한다.
+
+DuckDB는 분석 엔진으로, OLAP 쿼리를 실행하고 Parquet를 사용해 데이터와 결과를 조인하고 검증한다.
+
+원자적 업데이트나 스냅샷 관리가 필요해지기 전까지는 Iceberg는 사용하지 않는다.
+
+</details>
+
+---

@@ -785,3 +785,129 @@ WHERE를 빼먹은 UPDATE로 평생 잊지 못하게 됨.
 20. 값 객체를 써야 할 곳에 원시 타입을 사용합니다.
 
 </details>
+<!-- devtrack-draft-id: a4769872-f4cd-494d-a845-fb69e165e640 -->
+<details>
+<summary><strong>모든 프로덕션 수준의 Java Spring Boot 프로젝트는 깔끔하고 유지보수가 용이한 폴더 구조를 따라야 합니다. </strong></summary>
+
+```
+📂 EVERY_PRODUCTION_PROJECT/
+├── src/main/java/
+│   ├── config/
+│   ├── controller/
+│   ├── service/
+│   ├── repository/
+│   ├── entity/
+│   ├── dto/
+│   ├── mapper/
+│   ├── security/
+│   ├── exception/
+│   ├── validation/
+│   └── util/
+│
+├── src/main/resources/
+│   ├── application.yml
+│   └── db/migration/
+│
+├── src/test/
+│   ├── unit/
+│   └── integration/
+│
+├── docker/
+├── .github/workflows/
+├── docs/
+├── Dockerfile
+├── docker-compose.yml
+├── pom.xml
+├── .gitignore
+└── README.md
+```
+좋은 백엔드는 단순히 API를 작성하는 것만으로 완성되지 않습니다.
+
+깔끔한 아키텍처, 보안, 테스트, 배포, 유지보수성까지 모두 갖춰야 합니다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 04c353d0-7f70-4071-9a97-36eb29df3ebf -->
+<details>
+<summary><strong>자바 스프링 부트 개발자이신가요? 데이터베이스 엔티티를 REST API를 통해 직접 노출하지 마세요.</strong></summary>
+
+엔티티를 REST API에서 직접 반환하면 비밀번호 해시, 내부 계정 플래그 및 기타 기밀 필드 같은 민감한 정보가 노출될 위험이 있습니다.
+
+대신 응답 DTO(데이터 전송 객체)를 사용해 클라이언트가 의도한 정보만 받도록 하세요.
+
+하지만 보안은 DTO의 유일한 장점이 아닙니다.
+
+1. 무단 필드 수정 방지
+    
+    회원가입 API가 User 엔티티를 직접 받는다고 가정해 보세요. 악의적인 사용자가 다음과 같이 전송할 수 있습니다:
+    
+    ```
+    {
+        "email": "user@example.com",
+        "password": "Password@123",
+        "isAdmin": true,
+        "enabled": true
+    }
+    ```
+    
+    이 필드들이 자동으로 저장되면 대량 할당(Mass Assignment)이라는 취약점을 통해 권한 상승으로 이어질 수 있습니다.
+    
+    대신 요청 DTO를 사용하세요:
+    
+    ```
+    public record SignUpRequest(
+        String firstName,
+        String lastName,
+        String email,
+        String password
+    ) {}
+    ```
+    
+    관리자 권한과 계정 상태는 서버가 제어하도록 하세요.
+    
+2. 관심사 분리
+    
+    데이터베이스 구조가 API 구조를 좌우해서는 안 됩니다.
+    
+    DTO는 영속성 계층과 API 계약을 분리해 주어, 데이터베이스 엔티티를 수정하더라도 프론트엔드 애플리케이션이 반드시 깨지지는 않도록 합니다.
+    
+3. 요청 검증
+    
+    DTO를 사용하면 개별 작업에 특화된 검증 규칙을 정의할 수 있습니다.
+    
+    ```
+    public record SignUpRequest(
+        @NotBlank
+        String firstName,
+    
+        @Email
+        @NotBlank
+        String email,
+    
+        @NotBlank
+        @Size(min = 8, max = 16)
+        String password
+    ) {}
+    ```
+    
+    컨트롤러에서 "@Valid"만 사용하면 검증이 실행됩니다.
+    
+4. 성능 최적화
+    
+    엔티티 전체와 그 관계를 직렬화하는 대신 필요한 필드만 전송하세요.
+    
+    페이로드가 작아집니다. 대역폭 사용이 줄어듭니다. 불필요한 직렬화가 감소합니다.
+    
+
+기억하세요:
+
+엔티티는 애플리케이션이 데이터를 저장하는 방식을 정의합니다.
+
+DTO는 애플리케이션이 데이터를 주고받는 방식을 정의합니다.
+
+DTO는 불필요한 보일러플레이트가 아닙니다. 안전하고 확장 가능하며 유지보수가 쉬운 애플리케이션을 구축하기 위한 중요한 아키텍처 경계입니다.
+
+</details>
+
+---
