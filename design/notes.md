@@ -2205,3 +2205,16 @@ UI 규칙을 피클에게 기억시켜 두면
 </details>
 
 ---
+<!-- devtrack-draft-id: 21dd2440-8b52-4cef-8821-018fa54ccd6e -->
+<details>
+<summary><strong>디자이너 팁: 개수는 탭에 표시하세요.</strong></summary>
+
+뭔가가 있는지 확인하려고 클릭해야 하는 사람은 없어야 합니다.
+
+![clip-20261211-221626-546.png](../assets/drafts/e94b6065-8b19-4d7a-842a-69bdcca35ce1.png)
+
+![clip-20261211-221640-583.png](../assets/drafts/9494f862-4dd9-4e7c-ae31-5b61f3491a26.png)
+
+</details>
+
+---
