@@ -4647,3 +4647,22 @@ Heading에 이걸 적용한 결과:
 </details>
 
 ---
+<!-- devtrack-draft-id: f40b43cb-82e5-43e9-a379-71526479696c -->
+<details>
+<summary><strong>프로그래머들 대부분 작업할때 AI 쓰는데용</strong></summary>
+
+바이브코더들 1 딸깍 할때 현업종사자들 5~10딸깍합니다
+
+</details>
+
+---
+<!-- devtrack-draft-id: 98d44d7a-0e3c-4344-b497-12f9f39c72cb -->
+<details>
+<summary><strong>프로그래머들이 AI를 쓰는 방법은 두 가지가 있습니다.</strong></summary>
+
+1. 대체적인 구상과 설계를 끝내놓고, AI를 어시스트보다 못한 땔감 노예로 부려먹으며 조금이라도 마음에 안들면 닥달하기
+2. AI를 신처럼 떠받들며 하청이나 외주를 부탁할 수 있는 대상으로 모시기
+
+</details>
+
+---

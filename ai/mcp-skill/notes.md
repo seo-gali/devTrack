@@ -1527,3 +1527,27 @@ https://pickle.com/m/a91xlUxD7fkQWNq33uzqAA
 </details>
 
 ---
+<!-- devtrack-draft-id: 4cc0d29c-de8d-42d8-b61f-645d302f33b1 -->
+<details>
+<summary><strong>🧩스킬,플러그인 좋다고 아무거나 다 깔지 마씨오🧩 </strong></summary>
+
+스킬이 겁나 많으면 정작 필요한 스킬을 AI가 못 고름  
+Claude Code랑 Codex 둘 다 대화 시작할 때 스킬 이름이랑 설명 목록부터 읽는데, 이 목록을 읽을 양이 앙딱정해져있음
+
+Claude Code는 컨텍스트의 1%, Codex는 2%넘치면  
+Claude Code는 덜 쓰는 스킬부터 설명이 빠지고 이름만 남음
+
+Codex는 설명부터 줄이고, 그래도 많으면 스킬이 목록에서 빠질 수 있음  
+설명이 없으면 AI가 알아서 그 스킬을 꺼내 쓸 확률이 떨어짐
+
+안 쓰는 스킬부터 정리하자 당장~
+1. Claude Code는 /skill-doctor가 끌 만한 스킬을 찾아 줌
+2. Codex는 /skills로 목록 보고 config.toml에서 enabled = false로 끄면 됨
+
+뭐 이거 아니더라도 그냥 대화창에  
+"깔려 있는 스킬이랑 플러그인 중에 안 쓰거나 겹치는 거 목록으로 뽑아 줘 지우기 전에 나한테 먼저 확인받고"  
+치고 ai랑 같이 정리하면 됨
+
+</details>
+
+---

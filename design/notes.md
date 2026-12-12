@@ -2218,3 +2218,22 @@ UI 규칙을 피클에게 기억시켜 두면
 </details>
 
 ---
+<!-- devtrack-draft-id: 4a9edfd0-d0cd-42de-a0bb-eb9b639f2ee6 -->
+<details>
+<summary><strong>애플의 화면 전환은 왜 그렇게 매끄럽게 보일까?</strong></summary>
+
+그 비결 중 하나는 Shared Element Transition(공유 요소 전환)이다.
+
+카드를 클릭할 때 바로 페이지로 이동하지 말고, 카드가 자연스럽게 상세 페이지로 펼쳐지도록 한다. 이미지, 모서리 둥글기, 텍스트 위치가 동시에 전환된다.
+
+이 프롬프트를 Claude Code나 Codex에 던져 보자:
+
+「Shared Element Transition을 사용해 카드에서 상세 페이지로의 연속적인 전환을 구현하고, 요소의 위치, 크기, 모서리 둥글기를 동시에 전환하며, 닫을 때는 원래 경로를 따라 복원하고 애니메이션 시간은 400ms로 제한하라.」
+
+이미지 갤러리, 이커머스 상품 페이지, 개인 포트폴리오에 특히 잘 맞는다.
+
+![tweet_2131626007857967427.gif](../assets/drafts/205062a7-9461-4478-b310-d7f8a371e406.gif)
+
+</details>
+
+---
