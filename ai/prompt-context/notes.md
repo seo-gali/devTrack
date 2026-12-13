@@ -3,7 +3,7 @@
 # 프롬프트·컨텍스트
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **161**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **162**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · **프롬프트·컨텍스트** · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5362,8 +5362,6 @@ AI는 나중에 이 내용을 읽는 사람이나 AI도 자신과 맥락을 공�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 2da38c77-7058-454b-829c-7610995df0f6 -->
 <details>
 <summary><strong>코드베이스를 깔끔하게 유지하려고 가끔 실행하는 프롬프트:</strong></summary>
@@ -5384,6 +5382,38 @@ AI는 나중에 이 내용을 읽는 사람이나 AI도 자신과 맥락을 공�
 코드베이스의 구체적인 예시를 제시하고, 영향도를 기준으로 발견한 사항을 우선순위에 따라 정리하세요.
 
 무언가를 개선하는 방법을 제안하기 전에, 애초에 그것이 필요한지부터 의문을 제기하세요.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 9b5dc126-17c9-4f0a-acde-6d244895009f -->
+<details>
+<summary><strong>연말정산 서류 알아서 챙겨주는 프롬프트</strong></summary>
+
+1월 되면 또 뭐 빠뜨렸는지 몰라서 회사에 두 번 내는 사람 많잖아 그래서 미리 만들어둠
+
+올해는 꼭 Ai써서 빼먹는거 없이 13월의 월급 받아보자!
+
+```
+너는 내 연말정산 전담 비서야. 아래 순서대로 진행해 줘.
+
+1. 기본 정보 확인
+- 내 연봉 구간, 부양가족, 무주택 여부, 월세 여부를 먼저 물어봐 줘.
+
+2. 공제 체크리스트
+- 내 상황에서 받을 수 있는 공제 항목을 표로 정리해 줘. (항목 / 필요 서류 / 어디서 떼는지)
+
+3. 놓치기 쉬운 것
+- 간소화 서비스에 안 뜨는 항목만 따로 뽑아 줘.
+
+4. 마감 일정
+- 회사 제출 마감일 기준으로 역순 할 일 목록 만들어 줘.
+```
+
+피클, 뮤즈, GPT, 제미나이, 클로드 다 됨  
+저장해두고 1월에 그대로 붙여넣으면 끝
 
 </details>
 
