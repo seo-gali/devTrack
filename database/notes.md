@@ -3,7 +3,7 @@
 # 데이터베이스
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **65**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **66**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · **데이터베이스** · [Redis](redis/notes.md) · [Kafka](kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1704,8 +1704,6 @@ AWS는 Amazon Athena를 시작으로 EMR과 Redshift에 이어 DuckDB를 중심�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 21d59986-179e-4285-b231-496fcb5df30f -->
 <details>
 <summary><strong>Postgres + DuckDB + Iceberg가 Postgres를 작게 유지하는 기본 방식이 되어 가는 흐름이 보이네요 👀</strong></summary>
@@ -1717,6 +1715,27 @@ PostgreSQL은 내 트랜잭션, 계정, 권한, 결제 및 비즈니스 정의�
 DuckDB는 분석 엔진으로, OLAP 쿼리를 실행하고 Parquet를 사용해 데이터와 결과를 조인하고 검증한다.
 
 원자적 업데이트나 스냅샷 관리가 필요해지기 전까지는 Iceberg는 사용하지 않는다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 2d27eccf-df92-4a7d-9085-bf29ec05a3fc -->
+<details>
+<summary><strong>이 5가지를 설명할 수 없다면 이력서에 PostgreSQL을 적지 마세요:</strong></summary>
+
+1. MVCC: 행을 업데이트하면 기존 행이 덮어쓰이지 않습니다. 행의 새 버전이 생성되고, 이전 버전은 VACUUM이 제거할 때까지 그대로 저장되어 있습니다(테이블 비대화가 발생하는 이유입니다).
+
+2. 격리 수준: 기본값은 Read Committed입니다. 즉, 행을 잠그거나 업데이트 작업에 조건을 걸지 않으면, 예를 들어 두 트랜잭션이 마지막 남은 좌석 하나를 동시에 예약할 수 있습니다.
+
+3. 연결 하나하나가 별도의 OS 프로세스입니다. 수천 개의 연결은 상당한 메모리를 사용하므로, 결국 연결 풀러를 앞에 두게 됩니다.
+
+4. 커밋은 테이블 페이지가 기록될 때가 아니라 WAL 레코드가 디스크로 플러시되면 내구성이 보장됩니다.
+
+5. 복제 지연: 읽기 전용 복제본은 기본 서버보다 몇 초 뒤처질 수 있습니다. 기본 서버에 쓰고 복제본에서 읽으면 클라이언트는 오래된 데이터를 보게 됩니다.
+
+<a href="../assets/drafts/ab09608b-2ed1-4a00-92ca-5821cd2461a2.png"><img src="../assets/drafts/ab09608b-2ed1-4a00-92ca-5821cd2461a2.png" alt="clip-20261213-234056-393.png" width="600"></a>
 
 </details>
 

@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **93**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **97**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -2316,8 +2316,6 @@ UI 규칙을 피클에게 기억시켜 두면
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 4a9edfd0-d0cd-42de-a0bb-eb9b639f2ee6 -->
 <details>
 <summary><strong>애플의 화면 전환은 왜 그렇게 매끄럽게 보일까?</strong></summary>
@@ -2333,6 +2331,92 @@ UI 규칙을 피클에게 기억시켜 두면
 이미지 갤러리, 이커머스 상품 페이지, 개인 포트폴리오에 특히 잘 맞는다.
 
 <a href="../assets/drafts/205062a7-9461-4478-b310-d7f8a371e406.gif"><img src="../assets/drafts/205062a7-9461-4478-b310-d7f8a371e406.gif" alt="tweet_2131626007857967427.gif" width="480"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 4b147709-6acf-40b7-a544-0372ca86f985 -->
+<details>
+<summary><strong>에이전트 기반 코딩을 위한 반응형 벤토 그리드 </strong></summary>
+
+https://builder.atheros.ai/
+
+<a href="../assets/drafts/a546ed4d-fb31-466f-97f9-3de30e1d91d9.gif"><img src="../assets/drafts/a546ed4d-fb31-466f-97f9-3de30e1d91d9.gif" alt="tweet_2131830099188371942.gif" width="480"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 51fb4fa9-3ee7-4656-be97-d4127588120e -->
+<details>
+<summary><strong>단순해 보이지만, 각 칩에는 내부 그림자 1개 + 드롭 섀도우 3개가 들어가 있어요</strong></summary>
+
+칩:
+
+- 드롭 섀도우 0 1 1.1 / 검정 5% → 접촉 그림자
+- 드롭 섀도우 0 0 0 1px / 검정 2% → 가는 테두리
+- 드롭 섀도우 0 4 10 -4 / 검정 20% → 살짝 떠 있는 느낌
+- 내부 그림자 0 1 4 / 흰색 25% → 위쪽 하이라이트
+- 채우기 #F9F9F9, 불투명도 90%, 완전 불투명 아님
+
+배지:
+
+- 내부 그림자 0 0 0 1px / 검정 8% → 크기는 그대로 두고 테두리 표현
+- 채우기: 상태 색상에 흰색을 섞은 연한 색
+
+<a href="../assets/drafts/591fc5a4-1074-47db-b36f-5c6edaf3047d.png"><img src="../assets/drafts/591fc5a4-1074-47db-b36f-5c6edaf3047d.png" alt="clip-20261213-234253-464.png" width="600"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 8fedb2bb-32d9-4963-980c-c44f926c584c -->
+<details>
+<summary><strong>앱을 훨씬 더 고급스럽게 보이게 만드는 20가지 사소한 UI 개선 팁.</strong></summary>
+
+- 삭제 버튼은 저장 버튼에서 멀리 떨어뜨려 두세요
+- 그림자 하나만 크게 쓰면 가짜처럼 보여요. 작은 그림자를 몇 겹 겹쳐 보세요
+- 긴 문단은 가운데 정렬하지 말고 왼쪽 정렬하세요
+- 순수 회색은 밋밋해 보여요. 살짝 푸른빛을 섞으세요
+- 버튼에 "제출"이라고 쓰지 말고 실제로 하는 일을 적어 주세요
+- 입력 안내 문구는 타이핑하면 사라져요. 입력 필드 위에 라벨을 두세요
+- 모든 글자를 굵게 쓰면 아무것도 눈에 띄지 않아요. 본문은 일반 굵기로 유지하세요
+- 색이 있는 배경에서는 검은색 대신 배경색에 어울리는 색으로 글자를 칠하세요
+- 버튼 글자 크기는 버튼 높이의 절반 정도로 맞추세요
+- 제목은 본문보다 줄 간격을 더 좁게 하세요
+- 다크 모드에서는 브랜드 색상을 조금 더 은은하게 쓰세요
+- 위아래보다 좌우 여백을 더 넓게 주세요
+- 라벨은 타이틀 케이스가 아니라 문장 대소문자 규칙으로 쓰세요
+- 제목은 아래보다 위에 여백을 더 많이 주세요
+- 표의 숫자는 오른쪽 정렬해서 자릿수가 맞춰지게 하세요
+- 글자 크기가 다른 텍스트는 가운데가 아니라 기준선에 맞춰 정렬하세요
+- 한 색상의 모든 명암에서 색조를 같게 유지하세요
+- 텍스트를 겹쳐 쌓을 때는 더 작은 글자의 높이를 기준으로 간격을 잡으세요
+- 모든 빈 화면에 행동 유도 버튼을 추가하세요
+- 랜딩 페이지의 행동 유도 버튼은 평소 생각하던 것보다 훨씬 크게 만드세요
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: d38b8cd0-a5d6-4fa0-a77d-d3d340774320 -->
+<details>
+<summary><strong>상위 1% 디자인 엔지니어의 팁:</strong></summary>
+
+브랜드 색상에 불투명도를 적용해 색을 흐리게 만들지 마세요. 배경과 섞여서 브랜드 색상이 칙칙하고 바래 보이게 됩니다.
+
+대신 솔브드 알파를 사용하세요. 실제 알파 값을 적용해 미리 계산한 HEX 색상이라 브랜드 색상의 선명함을 유지하면서도 투명하게 표현됩니다.
+
+투명도는 같습니다. 하나는 색을 바래게 하고, 다른 하나는 색의 개성을 보존합니다.
+
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
+
+<a href="../assets/drafts/c6575685-81ba-4a97-98fa-a90e78dad9a5.png"><img src="../assets/drafts/c6575685-81ba-4a97-98fa-a90e78dad9a5.png" alt="clip-20261213-234503-089.png" width="600"></a>
+
+<a href="../assets/drafts/aefc9f94-6eb8-406f-af3e-92600ae23f5d.png"><img src="../assets/drafts/aefc9f94-6eb8-406f-af3e-92600ae23f5d.png" alt="clip-20261213-234507-003.png" width="600"></a>
+
+</details>
+
 
 </details>
 

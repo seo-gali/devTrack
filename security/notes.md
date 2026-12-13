@@ -3,7 +3,7 @@
 # 보안
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **68**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **69**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · **보안** · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -2096,8 +2096,6 @@ L5/6은 거의 L7과 같은 취급이라 알아둬야 한다는 느낌이지만,
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: c051426a-09fa-4626-80ed-3cede3749455 -->
 <details>
 <summary><strong>출시 전에 켜 둘 보안 설정 18가지.</strong></summary>
@@ -2124,6 +2122,31 @@ L5/6은 거의 L7과 같은 취급이라 알아둬야 한다는 느낌이지만,
 이 중 코드가 필요한 건 하나도 없습니다. 대부분은 2분이면 됩니다.
 
 출시 전날 밤에 이 목록을 하나씩 점검하세요.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: aa12aab5-ea2c-4f47-a33f-778e68cf3138 -->
+<details>
+<summary><strong>지금 사이버 보안 분야에서 내가 목격하는 가장 큰 괴리 중 하나:</strong></summary>
+
+- CEO들은 모든 직원이 AI 파워 유저가 되기를 원한다
+- 개발자들은 에이전트 5~10개를 동시에 실행하고 있다
+- 에이전트는 이를 운영하는 사람의 권한을 그대로 물려받는다
+- Together AI의 자체 코딩 에이전트가 고객 데이터를 노출한 것으로 알려졌다
+- Unit 42는 프롬프트 인젝션을 통해 코딩 에이전트를 표적으로 삼는 웹사이트 531개를 발견했다
+- 보안팀은 에이전트의 행동을 파악할 수 있는 가시성이 제한적이다
+- 공격 표면은 기하급수적으로 커지고 있지만 보안 인력은 늘지 않고 있다
+- CISO가 도입하는 모든 마찰 요소는 비즈니스 속도를 늦추는 것으로 여겨진다
+
+아이러니한 점은 기업 내 다른 모든 기능은 AI를 중심으로 재구상되고 있는데도, 보안팀은 대체로 기존과 같은 프로세스와 도구로 그 속도를 따라잡기를 기대하고 있다는 것이다.
+
+점점 더 지속 불가능해지는 상황처럼 느껴진다.
+
+에이전트가 운영자의 권한을 그대로 물려받는 게 이 모든 문제의 근원이다. 개발자의 전체 자격 증명을 각각 가진 에이전트 5~10개가 병렬로 돌아간다는 건, 악성 웹페이지 하나가 프로덕션을 공격할 기회를 열 번 얻는다는 뜻이다. 에이전트마다 권한을 제한하고 짧은 유효 기간을 둔 자격 증명을 쓰는 것, 그게 유일하게 번거로움이 들지만 그만한 가치가 있는 조치다.
+
 
 </details>
 

@@ -3,7 +3,7 @@
 # Networking
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **19**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **20**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · **네트워크** · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -556,8 +556,6 @@ https://tailscale.com/
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 678228e7-a2e6-4bf6-9e77-786da3302b25 -->
 <details>
 <summary><strong>취업에 도움이 되는 네트워킹 개념</strong></summary>
@@ -575,6 +573,21 @@ https://tailscale.com/
 - 스위칭 → 로컬 네트워크를 이해한다는 증거
 - 로드 밸런싱 → 트래픽 분산을 안다는 증거
 - HTTP/HTTPS → 웹 통신을 이해한다는 증거
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: a4a7c3ad-7750-4996-a04e-8f20084e30e1 -->
+<details>
+<summary><strong>누군가 내 VPS에 SSH로 계속 접속을 시도하고 있는데, 지금까지 4개의 서로 다른 IP를 확인했어요.  예방 차원에서 뭘 해야 할지 조언해 줄 분 있나요?</strong></summary>
+
+SSH 포트를 외부에 열어 두되 숨기고 싶다는 분들과, 이를 위해 여러 가지를 시도해 보고 싶은 분들에게 흥미로운 방법 하나: 포트 노킹.
+
+SSH 포트는 기본적으로 인터넷에 닫혀 있지만, 정해진 순서대로 다른 포트의 문을 두드리면 SSH가 여러분에게 열립니다.
+
+예를 들어 5643, 7634, 9826 세 개의 포트를 지정했다고 합시다. 이 포트들을 순서대로 트리거하면 시스템이 22번(또는 설정한 번호) SSH 포트를 잠시 여러분에게 열어 줍니다. 즉, 포트 번호와 순서가 숨겨진 SSH 포트를 찾아 여는 비밀번호 역할을 하며, SSH는 여러분의 IP에만 잠시 열리게 됩니다.
 
 </details>
 
