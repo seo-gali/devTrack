@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # AX
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **34**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · **AX** · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
+<!-- /devtrack-header -->
 
 속성: AI
 
@@ -12,7 +20,7 @@
 📦 https://github.com/leaf-kit/book-ax-manual
 
 
-![image.png](../../assets/drafts/5886e449-354c-46ef-841f-099f03c7825b.png)
+<a href="../../assets/drafts/5886e449-354c-46ef-841f-099f03c7825b.png"><img src="../../assets/drafts/5886e449-354c-46ef-841f-099f03c7825b.png" alt="image.png" width="552"></a>
 
 </details>
 
@@ -36,7 +44,7 @@ AX 전환 선언 날 박수는 쳤는데, 석 달 뒤 우리 팀의 업무가 �
 
 장점은 막연한 의도를 행동으로 바꿔 준다는 점이다. 단점은 상황을 잘못 고르면 작동하지 않고, 예상 밖의 상황에는 무력하며, 적어 두고 방치하면 낡은 약속만 쌓인다는 점이다. 장점은 한 가지이고, 단점은 여러 가지다. 그래서 AX 전환의 한 줄 약속은 적는 것보다 고치는 일이 더 무겁다.
 
-![image.png](../../assets/drafts/61eb8098-8f04-4a01-94e3-08c5c0d7504c.png)
+<a href="../../assets/drafts/61eb8098-8f04-4a01-94e3-08c5c0d7504c.png"><img src="../../assets/drafts/61eb8098-8f04-4a01-94e3-08c5c0d7504c.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -48,9 +56,15 @@ AX 전환 선언 날 박수는 쳤는데, 석 달 뒤 우리 팀의 업무가 �
 
 AX는 AI를 도입했는지가 아니라, AI가 멈췄을 때 우리 조직의 업무도 멈추는가로 증명된다.
 
-![image.png](../../assets/drafts/87f329e5-625a-480d-840d-d270cfeaee37.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../../assets/drafts/6465c2e5-1ea0-4267-bbf8-1c296cb7d2bc.png)
+<a href="../../assets/drafts/87f329e5-625a-480d-840d-d270cfeaee37.png"><img src="../../assets/drafts/87f329e5-625a-480d-840d-d270cfeaee37.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/6465c2e5-1ea0-4267-bbf8-1c296cb7d2bc.png"><img src="../../assets/drafts/6465c2e5-1ea0-4267-bbf8-1c296cb7d2bc.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -130,9 +144,15 @@ AI 호들갑 하는게 아니라 패러다임 시프트라고…
 
 금융버블인건 반박불가긴함 ㅋ..
 
-![image.png](../../assets/drafts/61159612-a6cb-4276-adf1-cb9acdec4cee.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../../assets/drafts/f7306a86-ab92-419a-a4b0-abb50b13676e.png)
+<a href="../../assets/drafts/61159612-a6cb-4276-adf1-cb9acdec4cee.png"><img src="../../assets/drafts/61159612-a6cb-4276-adf1-cb9acdec4cee.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/f7306a86-ab92-419a-a4b0-abb50b13676e.png"><img src="../../assets/drafts/f7306a86-ab92-419a-a4b0-abb50b13676e.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -360,7 +380,7 @@ AX에는 두 가지 기반이 필요합니다. AI가 일할 수 있는 데이터
 
 나는 에이전트 많은 게 좋은 쪽임. 그동안 사람은 다른 걸 개발하고 더 창의적인 일을 가져갈 수 있으니까  
 
-![image.png](../../assets/drafts/4ec1e244-40d5-4ecd-92da-8f10f984b081.png)  
+<a href="../../assets/drafts/4ec1e244-40d5-4ecd-92da-8f10f984b081.png"><img src="../../assets/drafts/4ec1e244-40d5-4ecd-92da-8f10f984b081.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -508,7 +528,7 @@ LLM은 글자로 돌아감
 
 기술이 발전할수록 1인당 쳐내야 하는 업무의 기준점 자체가 올라가 버린 느낌이라 더 힘듬. 특히나 회사 늙크크들이 밑도 끝도 없이 AI 하자고 하니까 더 힘듬.
 
-![image.png](../../assets/ai/image-067.png)
+<a href="../../assets/ai/image-067.png"><img src="../../assets/ai/image-067.png" alt="image.png" width="406"></a>
 
 ---
 
@@ -540,7 +560,7 @@ git은 "사람이 드물게, 의도를 갖고, 텍스트를 손으로 고친다"
 전체 부서를 대체하는 AI 에이전트 시스템  
 https://developersglobal.github.io/ai-agent-skills/
 
-![image.png](../../assets/drafts/936ec8e5-26ca-48b4-91b3-702459cfb63a.png)
+<a href="../../assets/drafts/936ec8e5-26ca-48b4-91b3-702459cfb63a.png"><img src="../../assets/drafts/936ec8e5-26ca-48b4-91b3-702459cfb63a.png" alt="image.png" width="422"></a>
 
 </details>
 
@@ -620,7 +640,7 @@ AI 전략 쪽으로 인력 구하기 매우 어렵다.
 
 답글에선 이걸 디지털 상하차라고 부름ㅋㅋ
 
-![image.png](../../assets/drafts/9a28b27d-5058-43f0-b61a-9d90c11ebe09.png)
+<a href="../../assets/drafts/9a28b27d-5058-43f0-b61a-9d90c11ebe09.png"><img src="../../assets/drafts/9a28b27d-5058-43f0-b61a-9d90c11ebe09.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -946,7 +966,7 @@ FDE 필요성의 대두와 SI의 부활은 같은 말이 아닙니다. FDE가 �
 
 단계가 올라갈수록 당신의 시간은 덜 듭니다. 6단계에 이르면 버그를 당신이 알아차릴 필요가 없어집니다.
 
-![tweet_2130717886897426674.gif](../../assets/drafts/6bc5696c-91c9-4d36-94d8-431deb217b53.gif)
+<a href="../../assets/drafts/6bc5696c-91c9-4d36-94d8-431deb217b53.gif"><img src="../../assets/drafts/6bc5696c-91c9-4d36-94d8-431deb217b53.gif" alt="tweet_2130717886897426674.gif" width="480"></a>
 
 </details>
 
@@ -992,6 +1012,8 @@ FDE 필요성의 대두와 SI의 부활은 같은 말이 아닙니다. FDE가 �
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 7923c724-1c7c-4d22-9627-d3b03ce387f0 -->
 <details>
 <summary><strong>AX의 핵심은 그럴싸한 "지표" 혹은 "KPI"가 아니죠</strong></summary>
@@ -1013,3 +1035,7 @@ Bottom-up으로만 실현 가능한 것이 AX.
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[AI 목차](../README.md)　|　[← 이전 · 바이브코딩](../vibe-coding/notes.md)　|　[다음 · AI 에이전트 →](../agents/notes.md)
+<!-- /devtrack-footer -->

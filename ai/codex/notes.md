@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # Codex
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **44**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · **Codex** · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
+<!-- /devtrack-header -->
 
 속성: AI
 
@@ -476,7 +484,7 @@ du -sh ~/.codex를 실행한 후, du -sh ~/.codex/* | sort -rh | head -20을 실
 
 공간을 확보하려면, 그 오래된 채팅들을 외장 드라이브로 옮기고 필요할 때 다시 가져오세요. 전체 프롬프트는 아래
 
-![image.png](../../assets/codex/image-144.png)
+<a href="../../assets/codex/image-144.png"><img src="../../assets/codex/image-144.png" alt="image.png" width="600"></a>
 
 ```
 디스크 감사: ~/.codex 및 ~/.claude
@@ -744,11 +752,17 @@ https://github.com/openai/codex
 
 음성채팅모드로도 잘 연습해봐야지  
 
-![image.png](../../assets/drafts/102002cd-5959-4f3d-b43a-1538743a0c07.png)  
+<details>
+<summary>🖼️ 첨부 이미지 3장 보기</summary>
 
-![image.png](../../assets/drafts/7e265d7a-8ed8-441e-9451-e82e483f1ef0.png)  
+<a href="../../assets/drafts/102002cd-5959-4f3d-b43a-1538743a0c07.png"><img src="../../assets/drafts/102002cd-5959-4f3d-b43a-1538743a0c07.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/drafts/3977a54c-195a-414a-bf03-1d54b9eebe26.png)  
+<a href="../../assets/drafts/7e265d7a-8ed8-441e-9451-e82e483f1ef0.png"><img src="../../assets/drafts/7e265d7a-8ed8-441e-9451-e82e483f1ef0.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/3977a54c-195a-414a-bf03-1d54b9eebe26.png"><img src="../../assets/drafts/3977a54c-195a-414a-bf03-1d54b9eebe26.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -1026,7 +1040,7 @@ AI 기록이 숨김 폴더에 수십 기가씩 쌓인다는 글 보고 공식 �
 
 코덱스는 /delete, 클로드 코드 기간은 cleanupPeriodDays 숫자 바꾸면 됨 https://code.claude.com/docs/en/settings-reference
 
-![clip-20261209-191035-128.png](../../assets/drafts/824e1732-38e6-4e7e-bfe6-d0971eca49da.png)
+<a href="../../assets/drafts/824e1732-38e6-4e7e-bfe6-d0971eca49da.png"><img src="../../assets/drafts/824e1732-38e6-4e7e-bfe6-d0971eca49da.png" alt="clip-20261209-191035-128.png" width="600"></a>
 
 </details>
 
@@ -1115,9 +1129,15 @@ AI로 생성한 이미지의 경우 눈에 보이지 않는 워터마크가 포�
 
 앞으로 클로드나 제미나이도 따라가지 않을까 싶네요.
 
-![clip-20261210-220959-149.png](../../assets/drafts/0b03e05a-acd7-4eb8-aec9-d722d05b3b2d.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![clip-20261210-221003-609.png](../../assets/drafts/fcb9324a-9e8a-4111-b134-0e710f2cc3a0.png)
+<a href="../../assets/drafts/0b03e05a-acd7-4eb8-aec9-d722d05b3b2d.png"><img src="../../assets/drafts/0b03e05a-acd7-4eb8-aec9-d722d05b3b2d.png" alt="clip-20261210-220959-149.png" width="600"></a>
+
+<a href="../../assets/drafts/fcb9324a-9e8a-4111-b134-0e710f2cc3a0.png"><img src="../../assets/drafts/fcb9324a-9e8a-4111-b134-0e710f2cc3a0.png" alt="clip-20261210-221003-609.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -1152,7 +1172,7 @@ max_conversation_width = 80
 
 https://github.com/openai/codex/releases/tag/rust-v0.175.0
 
-![clip-20261210-221155-252.png](../../assets/drafts/9f9215ef-e18d-4ec1-aab3-9db1f78ddcff.png)
+<a href="../../assets/drafts/9f9215ef-e18d-4ec1-aab3-9db1f78ddcff.png"><img src="../../assets/drafts/9f9215ef-e18d-4ec1-aab3-9db1f78ddcff.png" alt="clip-20261210-221155-252.png" width="600"></a>
 
 </details>
 
@@ -1170,9 +1190,15 @@ GPT-6.3 Astra의 Persistent로
 고양이 꼬리가 어색하다며 멋대로 바꿔놨는데  
 이게 또 괜찮아서 기분이 묘하네요
 
-![clip-20261212-212528-413.png](../../assets/drafts/eb3cd649-cfe7-4cd8-94ac-7c96ef23f1c6.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![clip-20261212-212533-049.png](../../assets/drafts/710ff494-38ca-479b-9148-d79aa5ab0ef8.png)
+<a href="../../assets/drafts/eb3cd649-cfe7-4cd8-94ac-7c96ef23f1c6.png"><img src="../../assets/drafts/eb3cd649-cfe7-4cd8-94ac-7c96ef23f1c6.png" alt="clip-20261212-212528-413.png" width="600"></a>
+
+<a href="../../assets/drafts/710ff494-38ca-479b-9148-d79aa5ab0ef8.png"><img src="../../assets/drafts/710ff494-38ca-479b-9148-d79aa5ab0ef8.png" alt="clip-20261212-212533-049.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -1410,6 +1436,8 @@ AI가 지난 몇 달 동안 자신이 작성한 것들을 다시 한번 살펴�
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 782e951e-2846-4926-a3c1-7680b40f7044 -->
 <details>
 <summary><strong>GPT-6.3 Astra를 사용할 때 프롬프트에 작업 시간을 지정해 보세요</strong></summary>
@@ -1432,8 +1460,12 @@ OpenAI의 Codex 리드 @thsottiaux 가 공유한 GPT-6.3 Astra 활용 팁으로,
 
 GPT-6.3 Astra를 사용하고 계신다면 한번 테스트 꼭 해 보십쇼!
 
-![clip-20261213-005234-132.png](../../assets/drafts/c36fd236-e4a8-4045-9dfc-7e3b684dc392.png)
+<a href="../../assets/drafts/c36fd236-e4a8-4045-9dfc-7e3b684dc392.png"><img src="../../assets/drafts/c36fd236-e4a8-4045-9dfc-7e3b684dc392.png" alt="clip-20261213-005234-132.png" width="600"></a>
 
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[AI 목차](../README.md)　|　[← 이전 · MCP&Skill](../mcp-skill/notes.md)　|　[다음 · Claude →](../claude/notes.md)
+<!-- /devtrack-footer -->

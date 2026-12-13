@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # DevOps
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **23**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[인프라 일반](../infrastructure/notes.md) · [클라우드](../infrastructure/cloud/notes.md) · [Kubernetes](../infrastructure/kubernetes/notes.md) · [Docker](../infrastructure/docker/notes.md) · [리눅스](../infrastructure/linux/notes.md) · **데브옵스** · [CI/CD](ci-cd/notes.md) · [데이터 엔지니어링](../data-engineering/notes.md) · [오픈소스](../open-source/notes.md)
+<!-- /devtrack-header -->
 
 속성: DevOps
 
@@ -45,7 +53,7 @@
 
 거대한 인프라를 운영하기 위해 거대한 팀이 필요하지 않습니다. 지루한 작업을 자동화하는 더 나은 방법을 찾기만 하면 됩니다.
 
-![image.png](../assets/devops/image-047.png)
+<a href="../assets/devops/image-047.png"><img src="../assets/devops/image-047.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -150,7 +158,7 @@
 <summary><strong>Terraform</strong></summary>
 
 
-![image.png](../assets/devops/image-048.png)
+<a href="../assets/devops/image-048.png"><img src="../assets/devops/image-048.png" alt="image.png" width="533"></a>
 
 
 </details>
@@ -276,7 +284,7 @@ Jenkins는 특히 대규모 및 복잡한 자동화 요구사항을 가진 조�
 
 조직에서 어떤 것을 사용하고 계신가요? 단일 코드베이스인가요, 아니면 DEV / QA / PROD용 별도 코드베이스인가요?
 
-![image.png](../assets/devops/image-049.png)
+<a href="../assets/devops/image-049.png"><img src="../assets/devops/image-049.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -496,7 +504,7 @@ Next.js 서버를 직접 운영하고 모니터링하는 프론트엔드 개발�
 리버스 프록시는 라우팅 및 업스트림 통신을 처리하며,  
 API 게이트웨이는 인증, 속도 제한 및 할당량과 같은 API 관련 문제를 관리합니다. 
 
-![image.png](../assets/drafts/5708047a-400d-43d0-b37f-e9bdd8781372.png)
+<a href="../assets/drafts/5708047a-400d-43d0-b37f-e9bdd8781372.png"><img src="../assets/drafts/5708047a-400d-43d0-b37f-e9bdd8781372.png" alt="image.png" width="551"></a>
 
 </details>
 
@@ -605,7 +613,7 @@ Docker를 안다고 해서 DevOps 엔지니어링을 이해하는 것은 아닙�
 
 추가된 이미지는 오픈 소스 IPAM 도구인 Netbox의 예시 대시보드를 보여줍니다.  
 
-![image.png](../assets/drafts/0a9b036a-4e35-4d4e-903a-6755243bb6ee.png)  
+<a href="../assets/drafts/0a9b036a-4e35-4d4e-903a-6755243bb6ee.png"><img src="../assets/drafts/0a9b036a-4e35-4d4e-903a-6755243bb6ee.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -653,6 +661,8 @@ Ansible → AWS/Azure/GCP → 코드형 인프라(IAC) → 모니터링 → Prom
 
 ---
 
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 4a2c87e3-8169-4053-b67f-a6af99ff8b82 -->
 <details>
 <summary><strong>난이도별 DevOps 도구 순위:</strong></summary>
@@ -679,3 +689,7 @@ Ansible → AWS/Azure/GCP → 코드형 인프라(IAC) → 모니터링 → Prom
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[인프라 · 운영 · 도구 목차](../README.md#operations)　|　[← 이전 · 리눅스](../infrastructure/linux/notes.md)　|　[다음 · CI/CD →](ci-cd/notes.md)
+<!-- /devtrack-footer -->

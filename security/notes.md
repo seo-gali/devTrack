@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # 보안
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **68**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · **보안** · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
+<!-- /devtrack-header -->
 
 속성: Security
 
@@ -157,7 +165,7 @@
 
 최고의 엔지니어들은 기본적으로 안전한 시스템을 구축합니다.
 
-![image.png](../assets/security/image-012.png)
+<a href="../assets/security/image-012.png"><img src="../assets/security/image-012.png" alt="image.png" width="533"></a>
 
 ---
 
@@ -189,7 +197,7 @@
 
 한 가지 기억할 점: OAuth = 접근, OIDC = 신원, SAML = 기업 SSO, SSO = 경험.
 
-![image.png](../assets/security/image-013.png)
+<a href="../assets/security/image-013.png"><img src="../assets/security/image-013.png" alt="image.png" width="600"></a>
 </details>
 
 ---
@@ -208,7 +216,7 @@
 
 로그는 평소엔 비용이지만, 사고 난 날엔 회사의 책임 범위를 정해 주는 유일한 증거입니다.  
 
-![image.png](../assets/drafts/df47fb6e-6792-4bd4-8297-0fdd0102b655.png)  
+<a href="../assets/drafts/df47fb6e-6792-4bd4-8297-0fdd0102b655.png"><img src="../assets/drafts/df47fb6e-6792-4bd4-8297-0fdd0102b655.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -305,7 +313,7 @@ Claude Code를 열고 실행하세요:
 
 공동인증서는 해커들에게 아주 좋은 해킹 툴이며, 국가가 강제하는 보안 인증 체계는 매우 허술하지만 인증을 받으려면 따를 수 밖에 없기 때문이다.
 
-![HT3Q6U4bIAAbnR0.jpg](../assets/drafts/eebd05e8-e404-4665-8945-ab9b679cf842.jpg)
+<a href="../assets/drafts/eebd05e8-e404-4665-8945-ab9b679cf842.jpg"><img src="../assets/drafts/eebd05e8-e404-4665-8945-ab9b679cf842.jpg" alt="HT3Q6U4bIAAbnR0.jpg" width="600"></a>
 
 </details>
 
@@ -391,7 +399,7 @@ https://github.com/efij/awesome-claude-code-security
 
 여기에 무엇을 더 추가하시겠어요?
 
-![image.png](../assets/drafts/f25fe106-2094-41e4-97cf-6999daeb26a3.png)
+<a href="../assets/drafts/f25fe106-2094-41e4-97cf-6999daeb26a3.png"><img src="../assets/drafts/f25fe106-2094-41e4-97cf-6999daeb26a3.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -411,7 +419,7 @@ https://github.com/efij/awesome-claude-code-security
 
 (당신의 상호작용이 다른 사람을 돕습니다)
 
-![image.png](../assets/drafts/4c2915b7-1905-4f22-9259-8ef2a5efab33.png)
+<a href="../assets/drafts/4c2915b7-1905-4f22-9259-8ef2a5efab33.png"><img src="../assets/drafts/4c2915b7-1905-4f22-9259-8ef2a5efab33.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -427,7 +435,7 @@ https://github.com/efij/awesome-claude-code-security
 
 우회 방법: ".php " (.php 뒤에 간단한 공백만 추가하세요)
 
-![image.png](../assets/drafts/a635632d-389f-4c8e-8c64-4e1998f30041.png)
+<a href="../assets/drafts/a635632d-389f-4c8e-8c64-4e1998f30041.png"><img src="../assets/drafts/a635632d-389f-4c8e-8c64-4e1998f30041.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -439,7 +447,7 @@ https://github.com/efij/awesome-claude-code-security
 
 나 이미 SQL 인젝션 공격 당했어요
 
-![image.png](../assets/drafts/bf34ddf1-1c26-4196-90c2-99bc5f055ad7.png)
+<a href="../assets/drafts/bf34ddf1-1c26-4196-90c2-99bc5f055ad7.png"><img src="../assets/drafts/bf34ddf1-1c26-4196-90c2-99bc5f055ad7.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -553,7 +561,7 @@ Stage 12: 탐지, IR & 거버넌스
 - 방법은 기계마다 다르니, 모르겠다면 ChatGPT 등 AI에 물어보세요
 
 
-![image.png](../assets/drafts/387ba77f-06c5-4427-a105-d47e284c62b2.png)
+<a href="../assets/drafts/387ba77f-06c5-4427-a105-d47e284c62b2.png"><img src="../assets/drafts/387ba77f-06c5-4427-a105-d47e284c62b2.png" alt="image.png" width="592"></a>
 
 </details>
 
@@ -582,7 +590,7 @@ Stage 12: 탐지, IR & 거버넌스
 
 그건 AI Agent한테 물어봐도 OK
 
-![image.png](../assets/drafts/88d28c3f-6a05-481c-ac1e-703d2cd971b8.png)
+<a href="../assets/drafts/88d28c3f-6a05-481c-ac1e-703d2cd971b8.png"><img src="../assets/drafts/88d28c3f-6a05-481c-ac1e-703d2cd971b8.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -701,7 +709,7 @@ GitLab만 해도 10월 들어 최고 랭크 수정이 두 번째예요. 9월의 
 
 https://hackerschool.org/HackingGame/PHP2SHELL/
 
-![image.png](../assets/drafts/77ae6938-7dab-41e0-8f6c-3b3d0e2a8e7d.png)
+<a href="../assets/drafts/77ae6938-7dab-41e0-8f6c-3b3d0e2a8e7d.png"><img src="../assets/drafts/77ae6938-7dab-41e0-8f6c-3b3d0e2a8e7d.png" alt="image.png" width="446"></a>
 
 </details>
 
@@ -1442,19 +1450,25 @@ https://github.com/advisories/GHSA-v98v-h2h9-7j3h
 https://pickle.com/ko/privacy-policy  
 
 
-![image.png](../assets/drafts/68e972c3-b0d9-4c94-b1b6-697219b30712.png)  
+<details>
+<summary>🖼️ 첨부 이미지 7장 보기</summary>
 
-![image.png](../assets/drafts/7d0ce12e-483f-4337-81d8-4de1de779026.png)  
+<a href="../assets/drafts/68e972c3-b0d9-4c94-b1b6-697219b30712.png"><img src="../assets/drafts/68e972c3-b0d9-4c94-b1b6-697219b30712.png" alt="image.png" width="464"></a>
 
-![image.png](../assets/drafts/4160936e-fba0-43c0-9faa-c3e54eb652f4.png)  
+<a href="../assets/drafts/7d0ce12e-483f-4337-81d8-4de1de779026.png"><img src="../assets/drafts/7d0ce12e-483f-4337-81d8-4de1de779026.png" alt="image.png" width="510"></a>
 
-![image.png](../assets/drafts/dcd6f0cc-5e5a-4045-a033-c399b3d2478e.png)  
+<a href="../assets/drafts/4160936e-fba0-43c0-9faa-c3e54eb652f4.png"><img src="../assets/drafts/4160936e-fba0-43c0-9faa-c3e54eb652f4.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/bd08e096-cfae-436c-a6ad-aa0f5a8a830a.png)  
+<a href="../assets/drafts/dcd6f0cc-5e5a-4045-a033-c399b3d2478e.png"><img src="../assets/drafts/dcd6f0cc-5e5a-4045-a033-c399b3d2478e.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/91ec153e-d5a3-4462-bac0-72d4ca6d440c.png)  
+<a href="../assets/drafts/bd08e096-cfae-436c-a6ad-aa0f5a8a830a.png"><img src="../assets/drafts/bd08e096-cfae-436c-a6ad-aa0f5a8a830a.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/20ea5d6c-da03-4fc7-a821-075cce9b1746.png)  
+<a href="../assets/drafts/91ec153e-d5a3-4462-bac0-72d4ca6d440c.png"><img src="../assets/drafts/91ec153e-d5a3-4462-bac0-72d4ca6d440c.png" alt="image.png" width="489"></a>
+
+<a href="../assets/drafts/20ea5d6c-da03-4fc7-a821-075cce9b1746.png"><img src="../assets/drafts/20ea5d6c-da03-4fc7-a821-075cce9b1746.png" alt="image.png" width="560"></a>
+
+</details>
+
 
 </details>
 
@@ -1471,11 +1485,17 @@ https://pickle.com/ko/privacy-policy
 
 저도 클로드랑 봇한테 설치를 자주 맡기는데, AI가 알아서 pip install 한 것도 한 번씩 봐야겠다 싶었슴다.  
 
-![image.png](../assets/drafts/a65e9ae7-22d2-4b2b-9aff-818690c80d91.png)  
+<details>
+<summary>🖼️ 첨부 이미지 3장 보기</summary>
 
-![image.png](../assets/drafts/897013c4-4001-43f9-aca8-32f41da02e8d.png)  
+<a href="../assets/drafts/a65e9ae7-22d2-4b2b-9aff-818690c80d91.png"><img src="../assets/drafts/a65e9ae7-22d2-4b2b-9aff-818690c80d91.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/1222ff0f-02a5-4dcd-a975-cc5f37fff071.png)  
+<a href="../assets/drafts/897013c4-4001-43f9-aca8-32f41da02e8d.png"><img src="../assets/drafts/897013c4-4001-43f9-aca8-32f41da02e8d.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/1222ff0f-02a5-4dcd-a975-cc5f37fff071.png"><img src="../assets/drafts/1222ff0f-02a5-4dcd-a975-cc5f37fff071.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -1609,7 +1629,7 @@ OpenAI API Key, Claude API Key, 그리고 각종 Proxy 제공자의 API Key 등 
 
 어떤 경로가 페이지를 불러오고 정보를 반환한다면, 즉시 운영 환경에서 비활성화하거나 로그인 뒤에 배치하세요.  
 
-![image.png](../assets/drafts/c4369da7-d847-4214-a902-21e8abd283f3.png)  
+<a href="../assets/drafts/c4369da7-d847-4214-a902-21e8abd283f3.png"><img src="../assets/drafts/c4369da7-d847-4214-a902-21e8abd283f3.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1668,7 +1688,7 @@ OpenAI API Key, Claude API Key, 그리고 각종 Proxy 제공자의 API Key 등 
 
 저축은행업권이 해외 인터넷주소(IP)를 통한 인터넷뱅킹 접속을 차단하고 있다. 최근 한국투자저축은행에서 8만6000여명의 개인정보가 유출되는 등 해킹 사고가 끊이지 않자 업계 전반이 보안 빗장을 걸어 잠그는 모양새다.  
 
-![clip-20261130-213641-640.png](../assets/drafts/3c728fca-bb72-4f85-92f4-37925bfd9c30.png)  
+<a href="../assets/drafts/3c728fca-bb72-4f85-92f4-37925bfd9c30.png"><img src="../assets/drafts/3c728fca-bb72-4f85-92f4-37925bfd9c30.png" alt="clip-20261130-213641-640.png" width="600"></a>
 
 </details>
 
@@ -2076,6 +2096,8 @@ L5/6은 거의 L7과 같은 취급이라 알아둬야 한다는 느낌이지만,
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: c051426a-09fa-4626-80ed-3cede3749455 -->
 <details>
 <summary><strong>출시 전에 켜 둘 보안 설정 18가지.</strong></summary>
@@ -2106,3 +2128,7 @@ L5/6은 거의 L7과 같은 취급이라 알아둬야 한다는 느낌이지만,
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[개발 · 설계 목차](../README.md#development)　|　[← 이전 · 네트워크](../networking/notes.md)　|　[다음 · 시스템 디자인 →](../system-design/notes.md)
+<!-- /devtrack-footer -->

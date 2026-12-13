@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # 인터뷰 질문
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **2**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · **인터뷰 질문** · [주제별 인터뷰](README.md)
+<!-- /devtrack-header -->
 
 속성: Interview
 
@@ -22,6 +30,8 @@
 ---
 
 
+<a name="devtrack-latest"></a>
+
 <details>
 <summary><strong>답변 고정 프레임워크</strong></summary>
 
@@ -41,3 +51,7 @@
 아키텍처
 
 
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[개발 · 설계 목차](../README.md#development)　|　[← 이전 · 소프트웨어](../software/notes.md)
+<!-- /devtrack-footer -->

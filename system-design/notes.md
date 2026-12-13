@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # 시스템 디자인
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **50**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · **시스템 디자인** · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
+<!-- /devtrack-header -->
 
 속성: Architecture
 
@@ -18,7 +26,7 @@
 9. API 게이트웨이(API Gateway)는 클라이언트의 모든 요청이 내부 마이크로서비스에 직접 닿기 전에 반드시 거치는 단일 진입점(Single Entry Point)임. 요청 파싱 및 유효성 검사, 화이트리스트/블랙리스트 확인, 인증·인가, 속도 제한, 경로 매칭을 통한 라우팅, 프로토콜 변환, 회로 차단(Circuit Break), 로깅 및 모니터링까지 다양한 역할을 한 곳에서 처리함. API 게이트웨이는 단순한 트래픽 라우터를 넘어 인증·버전 관리·분석까지 포함하는 완전한 API 관리 플랫폼으로 진화했음.
 10. 마이크로서비스(Microservices)는 거대한 단일 애플리케이션(모놀리스)을 결제, 사용자 관리, 알림 등 독립적으로 배포·확장·운영할 수 있는 작은 서비스 단위들로 분해하는 아키텍처 스타일임. 각 서비스는 느슨하게 결합되어 있어 한 서비스의 장애나 변경이 다른 서비스에 영향을 최소화하며, 서비스 규모를 개별적으로 조절할 수 있어 대형 플랫폼에서 폭발적인 트래픽 증가에 유연하게 대응할 수 있음.
 
-![image.png](../assets/system-design/image-050.png)
+<a href="../assets/system-design/image-050.png"><img src="../assets/system-design/image-050.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -138,7 +146,7 @@ DevOps 관점: 다음이 필요할 때 사용하세요
 
 클라이언트 → API 게이트웨이 → 로드 밸런서 → 리버스 프록시 → 서비스
 
-![image.png](../assets/system-design/image-051.png)
+<a href="../assets/system-design/image-051.png"><img src="../assets/system-design/image-051.png" alt="image.png" width="497"></a>
 
 ---
 
@@ -273,7 +281,7 @@ CDN.
 
 많은 시스템은 단일 패턴에 의존하지 않습니다. 주문 상태에는 폴링을, AI 응답 스트리밍에는 SSE를, 결제 확인에는 웹훅을 사용할 수 있습니다.
 
-![image.png](../assets/system-design/image-052.png)
+<a href="../assets/system-design/image-052.png"><img src="../assets/system-design/image-052.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -309,7 +317,7 @@ EDA는 비동기 통신을 사용하며, 구성 요소들이 이벤트를 방출
 
 현명하게 선택하세요!
 
-![image.png](../assets/system-design/image-053.png)
+<a href="../assets/system-design/image-053.png"><img src="../assets/system-design/image-053.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -459,7 +467,7 @@ EDA는 비동기 통신을 사용하며, 구성 요소들이 이벤트를 방출
 <summary><strong>웹사이트와 웹 애플리케이션의 차이점</strong></summary>
 
 
-![image.png](../assets/system-design/image-054.png)
+<a href="../assets/system-design/image-054.png"><img src="../assets/system-design/image-054.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -581,7 +589,7 @@ API의 경우, POST /signup, POST /login, POST /todos, GET /todos, GET /todos/:i
 9. 오케스트레이션 사용하기
     - Kubernetes는 스케일링, 롤아웃, 자체 복구를 처리할 수 있습니다.
 
-![image.png](../assets/system-design/image-055.png)
+<a href="../assets/system-design/image-055.png"><img src="../assets/system-design/image-055.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -665,7 +673,7 @@ Blue/Green은 기존 서비스는 그대로 두고, 새 버전을 먼저 띄워 
 
 조금 번거롭더라도 운영해보면 왜 다들 Blue/Green 배포를 쓰는지 알게 됩니다.
 
-![image.png](../assets/system-design/image-056.png)
+<a href="../assets/system-design/image-056.png"><img src="../assets/system-design/image-056.png" alt="image.png" width="600"></a>
 
 기본인데 지키지 않는 분들이 많은것 같습니다.  
 바이브코딩으로  
@@ -700,7 +708,7 @@ AI가 이런실수를 할거라고 생각지도 못했는데
 - 가동 시간 모니터링 → UptimeRobot
 - CI/CD → CircleCI
 
-![image.png](../assets/system-design/image-057.png)
+<a href="../assets/system-design/image-057.png"><img src="../assets/system-design/image-057.png" alt="image.png" width="373"></a>
 
 ---
 
@@ -827,13 +835,13 @@ GitHub가 플랫폼을 어떻게 구축하고 스케일링하는지
 <summary><strong>시스템 설계 질문: 사용자들이 20GB 파일을 업로드합니다. 어떤 엔드포인트?</strong></summary>
 
 
-![image.png](../assets/system-design/image-058.png)
+<a href="../assets/system-design/image-058.png"><img src="../assets/system-design/image-058.png" alt="image.png" width="600"></a>
 
 - 디자인 B, 사전 서명된 URL 접근 방식. 이 크기의 업로드의 경우, API는 URL만 발급하고 데이터 경로에서 벗어나야 합니다.
 - 클라이언트 -> API -> 사전 서명된 URL 가져오기 -> 클라이언트 -> 객체 스토리지
 - 디자인 B.  API를 통해 20GB를 파이프하지 마세요. /files/upload-url을 호출해서 사전 서명된 URL을 받고, S3에 바로 업로드하세요. 멀티파트와 재개 기능을 사용하지 않으면 망칩니다.
 
-![image.png](../assets/system-design/image-059.png)
+<a href="../assets/system-design/image-059.png"><img src="../assets/system-design/image-059.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -1257,7 +1265,7 @@ API 플랫폼을 구축한다고 상상해보세요. 이 플랫폼은 여러 지
 
 https://designed-to-scale.vercel.app  
 
-![image.png](../assets/drafts/fd4ae222-85a2-4c6d-b0fb-a1dc2d8d4214.png)  
+<a href="../assets/drafts/fd4ae222-85a2-4c6d-b0fb-a1dc2d8d4214.png"><img src="../assets/drafts/fd4ae222-85a2-4c6d-b0fb-a1dc2d8d4214.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1308,7 +1316,7 @@ https://designed-to-scale.vercel.app
 
 프로 팁: 개념을 단순히 외우지 마세요. 시스템이 왜 그렇게 설계되었는지 이해하고, 각 결정이 어떤 트레이드오프를 만들어내는지 파악하세요.  
 
-![image.png](../assets/drafts/9a47a783-a0f7-4435-a55a-7a86b9b8f8d7.png)  
+<a href="../assets/drafts/9a47a783-a0f7-4435-a55a-7a86b9b8f8d7.png"><img src="../assets/drafts/9a47a783-a0f7-4435-a55a-7a86b9b8f8d7.png" alt="image.png" width="582"></a>
 
 </details>
 
@@ -1505,7 +1513,7 @@ LLM도 stateless입니다. 모든 호출은 새로 시작되며, 모델은 프�
 **실제 아키텍처 선택 팁 :** Stateless 기본 + 선택적 Stateful 결합  
 현대 시스템에서는 API 서버나 연산 계층은 Stateless로 두고, 인증 세션·장바구니·실시간 연결·영구 데이터는 외부 저장소(Redis, DB 등)나 전용 Stateful 컴포넌트로 분리하는 하이브리드 구조를 많이 씁니다.  
 
-![image.png](../assets/drafts/1f834673-e190-4de8-8e51-128e115ada8e.png)  
+<a href="../assets/drafts/1f834673-e190-4de8-8e51-128e115ada8e.png"><img src="../assets/drafts/1f834673-e190-4de8-8e51-128e115ada8e.png" alt="image.png" width="547"></a>
 
 </details>
 
@@ -1640,7 +1648,7 @@ LLM도 stateless입니다. 모든 호출은 새로 시작되며, 모델은 프�
 29. 속도 제한  
 30. 멱등성  
 
-![clip-20261128-014257-344.png](../assets/drafts/b845ef92-c8b8-49db-9af7-59c2817774be.png)  
+<a href="../assets/drafts/b845ef92-c8b8-49db-9af7-59c2817774be.png"><img src="../assets/drafts/b845ef92-c8b8-49db-9af7-59c2817774be.png" alt="clip-20261128-014257-344.png" width="600"></a>
 
 </details>
 
@@ -1704,6 +1712,8 @@ LLM도 stateless입니다. 모든 호출은 새로 시작되며, 모델은 프�
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: b0a8ceba-af14-44d7-b866-2bfdf2f87ba3 -->
 <details>
 <summary><strong>대부분의 엔지니어는 이것저것 모으며 시스템 설계를 배우려 합니다.</strong></summary>
@@ -1752,8 +1762,12 @@ https://newsletter.systemdesignclassroom.com/p/good-saga-design-starts-with-the-
 7. 가장 위험한 에이전트 메모리는 한때 정확했다
 오래된 사실은 자신만만한 잘못된 결정으로 이어진다.
 
-![clip-20261206-224326-968.png](../assets/drafts/b705a355-a712-4f7b-9349-c1d0fb6fa141.png)
+<a href="../assets/drafts/b705a355-a712-4f7b-9349-c1d0fb6fa141.png"><img src="../assets/drafts/b705a355-a712-4f7b-9349-c1d0fb6fa141.png" alt="clip-20261206-224326-968.png" width="600"></a>
 
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[개발 · 설계 목차](../README.md#development)　|　[← 이전 · 보안](../security/notes.md)　|　[다음 · 소프트웨어 →](../software/notes.md)
+<!-- /devtrack-footer -->

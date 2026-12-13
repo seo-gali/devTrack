@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # 디자인
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **93**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[프론트엔드](../frontend/notes.md) · **디자인**
+<!-- /devtrack-header -->
 
 속성: Design
 
@@ -193,11 +201,17 @@ CSS 튜닝을 해도 티가나는 디자인들
 같은 앱이어도 어떤 UI 스타일을 쓰느냐에 따라  
 완전히 다른 서비스처럼 보임.
 
-![image.png](../assets/design/image-157.png)
+<details>
+<summary>🖼️ 첨부 이미지 3장 보기</summary>
 
-![image.png](../assets/design/image-158.png)
+<a href="../assets/design/image-157.png"><img src="../assets/design/image-157.png" alt="image.png" width="566"></a>
 
-![image.png](../assets/design/image-159.png)
+<a href="../assets/design/image-158.png"><img src="../assets/design/image-158.png" alt="image.png" width="566"></a>
+
+<a href="../assets/design/image-159.png"><img src="../assets/design/image-159.png" alt="image.png" width="566"></a>
+
+</details>
+
 
 ---
 
@@ -390,7 +404,7 @@ https://charliehills.substack.com/p/16-claude-motion-prompts-and-my-brief
 
 https://x.com/yui540/status/2110899224015687996
 
-![SaveTwitter.Net_FkNjlzEuztuLDczT_(720p).gif](../assets/drafts/c534a4bc-82a0-484a-8e8c-310419b468f9.gif)
+<a href="../assets/drafts/c534a4bc-82a0-484a-8e8c-310419b468f9.gif"><img src="../assets/drafts/c534a4bc-82a0-484a-8e8c-310419b468f9.gif" alt="SaveTwitter.Net_FkNjlzEuztuLDczT_(720p).gif" width="400"></a>
 
 </details>
 
@@ -411,9 +425,15 @@ https://x.com/yui540/status/2110899224015687996
 
 -1px는 선을 이미지 내부로 당겨서 크기를 추가하지 않고 border-radius를 따릅니다.
 
-![image.png](../assets/drafts/b551ee48-00a4-4956-bb7c-593326d2d6f2.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../assets/drafts/ea4fe644-0577-4b6f-8ba2-5786c3ac01c1.png)
+<a href="../assets/drafts/b551ee48-00a4-4956-bb7c-593326d2d6f2.png"><img src="../assets/drafts/b551ee48-00a4-4956-bb7c-593326d2d6f2.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/ea4fe644-0577-4b6f-8ba2-5786c3ac01c1.png"><img src="../assets/drafts/ea4fe644-0577-4b6f-8ba2-5786c3ac01c1.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -425,7 +445,7 @@ https://x.com/yui540/status/2110899224015687996
 
 이러한 일반적으로 사용되는 로딩 패턴들은 Claude나 Codex에서 원하는 것을 정확히 설명하는 데 도움이 됩니다. 나중에 참고하세요.
 
-![SaveTwitter.Net_WtwoIrHLgmuOKRee_(720p).gif](../assets/drafts/755805d3-6c28-4e89-bba9-6b53c6f6086c.gif)
+<a href="../assets/drafts/755805d3-6c28-4e89-bba9-6b53c6f6086c.gif"><img src="../assets/drafts/755805d3-6c28-4e89-bba9-6b53c6f6086c.gif" alt="SaveTwitter.Net_WtwoIrHLgmuOKRee_(720p).gif" width="400"></a>
 
 </details>
 
@@ -437,7 +457,7 @@ https://x.com/yui540/status/2110899224015687996
 
 https://icones.js.org/
 
-![image.png](../assets/drafts/2468e2ea-df9e-40ff-baff-c9f27345121f.png)
+<a href="../assets/drafts/2468e2ea-df9e-40ff-baff-c9f27345121f.png"><img src="../assets/drafts/2468e2ea-df9e-40ff-baff-c9f27345121f.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -459,7 +479,7 @@ https://icones.js.org/
 }
 ```
 
-![SaveTwitter.Net_MeErE6RDRuc0D8WS_(720p).gif](../assets/drafts/9646ceff-8083-4ea4-ac44-bc93b1a9739b.gif)
+<a href="../assets/drafts/9646ceff-8083-4ea4-ac44-bc93b1a9739b.gif"><img src="../assets/drafts/9646ceff-8083-4ea4-ac44-bc93b1a9739b.gif" alt="SaveTwitter.Net_MeErE6RDRuc0D8WS_(720p).gif" width="400"></a>
 
 </details>
 
@@ -505,7 +525,7 @@ details::details-content {
 details[open]::details-content { height: auto; }
 ```
 
-![SaveTwitter.Net_gHzw2xP1kX1cPqpa_(720p).gif](../assets/drafts/4b697a81-0d16-4a69-a7eb-eab746f5b07c.gif)
+<a href="../assets/drafts/4b697a81-0d16-4a69-a7eb-eab746f5b07c.gif"><img src="../assets/drafts/4b697a81-0d16-4a69-a7eb-eab746f5b07c.gif" alt="SaveTwitter.Net_gHzw2xP1kX1cPqpa_(720p).gif" width="400"></a>
 
 </details>
 
@@ -517,7 +537,7 @@ details[open]::details-content { height: auto; }
 
 적절한 간격 배치는 단순한 디자인조차 세련되고 전문적인 느낌으로 만들어주죠. 때로는 아주 작은 디테일이 가장 큰 차이를 만들어냅니다.
 
-![SaveTwitter.Net_A4VMrbbaeglcKPzD_(720p).gif](../assets/drafts/9eb3975e-7878-4cdc-9d13-e88a4131f18d.gif)
+<a href="../assets/drafts/9eb3975e-7878-4cdc-9d13-e88a4131f18d.gif"><img src="../assets/drafts/9eb3975e-7878-4cdc-9d13-e88a4131f18d.gif" alt="SaveTwitter.Net_A4VMrbbaeglcKPzD_(720p).gif" width="400"></a>
 
 </details>
 
@@ -585,9 +605,15 @@ https://loosedrawing.com/
 
 https://github.com/mttmcknn/sea-glass
 
-![image.png](../assets/drafts/f347e507-8c7f-465e-a8e3-8c1c849b8da0.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![SaveTwitter.Net_1rYuVpZ_STJY33EB_(600p).gif](../assets/drafts/adec7422-539a-4e58-9bd2-d5923157a808.gif)
+<a href="../assets/drafts/f347e507-8c7f-465e-a8e3-8c1c849b8da0.png"><img src="../assets/drafts/f347e507-8c7f-465e-a8e3-8c1c849b8da0.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/adec7422-539a-4e58-9bd2-d5923157a808.gif"><img src="../assets/drafts/adec7422-539a-4e58-9bd2-d5923157a808.gif" alt="SaveTwitter.Net_1rYuVpZ_STJY33EB_(600p).gif" width="400"></a>
+
+</details>
+
 
 </details>
 
@@ -597,7 +623,7 @@ https://github.com/mttmcknn/sea-glass
 <details>
 <summary><strong>Figma에서 이 유행하는 프로그레시브 블러 효과를 배워보세요</strong></summary>
 
-![image.png](../assets/drafts/99b9550d-f366-4164-bddb-af7fd56f6056.png)
+<a href="../assets/drafts/99b9550d-f366-4164-bddb-af7fd56f6056.png"><img src="../assets/drafts/99b9550d-f366-4164-bddb-af7fd56f6056.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -620,7 +646,7 @@ https://github.com/mttmcknn/sea-glass
 ```
 𝗯𝗮𝘀𝗲𝗹𝗶𝗻𝗲은 아이콘을 텍스트의 베이스라인에 맞추므로, 모든 폰트에서 대문자를 가로지릅니다. 너비는 𝘃𝗶𝗲𝘄𝗕𝗼𝘹를 따릅니다.
 
-![SaveTwitter.Net_A5gyS_tT7wAQPPw8_(720p).gif](../assets/drafts/6d54b134-4a94-45a9-8dda-b1de9a4a9420.gif)
+<a href="../assets/drafts/6d54b134-4a94-45a9-8dda-b1de9a4a9420.gif"><img src="../assets/drafts/6d54b134-4a94-45a9-8dda-b1de9a4a9420.gif" alt="SaveTwitter.Net_A5gyS_tT7wAQPPw8_(720p).gif" width="400"></a>
 
 </details>
 
@@ -630,19 +656,25 @@ https://github.com/mttmcknn/sea-glass
 <details>
 <summary><strong>신입 디자이너라면 꼭 알아야 할 디자인 용어</strong></summary>
 
-![image.png](../assets/drafts/6af2d6e0-94a7-4c67-a00a-f8740b5adb28.png)
+<details>
+<summary>🖼️ 첨부 이미지 7장 보기</summary>
 
-![image.png](../assets/drafts/e80b1a01-e138-4f47-bd19-8f1a8745792f.png)
+<a href="../assets/drafts/6af2d6e0-94a7-4c67-a00a-f8740b5adb28.png"><img src="../assets/drafts/6af2d6e0-94a7-4c67-a00a-f8740b5adb28.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/6b6161bb-2fe5-47e5-b370-9b84caec0e5d.png)
+<a href="../assets/drafts/e80b1a01-e138-4f47-bd19-8f1a8745792f.png"><img src="../assets/drafts/e80b1a01-e138-4f47-bd19-8f1a8745792f.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/f0aa8c49-05ac-47a1-8d9d-09b530e36d43.png)
+<a href="../assets/drafts/6b6161bb-2fe5-47e5-b370-9b84caec0e5d.png"><img src="../assets/drafts/6b6161bb-2fe5-47e5-b370-9b84caec0e5d.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/ce651b29-cf4f-4e45-b522-5e69509dc685.png)
+<a href="../assets/drafts/f0aa8c49-05ac-47a1-8d9d-09b530e36d43.png"><img src="../assets/drafts/f0aa8c49-05ac-47a1-8d9d-09b530e36d43.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/22163e96-a98c-4f00-b930-32252ac98862.png)
+<a href="../assets/drafts/ce651b29-cf4f-4e45-b522-5e69509dc685.png"><img src="../assets/drafts/ce651b29-cf4f-4e45-b522-5e69509dc685.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/03b5ec55-5d3b-4fb2-99f8-48b2de3c1e50.png)
+<a href="../assets/drafts/22163e96-a98c-4f00-b930-32252ac98862.png"><img src="../assets/drafts/22163e96-a98c-4f00-b930-32252ac98862.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/03b5ec55-5d3b-4fb2-99f8-48b2de3c1e50.png"><img src="../assets/drafts/03b5ec55-5d3b-4fb2-99f8-48b2de3c1e50.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -656,7 +688,7 @@ https://github.com/mttmcknn/sea-glass
 
 디자인 시스템으로 시작했는데, 나중에는 tailwindcss를 썼어요. 디자이너가 만든 UI 시스템이 전체적으로 tailwind로 직접 짠 것만큼 예쁘지 않다는 걸 알게 됐거든요. 왜 그런지 딱 말로 설명은 못 하겠어요. 이걸 보고 나서야 알았네요. 간격, 간격!
 
-![SaveTwitter.Net_3K5gz5h60fMSFtni_(720p).gif](../assets/drafts/08ac2cf8-b858-43e0-9c93-33e63f4b2439.gif)
+<a href="../assets/drafts/08ac2cf8-b858-43e0-9c93-33e63f4b2439.gif"><img src="../assets/drafts/08ac2cf8-b858-43e0-9c93-33e63f4b2439.gif" alt="SaveTwitter.Net_3K5gz5h60fMSFtni_(720p).gif" width="598"></a>
 
 </details>
 
@@ -687,7 +719,7 @@ https://github.com/mttmcknn/sea-glass
 
 "내 브랜드의 기본 색상을 가져와서 거의 흰색에서 거의 검은색까지의 틴트 스케일을 생성하세요. 인터페이스의 모든 배경, 표면, 테두리 및 텍스트 색상에 순수한 회색 대신 이 틴트들을 사용하세요."
 
-![image.png](../assets/drafts/040f3a3e-87ac-4dc6-bec1-a63929ca2e5a.png)
+<a href="../assets/drafts/040f3a3e-87ac-4dc6-bec1-a63929ca2e5a.png"><img src="../assets/drafts/040f3a3e-87ac-4dc6-bec1-a63929ca2e5a.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -761,7 +793,7 @@ https://lucianlabs.dev/icons/
 }
 ```
 
-![SaveTwitter.Net_D24xE7IDKO5T2VJI_(720p).gif](../assets/drafts/7fa18c84-ef7d-44f5-a2e8-fb98a0ba7551.gif)
+<a href="../assets/drafts/7fa18c84-ef7d-44f5-a2e8-fb98a0ba7551.gif"><img src="../assets/drafts/7fa18c84-ef7d-44f5-a2e8-fb98a0ba7551.gif" alt="SaveTwitter.Net_D24xE7IDKO5T2VJI_(720p).gif" width="400"></a>
 
 </details>
 
@@ -802,13 +834,19 @@ AI에 ‘이 모티프로
 모티프 하나로 여러 시안을 만들고 싶다면 저장해두세요.  
 새 그래픽을 만들지 않고도 같은 브랜드의 포장지와 라벨을 다르게 풀어낼 때 써먹기 좋습니다.
 
-![image.png](../assets/drafts/f68386d9-dcff-4c0c-b2f7-b4d41a3603d9.png)
+<details>
+<summary>🖼️ 첨부 이미지 4장 보기</summary>
 
-![image.png](../assets/drafts/147c7564-4cc8-4158-8b78-37a1cc3a7008.png)
+<a href="../assets/drafts/f68386d9-dcff-4c0c-b2f7-b4d41a3603d9.png"><img src="../assets/drafts/f68386d9-dcff-4c0c-b2f7-b4d41a3603d9.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/424a24e6-c964-4e74-a654-fa2b3d8f4143.png)
+<a href="../assets/drafts/147c7564-4cc8-4158-8b78-37a1cc3a7008.png"><img src="../assets/drafts/147c7564-4cc8-4158-8b78-37a1cc3a7008.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/24e2687b-8e04-4aa9-89a0-2f6124aa34e4.png)
+<a href="../assets/drafts/424a24e6-c964-4e74-a654-fa2b3d8f4143.png"><img src="../assets/drafts/424a24e6-c964-4e74-a654-fa2b3d8f4143.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/24e2687b-8e04-4aa9-89a0-2f6124aa34e4.png"><img src="../assets/drafts/24e2687b-8e04-4aa9-89a0-2f6124aa34e4.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -824,9 +862,15 @@ AI에 ‘이 모티프로
 
 1.적용 전 2.적용 후
 
-![image.png](../assets/drafts/c1c72cd4-62cf-42e4-a4dc-f59c37f8de7b.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../assets/drafts/d112e869-46be-4061-ac50-463836e46a6e.png)
+<a href="../assets/drafts/c1c72cd4-62cf-42e4-a4dc-f59c37f8de7b.png"><img src="../assets/drafts/c1c72cd4-62cf-42e4-a4dc-f59c37f8de7b.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/d112e869-46be-4061-ac50-463836e46a6e.png"><img src="../assets/drafts/d112e869-46be-4061-ac50-463836e46a6e.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -842,7 +886,7 @@ AI에 ‘이 모티프로
 
 By Romina Kavcic
 
-![image.png](../assets/drafts/08931159-ef94-4659-9ce8-2d2549e05df7.png)
+<a href="../assets/drafts/08931159-ef94-4659-9ce8-2d2549e05df7.png"><img src="../assets/drafts/08931159-ef94-4659-9ce8-2d2549e05df7.png" alt="image.png" width="544"></a>
 
 </details>
 
@@ -896,7 +940,7 @@ https://github.com/JimLiu/baoyu-design
 <details>
 <summary><strong>타이포그래피만 마스터하면 뭐든 멋지게 보이게 할 수 있어.</strong></summary>
 
-![image.png](../assets/drafts/30376340-db9f-46d3-b4d9-74089f26c03c.png)
+<a href="../assets/drafts/30376340-db9f-46d3-b4d9-74089f26c03c.png"><img src="../assets/drafts/30376340-db9f-46d3-b4d9-74089f26c03c.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -981,7 +1025,7 @@ https://github.com/anthropics/skills/tree/main/skills/pptx
 
 한 마디면 AI가 각 구역을 어떻게 배치할지 알게 돼.
 
-![image.png](../assets/drafts/54cba77c-5162-470d-8648-c40a0ba55d00.png)
+<a href="../assets/drafts/54cba77c-5162-470d-8648-c40a0ba55d00.png"><img src="../assets/drafts/54cba77c-5162-470d-8648-c40a0ba55d00.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1006,7 +1050,7 @@ https://github.com/anthropics/skills/tree/main/skills/pptx
 
 한 마디로, AI가 각 부분에 어떤 색을 써야 할지 바로 알게 돼.
 
-![image.png](../assets/drafts/323d4dd8-840b-4d14-a952-0f3d3d8c50c0.png)
+<a href="../assets/drafts/323d4dd8-840b-4d14-a952-0f3d3d8c50c0.png"><img src="../assets/drafts/323d4dd8-840b-4d14-a952-0f3d3d8c50c0.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1035,7 +1079,7 @@ https://github.com/anthropics/skills/tree/main/skills/pptx
 
 한 문장으로 AI가 배경 디자인을 어떻게 해야 할지 바로 알게 돼.
 
-![image.png](../assets/drafts/57a624d8-6200-4d49-9c3e-b8068edd73a2.png)
+<a href="../assets/drafts/57a624d8-6200-4d49-9c3e-b8068edd73a2.png"><img src="../assets/drafts/57a624d8-6200-4d49-9c3e-b8068edd73a2.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1056,7 +1100,7 @@ https://github.com/anthropics/skills/tree/main/skills/pptx
 
 내 결론: 이름을 정확히 말하고, 지속 시간 한 마디만 더 붙이면(예: 0.3초), 보통 한 번에 완성돼요. CSS에 기본 Spring은 없으니 주의하세요. AI는 종종 Framer Motion을 자동으로 추가하는데, 의존성 싫으면 "순수 CSS"라고 명시하세요.
 
-![image.png](../assets/drafts/6b862b34-7881-497f-af92-d03dc125d1a9.png)
+<a href="../assets/drafts/6b862b34-7881-497f-af92-d03dc125d1a9.png"><img src="../assets/drafts/6b862b34-7881-497f-af92-d03dc125d1a9.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1081,17 +1125,23 @@ https://github.com/anthropics/skills/tree/main/skills/pptx
 
 한 마디로 끝나서, 왔다 갔다 고치는 것보다 훨씬 편해요.
 
-![image.png](../assets/drafts/152b1b52-692c-4dfa-af56-5ae2615cea80.png)
+<details>
+<summary>🖼️ 첨부 이미지 6장 보기</summary>
 
-![image.png](../assets/drafts/31af9737-4f5a-435a-8b3c-d91d88b07579.png)
+<a href="../assets/drafts/152b1b52-692c-4dfa-af56-5ae2615cea80.png"><img src="../assets/drafts/152b1b52-692c-4dfa-af56-5ae2615cea80.png" alt="image.png" width="571"></a>
 
-![image.png](../assets/drafts/baf9f61a-9169-4832-8d7c-ddc3fe602950.png)
+<a href="../assets/drafts/31af9737-4f5a-435a-8b3c-d91d88b07579.png"><img src="../assets/drafts/31af9737-4f5a-435a-8b3c-d91d88b07579.png" alt="image.png" width="566"></a>
 
-![image.png](../assets/drafts/1229c7cb-7d3a-4f2a-814b-718653d39f01.png)
+<a href="../assets/drafts/baf9f61a-9169-4832-8d7c-ddc3fe602950.png"><img src="../assets/drafts/baf9f61a-9169-4832-8d7c-ddc3fe602950.png" alt="image.png" width="565"></a>
 
-![image.png](../assets/drafts/b6ba2304-06f1-44a3-9f00-8d7a7b86f502.png)
+<a href="../assets/drafts/1229c7cb-7d3a-4f2a-814b-718653d39f01.png"><img src="../assets/drafts/1229c7cb-7d3a-4f2a-814b-718653d39f01.png" alt="image.png" width="561"></a>
 
-![image.png](../assets/drafts/de508014-c842-436f-a34c-cf2b9b9ab05a.png)
+<a href="../assets/drafts/b6ba2304-06f1-44a3-9f00-8d7a7b86f502.png"><img src="../assets/drafts/b6ba2304-06f1-44a3-9f00-8d7a7b86f502.png" alt="image.png" width="565"></a>
+
+<a href="../assets/drafts/de508014-c842-436f-a34c-cf2b9b9ab05a.png"><img src="../assets/drafts/de508014-c842-436f-a34c-cf2b9b9ab05a.png" alt="image.png" width="565"></a>
+
+</details>
+
 
 </details>
 
@@ -1101,7 +1151,7 @@ https://github.com/anthropics/skills/tree/main/skills/pptx
 <details>
 <summary><strong>파일 업로드 애니메이션</strong></summary>
 
-![SaveTwitter.Net_1j0RbhKm_9pVmZFM_(600p).gif](../assets/drafts/aeafb29b-4fb5-48d4-b432-153263a0c4c9.gif)  
+<a href="../assets/drafts/aeafb29b-4fb5-48d4-b432-153263a0c4c9.gif"><img src="../assets/drafts/aeafb29b-4fb5-48d4-b432-153263a0c4c9.gif" alt="SaveTwitter.Net_1j0RbhKm_9pVmZFM_(600p).gif" width="400"></a>
 
 </details>
 
@@ -1116,7 +1166,7 @@ https://github.com/anthropics/skills/tree/main/skills/pptx
 - 더 빠른 상호작용을 위해 커스텀 이징 커브 사용  
 - 로딩 스피너를 더 빠르게 회전시키기  
 
-![SaveTwitter.Net_bFHrUMS0dzUkXut7_(720p).gif](../assets/drafts/4a6a4aae-1375-43f4-827b-d0c38b029e7d.gif)  
+<a href="../assets/drafts/4a6a4aae-1375-43f4-827b-d0c38b029e7d.gif"><img src="../assets/drafts/4a6a4aae-1375-43f4-827b-d0c38b029e7d.gif" alt="SaveTwitter.Net_bFHrUMS0dzUkXut7_(720p).gif" width="400"></a>
 
 </details>
 
@@ -1130,7 +1180,7 @@ https://github.com/anthropics/skills/tree/main/skills/pptx
 
 숨 쉴 공간이 핵심입니다. 아무리 강조해도 지나치지 않아요.  
 
-![SaveTwitter.Net_WJm0ba4yWWIyF2XA_(900p).gif](../assets/drafts/df8687b9-7f5b-4187-ad0b-005116f3de04.gif)  
+<a href="../assets/drafts/df8687b9-7f5b-4187-ad0b-005116f3de04.gif"><img src="../assets/drafts/df8687b9-7f5b-4187-ad0b-005116f3de04.gif" alt="SaveTwitter.Net_WJm0ba4yWWIyF2XA_(900p).gif" width="400"></a>
 
 </details>
 
@@ -1148,7 +1198,7 @@ https://github.com/anthropics/skills/tree/main/skills/pptx
 
 https://github.com/emilkowalski/skills  
 
-![SaveTwitter.Net_CIJ-QlhwLejE3IOZ_(720p).gif](../assets/drafts/eec22e05-8092-49e9-b075-e78bc39b2fb8.gif)  
+<a href="../assets/drafts/eec22e05-8092-49e9-b075-e78bc39b2fb8.gif"><img src="../assets/drafts/eec22e05-8092-49e9-b075-e78bc39b2fb8.gif" alt="SaveTwitter.Net_CIJ-QlhwLejE3IOZ_(720p).gif" width="400"></a>
 
 </details>
 
@@ -1173,7 +1223,7 @@ https://github.com/emilkowalski/skills
 정보의 비중이랑 색을 조절하면  
 이렇게 정돈된 느낌이 나는구나  
 
-![image.png](../assets/drafts/d90f6408-c1e1-4a12-94a2-875ef67bd072.png)  
+<a href="../assets/drafts/d90f6408-c1e1-4a12-94a2-875ef67bd072.png"><img src="../assets/drafts/d90f6408-c1e1-4a12-94a2-875ef67bd072.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1189,7 +1239,7 @@ sprite-ai.art
 AI생성물 사용표기만 하면 별 생각없긴함.  
 근데 진짜 와...나 예전에 개 노가다로 측면뷰 찍고 손목나간게 슬퍼짐  
 
-![image.png](../assets/drafts/19ae0424-76bc-4130-a053-a9899e839911.png)  
+<a href="../assets/drafts/19ae0424-76bc-4130-a053-a9899e839911.png"><img src="../assets/drafts/19ae0424-76bc-4130-a053-a9899e839911.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1224,7 +1274,7 @@ npx skills add showheyohtaki/motion-prompt
 
 내부 반경은 외부에서 패딩을 뺀 border-radius: calc(28px - 10px)  
 
-![image.png](../assets/drafts/504b9fa4-fbc6-4a54-8b9e-05070c1bd936.png)  
+<a href="../assets/drafts/504b9fa4-fbc6-4a54-8b9e-05070c1bd936.png"><img src="../assets/drafts/504b9fa4-fbc6-4a54-8b9e-05070c1bd936.png" alt="image.png" width="593"></a>
 
 </details>
 
@@ -1236,9 +1286,15 @@ npx skills add showheyohtaki/motion-prompt
 
 디자인의 헛소리처럼 보이지만, 시각적으로 균형 잡힌 UI를 볼 때 그만큼 좋은 안도감을 주는 건 없죠. 그리고 이건 제가 평소에 따르는 팁 중 하나예요.  
 
-![image.png](../assets/drafts/f0e5bf55-a6a3-4495-928e-7a8893ed146b.png)  
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../assets/drafts/3b848618-b48f-42d7-83f9-af3434f2c1f1.png)  
+<a href="../assets/drafts/f0e5bf55-a6a3-4495-928e-7a8893ed146b.png"><img src="../assets/drafts/f0e5bf55-a6a3-4495-928e-7a8893ed146b.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/3b848618-b48f-42d7-83f9-af3434f2c1f1.png"><img src="../assets/drafts/3b848618-b48f-42d7-83f9-af3434f2c1f1.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -1262,13 +1318,19 @@ npx skills add showheyohtaki/motion-prompt
 
 🚀 해결책은 양쪽에 약간의 여백을 주는 것입니다.  
 
-![image.png](../assets/drafts/5bd60f8a-26ac-4bde-86a9-43cfd9894604.png)  
+<details>
+<summary>🖼️ 첨부 이미지 4장 보기</summary>
 
-![image.png](../assets/drafts/60cc3b64-2016-40ac-9586-c13c275ae15f.png)  
+<a href="../assets/drafts/5bd60f8a-26ac-4bde-86a9-43cfd9894604.png"><img src="../assets/drafts/5bd60f8a-26ac-4bde-86a9-43cfd9894604.png" alt="image.png" width="482"></a>
 
-![image.png](../assets/drafts/f523a27f-da95-4104-8097-7bd0d4a66c91.png)  
+<a href="../assets/drafts/60cc3b64-2016-40ac-9586-c13c275ae15f.png"><img src="../assets/drafts/60cc3b64-2016-40ac-9586-c13c275ae15f.png" alt="image.png" width="482"></a>
 
-![image.png](../assets/drafts/c1a6a77a-0ac1-4163-93a8-db58e31e84fd.png)  
+<a href="../assets/drafts/f523a27f-da95-4104-8097-7bd0d4a66c91.png"><img src="../assets/drafts/f523a27f-da95-4104-8097-7bd0d4a66c91.png" alt="image.png" width="482"></a>
+
+<a href="../assets/drafts/c1a6a77a-0ac1-4163-93a8-db58e31e84fd.png"><img src="../assets/drafts/c1a6a77a-0ac1-4163-93a8-db58e31e84fd.png" alt="image.png" width="496"></a>
+
+</details>
+
 
 </details>
 
@@ -1285,7 +1347,7 @@ npx skills add showheyohtaki/motion-prompt
 이걸 네 에이전트한테 그냥 보내:  
 이 앱의 모든 트리거 기반 UI 요소는 중앙이 아니라 트리거에서 애니메이션되도록 해.  
 
-![SaveTwitter.Net_jDbL3LTuiPiKFPUl_(720p).gif](../assets/drafts/5df6c8e1-3fd2-4b81-9053-843f268dd683.gif)  
+<a href="../assets/drafts/5df6c8e1-3fd2-4b81-9053-843f268dd683.gif"><img src="../assets/drafts/5df6c8e1-3fd2-4b81-9053-843f268dd683.gif" alt="SaveTwitter.Net_jDbL3LTuiPiKFPUl_(720p).gif" width="400"></a>
 
 </details>
 
@@ -1295,7 +1357,7 @@ npx skills add showheyohtaki/motion-prompt
 <details>
 <summary><strong>디자인 팁: 카드의 제목은 이미지 위쪽과 함께가 아니라 설명과 함께 배치해야 합니다.</strong></summary>
 
-![SaveTwitter.Net_eVB87YeN7TxdjaCN_(720p).gif](../assets/drafts/f6459b19-924a-4156-aa8c-1f263c653760.gif)  
+<a href="../assets/drafts/f6459b19-924a-4156-aa8c-1f263c653760.gif"><img src="../assets/drafts/f6459b19-924a-4156-aa8c-1f263c653760.gif" alt="SaveTwitter.Net_eVB87YeN7TxdjaCN_(720p).gif" width="400"></a>
 
 </details>
 
@@ -1307,7 +1369,7 @@ npx skills add showheyohtaki/motion-prompt
 
 버튼은 그냥 열기(Open)가 됩니다.  
 
-![SaveTwitter.Net_jfTeHFqaZfTB-hMn_(720p).gif](../assets/drafts/24b3e312-a2b4-4905-8198-7a760d8a7f64.gif)  
+<a href="../assets/drafts/24b3e312-a2b4-4905-8198-7a760d8a7f64.gif"><img src="../assets/drafts/24b3e312-a2b4-4905-8198-7a760d8a7f64.gif" alt="SaveTwitter.Net_jfTeHFqaZfTB-hMn_(720p).gif" width="400"></a>
 
 </details>
 
@@ -1351,7 +1413,7 @@ AI는 검증 가능한 모든 것을 장악할 것이다. 디자인은 검증될
 
 더 고민해보니 6진 시계가 가장 괜찮을 것 같음.  
 
-![image.png](../assets/drafts/02e5c57e-8b3f-4628-96cf-e8544354d370.png)  
+<a href="../assets/drafts/02e5c57e-8b3f-4628-96cf-e8544354d370.png"><img src="../assets/drafts/02e5c57e-8b3f-4628-96cf-e8544354d370.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1385,7 +1447,7 @@ AI는 검증 가능한 모든 것을 장악할 것이다. 디자인은 검증될
 
 맨 위에서는 상단 페이드가 없고, 끝에서는 하단 페이드가 없으며, 오버플로우가 없으면 페이드가 전혀 없습니다.  
 
-![SaveTwitter.Net_nRQ1T6SdRqZslS8h_(720p).gif](../assets/drafts/3c40d76a-ef3a-4a62-ad8e-f4ce8d6839ec.gif)  
+<a href="../assets/drafts/3c40d76a-ef3a-4a62-ad8e-f4ce8d6839ec.gif"><img src="../assets/drafts/3c40d76a-ef3a-4a62-ad8e-f4ce8d6839ec.gif" alt="SaveTwitter.Net_nRQ1T6SdRqZslS8h_(720p).gif" width="400"></a>
 
 </details>
 
@@ -1395,7 +1457,7 @@ AI는 검증 가능한 모든 것을 장악할 것이다. 디자인은 검증될
 <details>
 <summary><strong>디자인 팁: 툴바는 탭이 아니라 리스트에 속합니다.</strong></summary>
 
-![SaveTwitter.Net_2YXjxbBgvIvjm3UD_(720p).gif](../assets/drafts/51a0d6db-647c-4af4-9614-67aa3807686f.gif)  
+<a href="../assets/drafts/51a0d6db-647c-4af4-9614-67aa3807686f.gif"><img src="../assets/drafts/51a0d6db-647c-4af4-9614-67aa3807686f.gif" alt="SaveTwitter.Net_2YXjxbBgvIvjm3UD_(720p).gif" width="400"></a>
 
 </details>
 
@@ -1414,7 +1476,7 @@ AI는 검증 가능한 모든 것을 장악할 것이다. 디자인은 검증될
 
 https://design-time-machine.ai.studio/?r=adbbdaddaacd  
 
-![image.png](../assets/drafts/260bc40a-57ad-4262-bece-273c8950f4ba.png)  
+<a href="../assets/drafts/260bc40a-57ad-4262-bece-273c8950f4ba.png"><img src="../assets/drafts/260bc40a-57ad-4262-bece-273c8950f4ba.png" alt="image.png" width="473"></a>
 
 </details>
 
@@ -1446,7 +1508,7 @@ AI에 그대로 보낼 수 있는 "앱의 작은 움직임 16선"을 샘플과 �
 
 저장 추천  
 
-![clip-20261129-225314-011.png](../assets/drafts/b74caf89-9437-4db7-8a31-eb3a998797cb.png)  
+<a href="../assets/drafts/b74caf89-9437-4db7-8a31-eb3a998797cb.png"><img src="../assets/drafts/b74caf89-9437-4db7-8a31-eb3a998797cb.png" alt="clip-20261129-225314-011.png" width="487"></a>
 
 </details>
 
@@ -1468,7 +1530,7 @@ AI에 그대로 보낼 수 있는 "앱의 작은 움직임 16선"을 샘플과 �
 }
 ```
 
-![SaveTwitter.Net_2DIlatg_76RtOmCc_(720p).gif](../assets/drafts/5419d305-792d-4bf4-94b2-3a0eabae3f83.gif)  
+<a href="../assets/drafts/5419d305-792d-4bf4-94b2-3a0eabae3f83.gif"><img src="../assets/drafts/5419d305-792d-4bf4-94b2-3a0eabae3f83.gif" alt="SaveTwitter.Net_2DIlatg_76RtOmCc_(720p).gif" width="400"></a>
 
 </details>
 
@@ -1488,7 +1550,7 @@ AI에 그대로 보낼 수 있는 "앱의 작은 움직임 16선"을 샘플과 �
 
 이미지에 두 페이지에서 같은 `view-transition-name`을 주면 한 이미지에서 다른 이미지로 형태가 변합니다.  
 
-![SaveTwitter.Net_ilT5XA74DsqJbQ8c_(720p).gif](../assets/drafts/a9889f84-ef17-462a-96ec-beb07dc34d30.gif)  
+<a href="../assets/drafts/a9889f84-ef17-462a-96ec-beb07dc34d30.gif"><img src="../assets/drafts/a9889f84-ef17-462a-96ec-beb07dc34d30.gif" alt="SaveTwitter.Net_ilT5XA74DsqJbQ8c_(720p).gif" width="400"></a>
 
 </details>
 
@@ -1522,7 +1584,7 @@ AI한테 '그거 만들어줘' 대신 정확한 이름을 말하고 싶은 바�
 
 https://ui-pattern-atlas.pages.dev/  
 
-![clip-20261201-202619-941.png](../assets/drafts/201df8e4-d859-4fc5-aa84-2a9f4fc0efd1.png)  
+<a href="../assets/drafts/201df8e4-d859-4fc5-aa84-2a9f4fc0efd1.png"><img src="../assets/drafts/201df8e4-d859-4fc5-aa84-2a9f4fc0efd1.png" alt="clip-20261201-202619-941.png" width="600"></a>
 
 </details>
 
@@ -1534,13 +1596,19 @@ https://ui-pattern-atlas.pages.dev/
 
 그게 바로 모든 제품을 만드는 핵심입니다. 이제 이것은 사람과 기계 모두가 읽을 수 있어야 합니다.  
 
-![clip-20261201-203211-794.png](../assets/drafts/e7672b4d-58eb-4ea0-9544-9095f118b1b9.png)  
+<details>
+<summary>🖼️ 첨부 이미지 4장 보기</summary>
 
-![clip-20261201-203228-982.png](../assets/drafts/c34c9224-046c-4502-955e-573c63abf643.png)  
+<a href="../assets/drafts/e7672b4d-58eb-4ea0-9544-9095f118b1b9.png"><img src="../assets/drafts/e7672b4d-58eb-4ea0-9544-9095f118b1b9.png" alt="clip-20261201-203211-794.png" width="600"></a>
 
-![clip-20261201-203234-937.png](../assets/drafts/deee687f-3b5d-4040-9249-ba2e7a4744b2.png)  
+<a href="../assets/drafts/c34c9224-046c-4502-955e-573c63abf643.png"><img src="../assets/drafts/c34c9224-046c-4502-955e-573c63abf643.png" alt="clip-20261201-203228-982.png" width="600"></a>
 
-![clip-20261201-203242-062.png](../assets/drafts/070d7fe3-c087-4787-83c6-59ad416b48d5.png)  
+<a href="../assets/drafts/deee687f-3b5d-4040-9249-ba2e7a4744b2.png"><img src="../assets/drafts/deee687f-3b5d-4040-9249-ba2e7a4744b2.png" alt="clip-20261201-203234-937.png" width="600"></a>
+
+<a href="../assets/drafts/070d7fe3-c087-4787-83c6-59ad416b48d5.png"><img src="../assets/drafts/070d7fe3-c087-4787-83c6-59ad416b48d5.png" alt="clip-20261201-203242-062.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -1580,25 +1648,31 @@ https://ui-pattern-atlas.pages.dev/
 <details>
 <summary><strong>하늘 그라데이션 팔레트</strong></summary>
 
-![clip-20261201-221513-556.png](../assets/drafts/c0888f82-a1d8-44b2-9ae3-28229f4f1525.png)  
+<details>
+<summary>🖼️ 첨부 이미지 10장 보기</summary>
 
-![clip-20261201-221516-996.png](../assets/drafts/242682ea-828e-4e8d-9d46-c49e5ba3e4e0.png)  
+<a href="../assets/drafts/c0888f82-a1d8-44b2-9ae3-28229f4f1525.png"><img src="../assets/drafts/c0888f82-a1d8-44b2-9ae3-28229f4f1525.png" alt="clip-20261201-221513-556.png" width="160"></a>
 
-![clip-20261201-221519-990.png](../assets/drafts/266eaafe-13f6-403c-911a-09a731cb85e8.png)  
+<a href="../assets/drafts/242682ea-828e-4e8d-9d46-c49e5ba3e4e0.png"><img src="../assets/drafts/242682ea-828e-4e8d-9d46-c49e5ba3e4e0.png" alt="clip-20261201-221516-996.png" width="160"></a>
 
-![clip-20261201-221523-211.png](../assets/drafts/15eb0848-c011-429d-be85-9e804e5364d2.png)  
+<a href="../assets/drafts/266eaafe-13f6-403c-911a-09a731cb85e8.png"><img src="../assets/drafts/266eaafe-13f6-403c-911a-09a731cb85e8.png" alt="clip-20261201-221519-990.png" width="160"></a>
 
-![clip-20261201-221526-351.png](../assets/drafts/44030fb0-3198-49d1-934d-6e9634b941b4.png)  
+<a href="../assets/drafts/15eb0848-c011-429d-be85-9e804e5364d2.png"><img src="../assets/drafts/15eb0848-c011-429d-be85-9e804e5364d2.png" alt="clip-20261201-221523-211.png" width="160"></a>
 
-![clip-20261201-221529-757.png](../assets/drafts/bde67a09-fc6f-484d-9c33-02159f06e199.png)  
+<a href="../assets/drafts/44030fb0-3198-49d1-934d-6e9634b941b4.png"><img src="../assets/drafts/44030fb0-3198-49d1-934d-6e9634b941b4.png" alt="clip-20261201-221526-351.png" width="160"></a>
 
-![clip-20261201-221532-903.png](../assets/drafts/17a6e6a9-cbf5-442d-9636-9d902ed82c52.png)  
+<a href="../assets/drafts/bde67a09-fc6f-484d-9c33-02159f06e199.png"><img src="../assets/drafts/bde67a09-fc6f-484d-9c33-02159f06e199.png" alt="clip-20261201-221529-757.png" width="160"></a>
 
-![clip-20261201-221537-021.png](../assets/drafts/015b504b-98d6-47fc-9c5f-0b7d7e4d85c1.png)  
+<a href="../assets/drafts/17a6e6a9-cbf5-442d-9636-9d902ed82c52.png"><img src="../assets/drafts/17a6e6a9-cbf5-442d-9636-9d902ed82c52.png" alt="clip-20261201-221532-903.png" width="160"></a>
 
-![clip-20261201-221542-139.png](../assets/drafts/0064517c-2d97-43e6-a442-b88d8266142c.png)  
+<a href="../assets/drafts/015b504b-98d6-47fc-9c5f-0b7d7e4d85c1.png"><img src="../assets/drafts/015b504b-98d6-47fc-9c5f-0b7d7e4d85c1.png" alt="clip-20261201-221537-021.png" width="160"></a>
 
-![clip-20261201-221545-085.png](../assets/drafts/b90bb92c-2e22-452d-941d-312c7b3034aa.png)  
+<a href="../assets/drafts/0064517c-2d97-43e6-a442-b88d8266142c.png"><img src="../assets/drafts/0064517c-2d97-43e6-a442-b88d8266142c.png" alt="clip-20261201-221542-139.png" width="160"></a>
+
+<a href="../assets/drafts/b90bb92c-2e22-452d-941d-312c7b3034aa.png"><img src="../assets/drafts/b90bb92c-2e22-452d-941d-312c7b3034aa.png" alt="clip-20261201-221545-085.png" width="160"></a>
+
+</details>
+
 
 </details>
 
@@ -1626,9 +1700,15 @@ https://ui-pattern-atlas.pages.dev/
 
 Before -> After  
 
-![clip-20261202-222501-019.png](../assets/drafts/5c9a90b7-f21b-4803-8809-8e5a3bdaa965.png)  
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../assets/drafts/f3c94df4-151e-4782-92ed-8072a00f1696.png)  
+<a href="../assets/drafts/5c9a90b7-f21b-4803-8809-8e5a3bdaa965.png"><img src="../assets/drafts/5c9a90b7-f21b-4803-8809-8e5a3bdaa965.png" alt="clip-20261202-222501-019.png" width="600"></a>
+
+<a href="../assets/drafts/f3c94df4-151e-4782-92ed-8072a00f1696.png"><img src="../assets/drafts/f3c94df4-151e-4782-92ed-8072a00f1696.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -1663,15 +1743,21 @@ Before -> After
 
 액체 유리는 신중하게 적용할 때 놀라운 결과를 만들어낼 수 있습니다.  
 
-![clip-20261202-223428-512.png](../assets/drafts/c598d911-9517-4b64-94c8-d82ed6115e10.png)  
+<details>
+<summary>🖼️ 첨부 이미지 5장 보기</summary>
 
-![clip-20261202-223433-079.png](../assets/drafts/29f5b978-b996-4206-87ba-6665ae29196c.png)  
+<a href="../assets/drafts/c598d911-9517-4b64-94c8-d82ed6115e10.png"><img src="../assets/drafts/c598d911-9517-4b64-94c8-d82ed6115e10.png" alt="clip-20261202-223428-512.png" width="600"></a>
 
-![clip-20261202-223438-461.png](../assets/drafts/f272637b-64fb-4844-88ba-ae0dcc516eda.png)  
+<a href="../assets/drafts/29f5b978-b996-4206-87ba-6665ae29196c.png"><img src="../assets/drafts/29f5b978-b996-4206-87ba-6665ae29196c.png" alt="clip-20261202-223433-079.png" width="600"></a>
 
-![clip-20261202-223443-156.png](../assets/drafts/b8d58d82-13d6-43e0-bf48-2d42a0361502.png)  
+<a href="../assets/drafts/f272637b-64fb-4844-88ba-ae0dcc516eda.png"><img src="../assets/drafts/f272637b-64fb-4844-88ba-ae0dcc516eda.png" alt="clip-20261202-223438-461.png" width="600"></a>
 
-![clip-20261202-223453-252.png](../assets/drafts/cdfff533-72ab-4e78-b43a-ce27a860acf9.png)  
+<a href="../assets/drafts/b8d58d82-13d6-43e0-bf48-2d42a0361502.png"><img src="../assets/drafts/b8d58d82-13d6-43e0-bf48-2d42a0361502.png" alt="clip-20261202-223443-156.png" width="600"></a>
+
+<a href="../assets/drafts/cdfff533-72ab-4e78-b43a-ce27a860acf9.png"><img src="../assets/drafts/cdfff533-72ab-4e78-b43a-ce27a860acf9.png" alt="clip-20261202-223453-252.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -1689,7 +1775,7 @@ Before -> After
 
 잘 만든 인터페이스와 그냥 작동만 하는 인터페이스를 가르는 건 바로 이런 작은 디테일이에요  
 
-![tweet_2127737682042212799.gif](../assets/drafts/ec4f44a9-80ed-4496-a445-2fe40583fb52.gif)  
+<a href="../assets/drafts/ec4f44a9-80ed-4496-a445-2fe40583fb52.gif"><img src="../assets/drafts/ec4f44a9-80ed-4496-a445-2fe40583fb52.gif" alt="tweet_2127737682042212799.gif" width="480"></a>
 
 </details>
 
@@ -1701,7 +1787,7 @@ Before -> After
 
 해결 방법: user-select: none;  
 
-![tweet_2128131339291668713.gif](../assets/drafts/4df0566d-423d-4898-a168-723210ac1f59.gif)  
+<a href="../assets/drafts/4df0566d-423d-4898-a168-723210ac1f59.gif"><img src="../assets/drafts/4df0566d-423d-4898-a168-723210ac1f59.gif" alt="tweet_2128131339291668713.gif" width="480"></a>
 
 </details>
 
@@ -1713,23 +1799,29 @@ Before -> After
 
 제품 디자인 참여하기 좋은 목록  
 
-![clip-20261203-225249-879.png](../assets/drafts/5e1660ae-b024-40cc-ad50-9e1c9eaef753.png)  
+<details>
+<summary>🖼️ 첨부 이미지 9장 보기</summary>
 
-![clip-20261203-225329-661.png](../assets/drafts/fabd27ff-8b88-4e7c-8db4-9603de4a5541.png)  
+<a href="../assets/drafts/5e1660ae-b024-40cc-ad50-9e1c9eaef753.png"><img src="../assets/drafts/5e1660ae-b024-40cc-ad50-9e1c9eaef753.png" alt="clip-20261203-225249-879.png" width="238"></a>
 
-![clip-20261203-225421-186.png](../assets/drafts/75a2ad4a-cecd-4a16-b16c-aa4ab3ca16d9.png)  
+<a href="../assets/drafts/fabd27ff-8b88-4e7c-8db4-9603de4a5541.png"><img src="../assets/drafts/fabd27ff-8b88-4e7c-8db4-9603de4a5541.png" alt="clip-20261203-225329-661.png" width="238"></a>
 
-![clip-20261203-225426-451.png](../assets/drafts/5abfac23-9b01-4683-b531-0f9c4a84044b.png)  
+<a href="../assets/drafts/75a2ad4a-cecd-4a16-b16c-aa4ab3ca16d9.png"><img src="../assets/drafts/75a2ad4a-cecd-4a16-b16c-aa4ab3ca16d9.png" alt="clip-20261203-225421-186.png" width="238"></a>
 
-![clip-20261203-225431-150.png](../assets/drafts/ff8d810b-a4ea-483b-8ef6-acd456d9b5be.png)  
+<a href="../assets/drafts/5abfac23-9b01-4683-b531-0f9c4a84044b.png"><img src="../assets/drafts/5abfac23-9b01-4683-b531-0f9c4a84044b.png" alt="clip-20261203-225426-451.png" width="238"></a>
 
-![clip-20261203-225448-540.png](../assets/drafts/2e897819-e202-4e46-881c-fd103a14dd8c.png)  
+<a href="../assets/drafts/ff8d810b-a4ea-483b-8ef6-acd456d9b5be.png"><img src="../assets/drafts/ff8d810b-a4ea-483b-8ef6-acd456d9b5be.png" alt="clip-20261203-225431-150.png" width="238"></a>
 
-![clip-20261203-225452-276.png](../assets/drafts/e7bfef3e-ed99-4966-b6b8-a746be57583f.png)  
+<a href="../assets/drafts/2e897819-e202-4e46-881c-fd103a14dd8c.png"><img src="../assets/drafts/2e897819-e202-4e46-881c-fd103a14dd8c.png" alt="clip-20261203-225448-540.png" width="238"></a>
 
-![clip-20261203-225500-374.png](../assets/drafts/af781402-4965-4702-9f84-2a8bcc4bb7a6.png)  
+<a href="../assets/drafts/e7bfef3e-ed99-4966-b6b8-a746be57583f.png"><img src="../assets/drafts/e7bfef3e-ed99-4966-b6b8-a746be57583f.png" alt="clip-20261203-225452-276.png" width="238"></a>
 
-![clip-20261203-225505-762.png](../assets/drafts/b93ae819-d1ac-4e41-98d2-26819c0ce6cd.png)  
+<a href="../assets/drafts/af781402-4965-4702-9f84-2a8bcc4bb7a6.png"><img src="../assets/drafts/af781402-4965-4702-9f84-2a8bcc4bb7a6.png" alt="clip-20261203-225500-374.png" width="238"></a>
+
+<a href="../assets/drafts/b93ae819-d1ac-4e41-98d2-26819c0ce6cd.png"><img src="../assets/drafts/b93ae819-d1ac-4e41-98d2-26819c0ce6cd.png" alt="clip-20261203-225505-762.png" width="238"></a>
+
+</details>
+
 
 </details>
 
@@ -1745,7 +1837,7 @@ Before -> After
 
 사용 사례에 맞게 활용하세요.  
 
-![tweet_2128451792451129829.gif](../assets/drafts/e111f396-f03d-4ea2-bc5b-c3e649f71e4f.gif)  
+<a href="../assets/drafts/e111f396-f03d-4ea2-bc5b-c3e649f71e4f.gif"><img src="../assets/drafts/e111f396-f03d-4ea2-bc5b-c3e649f71e4f.gif" alt="tweet_2128451792451129829.gif" width="480"></a>
 
 </details>
 
@@ -1765,7 +1857,7 @@ min-height: 100dvh;
 
 100vh는 브라우저 툴바를 무시해서 하단 버튼이 그 아래에 가려집니다. dvh는 실제로 보이는 높이를 따릅니다. 모든 최신 브라우저에서 동작합니다.
 
-![tweet_2128848144243081642.gif](../assets/drafts/16cef26e-016c-440f-b79d-6c25342b54e9.gif)
+<a href="../assets/drafts/16cef26e-016c-440f-b79d-6c25342b54e9.gif"><img src="../assets/drafts/16cef26e-016c-440f-b79d-6c25342b54e9.gif" alt="tweet_2128848144243081642.gif" width="480"></a>
 
 </details>
 
@@ -1779,7 +1871,7 @@ min-height: 100dvh;
 
 `::after { inset: -12px }`
 
-![tweet_2128549835380842863.gif](../assets/drafts/06c158e0-5ce5-43c4-a60f-5c6c00f3be24.gif)
+<a href="../assets/drafts/06c158e0-5ce5-43c4-a60f-5c6c00f3be24.gif"><img src="../assets/drafts/06c158e0-5ce5-43c4-a60f-5c6c00f3be24.gif" alt="tweet_2128549835380842863.gif" width="480"></a>
 
 </details>
 <!-- devtrack-draft-id: 915fcb05-48e2-4a5e-8086-6d60917c361d -->
@@ -1807,7 +1899,7 @@ min-height: 100dvh;
 }
 ```
 
-![tweet_2129146259395281158.gif](../assets/drafts/6c9bf0d8-b28e-4244-9c50-37ec49943765.gif)
+<a href="../assets/drafts/6c9bf0d8-b28e-4244-9c50-37ec49943765.gif"><img src="../assets/drafts/6c9bf0d8-b28e-4244-9c50-37ec49943765.gif" alt="tweet_2129146259395281158.gif" width="480"></a>
 
 </details>
 
@@ -1818,7 +1910,7 @@ min-height: 100dvh;
 
 기본 기준점은 항상 중앙/중앙이므로, 항상 기준점을 제대로 고려한 애니메이션을 사용하세요
 
-![tweet_2128912227575202258.gif](../assets/drafts/61d39616-e451-4dd0-b3af-9e6a9c0b8415.gif)
+<a href="../assets/drafts/61d39616-e451-4dd0-b3af-9e6a9c0b8415.gif"><img src="../assets/drafts/61d39616-e451-4dd0-b3af-9e6a9c0b8415.gif" alt="tweet_2128912227575202258.gif" width="480"></a>
 
 </details>
 
@@ -1827,7 +1919,7 @@ min-height: 100dvh;
 <details>
 <summary><strong>디자인 팁: 긴 파일 이름은 끝이 아니라 중간을 잘라서 표시하세요.</strong></summary>
 
-![tweet_2129564538362290230.gif](../assets/drafts/3f8ec755-0380-4168-9574-22b8d853ebd3.gif)
+<a href="../assets/drafts/3f8ec755-0380-4168-9574-22b8d853ebd3.gif"><img src="../assets/drafts/3f8ec755-0380-4168-9574-22b8d853ebd3.gif" alt="tweet_2129564538362290230.gif" width="480"></a>
 
 </details>
 
@@ -1973,7 +2065,7 @@ AI 인터랙션 디자인
 
 렌딩페이지랑 동일하게 효과 이름 + 간단한 프롬프트 넣으시면 됩니다.
 
-![tweet_2129854424390512906_01.gif](../assets/drafts/adab2dbf-493a-447f-9cc0-1e1bae4820af.gif)
+<a href="../assets/drafts/adab2dbf-493a-447f-9cc0-1e1bae4820af.gif"><img src="../assets/drafts/adab2dbf-493a-447f-9cc0-1e1bae4820af.gif" alt="tweet_2129854424390512906_01.gif" width="480"></a>
 
 </details>
 
@@ -1987,7 +2079,7 @@ AI 인터랙션 디자인
 https://developer.apple.com/kr/design/resources/#macos-apps
 
 
-![clip-20261208-221107-511.png](../assets/drafts/8a06e65f-f7b5-42f6-affa-71d24def4ffe.png)
+<a href="../assets/drafts/8a06e65f-f7b5-42f6-affa-71d24def4ffe.png"><img src="../assets/drafts/8a06e65f-f7b5-42f6-affa-71d24def4ffe.png" alt="clip-20261208-221107-511.png" width="600"></a>
 
 </details>
 
@@ -2139,7 +2231,7 @@ AI 이미지가 어딘가 평범하게 느껴진다면 모델을 바꾸기 전�
 ‣ lvh: 툴바 접힘  
 ‣ dvh: 툴바에 따라 변함
 
-![tweet_2130240437713838242.gif](../assets/drafts/042bf3b8-0254-4e04-bc0c-49f117836fa3.gif)
+<a href="../assets/drafts/042bf3b8-0254-4e04-bc0c-49f117836fa3.gif"><img src="../assets/drafts/042bf3b8-0254-4e04-bc0c-49f117836fa3.gif" alt="tweet_2130240437713838242.gif" width="480"></a>
 
 </details>
 
@@ -2200,7 +2292,7 @@ UI 규칙을 피클에게 기억시켜 두면
 
 어떻게 생각하시나요?
 
-![clip-20261209-203219-818.png](../assets/drafts/0a9e0b2b-e67b-45ac-80e8-3908266347d0.png)
+<a href="../assets/drafts/0a9e0b2b-e67b-45ac-80e8-3908266347d0.png"><img src="../assets/drafts/0a9e0b2b-e67b-45ac-80e8-3908266347d0.png" alt="clip-20261209-203219-818.png" width="600"></a>
 
 </details>
 
@@ -2211,13 +2303,21 @@ UI 규칙을 피클에게 기억시켜 두면
 
 뭔가가 있는지 확인하려고 클릭해야 하는 사람은 없어야 합니다.
 
-![clip-20261211-221626-546.png](../assets/drafts/e94b6065-8b19-4d7a-842a-69bdcca35ce1.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![clip-20261211-221640-583.png](../assets/drafts/9494f862-4dd9-4e7c-ae31-5b61f3491a26.png)
+<a href="../assets/drafts/e94b6065-8b19-4d7a-842a-69bdcca35ce1.png"><img src="../assets/drafts/e94b6065-8b19-4d7a-842a-69bdcca35ce1.png" alt="clip-20261211-221626-546.png" width="600"></a>
+
+<a href="../assets/drafts/9494f862-4dd9-4e7c-ae31-5b61f3491a26.png"><img src="../assets/drafts/9494f862-4dd9-4e7c-ae31-5b61f3491a26.png" alt="clip-20261211-221640-583.png" width="600"></a>
+
+</details>
+
 
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 4a9edfd0-d0cd-42de-a0bb-eb9b639f2ee6 -->
 <details>
 <summary><strong>애플의 화면 전환은 왜 그렇게 매끄럽게 보일까?</strong></summary>
@@ -2232,8 +2332,12 @@ UI 규칙을 피클에게 기억시켜 두면
 
 이미지 갤러리, 이커머스 상품 페이지, 개인 포트폴리오에 특히 잘 맞는다.
 
-![tweet_2131626007857967427.gif](../assets/drafts/205062a7-9461-4478-b310-d7f8a371e406.gif)
+<a href="../assets/drafts/205062a7-9461-4478-b310-d7f8a371e406.gif"><img src="../assets/drafts/205062a7-9461-4478-b310-d7f8a371e406.gif" alt="tweet_2131626007857967427.gif" width="480"></a>
 
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[프론트엔드 · 디자인 목차](../README.md#frontend-design)　|　[← 이전 · 프론트엔드](../frontend/notes.md)
+<!-- /devtrack-footer -->

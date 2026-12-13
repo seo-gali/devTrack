@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # 바이브코딩
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **139**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · **바이브코딩** · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
+<!-- /devtrack-header -->
 
 속성: AI
 
@@ -558,7 +566,7 @@ https://vibecrew.kr/tips/422
 
 로그인이 "된다"와 "안전하게 된다"는 완전히 다른 이야기입니다
 
-![image.png](../../assets/vibe-coding/image-122.png)
+<a href="../../assets/vibe-coding/image-122.png"><img src="../../assets/vibe-coding/image-122.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -1574,19 +1582,25 @@ AI는 계속 코드를 만들어준다.
 <summary><strong>바이브코딩하면서 쓰는 사이트</strong></summary>
 
 
-![image.png](../../assets/vibe-coding/image-127.png)
+<details>
+<summary>🖼️ 첨부 이미지 7장 보기</summary>
 
-![image.png](../../assets/vibe-coding/image-128.png)
+<a href="../../assets/vibe-coding/image-127.png"><img src="../../assets/vibe-coding/image-127.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/vibe-coding/image-129.png)
+<a href="../../assets/vibe-coding/image-128.png"><img src="../../assets/vibe-coding/image-128.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/vibe-coding/image-130.png)
+<a href="../../assets/vibe-coding/image-129.png"><img src="../../assets/vibe-coding/image-129.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/vibe-coding/image-131.png)
+<a href="../../assets/vibe-coding/image-130.png"><img src="../../assets/vibe-coding/image-130.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/vibe-coding/image-132.png)
+<a href="../../assets/vibe-coding/image-131.png"><img src="../../assets/vibe-coding/image-131.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/vibe-coding/image-133.png)
+<a href="../../assets/vibe-coding/image-132.png"><img src="../../assets/vibe-coding/image-132.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/vibe-coding/image-133.png"><img src="../../assets/vibe-coding/image-133.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 ---
 
@@ -1820,7 +1834,7 @@ Stitch로 레퍼런스 디자인을 참고해서 디자인
 (이건 진짜 어려움)  
 아직 제대로 해결 안 된 순간이 뭐지?를 찾는편...
 
-![HSv6_Fba4AAcyjQ.png](../../assets/drafts/38cb092e-8484-47a3-a3f9-97b1c7678ff6.png)
+<a href="../../assets/drafts/38cb092e-8484-47a3-a3f9-97b1c7678ff6.png"><img src="../../assets/drafts/38cb092e-8484-47a3-a3f9-97b1c7678ff6.png" alt="HSv6_Fba4AAcyjQ.png" width="600"></a>
 
 </details>
 
@@ -2183,11 +2197,17 @@ Supabase / Next.js 배포 특성을
 
 지금 개발자방에서 ㅋㅋㅋ  .....바이브코딩으로 만든 사이트 뜯어다 api키 줍는게 하나의 컨텐츠 같음…
 
-![image.png](../../assets/drafts/d9c1a09d-6188-49a8-9e39-ec91e68f8653.png)
+<details>
+<summary>🖼️ 첨부 이미지 3장 보기</summary>
 
-![image.png](../../assets/drafts/35a810e3-8e17-4fd0-a74b-fd2fca880f6f.png)
+<a href="../../assets/drafts/d9c1a09d-6188-49a8-9e39-ec91e68f8653.png"><img src="../../assets/drafts/d9c1a09d-6188-49a8-9e39-ec91e68f8653.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/drafts/3c77a373-53b8-4e7b-945f-c31ce211a19f.png)
+<a href="../../assets/drafts/35a810e3-8e17-4fd0-a74b-fd2fca880f6f.png"><img src="../../assets/drafts/35a810e3-8e17-4fd0-a74b-fd2fca880f6f.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/3c77a373-53b8-4e7b-945f-c31ce211a19f.png"><img src="../../assets/drafts/3c77a373-53b8-4e7b-945f-c31ce211a19f.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -2551,13 +2571,19 @@ cargo-sweep 같은 걸 써볼 수도 있겠네요. 그래도 이건 Rust의 단�
 - 틀린 문제는 비전공자도 이해할 수 있게 자세히 설명해줘
 - 틀린 문제마다 비슷한 유형 문제 3개를 더 만들어서 풀 수 있게 해줘"
 
-![image.png](../../assets/drafts/887d6c46-11c9-4ce6-8f2c-57817abb0c3c.png)
+<details>
+<summary>🖼️ 첨부 이미지 4장 보기</summary>
 
-![image.png](../../assets/drafts/1d7df263-7169-4b9f-9c04-cf030d4d63bc.png)
+<a href="../../assets/drafts/887d6c46-11c9-4ce6-8f2c-57817abb0c3c.png"><img src="../../assets/drafts/887d6c46-11c9-4ce6-8f2c-57817abb0c3c.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/drafts/9d5e04bd-0bf4-4023-b63b-a72f287016e7.png)
+<a href="../../assets/drafts/1d7df263-7169-4b9f-9c04-cf030d4d63bc.png"><img src="../../assets/drafts/1d7df263-7169-4b9f-9c04-cf030d4d63bc.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/drafts/0d2f37b0-3702-4b89-9a8b-fba7f66f6591.png)
+<a href="../../assets/drafts/9d5e04bd-0bf4-4023-b63b-a72f287016e7.png"><img src="../../assets/drafts/9d5e04bd-0bf4-4023-b63b-a72f287016e7.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/0d2f37b0-3702-4b89-9a8b-fba7f66f6591.png"><img src="../../assets/drafts/0d2f37b0-3702-4b89-9a8b-fba7f66f6591.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -2647,7 +2673,7 @@ Vibe Coding에서 가장 사람을 미치게 만드는 건, AI가 코드를 작�
 
 코드에서 시작해서, 트래픽 숫자나 우리가 어떤 호스트를 사용하는지에 대한 것처럼 코드가 말해줄 수 없는 것만 물어보세요. 각각에 대해 오늘 필요로 하는지 알려주고, 그것을 증명하는 파일이나 쿼리를 보여주세요. 만약 우리의 호스트가 이미 그 중 하나를 처리한다면, 그렇게 말하고 건너뛰세요. 우리가 필요로 하는 것들에 대해, 가장 작은 수정과 현재 호스트에서의 대략적인 월 비용을 제시하세요. 트래픽이 급증할 때 앱의 어느 부분이 먼저 고장 날지에 따라 순위를 매기세요. 아직 필요 없는 것들에 대해서는 한 줄이면 충분합니다. 코드를 변경하지 마세요.
 
-![image.png](../../assets/drafts/405bf7e5-e9e3-4bd9-924a-9403b7b6cdb0.png)
+<a href="../../assets/drafts/405bf7e5-e9e3-4bd9-924a-9403b7b6cdb0.png"><img src="../../assets/drafts/405bf7e5-e9e3-4bd9-924a-9403b7b6cdb0.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2882,7 +2908,7 @@ LG CNS 데브온 AIDD는 수십 년 묵은 레거시 시스템을
 
 참고로 한국전력기술 넥사코드는 외부 AI 연결 없이 자체 기술로만 만든, 공공기관 최초 정식 운영 서비스라고 함
 
-![image.png](../../assets/drafts/616ce9d2-ad95-4a54-85b2-769e3ce31c39.png)
+<a href="../../assets/drafts/616ce9d2-ad95-4a54-85b2-769e3ce31c39.png"><img src="../../assets/drafts/616ce9d2-ad95-4a54-85b2-769e3ce31c39.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2900,7 +2926,7 @@ AI가 10~20배 빨라도 장애 터지면 불려 가는 건 사람이네ㅋㅋ�
 
 가장 많이 나온 답은 결국 책임의 차이였다
 
-![image.png](../../assets/drafts/b168e4f9-2c77-4ba2-b1eb-1da6116e3578.png)
+<a href="../../assets/drafts/b168e4f9-2c77-4ba2-b1eb-1da6116e3578.png"><img src="../../assets/drafts/b168e4f9-2c77-4ba2-b1eb-1da6116e3578.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2955,7 +2981,7 @@ Rust는 원래 배우기도 어렵고, 기존 프로젝트를 Rust로 통째로 
 
 (메모리 가격도 비싸고 하니.. 뭐 최적화가 중요한 사용자 입장에서도 좋은 것이지요)
 
-![image.png](../../assets/drafts/c65d4cb2-c866-4a5a-a553-55661e018095.png)
+<a href="../../assets/drafts/c65d4cb2-c866-4a5a-a553-55661e018095.png"><img src="../../assets/drafts/c65d4cb2-c866-4a5a-a553-55661e018095.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3124,7 +3150,7 @@ CLI 정의는 몰라도 된다고 본인이 직접 말함ㅋㅋ
 
 클로드 코드가 어떤 반응을 보일지도 궁금하네. 우리 IT 생태계에서 이런 사례가 흔해지면 다른 이들에겐 어떤 교훈을 줄 수 있을까?  
 
-![image.png](../../assets/drafts/69767295-02d3-4e59-a644-ce53d340ac35.png)  
+<a href="../../assets/drafts/69767295-02d3-4e59-a644-ce53d340ac35.png"><img src="../../assets/drafts/69767295-02d3-4e59-a644-ce53d340ac35.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3457,7 +3483,7 @@ GitHub + Vercel + “Deploy to Production”.
 3. 키를 브라우저나 앱 코드에 넣지 말기: 개발자도구 열면 다 보임 요즘엔 아마 알아서 git ignore에 넣어주냐고 물어보긴 함  
 4. 테스트 사이트여도 비밀번호 쉬운 것 금지 : 해커가 90만번 비밀번호 조합해서 털어감  
 
-![image.png](../../assets/drafts/b990353d-6735-48c8-be08-f341c3e9cbf4.png)  
+<a href="../../assets/drafts/b990353d-6735-48c8-be08-f341c3e9cbf4.png"><img src="../../assets/drafts/b990353d-6735-48c8-be08-f341c3e9cbf4.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3489,7 +3515,7 @@ AI 포비아에 사로잡혀서
 배척만 하지 말고  
 제대로 공부하고 써보자  
 
-![image.png](../../assets/drafts/8791be24-7848-4157-83b3-e9f4d2e2780a.png)  
+<a href="../../assets/drafts/8791be24-7848-4157-83b3-e9f4d2e2780a.png"><img src="../../assets/drafts/8791be24-7848-4157-83b3-e9f4d2e2780a.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -4072,9 +4098,15 @@ https://seed-design.io
 
 대기업이 몇 년 다듬은 규칙을 공짜로 가져다 쓰는 거라 이건 진짜 반칙급  
 
-![clip-20261202-223805-385.png](../../assets/drafts/74b7e4ef-8506-4eac-a2ba-a8e50b5fcb79.png)  
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![clip-20261202-223809-132.png](../../assets/drafts/b0e76bbb-2c07-4f08-8fc2-1a419ac067d0.png)  
+<a href="../../assets/drafts/74b7e4ef-8506-4eac-a2ba-a8e50b5fcb79.png"><img src="../../assets/drafts/74b7e4ef-8506-4eac-a2ba-a8e50b5fcb79.png" alt="clip-20261202-223805-385.png" width="600"></a>
+
+<a href="../../assets/drafts/b0e76bbb-2c07-4f08-8fc2-1a419ac067d0.png"><img src="../../assets/drafts/b0e76bbb-2c07-4f08-8fc2-1a419ac067d0.png" alt="clip-20261202-223809-132.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -4157,7 +4189,7 @@ https://seed-design.io
 
 수정 전후를 영상으로 남겨두면 버튼이 움직이던 순간을 다시 돌려볼 수 있습니다. 배포 전에 사용자가 자주 누를 버튼부터 이 프롬프트로 점검해 보세요.  
 
-![clip-20261202-230007-778.png](../../assets/drafts/09234020-5ee3-412b-8b6a-223a47d07b1e.png)  
+<a href="../../assets/drafts/09234020-5ee3-412b-8b6a-223a47d07b1e.png"><img src="../../assets/drafts/09234020-5ee3-412b-8b6a-223a47d07b1e.png" alt="clip-20261202-230007-778.png" width="600"></a>
 
 </details>
 
@@ -4398,7 +4430,7 @@ AGENTS.md에 아래 내용을 적어 두면 좋습니다👇
 효과 이름 + 간단한 프롬프트 넣기.
 
 
-![tweet_2129497800073421064.gif](../../assets/drafts/b884d27d-c186-4b9d-8e53-98ff87cc0bc2.gif)
+<a href="../../assets/drafts/b884d27d-c186-4b9d-8e53-98ff87cc0bc2.gif"><img src="../../assets/drafts/b884d27d-c186-4b9d-8e53-98ff87cc0bc2.gif" alt="tweet_2129497800073421064.gif" width="480"></a>
 
 </details>
 
@@ -4421,7 +4453,7 @@ birep이 정리한 'LLM UI Smells'가 어제 해커뉴스에서 추천 860개 �
 글쓴이 기준은 하나임  
 그 장식이 상태나 다음 할 일을 알려 주지 않으면 지우기
 
-![clip-20261207-221844-323.png](../../assets/drafts/8e25d219-7553-41c0-ad24-ec62a6b154ab.png)
+<a href="../../assets/drafts/8e25d219-7553-41c0-ad24-ec62a6b154ab.png"><img src="../../assets/drafts/8e25d219-7553-41c0-ad24-ec62a6b154ab.png" alt="clip-20261207-221844-323.png" width="600"></a>
 
 </details>
 
@@ -4457,7 +4489,7 @@ AI 코딩할때 이거 확인 안하면 하드 용량 금방 다 씁니다.
 
 한 번의 클릭으로 복사하세요. 전체 스킬은 각각의 취약점을 입증하고 수정합니다:
 
-![clip-20261208-214934-042.png](../../assets/drafts/7a118ce2-1bb7-458f-bab6-942fb00ff16a.png)
+<a href="../../assets/drafts/7a118ce2-1bb7-458f-bab6-942fb00ff16a.png"><img src="../../assets/drafts/7a118ce2-1bb7-458f-bab6-942fb00ff16a.png" alt="clip-20261208-214934-042.png" width="600"></a>
 
 </details>
 
@@ -4656,6 +4688,8 @@ Heading에 이걸 적용한 결과:
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 98d44d7a-0e3c-4344-b497-12f9f39c72cb -->
 <details>
 <summary><strong>프로그래머들이 AI를 쓰는 방법은 두 가지가 있습니다.</strong></summary>
@@ -4666,3 +4700,7 @@ Heading에 이걸 적용한 결과:
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[AI 목차](../README.md)　|　[← 이전 · RAG](../rag/notes.md)　|　[다음 · AX →](../AX/notes.md)
+<!-- /devtrack-footer -->

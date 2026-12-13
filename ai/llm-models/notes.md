@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # LLM
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **23**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[AI 일반](../notes.md) · **LLM** · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
+<!-- /devtrack-header -->
 
 속성: AI
 
@@ -171,7 +179,7 @@ ChatGPT = 머리 / Work = 사무직원
 Codex = 개발자 / Muse = 개인비서  
 기능은 겹쳐도 주력 역할은 꽤 다름
 
-![image.png](../../assets/ai/image-070.png)
+<a href="../../assets/ai/image-070.png"><img src="../../assets/ai/image-070.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -192,7 +200,7 @@ Codex = 개발자 / Muse = 개인비서
 
 카나나 오픈 라이선스라 상업적으로도 쓸 수 있습니다. 한국어 RAG 만들면서 "왜 엉뚱한 문서를 가져오지" 하던 분들 이제 교체해 볼 기회가 생겼어요.
 
-![image.png](../../assets/drafts/a5db9700-1e8f-415d-9161-8178c89bf7b3.png)
+<a href="../../assets/drafts/a5db9700-1e8f-415d-9161-8178c89bf7b3.png"><img src="../../assets/drafts/a5db9700-1e8f-415d-9161-8178c89bf7b3.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -213,9 +221,15 @@ https://tech.kakao.com/posts/840
 https://huggingface.co/collections/kakaocorp/kanana-2-vision-encoder
 
 
-![image.png](../../assets/drafts/524742c3-df26-487a-8fb1-5c2250b6a2aa.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../../assets/drafts/f205ee58-6aa4-4a44-9654-36c4d7338497.png)
+<a href="../../assets/drafts/524742c3-df26-487a-8fb1-5c2250b6a2aa.png"><img src="../../assets/drafts/524742c3-df26-487a-8fb1-5c2250b6a2aa.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/f205ee58-6aa4-4a44-9654-36c4d7338497.png"><img src="../../assets/drafts/f205ee58-6aa4-4a44-9654-36c4d7338497.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -320,7 +334,7 @@ Opus 5.5는 기본 입력이 6만 4천 달러인데 캐시 히트는 똑같이 3
 캐시 비율은 본인만 알겠지만 10만 달러는 거의 다 기본 입력 단가로 쳐야 나오는 숫자임  
 구독 끊고 API로 갈지 따지는 사람은 캐시 히트 단가로 다시 계산해보면 됨  
 
-![image.png](../../assets/drafts/305a778a-d022-4031-8df5-1f0e15dc8f04.png)  
+<a href="../../assets/drafts/305a778a-d022-4031-8df5-1f0e15dc8f04.png"><img src="../../assets/drafts/305a778a-d022-4031-8df5-1f0e15dc8f04.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -346,7 +360,7 @@ Opus 5.5는 기본 입력이 6만 4천 달러인데 캐시 히트는 똑같이 3
 ⓮ 멀티태스크 튜닝  
 ⓯ 연합 튜닝
 
-![tweet_2128737500634263570.gif](../../assets/drafts/0613395f-e478-4b35-a43e-88da059c5117.gif)
+<a href="../../assets/drafts/0613395f-e478-4b35-a43e-88da059c5117.gif"><img src="../../assets/drafts/0613395f-e478-4b35-a43e-88da059c5117.gif" alt="tweet_2128737500634263570.gif" width="480"></a>
 
 </details>
 
@@ -470,7 +484,7 @@ B는 비중.
 
 Top-k는 몇 개를 남길지 미리 정하고, Top-p는 분포를 보고 몇 개를 남길지 그때그때 정합니다.
 
-![image.png](../../assets/data-engineering/image-121.png)
+<a href="../../assets/data-engineering/image-121.png"><img src="../../assets/data-engineering/image-121.png" alt="image.png" width="600"></a>
 </details>
 
 ---
@@ -553,6 +567,8 @@ RAM, SSD, GPU를 어떻게 활용해야 속도가 올라가는지
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 076d88da-7c5b-46bf-bc9e-1288a965f306 -->
 <details>
 <summary><strong>이제 단 3.5GB RAM으로 Qwen4-35B-A3B를 실행할 수 있다. 대부분의 휴대폰보다도 적은 메모리다.</strong></summary>
@@ -576,3 +592,7 @@ LookAtMyQuant라는 이름의 새로운 압축 Qwen4 모델 모음이다.
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[AI 목차](../README.md)　|　[← 이전 · AI 일반](../notes.md)　|　[다음 · 프롬프트·컨텍스트 →](../prompt-context/notes.md)
+<!-- /devtrack-footer -->

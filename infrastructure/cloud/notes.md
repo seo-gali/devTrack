@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # Cloud
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **16**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[인프라 일반](../notes.md) · **클라우드** · [Kubernetes](../kubernetes/notes.md) · [Docker](../docker/notes.md) · [리눅스](../linux/notes.md) · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
+<!-- /devtrack-header -->
 
 속성: Infra
 
@@ -81,7 +89,7 @@
 다루는 내용:  
 DevOps, Cloud, Kubernetes, IaC, GitOps, MLOps
 
-![image.png](../../assets/cloud/image-017.png)
+<a href="../../assets/cloud/image-017.png"><img src="../../assets/cloud/image-017.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -245,7 +253,7 @@ AI가 대신 통과해줄 수 있는 배지를 쫓는 걸 멈춰.
 - netcat을 사용하여 포트 포워딩하기[https://labs.iximiuz.com/challenges/port-forwarding-using-netcat](https://t.co/ANRAQITrvP)
 - 프록시 프로세스를 시작하지 않고 포트 포워딩하기
     
-    ![image.png](../../assets/cloud/image-018.png)
+    <a href="../../assets/cloud/image-018.png"><img src="../../assets/cloud/image-018.png" alt="image.png" width="600"></a>
     
 
 
@@ -331,7 +339,7 @@ AZ → 장애 대책용 거점
 - 유료로 돌아가는 건 AI 분석뿐이라 회원 전용으로 빼서 비용 새는 걸 막았다고 함
 - 사용자가 폭증하면 무료 한도를 넘어갈 수 있지만, 저장해둘 만한 조합입니다
 
-![image.png](../../assets/cloud/image-019.png)
+<a href="../../assets/cloud/image-019.png"><img src="../../assets/cloud/image-019.png" alt="image.png" width="600"></a>
 </details>
 
 ---
@@ -463,13 +471,15 @@ SaaS 운영에 필요한 인프라의 대부분이 Cloudflare만으로 거의 �
 
 혼자 자신의 제품을 만드는 진입 장벽이 극적으로 낮아지고 있다.  
 
-![clip-20261129-225405-722.png](../../assets/drafts/27018d2e-f8f9-492c-b83c-906c36ef20c5.png)  
+<a href="../../assets/drafts/27018d2e-f8f9-492c-b83c-906c36ef20c5.png"><img src="../../assets/drafts/27018d2e-f8f9-492c-b83c-906c36ef20c5.png" alt="clip-20261129-225405-722.png" width="600"></a>
 
 </details>
 
 ---
 
 ---
+
+<a name="devtrack-latest"></a>
 
 <!-- devtrack-draft-id: 9dff0b43-af0c-4783-83a0-2641f00139a0 -->
 <details>
@@ -494,6 +504,10 @@ Claude 관리형 에이전트
 - 서비스 계정 및 워크로드 ID 페더레이션
 - 고객 관리형 암호화 키
 
-![tweet_2128621163396088106.gif](../../assets/drafts/bb0e3a32-f540-4ed9-9cdd-33fec410a93f.gif)
+<a href="../../assets/drafts/bb0e3a32-f540-4ed9-9cdd-33fec410a93f.gif"><img src="../../assets/drafts/bb0e3a32-f540-4ed9-9cdd-33fec410a93f.gif" alt="tweet_2128621163396088106.gif" width="480"></a>
 
 </details>
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인프라 · 운영 · 도구 목차](../../README.md#operations)　|　[← 이전 · 인프라 일반](../notes.md)　|　[다음 · Kubernetes →](../kubernetes/notes.md)
+<!-- /devtrack-footer -->

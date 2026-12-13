@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # Networking
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **19**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · **네트워크** · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
+<!-- /devtrack-header -->
 
 속성: Infra
 
@@ -149,7 +157,7 @@
 
 https://x.com/i/status/2047835811958382792
 
-![image.png](../assets/networking/image-014.png)
+<a href="../assets/networking/image-014.png"><img src="../assets/networking/image-014.png" alt="image.png" width="495"></a>
 
 
 </details>
@@ -176,7 +184,7 @@ https://x.com/i/status/2047835811958382792
 
 당신의 설정에서 Nginx를 사용해 보셨나요?
 
-![image.png](../assets/networking/image-015.png)
+<a href="../assets/networking/image-015.png"><img src="../assets/networking/image-015.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -206,7 +214,7 @@ https는 양 끝 단에서만 해석이 가능한 보안 통신입니다. 그래
 <summary><strong>SSH 터널 심층 탐구 - 원격 포트 포워딩</strong></summary>
 
 
-![image.png](../assets/networking/image-016.png)
+<a href="../assets/networking/image-016.png"><img src="../assets/networking/image-016.png" alt="image.png" width="600"></a>
 
 ### 1. 기본 명령어 구조
 
@@ -313,7 +321,7 @@ https://www.tecmint.com/setup-https-local-domain-linux/
 14개의 인터넷 프로토콜에 대한 시각적 빠른 참고 자료로, 내장된 패킷 검사기 포함.  
 https://protocol-explorer-alpha.vercel.app
 
-![image.png](../assets/drafts/261d5825-2a2d-477a-9cd2-b8ac2f2f6c58.png)
+<a href="../assets/drafts/261d5825-2a2d-477a-9cd2-b8ac2f2f6c58.png"><img src="../assets/drafts/261d5825-2a2d-477a-9cd2-b8ac2f2f6c58.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -548,6 +556,8 @@ https://tailscale.com/
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 678228e7-a2e6-4bf6-9e77-786da3302b25 -->
 <details>
 <summary><strong>취업에 도움이 되는 네트워킹 개념</strong></summary>
@@ -569,3 +579,7 @@ https://tailscale.com/
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[개발 · 설계 목차](../README.md#development)　|　[← 이전 · Kafka](../database/kafka/notes.md)　|　[다음 · 보안 →](../security/notes.md)
+<!-- /devtrack-footer -->

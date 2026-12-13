@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # 데이터 엔지니어링
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **9**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[인프라 일반](../infrastructure/notes.md) · [클라우드](../infrastructure/cloud/notes.md) · [Kubernetes](../infrastructure/kubernetes/notes.md) · [Docker](../infrastructure/docker/notes.md) · [리눅스](../infrastructure/linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · **데이터 엔지니어링** · [오픈소스](../open-source/notes.md)
+<!-- /devtrack-header -->
 
 속성: Architecture
 
@@ -193,6 +201,8 @@ Marvell이 칩 회사에서 AI 인프라 플랫폼 회사로 진화하고 있다
 
 ---
 
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 5a463f67-ed67-413e-83eb-0f3d1a4bc859 -->
 <details>
 <summary><strong>드릴다운 분석(Drill Down Analysis ) = 문제를 여럿으로 세분화하면서 분석하는 기법</strong></summary>
@@ -211,3 +221,7 @@ Marvell이 칩 회사에서 AI 인프라 플랫폼 회사로 진화하고 있다
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[인프라 · 운영 · 도구 목차](../README.md#operations)　|　[← 이전 · CI/CD](../devops/ci-cd/notes.md)　|　[다음 · 오픈소스 →](../open-source/notes.md)
+<!-- /devtrack-footer -->

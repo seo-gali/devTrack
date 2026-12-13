@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # 데이터베이스
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **65**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · **데이터베이스** · [Redis](redis/notes.md) · [Kafka](kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
+<!-- /devtrack-header -->
 
 속성: Backend
 
@@ -165,7 +173,7 @@ WAL, 스트리밍 복제, 읽기 복제본, 시점 복원, 장애 조치, 그리
 
 기억하세요, 더 이상 모든 상황에 맞는 만능 데이터베이스는 없습니다. 대부분의 시스템은 단일 데이터베이스를 사용하지 않고, 다양한 워크로드를 위해 여러 유형을 조합합니다.
 
-![image.png](../assets/database/image-078.png)
+<a href="../assets/database/image-078.png"><img src="../assets/database/image-078.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -202,7 +210,7 @@ SQL/PGQ를 사용하면 SQL에서 관계를 직접 쿼리할 수 있습니다:
 Postgres는 더 이상 단순한 관계형 데이터베이스가 아닙니다.  
 이제 모든 것을 위한 데이터베이스로 거듭나고 있습니다.
 
-![image.png](../assets/database/image-079.png)
+<a href="../assets/database/image-079.png"><img src="../assets/database/image-079.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -246,7 +254,7 @@ DB에는 최소한 SQL/테이블 설계/데이터 마이그레이션/튜닝의 4
 
 좋은 시스템 설계는 데이터 문제를 적합한 도구에 맞추는 것으로 시작합니다.
 
-![image.png](../assets/database/image-080.png)
+<a href="../assets/database/image-080.png"><img src="../assets/database/image-080.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -386,7 +394,7 @@ DB에는 최소한 SQL/테이블 설계/데이터 마이그레이션/튜닝의 4
 
 PostgreSQL은 당신이 돌봐야 하는 인프라가 아니라 적응하는 인프라가 되고 있습니다.
 
-![image.png](../assets/database/image-081.png)
+<a href="../assets/database/image-081.png"><img src="../assets/database/image-081.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -495,7 +503,7 @@ DrawDB는 브라우저에서 작동하는 무료 오픈소스 도구로, 데이�
 
 [https://github.com/drawdb-io/drawdb](https://github.com/drawdb-io/drawdb)
 
-![image.png](../assets/database/image-082.png)
+<a href="../assets/database/image-082.png"><img src="../assets/database/image-082.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -768,7 +776,7 @@ AI 신버전 나올때마다 최신 버전으로 내 테이블 칼럼들이랑 �
 
 이것을 "리버 포맷팅"이라고 합니다. 이를 위한 플러그인이 있습니다.
 
-![image.png](../assets/drafts/5ce38262-0070-4e1b-9607-0080f4a08ae7.png)
+<a href="../assets/drafts/5ce38262-0070-4e1b-9607-0080f4a08ae7.png"><img src="../assets/drafts/5ce38262-0070-4e1b-9607-0080f4a08ae7.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1028,7 +1036,7 @@ DB가 켜져 있는 것보다 구버전과 신버전 앱이 함께 정상 동작
 <details>
 <summary><strong>샤딩 vs 파티셔닝 vs 복제</strong></summary>
 
-![image.png](../assets/drafts/23e1dbed-6a37-4458-acbe-19a45b13fd2a.png)
+<a href="../assets/drafts/23e1dbed-6a37-4458-acbe-19a45b13fd2a.png"><img src="../assets/drafts/23e1dbed-6a37-4458-acbe-19a45b13fd2a.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1422,7 +1430,7 @@ SELECT rolname FROM pg_authid WHERE rolpassword LIKE 'md5%';
 REPACK (CONCURRENTLY)가 새로 생겼음  
 VACUUM FULL과 달리 테이블 락 안 걸고 정리됨  
 
-![image.png](../assets/drafts/44a525b1-eb17-4e67-80e9-06a32d6f700c.png)  
+<a href="../assets/drafts/44a525b1-eb17-4e67-80e9-06a32d6f700c.png"><img src="../assets/drafts/44a525b1-eb17-4e67-80e9-06a32d6f700c.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1607,7 +1615,7 @@ ORDER BY 회원번호;
 
 "ERD 설정은 IE 표기법의 Mermaid 호환으로. 엔티티 위치는 YAML로 열마다”라고 했더니, 또 바로 샘플 구현해 버렸다
 
-![clip-20261205-012434-938.png](../assets/drafts/1bab7cba-e3f8-414a-a2d6-588983c304fb.png)
+<a href="../assets/drafts/1bab7cba-e3f8-414a-a2d6-588983c304fb.png"><img src="../assets/drafts/1bab7cba-e3f8-414a-a2d6-588983c304fb.png" alt="clip-20261205-012434-938.png" width="600"></a>
 
 </details>
 
@@ -1682,7 +1690,7 @@ AWS는 Amazon Athena를 시작으로 EMR과 Redshift에 이어 DuckDB를 중심�
 
 에이전트 워크로드를 더 잘 지원하기 위해 기존 서비스의 기반 아키텍처를 재검토하고 있습니다.
 
-![tweet_2129926199929626772.gif](../assets/drafts/0197cccf-3c38-4d19-9fed-b6af1483af08.gif)
+<a href="../assets/drafts/0197cccf-3c38-4d19-9fed-b6af1483af08.gif"><img src="../assets/drafts/0197cccf-3c38-4d19-9fed-b6af1483af08.gif" alt="tweet_2129926199929626772.gif" width="480"></a>
 
 </details>
 
@@ -1691,11 +1699,13 @@ AWS는 Amazon Athena를 시작으로 EMR과 Redshift에 이어 DuckDB를 중심�
 <details>
 <summary><strong>SQL 조인 치트시트</strong></summary>
 
-![clip-20261209-185430-347.png](../assets/drafts/a347e4ca-819c-42fa-9250-bc83eb3016db.png)
+<a href="../assets/drafts/a347e4ca-819c-42fa-9250-bc83eb3016db.png"><img src="../assets/drafts/a347e4ca-819c-42fa-9250-bc83eb3016db.png" alt="clip-20261209-185430-347.png" width="576"></a>
 
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 21d59986-179e-4285-b231-496fcb5df30f -->
 <details>
 <summary><strong>Postgres + DuckDB + Iceberg가 Postgres를 작게 유지하는 기본 방식이 되어 가는 흐름이 보이네요 👀</strong></summary>
@@ -1711,3 +1721,7 @@ DuckDB는 분석 엔진으로, OLAP 쿼리를 실행하고 Parquet를 사용해 
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[개발 · 설계 목차](../README.md#development)　|　[← 이전 · 프로그래밍 언어](../programming-languages/notes.md)　|　[다음 · Redis →](redis/notes.md)
+<!-- /devtrack-footer -->

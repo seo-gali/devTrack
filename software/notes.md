@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # 소프트웨어
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **31**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · **소프트웨어** · [인터뷰 질문](../interview/notes.md)
+<!-- /devtrack-header -->
 
 속성: Architecture
 
@@ -6,7 +14,7 @@
 <details>
 <summary><strong>API testing tool</strong></summary>
 
-![image.png](../assets/api-testing/image-042.png)
+<a href="../assets/api-testing/image-042.png"><img src="../assets/api-testing/image-042.png" alt="image.png" width="600"></a>
 
 Postman은 실제로 어떻게 돈을 벌고 있는 걸까?
 
@@ -30,9 +38,15 @@ API 테스트만 하고
     3. 거버넌스 & 보안
     4. API 모니터링 & 테스트
 
-![image.png](../assets/api-testing/image-043.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../assets/api-testing/image-045.png)
+<a href="../assets/api-testing/image-043.png"><img src="../assets/api-testing/image-043.png" alt="image.png" width="600"></a>
+
+<a href="../assets/api-testing/image-045.png"><img src="../assets/api-testing/image-045.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 ---
 
@@ -45,7 +59,7 @@ API 테스트만 하고
 <details>
 <summary><strong>Bruno v3.5.0의 새로운 기능</strong></summary>
 
-![image.png](../assets/api-testing/image-044.png)
+<a href="../assets/api-testing/image-044.png"><img src="../assets/api-testing/image-044.png" alt="image.png" width="600"></a>
 
 - 컬렉션 실행을 위한 공식 GitHub Action
 - CI/CD를 위한 공식 Bruno CLI Docker 이미지
@@ -54,7 +68,7 @@ API 테스트만 하고
 - CLI의 `--bail` 및 HTML 보고서 수정
 - 자동화를 위한 더 부드러운 API 워크플로우를 위해 제작되었습니다.
 
-![image.png](../assets/api-testing/image-046.png)
+<a href="../assets/api-testing/image-046.png"><img src="../assets/api-testing/image-046.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -315,11 +329,17 @@ Level 8: 시스템이 가끔 실패한다는 것을 알아차리면, 실수로�
 
 앱인토스 게임같은 세로형 환경에서는 머지, 퍼즐, 매치 쪽이 강세이긴 한 듯 함  
 
-![image.png](../assets/drafts/7f56e7f6-680c-4c30-bf7a-fcbe73be6e25.png)  
+<details>
+<summary>🖼️ 첨부 이미지 3장 보기</summary>
 
-![image.png](../assets/drafts/8f39e516-b1d4-4524-a5ae-ff30108f4433.png)  
+<a href="../assets/drafts/7f56e7f6-680c-4c30-bf7a-fcbe73be6e25.png"><img src="../assets/drafts/7f56e7f6-680c-4c30-bf7a-fcbe73be6e25.png" alt="image.png" width="533"></a>
 
-![image.png](../assets/drafts/7f6ac982-c349-46e4-b875-7568744ea614.png)  
+<a href="../assets/drafts/8f39e516-b1d4-4524-a5ae-ff30108f4433.png"><img src="../assets/drafts/8f39e516-b1d4-4524-a5ae-ff30108f4433.png" alt="image.png" width="533"></a>
+
+<a href="../assets/drafts/7f6ac982-c349-46e4-b875-7568744ea614.png"><img src="../assets/drafts/7f6ac982-c349-46e4-b875-7568744ea614.png" alt="image.png" width="533"></a>
+
+</details>
+
 
 </details>
 
@@ -630,7 +650,7 @@ AI 회사들이 현실 세계에서 AI가 저지를 수 있는 실수에 대해 
 
 인간의 역할은 작업자에서 관리자로 이동합니다. 동기적으로 계획하고, 비동기적으로 실행하며, 위험에 따라 검토를 라우팅하여 사람들이 여전히 보안, 데이터, 결제를 소유하도록 합니다. 그런 다음 PR당 비용, 사이클 시간, PR당 인간 개입을 측정하세요. 코드 라인이나 토큰이 아니라.  
 
-![image.png](../assets/drafts/87526308-282b-4a3c-ac14-2604c0b28ecf.png)  
+<a href="../assets/drafts/87526308-282b-4a3c-ac14-2604c0b28ecf.png"><img src="../assets/drafts/87526308-282b-4a3c-ac14-2604c0b28ecf.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -731,7 +751,7 @@ CI/CD와 AI 소프트웨어 팩토리의 차이를 이해해 봅시다.
 
 소프트웨어 팩토리가 어떻게 작동하는지 제 실습 가이드에서 확인해 보세요:  
 
-![clip-20261203-225144-289.png](../assets/drafts/5ff3081b-410c-4b93-aef5-17467bb90746.png)  
+<a href="../assets/drafts/5ff3081b-410c-4b93-aef5-17467bb90746.png"><img src="../assets/drafts/5ff3081b-410c-4b93-aef5-17467bb90746.png" alt="clip-20261203-225144-289.png" width="600"></a>
 
 </details>
 
@@ -796,11 +816,13 @@ AI 시대에도 통하는 말이다.
 
 공장은 "설정해 두고 잊어버리는" 방식이 아니다. 기본적으로 자율적으로 작동하되, 변경 사항에 따른 위험에 맞춰 사람의 검토 수준을 조절하며, 엔지니어도 언제든 진행 중인 세션에 참여해 방향을 조정하거나 직접 작업을 이어받을 수 있다. 그 단계에 도달하려면 런타임, 하네스, 검증에 투자해야 한다. 그래야 오른쪽으로 이동할 만큼 출력 결과를 신뢰할 수 있다.
 
-![clip-20261208-214427-006.png](../assets/drafts/dd774865-b639-4af9-9880-c8fe010b682f.png)
+<a href="../assets/drafts/dd774865-b639-4af9-9880-c8fe010b682f.png"><img src="../assets/drafts/dd774865-b639-4af9-9880-c8fe010b682f.png" alt="clip-20261208-214427-006.png" width="600"></a>
 
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 80c66a32-b290-44a8-b48f-d12a2e934920 -->
 <details>
 <summary><strong>소프트웨어 엔지니어링은 여전히 건재하다</strong></summary>
@@ -820,3 +842,7 @@ AI에 가장 푹 빠진 개발자들이야말로 가장 합리적이고 실용�
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[개발 · 설계 목차](../README.md#development)　|　[← 이전 · 시스템 디자인](../system-design/notes.md)　|　[다음 · 인터뷰 질문 →](../interview/notes.md)
+<!-- /devtrack-footer -->

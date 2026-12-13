@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # Infrastructure
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **3**개　·　[최신 메모 ↓](#devtrack-latest)
+
+**인프라 일반** · [클라우드](cloud/notes.md) · [Kubernetes](kubernetes/notes.md) · [Docker](docker/notes.md) · [리눅스](linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · [데이터 엔지니어링](../data-engineering/notes.md) · [오픈소스](../open-source/notes.md)
+<!-- /devtrack-header -->
 
 ---
 
@@ -41,6 +49,8 @@ VM은 정반대입니다. 각 VM은 하이퍼바이저 위에서 자체 커널�
 
 ---
 
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 697f0c5f-2519-4b91-a7c5-be598e869ca3 -->
 <details>
 <summary><strong>서버 부하가 급증하면 우선 “비인가 접근이나 DDoS, 스크래핑인가” 하고 외부 요인을 의심하게 되죠.</strong></summary>
@@ -50,3 +60,7 @@ VM은 정반대입니다. 각 VM은 하이퍼바이저 위에서 자체 커널�
 이는 누군가의 악의가 아니라, “업무 흐름”, “화면 사양”, “데이터 누적량”, “인프라 구성”이 시간이 지나면서 어긋난 결과로 발생합니다
 
 </details>
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[인프라 · 운영 · 도구 목차](../README.md#operations)　|　[다음 · 클라우드 →](cloud/notes.md)
+<!-- /devtrack-footer -->

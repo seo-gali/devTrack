@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # Kafka
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [개발 · 설계 목차](../../README.md#development)　·　메모 **3**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[백엔드](../../backend/notes.md) · [프로그래밍 언어](../../programming-languages/notes.md) · [데이터베이스](../notes.md) · [Redis](../redis/notes.md) · **Kafka** · [네트워크](../../networking/notes.md) · [보안](../../security/notes.md) · [시스템 디자인](../../system-design/notes.md) · [소프트웨어](../../software/notes.md) · [인터뷰 질문](../../interview/notes.md)
+<!-- /devtrack-header -->
 
 속성: Backend
 
@@ -11,7 +19,7 @@ Kafka 아키텍처를 먼저 살펴보고, PostgreSQL + Rust MPSC로 재구현�
 
 Kafka는 분산 이벤트 스트리밍 플랫폼으로, 세 가지 핵심 추상화를 중심으로 설계되어 있습니다: **Topic**(메시지의 논리적 채널), **Partition**(병렬성과 순서 보장의 단위), 그리고 **Consumer Group**(수평 확장 소비의 단위). 
 
-![image.png](../../assets/kafka/image-023.png)
+<a href="../../assets/kafka/image-023.png"><img src="../../assets/kafka/image-023.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -424,10 +432,12 @@ Kafka는 단순히 메시지를 생성하고 소비하는 데 그치지 않습�
 미래 참조를 위해 이 포스트를 저장하세요.  
 시스템 디자인 인터뷰를 준비하거나 이벤트 기반 시스템을 다루는 사람과 공유하세요.
 
-![image.png](../../assets/kafka/image-024.png)
+<a href="../../assets/kafka/image-024.png"><img src="../../assets/kafka/image-024.png" alt="image.png" width="576"></a>
 </details>
 
 ---
+
+<a name="devtrack-latest"></a>
 
 <!-- devtrack-draft-id: 9ed88775-e9d3-40c2-aeff-47ec3337d342 -->
 <details>
@@ -454,3 +464,7 @@ RABBITMQ:
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[개발 · 설계 목차](../../README.md#development)　|　[← 이전 · Redis](../redis/notes.md)　|　[다음 · 네트워크 →](../../networking/notes.md)
+<!-- /devtrack-footer -->

@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # 프론트엔드
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **9**개　·　[최신 메모 ↓](#devtrack-latest)
+
+**프론트엔드** · [디자인](../design/notes.md)
+<!-- /devtrack-header -->
 
 속성: FrontEnd
 
@@ -7,7 +15,7 @@
 <summary><strong>높은 전환율을 이끄는 랜딩 페이지 구조</strong></summary>
 
 
-![image.png](../assets/frontend/image-083.png)
+<a href="../assets/frontend/image-083.png"><img src="../assets/frontend/image-083.png" alt="image.png" width="535"></a>
 
 ### 1. 내비게이션 바 (Navbar)
 
@@ -202,7 +210,7 @@
 />
 ```
 
-![SaveTwitter.Net_b8MbCprkvXJjUgvj_(720p).gif](../assets/drafts/70494433-8e1b-423c-810f-6276ba00ed08.gif)
+<a href="../assets/drafts/70494433-8e1b-423c-810f-6276ba00ed08.gif"><img src="../assets/drafts/70494433-8e1b-423c-810f-6276ba00ed08.gif" alt="SaveTwitter.Net_b8MbCprkvXJjUgvj_(720p).gif" width="400"></a>
 
 </details>
 
@@ -226,7 +234,7 @@ iframe이 있는 페이지에서:
 <𝚖𝚎𝚝𝚊 𝚗𝚊𝚖𝚎="𝚛𝚎𝚜𝚙𝚘𝚗𝚜𝚒𝚟𝚎-𝚎𝚖𝚋𝚎𝚍𝚍𝚎𝚍-𝚜𝚒𝚣𝚒𝚗𝚐" 𝚌𝚘𝚗𝚝𝚎𝚗𝚝="𝚊𝚕𝚕𝚘𝚠-𝚘𝚛𝚒𝚐𝚒𝚗𝚜=*">
 ```
 
-![image.png](../assets/drafts/0c150c67-6bf6-4368-8d81-a4ddcdbcd870.png)  
+<a href="../assets/drafts/0c150c67-6bf6-4368-8d81-a4ddcdbcd870.png"><img src="../assets/drafts/0c150c67-6bf6-4368-8d81-a4ddcdbcd870.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -357,6 +365,8 @@ AI에게 "더 예쁘게 만들어 줘"라고 시키는 건 그만하세요.
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 3a59d22c-2318-4145-89b9-71ed49b2d60d -->
 <details>
 <summary><strong>프론트엔드 엔지니어링은 끝났다</strong></summary>
@@ -376,3 +386,7 @@ AI에게 "더 예쁘게 만들어 줘"라고 시키는 건 그만하세요.
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[프론트엔드 · 디자인 목차](../README.md#frontend-design)　|　[다음 · 디자인 →](../design/notes.md)
+<!-- /devtrack-footer -->

@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # Claude
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **163**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · **Claude** · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
+<!-- /devtrack-header -->
 
 속성: AI
 
@@ -288,7 +296,7 @@ Claude Code가 적절한 상황에 규칙 파일을
 규칙 파일(rules)과 스킬과의 비교를  
 모던웹연구소가 어떻게 보강했는지 정리합니다.
 
-![image.png](../../assets/claude/image-146.png)
+<a href="../../assets/claude/image-146.png"><img src="../../assets/claude/image-146.png" alt="image.png" width="600"></a>
 
 [https://www.modernweblabs.com/ko/insights/claude-code-agent-skills-tutorial](https://www.modernweblabs.com/ko/insights/claude-code-agent-skills-tutorial)
 
@@ -615,7 +623,7 @@ Claude가 코드베이스를 검사하게 하고, 파일을 생성하며, 명령
 
 Claude가 실제 프로젝트를 이해하고, 수정하고, 테스트하며, 배포하는 방법을 배우는 것입니다.
 
-![image.png](../../assets/claude/image-147.png)
+<a href="../../assets/claude/image-147.png"><img src="../../assets/claude/image-147.png" alt="image.png" width="533"></a>
 
 ---
 
@@ -674,7 +682,7 @@ https://academy.claude.com/ko
 npx skills add agent-clinic/claude-md-doctor
 ```
 
-![image.png](../../assets/claude/image-148.png)
+<a href="../../assets/claude/image-148.png"><img src="../../assets/claude/image-148.png" alt="image.png" width="466"></a>
 
 ---
 
@@ -708,7 +716,7 @@ zoetrope, 방금 오픈소스된 며칠 된 시각화 신기, 한 번의 대화�
 
 [https://agentskillshub.top/skill/furkankly/zoetrope](https://t.co/LpkI5IRcih)
 
-![image.png](../../assets/claude/image-149.png)
+<a href="../../assets/claude/image-149.png"><img src="../../assets/claude/image-149.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -779,7 +787,7 @@ https://github.com/nexu-io
 
 이 폴더가 이제 밤 교대를 돌려. 난 그냥 아침에 영수증만 읽을 뿐이야
 
-![image.png](../../assets/claude/image-150.png)
+<a href="../../assets/claude/image-150.png"><img src="../../assets/claude/image-150.png" alt="image.png" width="517"></a>
 
 ---
 
@@ -940,7 +948,7 @@ Claude가 스스로 계획→다중 AI 동시 가동→검증→보고까지 한
 <summary><strong>서브에이전트를 위해 Opus를 사용하면 Fable 사용을 더욱 풍부하게 즐길 수 있습니다. 훌륭한 팁이네요!</strong></summary>
 
 
-![image.png](../../assets/claude/image-151.png)
+<a href="../../assets/claude/image-151.png"><img src="../../assets/claude/image-151.png" alt="image.png" width="600"></a>
 
 서브에이전트 모델을 Opus로 설정한 덕분에 Fable 5.1에서 사용량을 정말 많이 절약할 수 있었어요. 서브에이전트를 자주 생성하려고 하지만, 제 것은 거의 Fable 수준의 추론이 필요 없거든요.
 
@@ -976,11 +984,17 @@ Claude가 스스로 계획→다중 AI 동시 가동→검증→보고까지 한
 2. 빈칸이나 고유명사는 직접 채우는 게 낫고요
 3. 결국 초안까지 AI한테 맡기고 자잘한 수정은 직접 해봐요
 
-![image.png](../../assets/claude/image-152.png)
+<details>
+<summary>🖼️ 첨부 이미지 3장 보기</summary>
 
-![image.png](../../assets/claude/image-153.png)
+<a href="../../assets/claude/image-152.png"><img src="../../assets/claude/image-152.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/claude/image-154.png)
+<a href="../../assets/claude/image-153.png"><img src="../../assets/claude/image-153.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/claude/image-154.png"><img src="../../assets/claude/image-154.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 ---
 
@@ -1344,7 +1358,7 @@ Jev 엔지니어링은 한 층 아래로 같은 움직임입니다: 생각할 �
 
 모든 변경을 먼저 diff로 보여주세요. 내가 go라고 말할 때까지 편집하지 마세요."
 
-![image.png](../../assets/claude/image-155.png)
+<a href="../../assets/claude/image-155.png"><img src="../../assets/claude/image-155.png" alt="image.png" width="491"></a>
 
 ---
 
@@ -1425,7 +1439,7 @@ opus 5.5는 당신의 지난 200번 세션을 읽고 보고서를 작성해줍�
 - 리팩토링 커밋에서는 테스트가 가져오기 경로만 변경할 수 있습니다. 단언문은 그대로 유지하세요
 - 완료되면, 규칙이 그 하나의 파일 외부에서 구현되면 실패하는 테스트를 추가하세요
 
-![image.png](../../assets/claude/image-156.png)
+<a href="../../assets/claude/image-156.png"><img src="../../assets/claude/image-156.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -1582,7 +1596,7 @@ SNS·마케팅
 4. CLAUDE_CODE_EFFORT_LEVEL이 설정되어 있는지 확인하세요. 모든 하위 에이전트의 effort를 무시하기 때문입니다. 보고만 하고 변경하지 마세요.  
 먼저 변경 사항을 보여주세요. 아직 파일을 편집하지 마세요."
 
-![HUHcqSoaMAAXKx4.png](../../assets/drafts/8028c27f-8f37-42da-8f74-b97a63d256cd.png)
+<a href="../../assets/drafts/8028c27f-8f37-42da-8f74-b97a63d256cd.png"><img src="../../assets/drafts/8028c27f-8f37-42da-8f74-b97a63d256cd.png" alt="HUHcqSoaMAAXKx4.png" width="600"></a>
 
 </details>
 
@@ -1688,7 +1702,7 @@ statusline은 클로드코드 화면 아래에 붙는 상태 표시줄인데요.
 마음에 드는 번호의 프롬프트를 /statusline부터 통째로 복사해서 클로드 코드에 넣어보세요!
 ```
 
-![HUHY--EbAAAuddo.jpg](../../assets/drafts/e318aa4a-c849-4cf4-8f90-10da81ebf257.jpg)
+<a href="../../assets/drafts/e318aa4a-c849-4cf4-8f90-10da81ebf257.jpg"><img src="../../assets/drafts/e318aa4a-c849-4cf4-8f90-10da81ebf257.jpg" alt="HUHY--EbAAAuddo.jpg" width="600"></a>
 
 </details>
 
@@ -1739,7 +1753,7 @@ Claude의 채팅 쪽에 있던 Projects 기능이 아니라, Claude Code 쪽에 
 <details>
 <summary><strong>Claude 디자인 + 한 명의 까다로운 디자이너 = 이 사용자 페이지.</strong></summary>
 
-![HTzMPAtaMAAHTb2.jpg](../../assets/drafts/de30a998-4f2e-4105-8103-e092f0d7ed76.jpg)
+<a href="../../assets/drafts/de30a998-4f2e-4105-8103-e092f0d7ed76.jpg"><img src="../../assets/drafts/de30a998-4f2e-4105-8103-e092f0d7ed76.jpg" alt="HTzMPAtaMAAHTb2.jpg" width="600"></a>
 
 </details>
 
@@ -1820,13 +1834,19 @@ Shift Tab을 누를 때마다 아래 4가지 모드를 선택 가능합니다
 이번에 Opus 5.5로 Claude code에 입문하시고 싶으셨거나,  
 새롭게 사용하고 계신 분들은 이 단축키들도 꼭 써보시죠!
 
-![image.png](../../assets/drafts/a48525e9-e97e-4cd3-be9f-f0a88664ec4e.png)
+<details>
+<summary>🖼️ 첨부 이미지 4장 보기</summary>
 
-![image.png](../../assets/drafts/ffecc6a0-a523-444f-a4da-1365e30d2dc8.png)
+<a href="../../assets/drafts/a48525e9-e97e-4cd3-be9f-f0a88664ec4e.png"><img src="../../assets/drafts/a48525e9-e97e-4cd3-be9f-f0a88664ec4e.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/drafts/4a7b3170-807f-4e76-8b1e-b52efe1380f1.png)
+<a href="../../assets/drafts/ffecc6a0-a523-444f-a4da-1365e30d2dc8.png"><img src="../../assets/drafts/ffecc6a0-a523-444f-a4da-1365e30d2dc8.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/drafts/ded9d54a-3c96-41a6-b2e8-7f9b6e3dd402.png)
+<a href="../../assets/drafts/4a7b3170-807f-4e76-8b1e-b52efe1380f1.png"><img src="../../assets/drafts/4a7b3170-807f-4e76-8b1e-b52efe1380f1.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/ded9d54a-3c96-41a6-b2e8-7f9b6e3dd402.png"><img src="../../assets/drafts/ded9d54a-3c96-41a6-b2e8-7f9b6e3dd402.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -1862,11 +1882,17 @@ blame이나 경로 히스토리처럼 changeset만으로 답하기 어려운 정
 
 부담없이 PDF 만들었으니 거길 읽어보시길. 오늘 하루에 몇번의 충격을 받는건지
 
-![image.png](../../assets/drafts/f57b9dbf-427a-4d04-be6d-9580c81032c7.png)
+<details>
+<summary>🖼️ 첨부 이미지 3장 보기</summary>
 
-![image.png](../../assets/drafts/9c7e4447-56f6-4e9e-a7e7-dbfef5f32dc3.png)
+<a href="../../assets/drafts/f57b9dbf-427a-4d04-be6d-9580c81032c7.png"><img src="../../assets/drafts/f57b9dbf-427a-4d04-be6d-9580c81032c7.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/drafts/c04877e2-9bd1-4d05-a066-e976fa92cab1.png)
+<a href="../../assets/drafts/9c7e4447-56f6-4e9e-a7e7-dbfef5f32dc3.png"><img src="../../assets/drafts/9c7e4447-56f6-4e9e-a7e7-dbfef5f32dc3.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/c04877e2-9bd1-4d05-a066-e976fa92cab1.png"><img src="../../assets/drafts/c04877e2-9bd1-4d05-a066-e976fa92cab1.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -1945,7 +1971,7 @@ AI가 진화할수록, 무엇을 맡길지를 생각하는 인간 쪽의 상상�
 - 캐시 재사용 비중이 낮으면: 중간에 설정을 바꿨거나 오래 쉰 것
 - 출력이 유난히 많으면: 강도가 높았거나 재시도가 많았던 것
 
-![image.png](../../assets/drafts/1b47c71d-dfd8-4c5f-a3ec-08637520f662.png)
+<a href="../../assets/drafts/1b47c71d-dfd8-4c5f-a3ec-08637520f662.png"><img src="../../assets/drafts/1b47c71d-dfd8-4c5f-a3ec-08637520f662.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1980,7 +2006,7 @@ AI가 진화할수록, 무엇을 맡길지를 생각하는 인간 쪽의 상상�
 
 SQLite는 세션 메모리에 적합한 선택입니다. 쿼리 가능하고 이식성이 뛰어나며 컨텍스트 압축 후에도 데이터가 유지됩니다. 여기서 흥미로운 점은 데이터 검색입니다. 어떤 과거 세션을 다시 주입할 가치가 있는지 어떻게 판단할까요? 단순히 최근 세션이라는 이유만으로는 충분하지 않은 경우가 많습니다.
 
-![image.png](../../assets/drafts/98f71132-8896-4ba3-ba90-d4328bdc5e61.png)
+<a href="../../assets/drafts/98f71132-8896-4ba3-ba90-d4328bdc5e61.png"><img src="../../assets/drafts/98f71132-8896-4ba3-ba90-d4328bdc5e61.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2016,7 +2042,7 @@ Claude Code 공식 문서의 세션 관리 내용이에요.
 
 명령줄에선: claude --continue --fork-session
 
-![image.png](../../assets/drafts/1e2014bf-8ae9-4e23-b7bf-f56020987776.png)
+<a href="../../assets/drafts/1e2014bf-8ae9-4e23-b7bf-f56020987776.png"><img src="../../assets/drafts/1e2014bf-8ae9-4e23-b7bf-f56020987776.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2042,7 +2068,7 @@ Claude Code 공식 문서의 세션 관리 내용이에요.
 
 https://github.com/anthropics/claude-plugins-official/tree/main/plugins/receipts
 
-![image.png](../../assets/drafts/22889e21-dd4e-4126-a5a6-267f536b84e5.png)
+<a href="../../assets/drafts/22889e21-dd4e-4126-a5a6-267f536b84e5.png"><img src="../../assets/drafts/22889e21-dd4e-4126-a5a6-267f536b84e5.png" alt="image.png" width="312"></a>
 
 </details>
 
@@ -2391,7 +2417,7 @@ AI가 긴 일을 혼자 못 버티던 시절의 보조 바퀴였던 것
 그렇다고 완전히 제거하는 건 아님  
 서로 관련 없는 큰 일은 여전히 나누는 게 빠름
 
-![image.png](../../assets/drafts/c74fedf5-adfd-4e3b-a05a-46a40e5b98f9.png)
+<a href="../../assets/drafts/c74fedf5-adfd-4e3b-a05a-46a40e5b98f9.png"><img src="../../assets/drafts/c74fedf5-adfd-4e3b-a05a-46a40e5b98f9.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2466,7 +2492,7 @@ AI가 다 됐어요 했는데 실제론 안 돌려본 경우가 제일 많으니
 
 가끔씩 검토하면 작업 방식을 바꾸지 않고도 소비를 줄이는 데 도움이 될 수 있습니다.
 
-![image.png](../../assets/drafts/e0656562-56ce-456e-8a6e-bd7568817456.png)
+<a href="../../assets/drafts/e0656562-56ce-456e-8a6e-bd7568817456.png"><img src="../../assets/drafts/e0656562-56ce-456e-8a6e-bd7568817456.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2526,7 +2552,7 @@ AI가 다 됐어요 했는데 실제론 안 돌려본 경우가 제일 많으니
 3. 각 부분에 대해 지금 얼마나 걸리는지, 어떤 케이스에 맞는지, 어떤 파일과 줄을 바꿔야 하는지, 예상되는 속도 향상을 적어.  
 보고서를 먼저 줘. 아무것도 바꾸지 마."
 
-![image.png](../../assets/drafts/a3975edc-1808-4de6-aeb5-6e605d117563.png)
+<a href="../../assets/drafts/a3975edc-1808-4de6-aeb5-6e605d117563.png"><img src="../../assets/drafts/a3975edc-1808-4de6-aeb5-6e605d117563.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2588,7 +2614,7 @@ https://github.com/anthropics/claude-code/releases/tag/v2.1.317
 
 아예 영상 편집 툴을 자체적으로 만들어서 쓰시는 분들도 있던데... 저는 어떻게든 말로만 하고 싶어서 미루고 있습니다 ㅋㅋ
 
-![image.png](../../assets/drafts/e9e5aeb4-0025-4ec0-9f97-0dc5360ea5b7.png)
+<a href="../../assets/drafts/e9e5aeb4-0025-4ec0-9f97-0dc5360ea5b7.png"><img src="../../assets/drafts/e9e5aeb4-0025-4ec0-9f97-0dc5360ea5b7.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2663,7 +2689,7 @@ GitHub: https://github.com/anthropics/claude-plugins-official/tree/main/plugins/
 
 스타일도 먼저 제안받고 내가 고르는 구조라 따라 하기 편함  
 
-![image.png](../../assets/drafts/a546e8cf-a763-444b-a289-25f082f79b58.png)  
+<a href="../../assets/drafts/a546e8cf-a763-444b-a289-25f082f79b58.png"><img src="../../assets/drafts/a546e8cf-a763-444b-a289-25f082f79b58.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2743,7 +2769,7 @@ claude -c로 이어가고, 규칙은 CLAUDE.md(/init이 초안 써 줌). 대화 
 더 자세히 물으면 길게 답하고 에러나 보안 경고는 그대로 다 나옴  
 최신 버전이어야 메뉴에 보임  
 
-![image.png](../../assets/drafts/fc122bf3-d4a7-46fd-a674-51dd07be583d.png)  
+<a href="../../assets/drafts/fc122bf3-d4a7-46fd-a674-51dd07be583d.png"><img src="../../assets/drafts/fc122bf3-d4a7-46fd-a674-51dd07be583d.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2812,7 +2838,7 @@ https://brunch.co.kr/@wikibook/182
 
 《팀을 위한 클로드 코드 완벽 가이드》  
 
-![image.png](../../assets/drafts/6651713c-6bee-406b-ad96-b8c50e929340.png)  
+<a href="../../assets/drafts/6651713c-6bee-406b-ad96-b8c50e929340.png"><img src="../../assets/drafts/6651713c-6bee-406b-ad96-b8c50e929340.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2900,7 +2926,7 @@ Claude Code에서 `/model fable` 입력 → 지휘자를 Fable 5.2로 설정
 
 작은 수정은 메인 대화에서 바로 치고, 큰 작업만 일꾼에게 쪼개 넘기는 게 속도·한도 면에서 제일 깔끔합니다.  
 
-![image.png](../../assets/drafts/4a5aa562-b584-49f7-8d73-2e528a1aa3cb.png)  
+<a href="../../assets/drafts/4a5aa562-b584-49f7-8d73-2e528a1aa3cb.png"><img src="../../assets/drafts/4a5aa562-b584-49f7-8d73-2e528a1aa3cb.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3164,7 +3190,7 @@ SUBAGENT(작업 및 구독 상황, 정보 종류에 따른 에이전트 작동�
 
 Claude가 대부분의 작업을 하더라도, 만들면서 이 개념들을 점차 배우는 것을 추천해. 모든 것이 어떻게 작동하는지 더 많이 이해할수록 더 나은 애플리케이션을 만들 수 있을 거야.  
 
-![image.png](../../assets/drafts/4e0e828e-8c9e-434e-b27f-ee46ee7afed4.png)  
+<a href="../../assets/drafts/4e0e828e-8c9e-434e-b27f-ee46ee7afed4.png"><img src="../../assets/drafts/4e0e828e-8c9e-434e-b27f-ee46ee7afed4.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3235,7 +3261,7 @@ Claude Code의 버릇은(다른 AI도),
 ← 프롬프트 없음  
 → 프롬프트 있음  
 
-![image.png](../../assets/drafts/99f590eb-fbd2-48aa-abbf-55ffe9d7bd6b.png)  
+<a href="../../assets/drafts/99f590eb-fbd2-48aa-abbf-55ffe9d7bd6b.png"><img src="../../assets/drafts/99f590eb-fbd2-48aa-abbf-55ffe9d7bd6b.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3251,7 +3277,7 @@ JSON은 새로운 기능을 작업할 다음 에이전트를 위한 겁니다.
 
 이제 당신의 코드베이스는 스스로 설명합니다  
 
-![image.png](../../assets/drafts/c6696042-0a45-49e4-96e5-d531e4fd69c6.png)  
+<a href="../../assets/drafts/c6696042-0a45-49e4-96e5-d531e4fd69c6.png"><img src="../../assets/drafts/c6696042-0a45-49e4-96e5-d531e4fd69c6.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3280,7 +3306,7 @@ Claude가 PR을 열고, 변경 사항을 검토하며, 피드백과 실패한 �
 
 결국 앞으로는 "누가 코드를 더 빨리 타이핑하느냐"가 아니라, "누가 AI 리뷰·승인 정책을 더 똑똑하게 설계하느냐" 싸움이 되겠습니다.  
 
-![image.png](../../assets/drafts/4f42f9e8-0f37-487e-850c-e0acc16d5c7f.png)  
+<a href="../../assets/drafts/4f42f9e8-0f37-487e-850c-e0acc16d5c7f.png"><img src="../../assets/drafts/4f42f9e8-0f37-487e-850c-e0acc16d5c7f.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3324,7 +3350,7 @@ Fable한테 한 번 물어볼 때마다 대화 전체를 처음부터 다시 읽
 언제 물어볼지는 모델이 알아서 정한다는데  
 그게 제일 무서운 포인트 아닌가  
 
-![image.png](../../assets/drafts/b6f4ac93-36b4-4d10-8d19-6ed718d8d691.png)  
+<a href="../../assets/drafts/b6f4ac93-36b4-4d10-8d19-6ed718d8d691.png"><img src="../../assets/drafts/b6f4ac93-36b4-4d10-8d19-6ed718d8d691.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3482,9 +3508,15 @@ Claude한테 WiFi 빠르게 해달라고 하면 어떻게 될까요?
 그리고 집 WiFi에 연결된 컴퓨터에서 실행해야 공유기에 접속할 수 있음.  
 
 
-![clip-20261129-225624-134.png](../../assets/drafts/fd8d21f5-00e8-4517-8285-0d2512e0e436.png)  
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![clip-20261129-225640-382.png](../../assets/drafts/c832a6ec-4968-4646-b08d-788246408e7c.png)  
+<a href="../../assets/drafts/fd8d21f5-00e8-4517-8285-0d2512e0e436.png"><img src="../../assets/drafts/fd8d21f5-00e8-4517-8285-0d2512e0e436.png" alt="clip-20261129-225624-134.png" width="338"></a>
+
+<a href="../../assets/drafts/c832a6ec-4968-4646-b08d-788246408e7c.png"><img src="../../assets/drafts/c832a6ec-4968-4646-b08d-788246408e7c.png" alt="clip-20261129-225640-382.png" width="350"></a>
+
+</details>
+
 
 </details>
 
@@ -3535,7 +3567,7 @@ Claude한테 WiFi 빠르게 해달라고 하면 어떻게 될까요?
 답변에 코드 블록이 있으면 어떤 블록을 복사할지 고르는 목록이 뜨고, 전체 답변을 고를 수도 있음  
 테스트 명령 한 줄만 필요할 때 드래그하다 설명까지 딸려 오는 일이 없어짐  
 
-![clip-20261130-201636-203.png](../../assets/drafts/da66d1ff-4356-4932-b24f-463106fdbc47.png)  
+<a href="../../assets/drafts/da66d1ff-4356-4932-b24f-463106fdbc47.png"><img src="../../assets/drafts/da66d1ff-4356-4932-b24f-463106fdbc47.png" alt="clip-20261130-201636-203.png" width="600"></a>
 
 </details>
 
@@ -3550,7 +3582,7 @@ Claude한테 WiFi 빠르게 해달라고 하면 어떻게 될까요?
 입력한 창의 입력줄만 파란색으로 바뀌고 다른 창은 그대로임  
 리뷰용 창은 파랑, 수정용 창은 기본색처럼 나눠 두면 어느 창에서 뭘 하던 중인지 스크롤 안 해도 바로 보임  
 
-![clip-20261130-202355-190.png](../../assets/drafts/d0c36981-5456-4532-ac0c-b69b3743cd8f.png)  
+<a href="../../assets/drafts/d0c36981-5456-4532-ac0c-b69b3743cd8f.png"><img src="../../assets/drafts/d0c36981-5456-4532-ac0c-b69b3743cd8f.png" alt="clip-20261130-202355-190.png" width="600"></a>
 
 </details>
 
@@ -3596,7 +3628,7 @@ DevRel 팀이 실제 쓰는 CLAUDE.md와 훅, 설정 모음임
 - 모달이 스크롤을 잠그면 스크롤바가 사라지고 페이지 전체가 옆으로 튀어 버림  
 - `html에 scrollbar-gutter: stable`을 추가하면 공간이 계속 확보되어 아무것도 움직이지 않음  
 
-![SaveTwitter.Net_eY_ccpVknBGlnsdX_(374p).gif](../../assets/drafts/8ff955cd-dd9b-4ff6-8eb8-e210c6c72cb1.gif)  
+<a href="../../assets/drafts/8ff955cd-dd9b-4ff6-8eb8-e210c6c72cb1.gif"><img src="../../assets/drafts/8ff955cd-dd9b-4ff6-8eb8-e210c6c72cb1.gif" alt="SaveTwitter.Net_eY_ccpVknBGlnsdX_(374p).gif" width="400"></a>
 
 </details>
 
@@ -3618,7 +3650,7 @@ Claude Code용 Claude Security 플러그인을 GitHub Action으로 실행할 수
 
 /plugin install claude-security@claude-plugins-official  
 
-![clip-20261201-201502-385.png](../../assets/drafts/a083fe01-ffb8-49c1-8d5a-9dddf0ef74ae.png)  
+<a href="../../assets/drafts/a083fe01-ffb8-49c1-8d5a-9dddf0ef74ae.png"><img src="../../assets/drafts/a083fe01-ffb8-49c1-8d5a-9dddf0ef74ae.png" alt="clip-20261201-201502-385.png" width="600"></a>
 
 </details>
 
@@ -3796,7 +3828,7 @@ Claude Code, Grok Builld(Cursor)로 코드를 작성하는 1인 개발자라면 
 
 기능 브랜치에 있는 REVIEW.md는 병합되기 전까지 적용되지 않으므로, PR이 자신의 리뷰 규칙을 완화할 수는 없습니다  
 
-![clip-20261202-223031-266.png](../../assets/drafts/091f1eed-e760-4463-9d68-a1922b475ab5.png)  
+<a href="../../assets/drafts/091f1eed-e760-4463-9d68-a1922b475ab5.png"><img src="../../assets/drafts/091f1eed-e760-4463-9d68-a1922b475ab5.png" alt="clip-20261202-223031-266.png" width="600"></a>
 
 </details>
 
@@ -3845,13 +3877,19 @@ CLAUDE.md에 이 규칙을 추가하세요:
 
 4장 도해로 정리함  
 
-![clip-20261202-224624-510.png](../../assets/drafts/0d1a800e-09e6-41e9-a68b-6c8609c5bae2.png)  
+<details>
+<summary>🖼️ 첨부 이미지 4장 보기</summary>
 
-![clip-20261202-224628-216.png](../../assets/drafts/26bcce45-7708-4079-84cc-a202baa63d14.png)  
+<a href="../../assets/drafts/0d1a800e-09e6-41e9-a68b-6c8609c5bae2.png"><img src="../../assets/drafts/0d1a800e-09e6-41e9-a68b-6c8609c5bae2.png" alt="clip-20261202-224624-510.png" width="600"></a>
 
-![clip-20261202-224633-574.png](../../assets/drafts/64bbedb8-e2b0-4982-8ca5-3b68a9f689c1.png)  
+<a href="../../assets/drafts/26bcce45-7708-4079-84cc-a202baa63d14.png"><img src="../../assets/drafts/26bcce45-7708-4079-84cc-a202baa63d14.png" alt="clip-20261202-224628-216.png" width="600"></a>
 
-![clip-20261202-224638-384.png](../../assets/drafts/c262eb0d-4135-4757-96b1-bf001223257b.png)  
+<a href="../../assets/drafts/64bbedb8-e2b0-4982-8ca5-3b68a9f689c1.png"><img src="../../assets/drafts/64bbedb8-e2b0-4982-8ca5-3b68a9f689c1.png" alt="clip-20261202-224633-574.png" width="600"></a>
+
+<a href="../../assets/drafts/c262eb0d-4135-4757-96b1-bf001223257b.png"><img src="../../assets/drafts/c262eb0d-4135-4757-96b1-bf001223257b.png" alt="clip-20261202-224638-384.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -3874,7 +3912,7 @@ CLAUDE.md에 이 규칙을 추가하세요:
 클로드 코드에 그대로 복붙하는  
 영상 모션 지시어 16선 10초 루프로 정리함  
 
-![tweet_2127927225668563050.gif](../../assets/drafts/878da593-6c3d-4fb8-8a6a-5ac96acbc2d3.gif)  
+<a href="../../assets/drafts/878da593-6c3d-4fb8-8a6a-5ac96acbc2d3.gif"><img src="../../assets/drafts/878da593-6c3d-4fb8-8a6a-5ac96acbc2d3.gif" alt="tweet_2127927225668563050.gif" width="480"></a>
 
 </details>
 
@@ -3890,7 +3928,7 @@ CLAUDE.md에 이 규칙을 추가하세요:
 - 압축 때 남길 내용 → /compact 뒤에 지정  
 - CLAUDE.md → 필수만 담아 200줄 이하  
 
-![clip-20261202-225141-912.png](../../assets/drafts/6a12ddb1-a4f1-4e0a-b9f4-176f084a0ab8.png)  
+<a href="../../assets/drafts/6a12ddb1-a4f1-4e0a-b9f4-176f084a0ab8.png"><img src="../../assets/drafts/6a12ddb1-a4f1-4e0a-b9f4-176f084a0ab8.png" alt="clip-20261202-225141-912.png" width="600"></a>
 
 </details>
 
@@ -3978,7 +4016,7 @@ Anthropic에 따르면 대부분의 작업에서 품질은 유지하면서 사�
 
 Claude Code v2.1.334부터 적용되는 변경사항이니 혹시 안된다면 버전 업하시고 하시면 되니 참고요.  
 
-![clip-20261202-225631-331.png](../../assets/drafts/f1240258-aeea-40b1-bdb9-34eaf2b7fc8f.png)  
+<a href="../../assets/drafts/f1240258-aeea-40b1-bdb9-34eaf2b7fc8f.png"><img src="../../assets/drafts/f1240258-aeea-40b1-bdb9-34eaf2b7fc8f.png" alt="clip-20261202-225631-331.png" width="600"></a>
 
 </details>
 
@@ -3997,7 +4035,7 @@ Claude Code v2.1.334부터 적용되는 변경사항이니 혹시 안된다면 �
 
 카메라 워크 24선 한 장 도감으로 정리함  
 
-![clip-20261202-230056-699.png](../../assets/drafts/73f7c4bd-bee5-486f-b542-fd96e2e30ce0.png)  
+<a href="../../assets/drafts/73f7c4bd-bee5-486f-b542-fd96e2e30ce0.png"><img src="../../assets/drafts/73f7c4bd-bee5-486f-b542-fd96e2e30ce0.png" alt="clip-20261202-230056-699.png" width="600"></a>
 
 </details>
 
@@ -4146,7 +4184,7 @@ SDK 월간 다운로드가 7억 회를 넘었다고 함
 
 참고로 클로드용 MCP 커넥터가 벌써 1만 개 넘는다고 함
 
-![image.png](../../assets/drafts/3f536b6c-d7f1-48d9-b397-fa0e840ece7c.png)
+<a href="../../assets/drafts/3f536b6c-d7f1-48d9-b397-fa0e840ece7c.png"><img src="../../assets/drafts/3f536b6c-d7f1-48d9-b397-fa0e840ece7c.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -4192,7 +4230,7 @@ Claude Code가 무겁고 느려서 답답했으면 이 글부터 저장각임
 
 설정 몇 개로 토큰 새는 구멍을 막는 느낌이라 /context부터 열어볼 듯
 
-![image.png](../../assets/drafts/bffc5704-c900-4809-ae95-c7c7dd955b33.png)
+<a href="../../assets/drafts/bffc5704-c900-4809-ae95-c7c7dd955b33.png"><img src="../../assets/drafts/bffc5704-c900-4809-ae95-c7c7dd955b33.png" alt="image.png" width="600"></a>
 
 </details>
 <!-- devtrack-draft-id: ba2ff579-3043-41b7-82a9-dafa42fc9cc4 -->
@@ -4279,9 +4317,15 @@ Claude Code의 개발 환경 자체를 뒷받침하는 인프라입니다.
 - 스킬마다 분류표(지시별 분류와 한 줄 이유), 다시 쓴 지시 파일, 추가한 스크립트와 실행해서 확인한 결과, 고치기 전후 글자 수.
 - 확인이 필요한 점(정한 해석, 시험 못 한 처리).
 
-![image.png](../../assets/drafts/ce468e89-e728-469f-9365-e1cbea6c6f1f.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../../assets/drafts/ae6930c2-796d-4512-8f79-3c55b313452e.png)
+<a href="../../assets/drafts/ce468e89-e728-469f-9365-e1cbea6c6f1f.png"><img src="../../assets/drafts/ce468e89-e728-469f-9365-e1cbea6c6f1f.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/ae6930c2-796d-4512-8f79-3c55b313452e.png"><img src="../../assets/drafts/ae6930c2-796d-4512-8f79-3c55b313452e.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -4316,7 +4360,7 @@ pbakaus/impeccable (12.1만) : AI 티 나는 뻔한 웹 화면을 잡아주는 �
 매번 따라붙는 CLAUDE.md는 200줄 아래로 줄이고, 가끔 쓰는 규칙은 Skills로 빼두면 부를 때만 읽어서 평소 토큰을 아낄 수 있어요.  
 다만 오래 멈춘 창을 켜자마자 /compact 누르면 캐시 만료 상태라 한 번에 토큰을 많이 쓰니 그것만 주의하면 돼요.
 
-![image.png](../../assets/drafts/6b95b4df-8d03-4d61-b809-76ebd0675e86.png)
+<a href="../../assets/drafts/6b95b4df-8d03-4d61-b809-76ebd0675e86.png"><img src="../../assets/drafts/6b95b4df-8d03-4d61-b809-76ebd0675e86.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -4451,13 +4495,19 @@ AWS가 기업의 데이터센터 안에 전용 AI 인프라를 구축하고, 그
 
 핵심은 ③. 결과를 볼 수단만 주면 혼자 2~3번 고쳐서 거의 완벽해진다고 합니다.
 
-![clip-20261206-231057-969.png](../../assets/drafts/13d5d954-717e-4b1e-9048-5ab8516f31e9.png)
+<details>
+<summary>🖼️ 첨부 이미지 4장 보기</summary>
 
-![clip-20261206-231102-039.png](../../assets/drafts/cff699ef-729e-484b-be69-e148088453b0.png)
+<a href="../../assets/drafts/13d5d954-717e-4b1e-9048-5ab8516f31e9.png"><img src="../../assets/drafts/13d5d954-717e-4b1e-9048-5ab8516f31e9.png" alt="clip-20261206-231057-969.png" width="600"></a>
 
-![clip-20261206-231118-261.png](../../assets/drafts/23aec653-2c1b-4aee-a520-c37e622f351a.png)
+<a href="../../assets/drafts/cff699ef-729e-484b-be69-e148088453b0.png"><img src="../../assets/drafts/cff699ef-729e-484b-be69-e148088453b0.png" alt="clip-20261206-231102-039.png" width="600"></a>
 
-![clip-20261206-231121-490.png](../../assets/drafts/6fdf276f-3891-47f3-9c9b-1d5414480027.png)
+<a href="../../assets/drafts/23aec653-2c1b-4aee-a520-c37e622f351a.png"><img src="../../assets/drafts/23aec653-2c1b-4aee-a520-c37e622f351a.png" alt="clip-20261206-231118-261.png" width="600"></a>
+
+<a href="../../assets/drafts/6fdf276f-3891-47f3-9c9b-1d5414480027.png"><img src="../../assets/drafts/6fdf276f-3891-47f3-9c9b-1d5414480027.png" alt="clip-20261206-231121-490.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -4651,7 +4701,7 @@ claude mcp add --web notion https://mcp.notion.com/mcp
 
 https://code.claude.com/docs/en/mcp
 
-![clip-20261208-220126-068.png](../../assets/drafts/e93ded76-b9ba-4e46-a5a7-63aa6a163245.png)
+<a href="../../assets/drafts/e93ded76-b9ba-4e46-a5a7-63aa6a163245.png"><img src="../../assets/drafts/e93ded76-b9ba-4e46-a5a7-63aa6a163245.png" alt="clip-20261208-220126-068.png" width="600"></a>
 
 </details>
 
@@ -4869,7 +4919,7 @@ AI한테 "남은 작업량 얼마 안 남았다"는 카운트다운을 보여줬
 
 앞으로는 주문서 길게 쓰는 사람보다 목표랑 이유만 딱 던지고 맡길 줄 아는 사람이 AI를 더 잘 쓰게 될 듯
 
-![clip-20261210-211931-122.png](../../assets/drafts/6455e0da-7e31-497c-97b1-a4a0c1e85de9.png)
+<a href="../../assets/drafts/6455e0da-7e31-497c-97b1-a4a0c1e85de9.png"><img src="../../assets/drafts/6455e0da-7e31-497c-97b1-a4a0c1e85de9.png" alt="clip-20261210-211931-122.png" width="600"></a>
 
 </details>
 
@@ -5021,6 +5071,8 @@ CLAUDE.md는 그 폴더에서 Claude Code를 열 때마다 자동으로 읽는 �
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 742a9d35-90e5-44fe-b5f9-14937a9072dd -->
 <details>
 <summary><strong>클로드로 html 작업먼저하고 ppt로 옮기는 거 진짜 좋슴돠 굳 아이디어</strong></summary>
@@ -5036,3 +5088,7 @@ CLAUDE.md는 그 폴더에서 Claude Code를 열 때마다 자동으로 읽는 �
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[AI 목차](../README.md)　|　[← 이전 · Codex](../codex/notes.md)　|　[다음 · Jev →](../jev/notes.md)
+<!-- /devtrack-footer -->

@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # Docker 🐳
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **29**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[인프라 일반](../notes.md) · [클라우드](../cloud/notes.md) · [Kubernetes](../kubernetes/notes.md) · **Docker** · [리눅스](../linux/notes.md) · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
+<!-- /devtrack-header -->
 
 속성: Infra
 
@@ -47,7 +55,7 @@ Only give your container exactly what it needs to work. Nothing more.
 <summary><strong>도커의 작동 원리</strong></summary>
 
 
-![image.png](../../assets/docker/image-025.png)
+<a href="../../assets/docker/image-025.png"><img src="../../assets/docker/image-025.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -81,7 +89,7 @@ Docker는 3개의 주요 구성 요소를 가지고 있습니다:
 
 이 아키텍처를 이해하면 컨테이너 문제 디버깅이 훨씬 쉬워집니다. 무언가 고장 날 때 정확히 어디를 봐야 할지 알게 될 것입니다.
 
-![image.png](../../assets/docker/image-026.png)
+<a href="../../assets/docker/image-026.png"><img src="../../assets/docker/image-026.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -126,7 +134,7 @@ docker stop/start --> Docker 컨테이너를 각각 중지하고 시작하기 �
 4. 데몬이 이미지( docker push 명령어를 실행한 경우)를 레지스트리에 푸시합니다.
 5. 컨테이너가 생성되고 시작됩니다( docker run 명령어를 실행한 경우)
 
-![image.png](../../assets/docker/image-027.png)
+<a href="../../assets/docker/image-027.png"><img src="../../assets/docker/image-027.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -156,7 +164,7 @@ SSH를 통한 즉시 VM을 제공하며, 다음 기능을 갖추고 있습니다
 
 인프라를 이렇게 빠르게 시작할 수 있다면, 망설이지 않고 테스트를 시작하게 됩니다.
 
-![image.png](../../assets/docker/image-028.png)
+<a href="../../assets/docker/image-028.png"><img src="../../assets/docker/image-028.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -214,7 +222,7 @@ ARG BASE=node:20-slim
 
 디버그/프로덕션 베이스를 두 개의 Dockerfile을 유지하지 않고 교체하는 데 최고예요.
 
-![image.png](../../assets/docker/image-029.png)
+<a href="../../assets/docker/image-029.png"><img src="../../assets/docker/image-029.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -257,7 +265,7 @@ myapp:v2.1.0  (semver)
 
 필요한 컨테이너 이미지를 에어갭 서버로 전송할 방법을 찾을 수 있나요?
 
-![image.png](../../assets/docker/image-030.png)
+<a href="../../assets/docker/image-030.png"><img src="../../assets/docker/image-030.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -330,7 +338,7 @@ macOS에서 가벼운 가상 머신을 통해 리눅스 컨테이너를 실행�
 
 코드가 아니라 의존성을 캐시하세요.
 
-![image.png](../../assets/docker/image-031.png)
+<a href="../../assets/docker/image-031.png"><img src="../../assets/docker/image-031.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -364,7 +372,7 @@ COPY . .
 
 한 줄만 바꿈. 매 리빌드에서 40초 이상 절약. 코드가 아니라 의존성을 캐싱하세요.
 
-![image.png](../../assets/docker/image-032.png)
+<a href="../../assets/docker/image-032.png"><img src="../../assets/docker/image-032.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -430,7 +438,7 @@ k8s와 다소 유사하게, 이들은 서비스 컨테이너가 시작되기 전
 
 -p <host-ip>:<host-port>:<container-port>
 
-![image.png](../../assets/docker/image-033.png)
+<a href="../../assets/docker/image-033.png"><img src="../../assets/docker/image-033.png" alt="image.png" width="600"></a>
 
 Docker 포트 공개는 방화벽보다 바인딩 주소부터 점검해야 합니다.  
 ✓ -p 127.0.0.1:5432로 제한 ✓ 외부 노출 시 방화벽·보안그룹 확인  
@@ -482,7 +490,7 @@ Docker는 기본적으로 AI 코딩 에이전트들에게 클라우드에서 독
 
 터미널에서 "docker run nginx"를 실행할 때, 이는 일반적인 전경 프로세스를 시작하는 것처럼 느껴집니다 - stdin, stdout, stderr이 오가며 스트리밍되고, Ctrl+C로 종료할 수 있습니다. 하지만 내부적으로 일어나는 일은 훨씬 더 복잡합니다
 
-![image.png](../../assets/drafts/1db548a5-48e6-4e5f-be3e-e3ce88e83eaa.png)
+<a href="../../assets/drafts/1db548a5-48e6-4e5f-be3e-e3ce88e83eaa.png"><img src="../../assets/drafts/1db548a5-48e6-4e5f-be3e-e3ce88e83eaa.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -516,9 +524,15 @@ Docker는 코드, Node.js, 그리고 실행에 필요한 종속성을 포함하�
 
 그리고 수백 개의 컨테이너를 여러 서버에 분산해서 관리해야 한다면? 그때는 Kubernetes를 사용할 수 있습니다.
 
-![image.png](../../assets/drafts/ae82a41c-c8a6-4adf-9318-32856c21f650.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../../assets/drafts/8a9875fc-d25c-4e5f-b130-fa27cc3c6f5a.png)
+<a href="../../assets/drafts/ae82a41c-c8a6-4adf-9318-32856c21f650.png"><img src="../../assets/drafts/ae82a41c-c8a6-4adf-9318-32856c21f650.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/8a9875fc-d25c-4e5f-b130-fa27cc3c6f5a.png"><img src="../../assets/drafts/8a9875fc-d25c-4e5f-b130-fa27cc3c6f5a.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -553,9 +567,15 @@ Kubernetes는 무엇을 할까요?
 > Docker는 애플리케이션을 패키징하고 실행할 수 있게 해줍니다.  
 > Kubernetes는 인프라가 성장하기 시작할 때 그것들을 관리하는 데 도움을 줍니다.
 
-![image.png](../../assets/drafts/bf93f8ed-8b16-40f9-a7d4-074d99931441.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../../assets/drafts/78a4ec2d-1a64-48bc-a65f-4d93e5e90fe4.png)
+<a href="../../assets/drafts/bf93f8ed-8b16-40f9-a7d4-074d99931441.png"><img src="../../assets/drafts/bf93f8ed-8b16-40f9-a7d4-074d99931441.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/78a4ec2d-1a64-48bc-a65f-4d93e5e90fe4.png"><img src="../../assets/drafts/78a4ec2d-1a64-48bc-a65f-4d93e5e90fe4.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -656,7 +676,7 @@ Docker Swarm에서는 stop_grace_period를 구성하고 헬스 체크를 사용�
 
 💡 컨테이너 포트는 내부적입니다. 퍼블리싱된 호스트 포트가 도커 외부에서 서비스를 도달 가능하게 만듭니다.  
 
-![image.png](../../assets/drafts/31fc13e4-060e-4926-a3d6-5524995082ad.png)  
+<a href="../../assets/drafts/31fc13e4-060e-4926-a3d6-5524995082ad.png"><img src="../../assets/drafts/31fc13e4-060e-4926-a3d6-5524995082ad.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -732,6 +752,8 @@ NVIDIA 그래픽 카드를 사용해 성능을 높이는 버전도 있습니다.
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 4cff48d0-a3c3-43ec-b03f-e600ad81f274 -->
 <details>
 <summary><strong>Docker Desktop에 이제 Apple의 자체 컨테이너 엔진을 기반으로 한 무료 Mac용 경쟁 제품이 등장했습니다.</strong></summary>
@@ -744,8 +766,12 @@ CPU와 메모리 사용량은 메뉴 바에 표시됩니다.
 
 container-compose를 통해 Compose 프로젝트도 지원합니다.
 
-![clip-20261209-013954-518.png](../../assets/drafts/0a0cc64b-ef5e-43ce-8b3f-6c3a4425e77f.png)
+<a href="../../assets/drafts/0a0cc64b-ef5e-43ce-8b3f-6c3a4425e77f.png"><img src="../../assets/drafts/0a0cc64b-ef5e-43ce-8b3f-6c3a4425e77f.png" alt="clip-20261209-013954-518.png" width="600"></a>
 
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인프라 · 운영 · 도구 목차](../../README.md#operations)　|　[← 이전 · Kubernetes](../kubernetes/notes.md)　|　[다음 · 리눅스 →](../linux/notes.md)
+<!-- /devtrack-footer -->

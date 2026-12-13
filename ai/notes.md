@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # AI
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **188**개　·　[최신 메모 ↓](#devtrack-latest)
+
+**AI 일반** · [LLM](llm-models/notes.md) · [프롬프트·컨텍스트](prompt-context/notes.md) · [RAG](rag/notes.md) · [바이브코딩](vibe-coding/notes.md) · [AX](AX/notes.md) · [AI 에이전트](agents/notes.md) · [MCP&Skill](mcp-skill/notes.md) · [Codex](codex/notes.md) · [Claude](claude/notes.md) · [Jev](jev/notes.md) · [REA](rea/notes.md)
+<!-- /devtrack-header -->
 
 속성: AI
 
@@ -210,7 +218,7 @@ AI는 단순히 코딩을 돕는 게 아니다.
 2. 추정하지말고 실측로그로 판단
 3. e2e 테스트
 
-![image.png](../assets/ai/image-060.png)
+<a href="../assets/ai/image-060.png"><img src="../assets/ai/image-060.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -272,7 +280,7 @@ tmux attach -t vibe
 로그도 남아있고,  
 돌리던 작업도 그대로임.
 
-![image.png](../assets/ai/image-061.png)
+<a href="../assets/ai/image-061.png"><img src="../assets/ai/image-061.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -372,7 +380,7 @@ AI와 제대로 대화하는 법일지도.
 이제 관심은 AI를 누가 만들었는지보다,  
 수천만 명이 사용할 서비스를 누가 운영하게 될까요? 투자 관점으로 접근해도 흥미롭습니다.
 
-![image.png](../assets/ai/image-062.png)
+<a href="../assets/ai/image-062.png"><img src="../assets/ai/image-062.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -514,7 +522,7 @@ AI와 제대로 대화하는 법일지도.
 - 테스트가 Green이라는 사실만으로 충분하다고 믿지 않음
 - AI의 구현과 검증을 분리해 Independent Verification을 둠
 
-![image.png](../assets/ai/image-064.png)
+<a href="../assets/ai/image-064.png"><img src="../assets/ai/image-064.png" alt="image.png" width="600"></a>
 
 [AI 시대 테스트를 어떻게 설계해야 하는가? | Mimul Tech blog](https://www.mimul.com/blog/ai-test-rule/)
 
@@ -1652,9 +1660,15 @@ AI를 사용하면서 일반 사용자로서 간단한 문서를 만드는 것�
 
 저는 '업무 시작 가이드'로 네이밍을 하고 대화를 시작합니다. 플랜 모드와 동일하진 않지만 꽤 효율적이고 작업의 과대 해석을 미연에 방지할 수 있습니다.
 
-![image.png](../assets/drafts/ca49dc26-4dcb-40d9-8378-414778dcf1d5.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../assets/drafts/d4213de3-4870-4db3-b9d8-b8a696b8b92e.png)
+<a href="../assets/drafts/ca49dc26-4dcb-40d9-8378-414778dcf1d5.png"><img src="../assets/drafts/ca49dc26-4dcb-40d9-8378-414778dcf1d5.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/d4213de3-4870-4db3-b9d8-b8a696b8b92e.png"><img src="../assets/drafts/d4213de3-4870-4db3-b9d8-b8a696b8b92e.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -1704,7 +1718,7 @@ AI를 사용하면서 일반 사용자로서 간단한 문서를 만드는 것�
 
 
 
-![image.png](../assets/drafts/1605230e-7c7e-48f4-8902-1ed90588ac32.png)
+<a href="../assets/drafts/1605230e-7c7e-48f4-8902-1ed90588ac32.png"><img src="../assets/drafts/1605230e-7c7e-48f4-8902-1ed90588ac32.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1759,7 +1773,7 @@ AI 코딩을 하신다면 스펙 기반 개발도 한 번쯤 볼 만할 듯
 
 https://github.com/github/spec-kit
 
-![image.png](../assets/drafts/6508a97b-4790-46f3-bb37-745eab53017e.png)
+<a href="../assets/drafts/6508a97b-4790-46f3-bb37-745eab53017e.png"><img src="../assets/drafts/6508a97b-4790-46f3-bb37-745eab53017e.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1832,7 +1846,7 @@ AI를 만드는 회사도 비슷했음. 앤트로픽 내부 보고서로는 직�
 
 이게 한계에 오거나 상급자가 더는 안 되겠다고 판단하는 순간이 오면, 가져온 문서를 검토하는 데 시간이 덜 들수록 고과에 반영되는 날이 오지 않을까 하는 생각이 듦.
 
-![image.png](../assets/drafts/9f7d9d2c-ecad-4804-8bed-65002f531392.png)
+<a href="../assets/drafts/9f7d9d2c-ecad-4804-8bed-65002f531392.png"><img src="../assets/drafts/9f7d9d2c-ecad-4804-8bed-65002f531392.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1877,7 +1891,7 @@ MIT 라이선스로 공개됐지만 실행에는 모델 사용량이 들고, 한
 
 https://github.com/cloudflare/security-audit-skill
 
-![image.png](../assets/drafts/bc36f19c-9d6b-4792-ae1d-10d9e7e43850.png)
+<a href="../assets/drafts/bc36f19c-9d6b-4792-ae1d-10d9e7e43850.png"><img src="../assets/drafts/bc36f19c-9d6b-4792-ae1d-10d9e7e43850.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2022,7 +2036,7 @@ SK하이닉스 인사 담당자도 AI를 얼마나 잘 다루는지가 아니라
 
 이제 스펙만이 아니라 AI를 어떻게 쓰는지도 준비해야 할 듯함.
 
-![image.png](../assets/drafts/94b37639-034e-4cf4-8d0b-45b4a1ea6e15.png)
+<a href="../assets/drafts/94b37639-034e-4cf4-8d0b-45b4a1ea6e15.png"><img src="../assets/drafts/94b37639-034e-4cf4-8d0b-45b4a1ea6e15.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2122,7 +2136,7 @@ run()은 한 줄짜리 도우미로, 전달된 함수를 호출한다. 한 줄�
 
 여기 React 예제지만, 값을 할당하는 모든 곳에서 작동한다. 이걸 스킬로 저장하고 린터에서 강제 적용해라.
 
-![image.png](../assets/drafts/39469b39-3773-4cd8-ae65-583c9d10edc3.png)
+<a href="../assets/drafts/39469b39-3773-4cd8-ae65-583c9d10edc3.png"><img src="../assets/drafts/39469b39-3773-4cd8-ae65-583c9d10edc3.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2335,7 +2349,7 @@ AI 도입하면서 다들 여기서 막히고 있다는 얘기 같음
 
 회사에서 AI 연결해보려는 형들은 계정 전체 말고 폴더·저장소 하나만 열어서 시작해보셈
 
-![image.png](../assets/drafts/3c18bb56-3b35-4624-bf5a-bdf5c891e48c.png)
+<a href="../assets/drafts/3c18bb56-3b35-4624-bf5a-bdf5c891e48c.png"><img src="../assets/drafts/3c18bb56-3b35-4624-bf5a-bdf5c891e48c.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2578,7 +2592,7 @@ AI에게 똑같이 "금 1톤을 만들어줘"라고 명령했을 때
 
 소프트웨어는 그 분야 사람들의 말과 규칙을 담아야 쓰인다는 뜻
 
-![image.png](../assets/drafts/ccc56c78-3857-4c60-b744-05655ea16871.png)
+<a href="../assets/drafts/ccc56c78-3857-4c60-b744-05655ea16871.png"><img src="../assets/drafts/ccc56c78-3857-4c60-b744-05655ea16871.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2811,7 +2825,7 @@ https://github.com/chriswritescode-dev/opencode-manager
 
 이런 식으로 실제로 해설 사이트를 만들어서 직접 만져보면 "아~ 그런 거구나" 하고 깨닫게 되는 경우가 많아  
 
-![image.png](../assets/drafts/4a451895-7a57-4f1b-86c9-366797318d16.png)  
+<a href="../assets/drafts/4a451895-7a57-4f1b-86c9-366797318d16.png"><img src="../assets/drafts/4a451895-7a57-4f1b-86c9-366797318d16.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2959,7 +2973,7 @@ AI를 쓴다고 퇴화된다고? 너무 한 방향에 대한 이야기로 바라
 
 물론 의존적으로 AI를 쓰는 문제는 chatGPT가 등장하기 전에도 그냥 소위 온라인 용어로 '핑거프린세스'인거고 이건 이미 기존에도 퇴화 하고 있었는데?  
 
-![image.png](../assets/drafts/cd21c04e-9824-4b91-b868-bc410df693e9.png)  
+<a href="../assets/drafts/cd21c04e-9824-4b91-b868-bc410df693e9.png"><img src="../assets/drafts/cd21c04e-9824-4b91-b868-bc410df693e9.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3225,19 +3239,25 @@ AI 믿고 사람부터 줄인 회사들은 그 머릿속 암묵지까지 같이 
 교양있는 구어체도 부활할거임  
 시험으로 직급을 나누니까 다 천박한 인터넷 급식체 쓰는거지, 그 말투가 하위 계층의 것이라고 인식되는 순간 사람들 말투도 바뀔거임  
 
-![image.png](../assets/drafts/b440e156-cd12-4ff2-b1e3-6d03460a8826.png)  
+<details>
+<summary>🖼️ 첨부 이미지 7장 보기</summary>
 
-![image.png](../assets/drafts/c7f74bba-7a98-439a-904f-fc24feaf6099.png)  
+<a href="../assets/drafts/b440e156-cd12-4ff2-b1e3-6d03460a8826.png"><img src="../assets/drafts/b440e156-cd12-4ff2-b1e3-6d03460a8826.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/f71bc223-2db1-4fab-8e94-be77c9f03741.png)  
+<a href="../assets/drafts/c7f74bba-7a98-439a-904f-fc24feaf6099.png"><img src="../assets/drafts/c7f74bba-7a98-439a-904f-fc24feaf6099.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/2ffd25fd-fa12-4451-b831-2eff4ab57680.png)  
+<a href="../assets/drafts/f71bc223-2db1-4fab-8e94-be77c9f03741.png"><img src="../assets/drafts/f71bc223-2db1-4fab-8e94-be77c9f03741.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/13f65bd1-a8b3-46b9-b061-879915867211.png)  
+<a href="../assets/drafts/2ffd25fd-fa12-4451-b831-2eff4ab57680.png"><img src="../assets/drafts/2ffd25fd-fa12-4451-b831-2eff4ab57680.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/81e17d66-9beb-4823-937b-bfe0c6887fb8.png)  
+<a href="../assets/drafts/13f65bd1-a8b3-46b9-b061-879915867211.png"><img src="../assets/drafts/13f65bd1-a8b3-46b9-b061-879915867211.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/0858c21c-25f3-4fa6-825e-df90f2d1cfef.png)  
+<a href="../assets/drafts/81e17d66-9beb-4823-937b-bfe0c6887fb8.png"><img src="../assets/drafts/81e17d66-9beb-4823-937b-bfe0c6887fb8.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/0858c21c-25f3-4fa6-825e-df90f2d1cfef.png"><img src="../assets/drafts/0858c21c-25f3-4fa6-825e-df90f2d1cfef.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -3270,13 +3290,19 @@ AI 믿고 사람부터 줄인 회사들은 그 머릿속 암묵지까지 같이 
 AI가 발달할수록 오히려 그 분야에 대한  
 지식이 검증된 전문가의 가치 상승할 것 임 ㅇㅈ?  
 
-![image.png](../assets/drafts/efed0a03-ff06-4319-9073-66bf13100ffa.png)  
+<details>
+<summary>🖼️ 첨부 이미지 4장 보기</summary>
 
-![image.png](../assets/drafts/d6a0cd89-97dd-4321-b2f4-eb415ff57939.png)  
+<a href="../assets/drafts/efed0a03-ff06-4319-9073-66bf13100ffa.png"><img src="../assets/drafts/efed0a03-ff06-4319-9073-66bf13100ffa.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/236b3a11-18c0-4987-a1a8-491263b75838.png)  
+<a href="../assets/drafts/d6a0cd89-97dd-4321-b2f4-eb415ff57939.png"><img src="../assets/drafts/d6a0cd89-97dd-4321-b2f4-eb415ff57939.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/04abcf4c-8720-49c3-a273-3ba06fa2f223.png)  
+<a href="../assets/drafts/236b3a11-18c0-4987-a1a8-491263b75838.png"><img src="../assets/drafts/236b3a11-18c0-4987-a1a8-491263b75838.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/04abcf4c-8720-49c3-a273-3ba06fa2f223.png"><img src="../assets/drafts/04abcf4c-8720-49c3-a273-3ba06fa2f223.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -3332,13 +3358,19 @@ AI를 활용한 개발도 보통 IT 직군에서 제일 많이하는거고, 시�
 
 이제 잔챙이 코딩과 실무는 AI한테 쿨하게 짬때려버리고 내 삶과 투자의 더 큰 세계관을 짜는 데 집중해보는 건 어떰?  
 
-![image.png](../assets/drafts/eb1b2bab-cc23-44d6-b77f-ee8aa62cbc8a.png)  
+<details>
+<summary>🖼️ 첨부 이미지 4장 보기</summary>
 
-![image.png](../assets/drafts/507a5ec7-8ccc-46da-a6d7-b9e0c4bc9607.png)  
+<a href="../assets/drafts/eb1b2bab-cc23-44d6-b77f-ee8aa62cbc8a.png"><img src="../assets/drafts/eb1b2bab-cc23-44d6-b77f-ee8aa62cbc8a.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/1426697a-0d1e-4624-afb2-78b55c9ce860.png)  
+<a href="../assets/drafts/507a5ec7-8ccc-46da-a6d7-b9e0c4bc9607.png"><img src="../assets/drafts/507a5ec7-8ccc-46da-a6d7-b9e0c4bc9607.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/16ef5efc-e29b-4acc-8829-6fd271692c11.png)  
+<a href="../assets/drafts/1426697a-0d1e-4624-afb2-78b55c9ce860.png"><img src="../assets/drafts/1426697a-0d1e-4624-afb2-78b55c9ce860.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/16ef5efc-e29b-4acc-8829-6fd271692c11.png"><img src="../assets/drafts/16ef5efc-e29b-4acc-8829-6fd271692c11.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -3685,9 +3717,15 @@ api 비용 살살녹겠다 로그분석좀 하자 챗봇 도입한 기업들아
 프롬포트 인젝션 방어를 하나도 안한건가  
 
 
-![image.png](../assets/drafts/06389721-5946-4f66-bffc-11665bd7ba2d.png)  
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../assets/drafts/b4d291f2-c1b4-4019-b4a9-c5898542f070.png)  
+<a href="../assets/drafts/06389721-5946-4f66-bffc-11665bd7ba2d.png"><img src="../assets/drafts/06389721-5946-4f66-bffc-11665bd7ba2d.png" alt="image.png" width="393"></a>
+
+<a href="../assets/drafts/b4d291f2-c1b4-4019-b4a9-c5898542f070.png"><img src="../assets/drafts/b4d291f2-c1b4-4019-b4a9-c5898542f070.png" alt="image.png" width="369"></a>
+
+</details>
+
 
 </details>
 
@@ -3952,7 +3990,7 @@ AI가 얼마나 똑똑하냐를 따지는 단계는 이미 지난듯..
 
 사람들이 미래에 시스템 유지보수하면서 먹고살 수 있을 거라고 생각하는데, 다시 생각해 보는 게 좋을 듯  
 
-![clip-20261202-224325-357.png](../assets/drafts/4ef69cc4-5c73-4b08-bb02-2a679085fc58.png)  
+<a href="../assets/drafts/4ef69cc4-5c73-4b08-bb02-2a679085fc58.png"><img src="../assets/drafts/4ef69cc4-5c73-4b08-bb02-2a679085fc58.png" alt="clip-20261202-224325-357.png" width="600"></a>
 
 </details>
 
@@ -4051,25 +4089,31 @@ AI는 틀리지 않는 도구가 아니라, 틀린 곳을 빨리 찾게 도와�
 
 힌턴 답이 제일 의외였음
 
-![image.png](../assets/drafts/8dcf9968-cded-4d3c-816b-1affd77bd057.png)
+<details>
+<summary>🖼️ 첨부 이미지 10장 보기</summary>
 
-![image.png](../assets/drafts/dc89cb36-32ca-4e0c-89eb-b2c9558d09ac.png)
+<a href="../assets/drafts/8dcf9968-cded-4d3c-816b-1affd77bd057.png"><img src="../assets/drafts/8dcf9968-cded-4d3c-816b-1affd77bd057.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/1e8fd21d-17db-4e6f-bd5a-99f44201c99e.png)
+<a href="../assets/drafts/dc89cb36-32ca-4e0c-89eb-b2c9558d09ac.png"><img src="../assets/drafts/dc89cb36-32ca-4e0c-89eb-b2c9558d09ac.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/d4266b40-93f4-49ce-8cb0-697478125a25.png)
+<a href="../assets/drafts/1e8fd21d-17db-4e6f-bd5a-99f44201c99e.png"><img src="../assets/drafts/1e8fd21d-17db-4e6f-bd5a-99f44201c99e.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/941dfcbb-2355-4ce1-842b-46cf503243b7.png)
+<a href="../assets/drafts/d4266b40-93f4-49ce-8cb0-697478125a25.png"><img src="../assets/drafts/d4266b40-93f4-49ce-8cb0-697478125a25.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/07e76faf-f1ef-442a-bc84-2d84df1aca76.png)
+<a href="../assets/drafts/941dfcbb-2355-4ce1-842b-46cf503243b7.png"><img src="../assets/drafts/941dfcbb-2355-4ce1-842b-46cf503243b7.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/b3a68fd5-71e7-4762-b832-110d7598574c.png)
+<a href="../assets/drafts/07e76faf-f1ef-442a-bc84-2d84df1aca76.png"><img src="../assets/drafts/07e76faf-f1ef-442a-bc84-2d84df1aca76.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/8277d1df-a33c-442a-8558-e5030b3e0549.png)
+<a href="../assets/drafts/b3a68fd5-71e7-4762-b832-110d7598574c.png"><img src="../assets/drafts/b3a68fd5-71e7-4762-b832-110d7598574c.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/cbea5e31-0c59-450c-abb9-7404738feb5f.png)
+<a href="../assets/drafts/8277d1df-a33c-442a-8558-e5030b3e0549.png"><img src="../assets/drafts/8277d1df-a33c-442a-8558-e5030b3e0549.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/434c870c-0d0d-42a4-8abf-5328a95947d1.png)
+<a href="../assets/drafts/cbea5e31-0c59-450c-abb9-7404738feb5f.png"><img src="../assets/drafts/cbea5e31-0c59-450c-abb9-7404738feb5f.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/434c870c-0d0d-42a4-8abf-5328a95947d1.png"><img src="../assets/drafts/434c870c-0d0d-42a4-8abf-5328a95947d1.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -4143,9 +4187,15 @@ AI는 틀리지 않는 도구가 아니라, 틀린 곳을 빨리 찾게 도와�
 12. 공허하게 참인 진술
 에이전트가 "모든 테스트가 통과했다"고 말한다. 테스트는 단 하나도 실행하지 않았다. 참이지만, 아무것도 증명하지 못한다
 
-![tweet_2128654191895973956_01.gif](../assets/drafts/a38e15ce-2f51-45eb-9297-ef19bec61a3d.gif)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![tweet_2128654191895973956_02.gif](../assets/drafts/934c376f-7c05-4e44-8a37-d32ef4de59f6.gif)
+<a href="../assets/drafts/a38e15ce-2f51-45eb-9297-ef19bec61a3d.gif"><img src="../assets/drafts/a38e15ce-2f51-45eb-9297-ef19bec61a3d.gif" alt="tweet_2128654191895973956_01.gif" width="431"></a>
+
+<a href="../assets/drafts/934c376f-7c05-4e44-8a37-d32ef4de59f6.gif"><img src="../assets/drafts/934c376f-7c05-4e44-8a37-d32ef4de59f6.gif" alt="tweet_2128654191895973956_02.gif" width="431"></a>
+
+</details>
+
 
 </details>
 
@@ -4195,17 +4245,23 @@ AI는 틀리지 않는 도구가 아니라, 틀린 곳을 빨리 찾게 도와�
 ai는 쓰면서느끼는게 편법이나 잔머리좋은사람들이 더 잘쓸수있음  
 잔머리 좋은 사람들이 생각보다 AI 잘씀
 
-![image.png](../assets/drafts/df01b8fe-f4d6-4513-8361-a82182d29fbc.png)
+<details>
+<summary>🖼️ 첨부 이미지 6장 보기</summary>
 
-![image.png](../assets/drafts/4129bc1a-95a8-4036-a195-de09d9a5b735.png)
+<a href="../assets/drafts/df01b8fe-f4d6-4513-8361-a82182d29fbc.png"><img src="../assets/drafts/df01b8fe-f4d6-4513-8361-a82182d29fbc.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/e3540421-335c-4b99-bbbd-583f45be988d.png)
+<a href="../assets/drafts/4129bc1a-95a8-4036-a195-de09d9a5b735.png"><img src="../assets/drafts/4129bc1a-95a8-4036-a195-de09d9a5b735.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/6cc9143a-812c-483a-987b-664079e2fef6.png)
+<a href="../assets/drafts/e3540421-335c-4b99-bbbd-583f45be988d.png"><img src="../assets/drafts/e3540421-335c-4b99-bbbd-583f45be988d.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/22ef3ac1-83bf-4b27-a1a8-939a9493402b.png)
+<a href="../assets/drafts/6cc9143a-812c-483a-987b-664079e2fef6.png"><img src="../assets/drafts/6cc9143a-812c-483a-987b-664079e2fef6.png" alt="image.png" width="600"></a>
 
-![image.png](../assets/drafts/1cb32174-b483-452b-be5f-7d7346188f64.png)
+<a href="../assets/drafts/22ef3ac1-83bf-4b27-a1a8-939a9493402b.png"><img src="../assets/drafts/22ef3ac1-83bf-4b27-a1a8-939a9493402b.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/1cb32174-b483-452b-be5f-7d7346188f64.png"><img src="../assets/drafts/1cb32174-b483-452b-be5f-7d7346188f64.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -4519,7 +4575,7 @@ AI는 실행 비용을 크게 줄여주지만, 전문성의 가치까지 없애�
 
 개인적으로 진짜 찐 AI 고수들은 프롬프트보다 이런 맥락을 만들고 데이터를 쌓는 사람들이라 생각함.
 
-![clip-20261207-002856-327.png](../assets/drafts/dd2ebb04-aaf3-477a-910f-ea314e14ba37.png)
+<a href="../assets/drafts/dd2ebb04-aaf3-477a-910f-ea314e14ba37.png"><img src="../assets/drafts/dd2ebb04-aaf3-477a-910f-ea314e14ba37.png" alt="clip-20261207-002856-327.png" width="600"></a>
 
 </details>
 
@@ -4630,7 +4686,7 @@ AI를 얼마나 많이 알고 있느냐보다 AI를 활용해서 무엇을 만�
 뭔가 만드는 즐거움이 저를 기쁘게 합니다.
 
 
-![clip-20261207-221325-224.png](../assets/drafts/837f9257-7c9d-4b4d-a118-01409b4a29d1.png)
+<a href="../assets/drafts/837f9257-7c9d-4b4d-a118-01409b4a29d1.png"><img src="../assets/drafts/837f9257-7c9d-4b4d-a118-01409b4a29d1.png" alt="clip-20261207-221325-224.png" width="600"></a>
 
 </details>
 
@@ -4698,13 +4754,19 @@ AI가 선택지를 늘려주는 기술이라면 인간에게 필요한 능력은
 
 그리고 저 사람은 자기 설계 역량이 AI로 아직 대체 되지 않았고 시간이 필요하다는 사실에 감사해야 함. 공개 지식만으로 대응 가능한 영역은 AI딸깍이 평범한 사람은 이미 초월함.
 
-![clip-20261207-222012-836.png](../assets/drafts/82301dd3-5327-4757-bc9f-a60bf2429c0a.png)
+<details>
+<summary>🖼️ 첨부 이미지 4장 보기</summary>
 
-![clip-20261207-222022-237.png](../assets/drafts/7202afbf-f058-47fa-a6dc-8e3cf9237260.png)
+<a href="../assets/drafts/82301dd3-5327-4757-bc9f-a60bf2429c0a.png"><img src="../assets/drafts/82301dd3-5327-4757-bc9f-a60bf2429c0a.png" alt="clip-20261207-222012-836.png" width="600"></a>
 
-![clip-20261207-222026-666.png](../assets/drafts/e30bbbb3-7d98-435c-8d99-6b489a97e39c.png)
+<a href="../assets/drafts/7202afbf-f058-47fa-a6dc-8e3cf9237260.png"><img src="../assets/drafts/7202afbf-f058-47fa-a6dc-8e3cf9237260.png" alt="clip-20261207-222022-237.png" width="552"></a>
 
-![clip-20261207-222030-967.png](../assets/drafts/bc96fa68-b51a-4e1a-b399-245890e2bf36.png)
+<a href="../assets/drafts/e30bbbb3-7d98-435c-8d99-6b489a97e39c.png"><img src="../assets/drafts/e30bbbb3-7d98-435c-8d99-6b489a97e39c.png" alt="clip-20261207-222026-666.png" width="600"></a>
+
+<a href="../assets/drafts/bc96fa68-b51a-4e1a-b399-245890e2bf36.png"><img src="../assets/drafts/bc96fa68-b51a-4e1a-b399-245890e2bf36.png" alt="clip-20261207-222030-967.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -5185,7 +5247,7 @@ AI로 새로운 분야를 시도해보면서
 본인도 같이 경험치를 쌓고 싶으시다면  
 한 번 써보시면 좋을 것 같습니다.
 
-![clip-20261211-221750-432.png](../assets/drafts/b50bbc29-c631-4f0f-aaa4-d9c3610a3258.png)
+<a href="../assets/drafts/b50bbc29-c631-4f0f-aaa4-d9c3610a3258.png"><img src="../assets/drafts/b50bbc29-c631-4f0f-aaa4-d9c3610a3258.png" alt="clip-20261211-221750-432.png" width="600"></a>
 
 </details>
 
@@ -5210,7 +5272,7 @@ https://hscity.go.kr/www/ai/searchAI.do
 일간 5만5천명 정도 쓴다 가정하고, 시맨틱 캐시 히트률 90% 정도 산정하고 통상 500토큰 아웃풋 나온다고 가정해도 월 87만원이면 퉁쳐지는 서비스일 듯합니다.  
 일정량 질의 데이터가 쌓인다치면 그냥 임베딩으로만 돌리고 시멘틱 캐시 히트률 100%로도 올려버리고 운영할 수도 있겠네요.
 
-![clip-20261211-224552-442.png](../assets/drafts/8b937512-41e4-4664-9252-f61eaeeacefb.png)
+<a href="../assets/drafts/8b937512-41e4-4664-9252-f61eaeeacefb.png"><img src="../assets/drafts/8b937512-41e4-4664-9252-f61eaeeacefb.png" alt="clip-20261211-224552-442.png" width="600"></a>
 
 </details>
 
@@ -5332,6 +5394,8 @@ AI가 빨라질수록 방향을 정하는 사람의 판단이 더 중요해지�
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 51933f48-9a20-4d42-90a1-c222d313d453 -->
 <details>
 <summary><strong>프로그래머들이 AI를 쓰는 방법은 두 가지가 있습니다.</strong></summary>
@@ -5344,3 +5408,7 @@ AI가 빨라질수록 방향을 정하는 사람의 판단이 더 중요해지�
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[AI 목차](README.md)　|　[다음 · LLM →](llm-models/notes.md)
+<!-- /devtrack-footer -->

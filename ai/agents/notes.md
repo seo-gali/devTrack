@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # AI 에이전트
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **134**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · **AI 에이전트** · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
+<!-- /devtrack-header -->
 
 속성: AI
 
@@ -29,7 +37,7 @@ Anthropic Claude Code 총괄 Boris Cherny:
 1인 개발자가 루프 설계를 익히면  
 소규모 팀의 속도를 혼자서 낼 수 있게 됌.
 
-![image.png](../../assets/agents/image-084.png)
+<a href="../../assets/agents/image-084.png"><img src="../../assets/agents/image-084.png" alt="image.png" width="600"></a>
 
 하네스가 별게 없음
 
@@ -117,7 +125,7 @@ AI 에이전트가 불안정하다면
 모델보다 어디에서 구조가 무너졌는지  
 먼저 진단하는 시대가 되고 있습니다.
 
-![1785241869033.gif](../../assets/agents/1785241869033.gif)
+<a href="../../assets/agents/1785241869033.gif"><img src="../../assets/agents/1785241869033.gif" alt="1785241869033.gif" width="600"></a>
 
 ---
 
@@ -156,7 +164,7 @@ AI가 원하는 결과를 못 내는 이유는
 모델보다 어느 레이어가 부족한지  
 잘못 진단했기 때문인 경우도 많습니다.
 
-![image.png](../../assets/agents/image-086.png)
+<a href="../../assets/agents/image-086.png"><img src="../../assets/agents/image-086.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -527,7 +535,7 @@ CLAUDE.md가 규칙을 설정 → Skills가 전문성을 제공 → Hooks가 품
 
 현재 설정에서 어떤 레이어가 누락되어 있나요?
 
-![image.png](../../assets/agents/image-088.png)
+<a href="../../assets/agents/image-088.png"><img src="../../assets/agents/image-088.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -674,7 +682,7 @@ Claude는 여전히 루프를 직접 구축하게 만든다
 
 당신의 설정은 실제로 어떤 걸 실행 중인가?
 
-![image.png](../../assets/agents/image-089.png)
+<a href="../../assets/agents/image-089.png"><img src="../../assets/agents/image-089.png" alt="image.png" width="475"></a>
 
 ---
 
@@ -724,7 +732,7 @@ Claude는 여전히 루프를 직접 구축하게 만든다
 
 또한 에이전트 토큰이 실행 중에 실제로 어디로 가는지에 대한 전체 분석을 작성했으며, 컨텍스트 회계, 위 전략, 벤치마크를 자세히 다루었고, TrueForge가 이 작업을 함께 진행하는 데 도움을 주었습니다.
 
-![image.png](../../assets/agents/image-091.png)
+<a href="../../assets/agents/image-091.png"><img src="../../assets/agents/image-091.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -816,7 +824,7 @@ Claude를 5명의 AI 고문으로 바꾸어 최종 답변 하나를 내리기 �
 <summary><strong>하네스 엔지니어링이란 무엇인가, 시각적으로 설명.</strong></summary>
 
 
-![image.png](../../assets/agents/image-093.png)
+<a href="../../assets/agents/image-093.png"><img src="../../assets/agents/image-093.png" alt="image.png" width="600"></a>
 
 에이전트 하네스는 어떻게 작동하나요?
 
@@ -854,7 +862,7 @@ LLM은 추론하고 텍스트를 생성할 수 있지만, 그것만으로는 신
 
 LLM에서 멀어질수록 올바른 정보를 검색하고 컨텍스트로 다시 가져오기 위해 더 많은 인프라가 필요합니다.
 
-![image.png](../../assets/agents/image-094.png)
+<a href="../../assets/agents/image-094.png"><img src="../../assets/agents/image-094.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -878,7 +886,7 @@ Archify 스킬 세트를 바로 이 지점에서 사용하게 되는 거예요.
 
 그 다음에 이 출력을 LLM에 주고 계획을 세우게 할 수 있어요.
 
-![image.png](../../assets/agents/image-095.png)
+<a href="../../assets/agents/image-095.png"><img src="../../assets/agents/image-095.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -1003,7 +1011,7 @@ make rebuild - 로그에서 전체 인덱스가 8초 만에 복구
 
 그래프가 잘못됐을 때 고치지 않아. 수정 사항을 추가하고 로그가 실수를 투표로 이기게 내버려둬
 
-![image.png](../../assets/agents/image-096.png)
+<a href="../../assets/agents/image-096.png"><img src="../../assets/agents/image-096.png" alt="image.png" width="503"></a>
 
 ---
 
@@ -1389,7 +1397,7 @@ https://github.com/morluto/rea/blob/main/README_ko.md
 
 분석 대상은 네이티브 바이너리, JavaScript, Electron 앱, .NET 어셈블리, 웹사이트, Android APK, 펌웨어, EVM 바이트코드 등등등 무진장 넓음.
 
-![HUMbmO9bcAA55sD.jpg](../../assets/drafts/4e731f3a-eadb-41cc-a925-f27a608c2216.jpg)
+<a href="../../assets/drafts/4e731f3a-eadb-41cc-a925-f27a608c2216.jpg"><img src="../../assets/drafts/4e731f3a-eadb-41cc-a925-f27a608c2216.jpg" alt="HUMbmO9bcAA55sD.jpg" width="600"></a>
 
 </details>
 
@@ -1450,9 +1458,15 @@ Claude Code에게 양식을 구현하라고 요청한다면, 이를 구축하고
 
 대기업에 계시다면, 규제 장애물 때문에 마지막 단계를 수행할 수 없겠지만, 여전히 SDLC의 90%를 극적으로 가속화할 수 있습니다.
 
-![image.png](../../assets/drafts/d5bcb8b2-947f-45b7-8960-bdaa3c5a528e.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../../assets/drafts/fd7d0cf0-a22e-470f-a73b-d9da566a9473.png)
+<a href="../../assets/drafts/d5bcb8b2-947f-45b7-8960-bdaa3c5a528e.png"><img src="../../assets/drafts/d5bcb8b2-947f-45b7-8960-bdaa3c5a528e.png" alt="image.png" width="568"></a>
+
+<a href="../../assets/drafts/fd7d0cf0-a22e-470f-a73b-d9da566a9473.png"><img src="../../assets/drafts/fd7d0cf0-a22e-470f-a73b-d9da566a9473.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -1570,19 +1584,25 @@ VS Code·데스크톱에서 200K 넘는 대화 놔두면 미리 요약해둠
 
 에이전트 오래 돌리면서 엉뚱한 폴더 건드릴까 불안했던 분들한테 좋겠네요.
 
-![image.png](../../assets/drafts/c4eade01-bf97-4a20-9db1-5f0692d41830.png)
+<details>
+<summary>🖼️ 첨부 이미지 7장 보기</summary>
 
-![image.png](../../assets/drafts/dc9dfb42-e252-41aa-a228-5227df541c23.png)
+<a href="../../assets/drafts/c4eade01-bf97-4a20-9db1-5f0692d41830.png"><img src="../../assets/drafts/c4eade01-bf97-4a20-9db1-5f0692d41830.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/drafts/3664fd05-2f70-47b5-8ac7-9be69d273658.png)
+<a href="../../assets/drafts/dc9dfb42-e252-41aa-a228-5227df541c23.png"><img src="../../assets/drafts/dc9dfb42-e252-41aa-a228-5227df541c23.png" alt="image.png" width="566"></a>
 
-![image.png](../../assets/drafts/5b3c5262-29ff-4e14-a5d9-3721f4ded44b.png)
+<a href="../../assets/drafts/3664fd05-2f70-47b5-8ac7-9be69d273658.png"><img src="../../assets/drafts/3664fd05-2f70-47b5-8ac7-9be69d273658.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/drafts/73fb01a9-21ad-4ebe-b35f-ffe055b3e1d8.png)
+<a href="../../assets/drafts/5b3c5262-29ff-4e14-a5d9-3721f4ded44b.png"><img src="../../assets/drafts/5b3c5262-29ff-4e14-a5d9-3721f4ded44b.png" alt="image.png" width="572"></a>
 
-![image.png](../../assets/drafts/816bbdb3-92a7-4fc7-8c1e-55bfbd89d819.png)
+<a href="../../assets/drafts/73fb01a9-21ad-4ebe-b35f-ffe055b3e1d8.png"><img src="../../assets/drafts/73fb01a9-21ad-4ebe-b35f-ffe055b3e1d8.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/drafts/b59db926-8079-438e-a455-faf06956e104.png)
+<a href="../../assets/drafts/816bbdb3-92a7-4fc7-8c1e-55bfbd89d819.png"><img src="../../assets/drafts/816bbdb3-92a7-4fc7-8c1e-55bfbd89d819.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/b59db926-8079-438e-a455-faf06956e104.png"><img src="../../assets/drafts/b59db926-8079-438e-a455-faf06956e104.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -1622,7 +1642,7 @@ agent들의 상태를 파악할 수 있게 해줘요.
 
 4년을 공부했지만 지금 솔직히 가장 강력한 워크플로우는 그록봇에서 닥터에그봇과 엔지니어링 리드봇으로 pstack 쓰는게 최고로 쉽고 강력하다.
 
-![image.png](../../assets/drafts/9b417907-e247-4d59-8b63-cb3ecc332448.png)
+<a href="../../assets/drafts/9b417907-e247-4d59-8b63-cb3ecc332448.png"><img src="../../assets/drafts/9b417907-e247-4d59-8b63-cb3ecc332448.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1645,7 +1665,7 @@ agent들의 상태를 파악할 수 있게 해줘요.
 
 오늘 저는 제 에이전트가 프로비저닝한 AWS 플릿에서 Blender 에셋과 GPU 플레이테스트를 포함해 세 개의 @EpicGames  언리얼 엔진 게임을 구축하고 있습니다 🤯. Devin이 작동 방식을 보여주는 이 다이어그램을 만들었어요:
 
-![image.png](../../assets/drafts/facc419b-b59a-4b42-a536-f8de8e1ca715.png)
+<a href="../../assets/drafts/facc419b-b59a-4b42-a536-f8de8e1ca715.png"><img src="../../assets/drafts/facc419b-b59a-4b42-a536-f8de8e1ca715.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1921,7 +1941,7 @@ Alibaba Cloud의 Qoder도 UHP를 채택하여 HarnessRouter API를 통해 에이
 
 이 기사는 UHP, 로컬 설정, 작동하는 API 호출, 세션과 파일 작동 방식을 다룹니다.
 
-![image.png](../../assets/drafts/3def2bda-734c-420d-ac98-77faf9103494.png)
+<a href="../../assets/drafts/3def2bda-734c-420d-ac98-77faf9103494.png"><img src="../../assets/drafts/3def2bda-734c-420d-ac98-77faf9103494.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1945,7 +1965,7 @@ Alibaba Cloud의 Qoder도 UHP를 채택하여 HarnessRouter API를 통해 에이
 
 작성한 에이전트가 승인하는 에이전트가 되어선 안 돼요.
 
-![image.png](../../assets/drafts/aff2b0c1-2cad-43b9-b843-252def366b4b.png)
+<a href="../../assets/drafts/aff2b0c1-2cad-43b9-b843-252def366b4b.png"><img src="../../assets/drafts/aff2b0c1-2cad-43b9-b843-252def366b4b.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2254,7 +2274,7 @@ agent를 이용해 검증할 때 하지 말아야할 것: 같은 세션에 방�
 
 요즘은 비서든 코딩이든 다 AI 에이전트 하나로 묶어서 이야기하는데, 저는 비서와 코딩 에이전트를 나눠서 생각하고 구성하는 게 핵심이라고 봄. 비서도 하나가 아니라 여러 개로 나눠 두는 게 효율적이었음  
 
-![image.png](../../assets/drafts/7356dcf6-17ff-4b3f-ba92-f88821629e31.png)  
+<a href="../../assets/drafts/7356dcf6-17ff-4b3f-ba92-f88821629e31.png"><img src="../../assets/drafts/7356dcf6-17ff-4b3f-ba92-f88821629e31.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2273,7 +2293,7 @@ agent를 이용해 검증할 때 하지 말아야할 것: 같은 세션에 방�
 
 opus는 생각하고, sonnet은 실행합니다  
 
-![image.png](../../assets/drafts/961fc6ea-eb12-4894-84c3-9aa620d3d8a6.png)  
+<a href="../../assets/drafts/961fc6ea-eb12-4894-84c3-9aa620d3d8a6.png"><img src="../../assets/drafts/961fc6ea-eb12-4894-84c3-9aa620d3d8a6.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2327,7 +2347,7 @@ opus는 생각하고, sonnet은 실행합니다
 
 메시지에 대한 그들의 조언은 조용히 시작해서 시간이 지나며 당신의 관심을 더 얻으라는 것이며, 적절한 양을 찾기 위해 평가를 사용하라는 것입니다.  
 
-![image.png](../../assets/drafts/fd003269-d3ef-4cca-a96b-5bdbda6b8bc0.png)  
+<a href="../../assets/drafts/fd003269-d3ef-4cca-a96b-5bdbda6b8bc0.png"><img src="../../assets/drafts/fd003269-d3ef-4cca-a96b-5bdbda6b8bc0.png" alt="image.png" width="565"></a>
 
 </details>
 
@@ -2343,7 +2363,7 @@ opus는 생각하고, sonnet은 실행합니다
 
 https://anthropic-partners.skilljar.com/path/claude-fde  
 
-![image.png](../../assets/drafts/a643a821-379e-441c-89d0-192a6b1d1e6b.png)  
+<a href="../../assets/drafts/a643a821-379e-441c-89d0-192a6b1d1e6b.png"><img src="../../assets/drafts/a643a821-379e-441c-89d0-192a6b1d1e6b.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2473,7 +2493,7 @@ GitHub 저장소: http://github.com/truefoundry/trueforge
 또한 동일한 14개 작업에서 세 하네스를 비교한 벤치마크도 있는데, TrueForge는 Claude Managed Agents가 사용한 토큰의 약 40%로 같은 답에 도달했습니다.  
 
 
-![image.png](../../assets/drafts/eb9f9d2f-e1d5-4a22-8485-3a3783d80b72.png)  
+<a href="../../assets/drafts/eb9f9d2f-e1d5-4a22-8485-3a3783d80b72.png"><img src="../../assets/drafts/eb9f9d2f-e1d5-4a22-8485-3a3783d80b72.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2736,9 +2756,15 @@ AI 에이전트를 활용할 때는 합리적이라고 느끼는 수준보다 �
 
 가까운 시일 내에 프로젝트 하나를 선택하세요. 너무 큰 프로젝트라고 생각해 미뤄 왔던 것이라면 더욱 좋구요.  
 
-![clip-20261203-000427-007.png](../../assets/drafts/27161ec3-a1cf-4b4a-8edf-9c4339ef677d.png)  
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![clip-20261203-000433-661.png](../../assets/drafts/eb4ff901-ba8a-4e33-a99d-3769695a2193.png)  
+<a href="../../assets/drafts/27161ec3-a1cf-4b4a-8edf-9c4339ef677d.png"><img src="../../assets/drafts/27161ec3-a1cf-4b4a-8edf-9c4339ef677d.png" alt="clip-20261203-000427-007.png" width="600"></a>
+
+<a href="../../assets/drafts/eb4ff901-ba8a-4e33-a99d-3769695a2193.png"><img src="../../assets/drafts/eb4ff901-ba8a-4e33-a99d-3769695a2193.png" alt="clip-20261203-000433-661.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -3014,7 +3040,7 @@ Terminal-Bench 4의 결과는 다음과 같았다
 
 여기서는 원칙적으로 “컨텍스트 윈도우를 지키고, 에이전트의 추론에 맡기자”는 점을 기억해 줬으면 한다
 
-![image.png](../../assets/drafts/3b0022fd-940b-488d-9d3d-9acf75d2c11a.png)
+<a href="../../assets/drafts/3b0022fd-940b-488d-9d3d-9acf75d2c11a.png"><img src="../../assets/drafts/3b0022fd-940b-488d-9d3d-9acf75d2c11a.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3070,7 +3096,7 @@ Terminal-Bench 4의 결과는 다음과 같았다
 
 데모는 앞의 두 계층에서 멈춥니다. 실제 운영은 세 번째 계층에서 이뤄집니다.
 
-![tweet_2128505981051048441.gif](../../assets/drafts/c43cbf03-1194-434d-90b1-5d944f4c8d26.gif)
+<a href="../../assets/drafts/c43cbf03-1194-434d-90b1-5d944f4c8d26.gif"><img src="../../assets/drafts/c43cbf03-1194-434d-90b1-5d944f4c8d26.gif" alt="tweet_2128505981051048441.gif" width="480"></a>
 
 </details>
 
@@ -3119,7 +3145,7 @@ Terminal-Bench 4의 결과는 다음과 같았다
 4. 안전한 원격·로컬 하이브리드 접근 (Tailscale + VPS): VPS에 띄운 n8n이나 에이전트 관리 화면, 로컬 개발 환경·노트 저장소 간 통신을 Tailscale 사설망으로 묶어 외부 인터넷에 불필요한 포트를 열지 않고도 안전하게 제어할 수 있습니다.
 
 
-![image.png](../../assets/drafts/fb5ac99c-fe79-46b3-a492-5d3a530fcaa3.png)
+<a href="../../assets/drafts/fb5ac99c-fe79-46b3-a492-5d3a530fcaa3.png"><img src="../../assets/drafts/fb5ac99c-fe79-46b3-a492-5d3a530fcaa3.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3244,15 +3270,21 @@ OpenClaw 는 가장 잘 알려진 도구 중 하나이며, 확실히 가장 큰 
 
 
 
-![clip-20261206-220746-289.png](../../assets/drafts/a9c86263-d531-4b24-b440-7127b40c6ff0.png)
+<details>
+<summary>🖼️ 첨부 이미지 5장 보기</summary>
 
-![clip-20261206-220950-942.png](../../assets/drafts/18526038-fb9f-49c3-8601-36524ef6cb43.png)
+<a href="../../assets/drafts/a9c86263-d531-4b24-b440-7127b40c6ff0.png"><img src="../../assets/drafts/a9c86263-d531-4b24-b440-7127b40c6ff0.png" alt="clip-20261206-220746-289.png" width="600"></a>
 
-![clip-20261206-220953-096.png](../../assets/drafts/17135cd8-8c16-4d0e-9fe3-d548c2c6c244.png)
+<a href="../../assets/drafts/18526038-fb9f-49c3-8601-36524ef6cb43.png"><img src="../../assets/drafts/18526038-fb9f-49c3-8601-36524ef6cb43.png" alt="clip-20261206-220950-942.png" width="600"></a>
 
-![clip-20261206-221025-237.png](../../assets/drafts/9be1d0c7-6f3c-4c0b-885e-2c9300097233.png)
+<a href="../../assets/drafts/17135cd8-8c16-4d0e-9fe3-d548c2c6c244.png"><img src="../../assets/drafts/17135cd8-8c16-4d0e-9fe3-d548c2c6c244.png" alt="clip-20261206-220953-096.png" width="600"></a>
 
-![clip-20261206-221045-654.png](../../assets/drafts/d18c439b-3938-4ec9-9785-9f4dc866a578.png)
+<a href="../../assets/drafts/9be1d0c7-6f3c-4c0b-885e-2c9300097233.png"><img src="../../assets/drafts/9be1d0c7-6f3c-4c0b-885e-2c9300097233.png" alt="clip-20261206-221025-237.png" width="600"></a>
+
+<a href="../../assets/drafts/d18c439b-3938-4ec9-9785-9f4dc866a578.png"><img src="../../assets/drafts/d18c439b-3938-4ec9-9785-9f4dc866a578.png" alt="clip-20261206-221045-654.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -3292,7 +3324,7 @@ OpenClaw 는 가장 잘 알려진 도구 중 하나이며, 확실히 가장 큰 
 
 일단 작동하는 가장 단순한 것부터 시작하세요. 실제 에이전트는 대부분 이 패턴 중 두세 가지를 조합한 것입니다.
 
-![tweet_2129234668159467830.gif](../../assets/drafts/637c0fea-f675-4f13-82a6-bd537c158bbe.gif)
+<a href="../../assets/drafts/637c0fea-f675-4f13-82a6-bd537c158bbe.gif"><img src="../../assets/drafts/637c0fea-f675-4f13-82a6-bd537c158bbe.gif" alt="tweet_2129234668159467830.gif" width="480"></a>
 
 </details>
 
@@ -4064,7 +4096,7 @@ CI 게이트, 재현 가능한 빌드, 샌드박스, 빠른 테스트가 있어�
 AI 시대의 실력은 코딩이 아닙니다. 원하는 게 있으면 말로 설명하세요.  
 내가 원하는 것을 잘 기획하고 설명할 수만 있으면 됩니다
 
-![clip-20261209-013335-585.png](../../assets/drafts/350e7dff-4a50-4e9e-99bb-87252e3a185d.png)
+<a href="../../assets/drafts/350e7dff-4a50-4e9e-99bb-87252e3a185d.png"><img src="../../assets/drafts/350e7dff-4a50-4e9e-99bb-87252e3a185d.png" alt="clip-20261209-013335-585.png" width="369"></a>
 
 </details>
 
@@ -4086,7 +4118,7 @@ http://freeapi.so 에서 사용해 보세요
 참고로, 저희도 오픈소스예요! 한번 확인해 보세요:  
 https://github.com/monid-ai/monid
 
-![clip-20261209-014145-842.png](../../assets/drafts/acb66176-5edd-4909-8af4-a12f643f391f.png)
+<a href="../../assets/drafts/acb66176-5edd-4909-8af4-a12f643f391f.png"><img src="../../assets/drafts/acb66176-5edd-4909-8af4-a12f643f391f.png" alt="clip-20261209-014145-842.png" width="600"></a>
 
 </details>
 
@@ -4119,7 +4151,7 @@ https://github.com/monid-ai/monid
 
 각 계층은 바로 아래 계층을 감쌉니다. 그래프는 루프로 이루어지고, 루프는 하네스를 실행하며, 하네스는 컨텍스트를 구성하고, 컨텍스트는 여러분의 프롬프트를 담습니다.
 
-![tweet_2130314286291366274.gif](../../assets/drafts/00db26eb-11f0-47a4-bb1f-f54a667f9449.gif)
+<a href="../../assets/drafts/00db26eb-11f0-47a4-bb1f-f54a667f9449.gif"><img src="../../assets/drafts/00db26eb-11f0-47a4-bb1f-f54a667f9449.gif" alt="tweet_2130314286291366274.gif" width="480"></a>
 
 </details>
 
@@ -4130,13 +4162,19 @@ https://github.com/monid-ai/monid
 
 AI에이전트를 잘 작동하게 만드는 장치라는 걸 배웠네요.
 
-![clip-20261209-190905-959.png](../../assets/drafts/dcfb6757-fd54-4c8d-aa8b-3193c5338e8f.png)
+<details>
+<summary>🖼️ 첨부 이미지 4장 보기</summary>
 
-![clip-20261209-190910-569.png](../../assets/drafts/350bc822-c12b-4219-ac92-f34ec57d63cb.png)
+<a href="../../assets/drafts/dcfb6757-fd54-4c8d-aa8b-3193c5338e8f.png"><img src="../../assets/drafts/dcfb6757-fd54-4c8d-aa8b-3193c5338e8f.png" alt="clip-20261209-190905-959.png" width="600"></a>
 
-![clip-20261209-190914-446.png](../../assets/drafts/6a483bed-9bdd-4e90-a681-ee5e46001753.png)
+<a href="../../assets/drafts/350bc822-c12b-4219-ac92-f34ec57d63cb.png"><img src="../../assets/drafts/350bc822-c12b-4219-ac92-f34ec57d63cb.png" alt="clip-20261209-190910-569.png" width="600"></a>
 
-![clip-20261209-190918-889.png](../../assets/drafts/78915c6c-4a4f-421f-9b73-667428c79611.png)
+<a href="../../assets/drafts/6a483bed-9bdd-4e90-a681-ee5e46001753.png"><img src="../../assets/drafts/6a483bed-9bdd-4e90-a681-ee5e46001753.png" alt="clip-20261209-190914-446.png" width="600"></a>
+
+<a href="../../assets/drafts/78915c6c-4a4f-421f-9b73-667428c79611.png"><img src="../../assets/drafts/78915c6c-4a4f-421f-9b73-667428c79611.png" alt="clip-20261209-190918-889.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -4264,7 +4302,7 @@ Claude를 좋아하는 사람들은 사람 말뜻을 잘 알아듣고, 인간미
 
 제가 새 프로그래밍 언어를 만드는 이유도 바로 이거예요. 어떤 언어를 선택하느냐는 에이전트 하네스의 한 형태니까요.
 
-![clip-20261211-222745-911.png](../../assets/drafts/a7e11ccc-229d-4e97-8bc9-b3bf990d3693.png)
+<a href="../../assets/drafts/a7e11ccc-229d-4e97-8bc9-b3bf990d3693.png"><img src="../../assets/drafts/a7e11ccc-229d-4e97-8bc9-b3bf990d3693.png" alt="clip-20261211-222745-911.png" width="600"></a>
 
 </details>
 
@@ -4395,11 +4433,13 @@ HarnessMM은 한 번만 계획을 세우고, 그 계획을 "파일이 존재한�
 
 같은 방식으로 버그 수정도 알아서 돌아가게 할 수 있다. 전
 
-![tweet_2131474981444038766.gif](../../assets/drafts/89ba63c9-8af1-4d3b-b671-3e2e0e582c95.gif)
+<a href="../../assets/drafts/89ba63c9-8af1-4d3b-b671-3e2e0e582c95.gif"><img src="../../assets/drafts/89ba63c9-8af1-4d3b-b671-3e2e0e582c95.gif" alt="tweet_2131474981444038766.gif" width="480"></a>
 
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 143e0328-7787-4d75-90a5-2e17292fff5b -->
 <details>
 <summary><strong>AI에이전트로 개발하다보니 AI가 매 테스트마다 격리된 DB 만들어서 SSD 수명 초고속 단축중이었음</strong></summary>
@@ -4409,3 +4449,7 @@ HarnessMM은 한 번만 계획을 세우고, 그 계획을 "파일이 존재한�
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[AI 목차](../README.md)　|　[← 이전 · AX](../AX/notes.md)　|　[다음 · MCP&Skill →](../mcp-skill/notes.md)
+<!-- /devtrack-footer -->

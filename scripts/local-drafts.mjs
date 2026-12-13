@@ -1,8 +1,9 @@
-import { createHash } from 'node:crypto';
+import { createHash, randomUUID } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
-import { existsSync, lstatSync, mkdirSync, readFileSync, realpathSync, appendFileSync, unlinkSync } from 'node:fs';
+import { existsSync, lstatSync, mkdirSync, readFileSync, realpathSync, appendFileSync, unlinkSync, writeFileSync, renameSync } from 'node:fs';
 import { dirname, isAbsolute, relative, resolve, sep, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { bodyOf, formatImages, markdownLines, navigation, withNavigation } from './note-layout.mjs';
 
 const decoder = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true });
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -62,36 +63,13 @@ function difference(path, actual, expected) {
   return location(path, actual, offset);
 }
 
-function markdownLines(lines) {
-  const structural = /^\s*(?:>|#{1,6}(?:\s|$)|[-+*]\s|\d{1,9}[.)]\s|\[[^\]]+\]:|<(?=[!/?a-z])|!\[|(?:[-*_]{3,}|=+)\s*$)/i;
-  const tableRule = /^\s*\|?\s*:?-+:?\s*(?:\|\s*:?-+:?\s*)*\|?\s*$/;
-  const protectedLines = new Set();
-  let fence = null;
-  for (const [index, line] of lines.entries()) {
-    const syntax = line.replace(/^(?: {0,3}>\s?)+/, '').replace(/^ {0,3}(?:[-+*]|\d{1,9}[.)])\s+/, '');
-    const marker = syntax.match(/^ *(~{3,}|\x60{3,})(.*)$/);
-    if (fence || marker) {
-      protectedLines.add(index);
-      if (!fence) fence = marker[1];
-      else if (marker && marker[1][0] === fence[0] && marker[1].length >= fence.length && !marker[2].trim()) fence = null;
-    }
-    if (/^(?: {4}| {0,3}\t)/.test(line)) protectedLines.add(index);
-    if (line.includes('|') && tableRule.test(line) && index > 0) {
-      protectedLines.add(index - 1);
-      for (let next = index; next < lines.length && lines[next].includes('|'); next++) protectedLines.add(next);
-    }
-  }
-  const isProse = index => !!lines[index]?.trim() && !protectedLines.has(index) && !structural.test(lines[index]);
-  return { protectedLines, isProse };
-}
-
 function plainTitle(content, images) {
   const line = content.split(/\r\n|\n|\r/).find(value => value.trim() && !/^\s*!\[/.test(value));
   return line?.trim().replace(/^#{1,6}\s+/, '').slice(0, 100) ||
     (images.size ? '이미지 메모' : '기술 메모');
 }
 
-export function renderDraft(draft, notePath) {
+export function renderDraft(draft, notePath, attachments = new Map()) {
   const pieces = draft.content.split(/(\r\n|\n|\r)/);
   const lines = pieces.filter((_, i) => i % 2 === 0);
   const { protectedLines, isProse } = markdownLines(lines);
@@ -111,8 +89,13 @@ export function renderDraft(draft, notePath) {
   }
   const title = draft.title.trim() ? draft.title : plainTitle(draft.content, images);
   const escaped = title.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+  const body = formatImages(notePath,pieces,protectedLines,asset => {
+    if (!images.has(asset)) return;
+    if (!attachments.has(asset)) attachments.set(asset,localFile(asset));
+    return attachments.get(asset);
+  });
   return { images, block: bytes(marker(draft.id)+'\n<details>\n<summary><strong>'+escaped+
-    '</strong></summary>\n\n'+pieces.join('')+'\n\n</details>\n\n---\n') };
+    '</strong></summary>\n\n'+body+'\n\n</details>\n\n---\n') };
 }
 
 export function appendBlocks(before, blocks) {
@@ -145,9 +128,9 @@ export function readBatch() {
       (draft.title.trim() || draft.content.trim()) && typeof draft.createdAt === 'string' &&
       Number.isFinite(Date.parse(draft.createdAt)), at+': 제목·본문·작성 시각을 확인하세요. ID '+draft.id);
     fingerprints.set(draft.id, sha256(JSON.stringify([draft.category,draft.title,draft.content,draft.createdAt])));
-    const rendered = renderDraft(draft, target);
+    const rendered = renderDraft(draft, target, images);
     for (const path of rendered.images) {
-      const image = localFile(path);
+      const image = images.get(path) ?? localFile(path);
       check(image?.length, at+': 첨부 이미지가 없습니다. '+path);
       images.set(path, image);
     }
@@ -166,7 +149,20 @@ function newNoteHeader(note) {
   return bytes('# '+category.split('-').map(s => s.charAt(0).toUpperCase()+s.slice(1)).join(' ')+'\n');
 }
 
+function appendNote(path, before, blocks, pages) {
+  const original = text(before ?? newNoteHeader(path));
+  const body = bodyOf(original);
+  if (body!==original) check(withNavigation(path,body,pages)===original,
+    path+': 내비게이션이 다릅니다. layout으로 확인하세요.');
+  if (!blocks.length) return before;
+  const appended = text(appendBlocks(bytes(body),blocks));
+  const result = withNavigation(path,appended,pages);
+  check(bodyOf(result)===appended, path+': 기존 본문 또는 추가 토글 불일치');
+  return bytes(result);
+}
+
 function planBatch(batch, head) {
+  const pages = navigation();
   const locations = new Map();
   for (const path of batch.map.values()) {
     const source = localFile(path);
@@ -204,9 +200,8 @@ function planBatch(batch, head) {
       else check(committed.subarray(oldOffset,oldOffset+block.length).equals(block),
         location(path,committed,oldOffset)+': 커밋된 토글과 초안이 다릅니다. ID '+id);
     }
-    const start = before ?? newNoteHeader(path);
-    const after = appendBlocks(start, pending);
-    const staged = appendBlocks(committed ?? newNoteHeader(path), uncommitted);
+    const after = appendNote(path, before, pending, pages);
+    const staged = appendNote(path, committed, uncommitted, pages);
     plan.set(path, { before, after, committed, staged, kind:'note' });
     if (!committed) {
       const root = path.split('/')[0], readme = root+'/README.md';
@@ -237,8 +232,9 @@ function verify(plan, current = key => localFile(key)) {
     const actual = current(path);
     const expected = item.after;
     check(actual, path+': 파일 누락');
-    if (item.before && !actual.subarray(0,item.before.length).equals(item.before)) {
-      throw new Error(difference(path,actual,item.before)+': 처리 전 바이트가 훼손됐습니다.');
+    const content = data => item.kind==='note' ? bytes(bodyOf(text(data))) : data;
+    if (item.before && !content(actual).subarray(0,content(item.before).length).equals(content(item.before))) {
+      throw new Error(difference(path,content(actual),content(item.before))+': 처리 전 바이트가 훼손됐습니다.');
     }
     check(actual.equals(expected), difference(path,actual,expected)+': 반영 바이트 불일치');
   }
@@ -248,6 +244,37 @@ function requireSnapshot(batch) {
   if (!equal(localFile('drafts.json'),batch.snapshot)) throw new SnapshotChanged('drafts.json이 변경됐습니다.');
 }
 
+function replaceNote(path, before, after) {
+  const tmp = path+'.'+randomUUID()+'.tmp';
+  try {
+    writeFileSync(tmp,after,{flag:'wx'});
+    check(equal(localFile(tmp),after), path+': 임시 파일 검증 실패');
+    check(equal(localFile(path),before), path+': 저장 직전 원본이 변경됐습니다.');
+    renameSync(tmp,path);
+  } finally {
+    if (existsSync(tmp)) unlinkSync(tmp);
+  }
+}
+
+function layout(write) {
+  const pages = navigation();
+  const changes = [];
+  for (const path of pages.keys()) {
+    const before = localFile(path);
+    check(before,path+': 목차 대상 문서 누락');
+    const body = bodyOf(text(before));
+    const after = bytes(withNavigation(path,body,pages));
+    check(bodyOf(text(after))===body,path+': 내비게이션 외 변경');
+    if (!equal(before,after)) changes.push({path,before,after});
+  }
+  console.log('목차 '+pages.size+'개 · 내비게이션 갱신 대상 '+changes.length+'개');
+  if (!write && changes.length) throw new Error(changes.map(x=>x.path).join('\n'));
+  for (const {path,before,after} of changes) {
+    replaceNote(path,before,after);
+    check(equal(localFile(path),after),path+': 저장 결과 불일치');
+  }
+}
+
 function apply(batch, plan) {
   requireSnapshot(batch);
   for (const [path, item] of plan) check(equal(localFile(path),item.before), path+': 계획 이후 변경됐습니다.');
@@ -255,7 +282,8 @@ function apply(batch, plan) {
     if (equal(item.before,item.after)) continue;
     check(equal(localFile(path),item.before), path+': 반영 중 다른 작업이 파일을 변경했습니다.');
     mkdirSync(dirname(path),{recursive:true});
-    appendFileSync(path,item.after.subarray(item.before?.length??0),{flag:item.before?'a':'ax'});
+    if (item.kind==='note' && item.before) replaceNote(path,item.before,item.after);
+    else appendFileSync(path,item.after.subarray(item.before?.length??0),{flag:item.before?'a':'ax'});
   }
   verify(plan);
 }
@@ -341,10 +369,12 @@ function publish(batch, plan, head, remote) {
 function main() {
   const [mode='plan',...rest] = process.argv.slice(2);
   const base = mode==='verify' && rest.length===2 && rest[0]==='--base' ? rest[1] : null;
-  check(['plan','apply','verify','publish'].includes(mode) && (!rest.length || base),
-    '사용법: node scripts/local-drafts.mjs plan|apply|verify|publish (verify는 --base <커밋> 선택 가능)');
+  const nav = mode==='layout' && (!rest.length || (rest.length===1 && rest[0]==='--write'));
+  check(nav || (['plan','apply','verify','publish'].includes(mode) && (!rest.length || base)),
+    '사용법: node scripts/local-drafts.mjs plan|apply|verify [--base <커밋>]|publish|layout [--write]');
   const root = text(git(['rev-parse','--show-toplevel'])).trim();
   process.chdir(root);
+  if (nav) return layout(rest.length===1);
   let previous = null;
   for (;;) {
     const head = text(git(['rev-parse','HEAD'])).trim();

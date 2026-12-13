@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 ## 성능 / 트러블슈팅 / 병목 분석 (실제 장애 대응 능력)
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **39**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[시스템 설계 / 아키텍처](../architecture/notes.md) · **성능 / 트러블슈팅 / 병목 분석** · [데이터베이스 / 데이터 처리](../database/notes.md) · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · [인프라 / 운영 / DevOps](../infrastructure/notes.md) · [언어 / 런타임 / 기본 CS](../languages-cs/notes.md) · [메타 / 사고력 / 태도](../mindset/notes.md)
+<!-- /devtrack-header -->
 
 
 <details>
@@ -995,6 +1003,8 @@
 ---
 
 
+<a name="devtrack-latest"></a>
+
 <details>
 <summary><strong>39. [GraphQL N+1 문제의 심각성] GraphQL의 N+1 문제는 무엇이며, REST에서의 그것보다 왜 더 심각한가요?</strong></summary>
 
@@ -1025,6 +1035,7 @@ DB/데이터
 ---
 
 
-<!-- migration-navigation:start -->  
-[인터뷰 질문](../README.md)  
-<!-- migration-navigation:end -->
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인터뷰 목차](../README.md)　|　[← 이전 · 시스템 설계 / 아키텍처](../architecture/notes.md)　|　[다음 · 데이터베이스 / 데이터 처리 →](../database/notes.md)
+<!-- /devtrack-footer -->

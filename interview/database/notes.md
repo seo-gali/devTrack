@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 ## 데이터베이스 / 데이터 처리 (데이터 구조, 처리 전략)
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **32**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[시스템 설계 / 아키텍처](../architecture/notes.md) · [성능 / 트러블슈팅 / 병목 분석](../performance/notes.md) · **데이터베이스 / 데이터 처리** · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · [인프라 / 운영 / DevOps](../infrastructure/notes.md) · [언어 / 런타임 / 기본 CS](../languages-cs/notes.md) · [메타 / 사고력 / 태도](../mindset/notes.md)
+<!-- /devtrack-header -->
 
 
 <details>
@@ -886,6 +894,8 @@
 ---
 
 
+<a name="devtrack-latest"></a>
+
 <details>
 <summary><strong>32. [ORM의 N+1 병목] ORM에서 N+1 쿼리 문제를 어떻게 처리하나요?</strong></summary>
 
@@ -922,6 +932,7 @@ API/HTTP
 ---
 
 
-<!-- migration-navigation:start -->  
-[인터뷰 질문](../README.md)  
-<!-- migration-navigation:end -->
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인터뷰 목차](../README.md)　|　[← 이전 · 성능 / 트러블슈팅 / 병목 분석](../performance/notes.md)　|　[다음 · 백엔드 API 설계 / HTTP →](../api-http/notes.md)
+<!-- /devtrack-footer -->

@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # Programming Languages
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **23**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[백엔드](../backend/notes.md) · **프로그래밍 언어** · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
+<!-- /devtrack-header -->
 
 속성: Backend
 
@@ -828,6 +836,8 @@ WHERE를 빼먹은 UPDATE로 평생 잊지 못하게 됨.
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 04c353d0-7f70-4071-9a97-36eb29df3ebf -->
 <details>
 <summary><strong>자바 스프링 부트 개발자이신가요? 데이터베이스 엔티티를 REST API를 통해 직접 노출하지 마세요.</strong></summary>
@@ -911,3 +921,7 @@ DTO는 불필요한 보일러플레이트가 아닙니다. 안전하고 확장 �
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[개발 · 설계 목차](../README.md#development)　|　[← 이전 · 백엔드](../backend/notes.md)　|　[다음 · 데이터베이스 →](../database/notes.md)
+<!-- /devtrack-footer -->

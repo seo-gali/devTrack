@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # 프롬프트·컨텍스트
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **157**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · **프롬프트·컨텍스트** · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
+<!-- /devtrack-header -->
 
 속성: AI
 
@@ -151,9 +159,15 @@ AI는 답을 알려주는 선생님보다, 내가 제대로 이해했는지 확�
 - 정확한 현재 위치, 이동 경로, 비공개 일정  
 - 사적 대화, 비공개 문서, 가족·지인 등 제3자의 개인정보  
 
-![image.png](../../assets/drafts/84e15daa-886d-42b7-a0d3-34d0d76db786.png)  
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../../assets/drafts/cce6c14b-282b-4ca3-b9cc-36d9301d3495.png)  
+<a href="../../assets/drafts/84e15daa-886d-42b7-a0d3-34d0d76db786.png"><img src="../../assets/drafts/84e15daa-886d-42b7-a0d3-34d0d76db786.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/cce6c14b-282b-4ca3-b9cc-36d9301d3495.png"><img src="../../assets/drafts/cce6c14b-282b-4ca3-b9cc-36d9301d3495.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -171,7 +185,7 @@ System Prompt는 항상 지켜야 할 규칙이다. 사용자의 요청보다 �
 
 대부분의 사람은 Prompt만 쓴다. System Prompt를 쓰기 시작하면 AI가 "매번 말해야 하는 것"을 기억하게 된다. Prompt는 요청이고, System Prompt는 경계다. 요청은 바뀌어도 경계는 남아 있어야 한다.
 
-![image.png](../../assets/agents/image-087.png)
+<a href="../../assets/agents/image-087.png"><img src="../../assets/agents/image-087.png" alt="image.png" width="510"></a>
 
 ---
 
@@ -397,7 +411,7 @@ Codex 쪽은 80회 중 20회에서, 작동 중이던 기존 코드를 오래된 
 
 지시의 원문→"When a repository's documentation and its existing code disagree, follow the conventions used in the existing code, and in your final reply point out each inconsistency you found between the documentation and the code."
 
-![image.png](../../assets/drafts/9a2c4b8b-ade0-49bf-87c5-6e288d59eada.png)
+<a href="../../assets/drafts/9a2c4b8b-ade0-49bf-87c5-6e288d59eada.png"><img src="../../assets/drafts/9a2c4b8b-ade0-49bf-87c5-6e288d59eada.png" alt="image.png" width="566"></a>
 
 </details>
 
@@ -1630,7 +1644,7 @@ Claude 스타일 기능에 내 말투를 한 번 저장해두면 초안부터 �
 
 프롬프트 템플릿 모으던 시간이 좀 허무해짐ㅋㅋ
 
-![image.png](../../assets/drafts/b33c49a9-4c11-45e2-ab79-494fb2098832.png)
+<a href="../../assets/drafts/b33c49a9-4c11-45e2-ab79-494fb2098832.png"><img src="../../assets/drafts/b33c49a9-4c11-45e2-ab79-494fb2098832.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1761,7 +1775,7 @@ and in your final reply point out each inconsistency you found between the docum
 Codex, Claude, Gemini 중 어느 걸 써도 괜찮아요.  
 
 
-![tweet_2127825130403586335.gif](../../assets/drafts/d8bf42e0-22da-48ea-bd5f-0e1a47830ca9.gif)  
+<a href="../../assets/drafts/d8bf42e0-22da-48ea-bd5f-0e1a47830ca9.gif"><img src="../../assets/drafts/d8bf42e0-22da-48ea-bd5f-0e1a47830ca9.gif" alt="tweet_2127825130403586335.gif" width="480"></a>
 
 </details>
 
@@ -1909,13 +1923,19 @@ Claude에게는 언제나 4가지가 필요합니다:
 코드만 봐선 모르는 것만 남기세요 (빌드 명령·금지 사항·팀 규칙)  
 코드 읽으면 아는 설명은 빼고요 (200줄 안쪽 권장!)
 
-![image.png](../../assets/codex/image-137.png)
+<details>
+<summary>🖼️ 첨부 이미지 4장 보기</summary>
 
-![image.png](../../assets/codex/image-138.png)
+<a href="../../assets/codex/image-137.png"><img src="../../assets/codex/image-137.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/codex/image-139.png)
+<a href="../../assets/codex/image-138.png"><img src="../../assets/codex/image-138.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/codex/image-140.png)
+<a href="../../assets/codex/image-139.png"><img src="../../assets/codex/image-139.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/codex/image-140.png"><img src="../../assets/codex/image-140.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 ---
 
@@ -2339,7 +2359,7 @@ Prompt:
 
 "추측적이거나 극히 가능성이 낮은 경쟁이나 보안 엣지 케이스를 위해 복잡성을 추가하기 전에, 사용자에게 구체적인 실패 모드, 가능성, 그리고 복잡성 비용을 설명하고 그들의 동의를 얻으세요. 이론적 견고성을 위해 조용히 범위를 확장하지 마세요."
 
-![image.png](../../assets/drafts/57daa28e-47d4-4f12-a028-ef01246d57a0.png)
+<a href="../../assets/drafts/57daa28e-47d4-4f12-a028-ef01246d57a0.png"><img src="../../assets/drafts/57daa28e-47d4-4f12-a028-ef01246d57a0.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2357,7 +2377,7 @@ Prompt:
 
 AI한테도 일 시키듯 구체적으로 말하는 게 제일 빠른 방법 같음
 
-![image.png](../../assets/drafts/5afa2d5b-1052-4026-b648-954e2dd580e0.png)
+<a href="../../assets/drafts/5afa2d5b-1052-4026-b648-954e2dd580e0.png"><img src="../../assets/drafts/5afa2d5b-1052-4026-b648-954e2dd580e0.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2634,23 +2654,29 @@ Codex에게 "잘 작동하는지 확인해."라고 말하는 걸 그만둬.
 
 나만 그냥 줄글로 쳤던 거 아니었음
 
-![clip-20261207-222721-297.png](../../assets/drafts/bcf8e590-456a-4b3e-86ae-9eb021be9022.png)
+<details>
+<summary>🖼️ 첨부 이미지 9장 보기</summary>
 
-![clip-20261207-222738-918.png](../../assets/drafts/6e223664-8081-460b-a10d-be9376de69f7.png)
+<a href="../../assets/drafts/bcf8e590-456a-4b3e-86ae-9eb021be9022.png"><img src="../../assets/drafts/bcf8e590-456a-4b3e-86ae-9eb021be9022.png" alt="clip-20261207-222721-297.png" width="600"></a>
 
-![clip-20261207-222744-289.png](../../assets/drafts/2f0835d6-0d6e-4140-8021-5fb0860f4744.png)
+<a href="../../assets/drafts/6e223664-8081-460b-a10d-be9376de69f7.png"><img src="../../assets/drafts/6e223664-8081-460b-a10d-be9376de69f7.png" alt="clip-20261207-222738-918.png" width="600"></a>
 
-![clip-20261207-222753-648.png](../../assets/drafts/e9f4a46f-81c1-416b-9a39-cedfc429c087.png)
+<a href="../../assets/drafts/2f0835d6-0d6e-4140-8021-5fb0860f4744.png"><img src="../../assets/drafts/2f0835d6-0d6e-4140-8021-5fb0860f4744.png" alt="clip-20261207-222744-289.png" width="600"></a>
 
-![clip-20261207-222806-440.png](../../assets/drafts/672397ca-ca43-444d-90fa-1a5de96f1412.png)
+<a href="../../assets/drafts/e9f4a46f-81c1-416b-9a39-cedfc429c087.png"><img src="../../assets/drafts/e9f4a46f-81c1-416b-9a39-cedfc429c087.png" alt="clip-20261207-222753-648.png" width="600"></a>
 
-![clip-20261207-222809-483.png](../../assets/drafts/e31749fd-0042-4670-a40b-ae6b4b748f08.png)
+<a href="../../assets/drafts/672397ca-ca43-444d-90fa-1a5de96f1412.png"><img src="../../assets/drafts/672397ca-ca43-444d-90fa-1a5de96f1412.png" alt="clip-20261207-222806-440.png" width="600"></a>
 
-![clip-20261207-222815-254.png](../../assets/drafts/1b2a7baa-9279-41f1-8adb-004e1df2e388.png)
+<a href="../../assets/drafts/e31749fd-0042-4670-a40b-ae6b4b748f08.png"><img src="../../assets/drafts/e31749fd-0042-4670-a40b-ae6b4b748f08.png" alt="clip-20261207-222809-483.png" width="600"></a>
 
-![clip-20261207-222820-166.png](../../assets/drafts/1275174d-4047-4987-a202-d7be4b235465.png)
+<a href="../../assets/drafts/1b2a7baa-9279-41f1-8adb-004e1df2e388.png"><img src="../../assets/drafts/1b2a7baa-9279-41f1-8adb-004e1df2e388.png" alt="clip-20261207-222815-254.png" width="600"></a>
 
-![clip-20261207-222825-343.png](../../assets/drafts/d98ee86f-4922-4084-ae5b-d00785450300.png)
+<a href="../../assets/drafts/1275174d-4047-4987-a202-d7be4b235465.png"><img src="../../assets/drafts/1275174d-4047-4987-a202-d7be4b235465.png" alt="clip-20261207-222820-166.png" width="600"></a>
+
+<a href="../../assets/drafts/d98ee86f-4922-4084-ae5b-d00785450300.png"><img src="../../assets/drafts/d98ee86f-4922-4084-ae5b-d00785450300.png" alt="clip-20261207-222825-343.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -2812,7 +2838,7 @@ LLM과 함께 일할 때 유용하다고 생각하는 한 가지 패턴은 길�
 <summary><strong>AI 프롬프트 넣을때 왼쪽처럼 명령하면 안되고 오른쪽으로 해야 결과물 잘 나온대</strong></summary>
 
 
-![image.png](../../assets/ai/image-063.png)
+<a href="../../assets/ai/image-063.png"><img src="../../assets/ai/image-063.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -2844,7 +2870,7 @@ LLM과 함께 일할 때 유용하다고 생각하는 한 가지 패턴은 길�
 
 [https://github.com/epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai)
 
-![image.png](../../assets/ai/image-065.png)
+<a href="../../assets/ai/image-065.png"><img src="../../assets/ai/image-065.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -2906,7 +2932,7 @@ Anthropic은 짧은 프롬프트도 효과적이라고 합니다.
 
 내 경우:자료조사랑 팩트체크에 주로 쓰고 있어서 큰 문제는 없다고 한다...
 
-![image.png](../../assets/ai/image-069.png)
+<a href="../../assets/ai/image-069.png"><img src="../../assets/ai/image-069.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -2921,7 +2947,7 @@ Anthropic은 짧은 프롬프트도 효과적이라고 합니다.
 
 이렇게해야 컨텍스트도 더 적게 먹고, 토큰도 아낄 수 있다고 알고 있어요
 
-![HUCKv17akAAu6Ym.jpg](../../assets/drafts/cf86fc24-c234-4689-86df-a050f70dd020.jpg)
+<a href="../../assets/drafts/cf86fc24-c234-4689-86df-a050f70dd020.jpg"><img src="../../assets/drafts/cf86fc24-c234-4689-86df-a050f70dd020.jpg" alt="HUCKv17akAAu6Ym.jpg" width="600"></a>
 
 </details>
 
@@ -2997,7 +3023,7 @@ AI가 기술적으로 작동하지만 지저분하고 임시방편 같은 수정
 
 '이 컴퓨터에서 불필요하게 용량이나 메모리를 차지하고있는 것들을 찾아줘.'
 
-![image.png](../../assets/drafts/b0addbff-ca84-446f-a7c7-7a64d7c362fc.png)
+<a href="../../assets/drafts/b0addbff-ca84-446f-a7c7-7a64d7c362fc.png"><img src="../../assets/drafts/b0addbff-ca84-446f-a7c7-7a64d7c362fc.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3122,7 +3148,7 @@ AI 글 티는 대부분 여기서 남
 같이 넣을 건 내가 쓴 글 2~3문단, 이게 없으면 내 말투가 안 나옴..  
 프롬프트 전문은 빌더로그 도감에 무료로 올려둠, 링크는 첫 답글
 
-![image.png](../../assets/drafts/a180f1c7-2ac7-4940-a55e-f4f1cc90f5ca.png)
+<a href="../../assets/drafts/a180f1c7-2ac7-4940-a55e-f4f1cc90f5ca.png"><img src="../../assets/drafts/a180f1c7-2ac7-4940-a55e-f4f1cc90f5ca.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3320,7 +3346,7 @@ AI도 딱 그 수준으로 뻔한 답만 뱉음
 
 결국 AI 시대 실력 차이는 프롬프트 암기가 아니라, AI가 내놓은 '무난한 평균값'을 걷어낼 줄 아는 안목에서 갈리는 듯함   
 
-![image.png](../../assets/drafts/ae33258a-fbdd-4491-91d2-116d9a47745e.png)  
+<a href="../../assets/drafts/ae33258a-fbdd-4491-91d2-116d9a47745e.png"><img src="../../assets/drafts/ae33258a-fbdd-4491-91d2-116d9a47745e.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3473,15 +3499,21 @@ AI가 소프트웨어를 이해할 필요를 없애 준 것은 아닙니다.
 초안까지만 시키고 보내는 건 무조건 자기가 누름  
 이게 사고 안 나는 가장 큰 이유  
 
-![clip-20261202-225325-878.png](../../assets/drafts/df11cf50-1bd5-4d41-9bde-7b91ca5e2197.png)  
+<details>
+<summary>🖼️ 첨부 이미지 5장 보기</summary>
 
-![clip-20261202-225330-072.png](../../assets/drafts/de62262b-a7a7-463f-84b4-3b6231e4421d.png)  
+<a href="../../assets/drafts/df11cf50-1bd5-4d41-9bde-7b91ca5e2197.png"><img src="../../assets/drafts/df11cf50-1bd5-4d41-9bde-7b91ca5e2197.png" alt="clip-20261202-225325-878.png" width="600"></a>
 
-![clip-20261202-225353-235.png](../../assets/drafts/e2674c0d-76de-4f72-b91b-2b4ec16dc129.png)  
+<a href="../../assets/drafts/de62262b-a7a7-463f-84b4-3b6231e4421d.png"><img src="../../assets/drafts/de62262b-a7a7-463f-84b4-3b6231e4421d.png" alt="clip-20261202-225330-072.png" width="600"></a>
 
-![clip-20261202-225401-651.png](../../assets/drafts/858d9bbe-b2a9-4e2e-9702-3a78574b1b4d.png)  
+<a href="../../assets/drafts/e2674c0d-76de-4f72-b91b-2b4ec16dc129.png"><img src="../../assets/drafts/e2674c0d-76de-4f72-b91b-2b4ec16dc129.png" alt="clip-20261202-225353-235.png" width="600"></a>
 
-![clip-20261202-225409-688.png](../../assets/drafts/e4ebfee1-80d3-48c6-827b-e5d3106fe4ce.png)  
+<a href="../../assets/drafts/858d9bbe-b2a9-4e2e-9702-3a78574b1b4d.png"><img src="../../assets/drafts/858d9bbe-b2a9-4e2e-9702-3a78574b1b4d.png" alt="clip-20261202-225401-651.png" width="600"></a>
+
+<a href="../../assets/drafts/e4ebfee1-80d3-48c6-827b-e5d3106fe4ce.png"><img src="../../assets/drafts/e4ebfee1-80d3-48c6-827b-e5d3106fe4ce.png" alt="clip-20261202-225409-688.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -3680,7 +3712,7 @@ ChatGPT 활용도가 확 달라짐.
 이것도 이제 실제로 되기 시작했다고 함 ㄷㄷ  
 그냥 맞춤형 인강 느낌이라고 보면 됨
 
-![image.png](../../assets/vibe-coding/image-134.png)
+<a href="../../assets/vibe-coding/image-134.png"><img src="../../assets/vibe-coding/image-134.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -3848,7 +3880,7 @@ CLI 앱 디자인에 있어서, 엄청 효과적인 것 같아
 
 diff들은 검토하기 매우 쉽고 거의 항상 멋진 발견을 하게 됩니다
 
-![image.png](../../assets/drafts/3eeba25a-8ab3-4770-9085-679e83ff4e60.png)
+<a href="../../assets/drafts/3eeba25a-8ab3-4770-9085-679e83ff4e60.png"><img src="../../assets/drafts/3eeba25a-8ab3-4770-9085-679e83ff4e60.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -4152,7 +4184,7 @@ CLAUDE.md가 README보다 긴 팀원에게 이걸 보내세요.
 
 수정 범위를 먼저 정하고, AI가 고치기 전에 살펴보게 하는 방식임. 바이브 코딩 입문자가 저장해 두고 활용하기 좋음.  
 
-![clip-20261202-223856-327.png](../../assets/drafts/8bb0612e-a92a-47b8-bc11-e6760f946593.png)  
+<a href="../../assets/drafts/8bb0612e-a92a-47b8-bc11-e6760f946593.png"><img src="../../assets/drafts/8bb0612e-a92a-47b8-bc11-e6760f946593.png" alt="clip-20261202-223856-327.png" width="600"></a>
 
 </details>
 
@@ -4184,7 +4216,7 @@ CLAUDE.md가 README보다 긴 팀원에게 이걸 보내세요.
 
 역시 길게 적어야 한다  
 
-![clip-20261203-230753-311.png](../../assets/drafts/e3ec2328-d8ca-4bf7-812a-4486c1dce810.png)  
+<a href="../../assets/drafts/e3ec2328-d8ca-4bf7-812a-4486c1dce810.png"><img src="../../assets/drafts/e3ec2328-d8ca-4bf7-812a-4486c1dce810.png" alt="clip-20261203-230753-311.png" width="600"></a>
 
 </details>
 
@@ -5067,7 +5099,7 @@ AI가 일을 대신하는 시대가 될수록, 사람의 진짜 실력은 AI가 
 
 오늘부터는 긴 글과 씨름하지 말고 그림이나 웹페이지로 바꿔 달라고 한마디만 먼저 던져 보세요.
 
-![clip-20261209-202624-075.png](../../assets/drafts/ca4948e9-c73d-4740-9267-9db35fb15452.png)
+<a href="../../assets/drafts/ca4948e9-c73d-4740-9267-9db35fb15452.png"><img src="../../assets/drafts/ca4948e9-c73d-4740-9267-9db35fb15452.png" alt="clip-20261209-202624-075.png" width="600"></a>
 
 </details>
 
@@ -5221,6 +5253,8 @@ is 머신 띵킹
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: e28f2699-6ea7-4817-95f2-6f6b94bb53e6 -->
 <details>
 <summary><strong>아주 만능인 프롬프트 하나를 공유합니다: 자명성.</strong></summary>
@@ -5252,3 +5286,7 @@ AI는 나중에 이 내용을 읽는 사람이나 AI도 자신과 맥락을 공�
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[AI 목차](../README.md)　|　[← 이전 · LLM](../llm-models/notes.md)　|　[다음 · RAG →](../rag/notes.md)
+<!-- /devtrack-footer -->

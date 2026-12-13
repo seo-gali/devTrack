@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # 오픈소스
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **13**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[인프라 일반](../infrastructure/notes.md) · [클라우드](../infrastructure/cloud/notes.md) · [Kubernetes](../infrastructure/kubernetes/notes.md) · [Docker](../infrastructure/docker/notes.md) · [리눅스](../infrastructure/linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · [데이터 엔지니어링](../data-engineering/notes.md) · **오픈소스**
+<!-- /devtrack-header -->
 
 속성: Free
 
@@ -213,7 +221,7 @@ engchoon.github.io/ai-office/
 
 5. 무료, 현재 베타. Claude 또는 GPT 계정 하나만 로그인해 있으면 시작 가능하고 API 키는 필요 없음. 맥은 Apple Silicon(M1 이후) 전용에 약 350MB, 윈도우는 시험판. 앱 서명을 안 해서 처음 열 때 경고가 나옴  
 
-![image.png](../assets/drafts/68a4e851-6379-4499-80ce-b4858503ef73.png)  
+<a href="../assets/drafts/68a4e851-6379-4499-80ce-b4858503ef73.png"><img src="../assets/drafts/68a4e851-6379-4499-80ce-b4858503ef73.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -249,7 +257,7 @@ Showdown 전투 애니메이션은 Smogon 커뮤니티에서 디자인되었습�
 
 https://github.com/PokeAPI/sprites  
 
-![image.png](../assets/drafts/7b3a9b5a-a04f-4bc4-bd8d-b2f749999d23.png)  
+<a href="../assets/drafts/7b3a9b5a-a04f-4bc4-bd8d-b2f749999d23.png"><img src="../assets/drafts/7b3a9b5a-a04f-4bc4-bd8d-b2f749999d23.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -292,6 +300,8 @@ https://github.com/kwsch/PKHeX
 
 ---
 
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: c6194010-73e8-47e3-b9be-4583b45786e5 -->
 <details>
 <summary><strong>누군가 브라우저에서 픽셀 아트 이모지를 그려주는 4700만 개 파라미터짜리 초소형 디퓨전 모델을 학습시켰어요</strong></summary>
@@ -304,3 +314,7 @@ https://huggingface.co/spaces/cfahlgren1/slack-moji
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[인프라 · 운영 · 도구 목차](../README.md#operations)　|　[← 이전 · 데이터 엔지니어링](../data-engineering/notes.md)
+<!-- /devtrack-footer -->

@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # MCP&Skill
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **49**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · **MCP&Skill** · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
+<!-- /devtrack-header -->
 
 속성: AI
 
@@ -18,7 +26,7 @@ MCP와 A2A는 경쟁자가 아니라 상호 보완적입니다. 에이전트는 
 
 하지만 MCP와 A2A가 항상 답은 아닙니다. 프로덕션에서 어떤 접근 방식을 사용할지 결정한다면, 이 가이드가 MCP, A2A 또는 다른 것을 언제 사용할지 분석해줍니다
 
-![image.png](../../assets/agents/image-085.png)
+<a href="../../assets/agents/image-085.png"><img src="../../assets/agents/image-085.png" alt="image.png" width="564"></a>
 
 [https://blogs.oracle.com/developers/the-agent-communication-matrix-when-mcp-a2a-and-plain-rest-each-win?source=:ad:so:tw:awr:a_nas::RC_DEVT260603P00041:Nikki&SC=:ad:so:tw:awr:a_nas::RC_DEVT260603P00041:Nikki](https://blogs.oracle.com/developers/the-agent-communication-matrix-when-mcp-a2a-and-plain-rest-each-win?source=:ad:so:tw:awr:a_nas::RC_DEVT260603P00041:Nikki&SC=:ad:so:tw:awr:a_nas::RC_DEVT260603P00041:Nikki)
 
@@ -64,7 +72,7 @@ npx skills add bagelhole/DevOps-Security-Agent-Skills \
 
 매번 DevOps나 보안 업무를 위해 프롬프트를 처음부터 작성할 필요가 크게 줄어듭니다.
 
-![image.png](../../assets/agents/image-090.png)
+<a href="../../assets/agents/image-090.png"><img src="../../assets/agents/image-090.png" alt="image.png" width="598"></a>
 
 ---
 
@@ -143,7 +151,7 @@ QA 테스터
 
 에이전트 스택용으로 이걸 북마크해둬
 
-![image.png](../../assets/agents/image-092.png)
+<a href="../../assets/agents/image-092.png"><img src="../../assets/agents/image-092.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -199,11 +207,17 @@ AI 에이전트는 당신이 부여한 스킬만큼만 좋습니다.
 
 <여기 드가서 로그인
 
-![image.png](../../assets/agents/image-097.png)
+<details>
+<summary>🖼️ 첨부 이미지 3장 보기</summary>
 
-![image.png](../../assets/agents/image-098.png)
+<a href="../../assets/agents/image-097.png"><img src="../../assets/agents/image-097.png" alt="image.png" width="600"></a>
 
-![image.png](../../assets/agents/image-099.png)
+<a href="../../assets/agents/image-098.png"><img src="../../assets/agents/image-098.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/agents/image-099.png"><img src="../../assets/agents/image-099.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 ---
 
@@ -230,7 +244,7 @@ API는 소프트웨어에 기능을 노출합니다. MCP는 AI 애플리케이�
 
 Oracle의 가이드는 비동기 작업, 워커, 지속 가능한 상태, 예측 가능한 API 계약을 통해 이를 위해 어떻게 설계할지 분해합니다.
 
-![image.png](../../assets/agents/image-100.png)
+<a href="../../assets/agents/image-100.png"><img src="../../assets/agents/image-100.png" alt="image.png" width="550"></a>
 </details>
 
 ---
@@ -249,7 +263,7 @@ MCP 호출 방식에서는 에이전트가 호출을 시작하지만, 확인 단
 
 MCP에서는 에이전트가 확인 버튼을 절대 보지 않습니다. 그냥 MCP 클라이언트(ChatGPT, Claude)로 바로 전달되고, 당신이 확인해야 합니다.
 
-![Screenshot 2026-10-13 220351.png](../../assets/drafts/5776f07b-ee93-4174-9459-8ea8d91d1de3.png)
+<a href="../../assets/drafts/5776f07b-ee93-4174-9459-8ea8d91d1de3.png"><img src="../../assets/drafts/5776f07b-ee93-4174-9459-8ea8d91d1de3.png" alt="Screenshot 2026-10-13 220351.png" width="600"></a>
 
 </details>
 
@@ -323,7 +337,7 @@ Tempo Loop는 인간과 AI 에이전트 작업 전반에 걸쳐 시간, 용량, 
 
 무언가 편차가 발생하면 Loop가 격차를 식별하고, 트레이드오프 맥락과 함께 수정 조치를 추천하며, Jira와 같은 팀이 이미 사용하는 시스템으로 승인된 변경을 조율합니다.  
 
-![image.png](../../assets/drafts/f5852228-d896-4f73-a147-40cd49cd7690.png)  
+<a href="../../assets/drafts/f5852228-d896-4f73-a147-40cd49cd7690.png"><img src="../../assets/drafts/f5852228-d896-4f73-a147-40cd49cd7690.png" alt="image.png" width="546"></a>
 
 </details>
 
@@ -359,9 +373,15 @@ Notion은 MCP 서버를 제공해요. 이건 요청을 받아서 당신의 계�
 
 하나(Claude)는 회의를 요약하고, 다른 하나(Cursor)는 문서를 저장할 수 있어요. 용도는 달라지지만, 각각에 별도의 통합을 만들 필요가 없어요.  
 
-![image.png](../../assets/drafts/80f8016e-6414-4a4b-9853-b0863b30dd09.png)  
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../../assets/drafts/c7013586-4f2f-4c47-baf6-0976c89bdadc.png)  
+<a href="../../assets/drafts/80f8016e-6414-4a4b-9853-b0863b30dd09.png"><img src="../../assets/drafts/80f8016e-6414-4a4b-9853-b0863b30dd09.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/c7013586-4f2f-4c47-baf6-0976c89bdadc.png"><img src="../../assets/drafts/c7013586-4f2f-4c47-baf6-0976c89bdadc.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -521,7 +541,7 @@ Multi-Agent를 안다고 해서 여러 에이전트가 안정적으로 협업하
 
 https://github.com/LimEulYoung/lawful-mcp
 
-![image.png](../../assets/drafts/104998bd-534d-4e7c-88f4-22972ddb8f98.png)
+<a href="../../assets/drafts/104998bd-534d-4e7c-88f4-22972ddb8f98.png"><img src="../../assets/drafts/104998bd-534d-4e7c-88f4-22972ddb8f98.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -593,7 +613,7 @@ https://github.com/anthropics/knowledge-work-plugins/tree/main/sales
 
 세일즈 업무 전반.. 콜 준비, 계정 리서치, 딜 리뷰, 파이프라인/포캐스트, 아웃리치 등 36개 스킬로 지원하는 플러그인.
 
-![image.png](../../assets/drafts/ae1b2ece-9093-4b6f-9ec1-93f0196b7cb5.png)
+<a href="../../assets/drafts/ae1b2ece-9093-4b6f-9ec1-93f0196b7cb5.png"><img src="../../assets/drafts/ae1b2ece-9093-4b6f-9ec1-93f0196b7cb5.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -685,7 +705,7 @@ https://github.com/anthropics/knowledge-work-plugins/tree/main/sales
 https://github.com/anthropics/skills  
 
 
-![tweet_2127824757886271724.gif](../../assets/drafts/c02aeeb2-27f9-4929-aeb6-3d34199d9b89.gif)  
+<a href="../../assets/drafts/c02aeeb2-27f9-4929-aeb6-3d34199d9b89.gif"><img src="../../assets/drafts/c02aeeb2-27f9-4929-aeb6-3d34199d9b89.gif" alt="tweet_2127824757886271724.gif" width="408"></a>
 
 </details>
 
@@ -740,7 +760,7 @@ Codex나 Claude Code에 기능 겹치는 Skill 수백 개씩 넣지 마세요.
 
 🔗Github: [https://github.com/tw93/Waza](https://github.com/tw93/Waza)
 
-![image.png](../../assets/codex/image-135.png)
+<a href="../../assets/codex/image-135.png"><img src="../../assets/codex/image-135.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -831,7 +851,7 @@ i-have-adhd 스킬을 깔면 AI가 서론·군더더기 빼고 할 일부터 전
 <summary><strong>AGENTS.md 대 SKILL.md 차이점이 뭐지?</strong></summary>
 
 
-![image.png](../../assets/ai/image-066.png)
+<a href="../../assets/ai/image-066.png"><img src="../../assets/ai/image-066.png" alt="image.png" width="600"></a>
 
 그들은 서로 다른 문제를 해결합니다...  
 저는 최근 우리 프로젝트에서 이것을 실제로 탐구하고 있었는데, 특히 Cursor 내부의 [AGENTS.md](http://agents.md/) 파일에서, 그리고 그곳에서 그 구분이 제게 더 명확해졌습니다...
@@ -872,7 +892,7 @@ GitHub에서 엄청나게 많은데 이 책은 스킬마다 어울리는 상황�
 
 이후에 에이전트 다루기 스킬 모음이 이어지는데,, 어떤 분야의 일을 맡기든 에이전트가 일하는 방식 자체를 바꾸는 스킬을 모은 곳.
 
-![image.png](../../assets/ai/image-068.png)
+<a href="../../assets/ai/image-068.png"><img src="../../assets/ai/image-068.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -909,7 +929,7 @@ kordoc 실제로 써보면 표가 많은 공문서도 구조를 유지하면서 
 
 https://github.com/chrisryugj/kordoc
 
-![image.png](../../assets/drafts/27223878-b541-4a98-a1b8-ec797f8b8554.png)
+<a href="../../assets/drafts/27223878-b541-4a98-a1b8-ec797f8b8554.png"><img src="../../assets/drafts/27223878-b541-4a98-a1b8-ec797f8b8554.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1007,9 +1027,15 @@ https://github.com/EricJujianZou/rederive
 
 걍 이렇게만 부탁해도 다 해줌
 
-![image.png](../../assets/vibe-coding/image-123.png)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![image.png](../../assets/vibe-coding/image-124.png)
+<a href="../../assets/vibe-coding/image-123.png"><img src="../../assets/vibe-coding/image-123.png" alt="image.png" width="342"></a>
+
+<a href="../../assets/vibe-coding/image-124.png"><img src="../../assets/vibe-coding/image-124.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 ---
 
@@ -1083,7 +1109,7 @@ npx skills@latest add yizhiyanhua-ai/fireworks-open-eli5 -g -a codex -a claude-c
 
 codex, claude code 또는 다른 에이전트를 사용할 때 참고할 만한 좋은 목록입니다.
 
-![image.png](../../assets/vibe-coding/image-125.png)
+<a href="../../assets/vibe-coding/image-125.png"><img src="../../assets/vibe-coding/image-125.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -1108,7 +1134,7 @@ codex, claude code 또는 다른 에이전트를 사용할 때 참고할 만한 
 10. 도해 제작 스킬(hyperframe 등)
 11. 비디오 편집 스킬(Remotion 등)
 
-![image.png](../../assets/vibe-coding/image-126.png)
+<a href="../../assets/vibe-coding/image-126.png"><img src="../../assets/vibe-coding/image-126.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -1155,7 +1181,7 @@ https://t.co/bo3cRflZiX
 
 이렇게 해두면 클로드 코드와 어사이드에 맡긴 조사 자료나 결과물을 피클이 자연스럽게 읽고, 다시 업무를 맡기는 양방향 자동화가 완성됨.  
 
-![image.png](../../assets/drafts/c4e6ce62-93ea-4d3b-9bd3-fe30d07cc146.png)  
+<a href="../../assets/drafts/c4e6ce62-93ea-4d3b-9bd3-fe30d07cc146.png"><img src="../../assets/drafts/c4e6ce62-93ea-4d3b-9bd3-fe30d07cc146.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -1302,7 +1328,7 @@ https://github.com/windmill-labs/windmill
 
  Github https://github.com/phuryn/product-engineering  
 
-![image.png](../../assets/drafts/ca650dac-3fff-42d3-a186-a2e48e441385.png)  
+<a href="../../assets/drafts/ca650dac-3fff-42d3-a186-a2e48e441385.png"><img src="../../assets/drafts/ca650dac-3fff-42d3-a186-a2e48e441385.png" alt="image.png" width="571"></a>
 
 </details>
 <!-- devtrack-draft-id: c7f2f624-9458-4585-a9fc-7a39eb8aa2c9 -->
@@ -1392,7 +1418,7 @@ AI는 ‘질문에 답하는’ 것에서 ‘작업을 수행하는’ 쪽으로
 
 그리고 MCP는 바로 이 과정에서 매우 중요한 인프라 중 하나다.
 
-![clip-20261209-013749-082.png](../../assets/drafts/84f06cbc-7c23-4211-b723-9e07394cc5e1.png)
+<a href="../../assets/drafts/84f06cbc-7c23-4211-b723-9e07394cc5e1.png"><img src="../../assets/drafts/84f06cbc-7c23-4211-b723-9e07394cc5e1.png" alt="clip-20261209-013749-082.png" width="600"></a>
 
 </details>
 
@@ -1450,7 +1476,7 @@ Claude Code 사용자는 다음을 실행할 수 있습니다:
 
 https://github.com/kajisho5/ffmpeg-skill
 
-![clip-20261210-211650-453.png](../../assets/drafts/1845b665-cac1-41cf-b24e-65b1e7cd56d9.png)
+<a href="../../assets/drafts/1845b665-cac1-41cf-b24e-65b1e7cd56d9.png"><img src="../../assets/drafts/1845b665-cac1-41cf-b24e-65b1e7cd56d9.png" alt="clip-20261210-211650-453.png" width="600"></a>
 
 </details>
 
@@ -1527,6 +1553,8 @@ https://pickle.com/m/a91xlUxD7fkQWNq33uzqAA
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 4cc0d29c-de8d-42d8-b61f-645d302f33b1 -->
 <details>
 <summary><strong>🧩스킬,플러그인 좋다고 아무거나 다 깔지 마씨오🧩 </strong></summary>
@@ -1551,3 +1579,7 @@ Codex는 설명부터 줄이고, 그래도 많으면 스킬이 목록에서 빠�
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[AI 목차](../README.md)　|　[← 이전 · AI 에이전트](../agents/notes.md)　|　[다음 · Codex →](../codex/notes.md)
+<!-- /devtrack-footer -->

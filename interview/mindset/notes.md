@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 ## 메타 / 사고력 / 태도 (개발자 역할 이해)
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **14**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[시스템 설계 / 아키텍처](../architecture/notes.md) · [성능 / 트러블슈팅 / 병목 분석](../performance/notes.md) · [데이터베이스 / 데이터 처리](../database/notes.md) · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · [인프라 / 운영 / DevOps](../infrastructure/notes.md) · [언어 / 런타임 / 기본 CS](../languages-cs/notes.md) · **메타 / 사고력 / 태도**
+<!-- /devtrack-header -->
 
 
 <details>
@@ -362,6 +370,8 @@
 ---
 
 
+<a name="devtrack-latest"></a>
+
 <details>
 <summary><strong>5. 인덱스를 추가하면 읽기 속도가 빨라지지만 쓰기 속도가 느려집니다. 테이블의 데이터 양이나 쓰기-읽기 비율에서 언제 인덱스가 더 이상 그 트레이드오프를 가치 있게 하지 않는다고 판단하시나요?</strong></summary>
 
@@ -377,6 +387,7 @@
 ---
 
 
-<!-- migration-navigation:start -->  
-[인터뷰 질문](../README.md)  
-<!-- migration-navigation:end -->
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인터뷰 목차](../README.md)　|　[← 이전 · 언어 / 런타임 / 기본 CS](../languages-cs/notes.md)
+<!-- /devtrack-footer -->

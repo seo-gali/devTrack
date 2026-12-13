@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # CI/CD
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **30**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[인프라 일반](../../infrastructure/notes.md) · [클라우드](../../infrastructure/cloud/notes.md) · [Kubernetes](../../infrastructure/kubernetes/notes.md) · [Docker](../../infrastructure/docker/notes.md) · [리눅스](../../infrastructure/linux/notes.md) · [데브옵스](../notes.md) · **CI/CD** · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
+<!-- /devtrack-header -->
 
 속성: DevOps
 
@@ -72,7 +80,7 @@ feature → 빌드
 release → 안정화  
 hotfix → 프로덕션 빠르게 수정
 
-![image.png](../../assets/ci-cd/image-020.png)
+<a href="../../assets/ci-cd/image-020.png"><img src="../../assets/ci-cd/image-020.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -114,7 +122,7 @@ hotfix → 프로덕션 빠르게 수정
 ‣ Security (shift-left approach)  
 ‣ Monitoring (production visibility)
 
-![image.png](../../assets/ci-cd/image-021.png)
+<a href="../../assets/ci-cd/image-021.png"><img src="../../assets/ci-cd/image-021.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -725,7 +733,7 @@ AI가 참고할 자료가 많은가?
 바이브코더에게 진짜 중요한 건 저장소 이름보다  
 AI가 만든 코드를 자동으로 검사하고, 통과한 코드만 배포하게 만드는 구조입니다.
 
-![image.png](../../assets/ci-cd/image-022.png)
+<a href="../../assets/ci-cd/image-022.png"><img src="../../assets/ci-cd/image-022.png" alt="image.png" width="600"></a>
 
 [VibeCrew - GitHub vs GitLab, 바이브코더는 무엇을 골라야 할까](https://vibecrew.kr/free/593)
 
@@ -806,9 +814,15 @@ https://pulls.review/
 
 파일을 하나씩 열기 전에, 어디부터 읽을지 잡는 용도임.
 
-![HUQB2SCakAAX6QN.jpg](../../assets/drafts/ec55736c-19f6-498b-9586-ef011a66c40f.jpg)
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
 
-![HUQBpvpbsAE5hDU.jpg](../../assets/drafts/ac208a0c-55b3-49ba-8587-064ee92a7dfb.jpg)
+<a href="../../assets/drafts/ec55736c-19f6-498b-9586-ef011a66c40f.jpg"><img src="../../assets/drafts/ec55736c-19f6-498b-9586-ef011a66c40f.jpg" alt="HUQB2SCakAAX6QN.jpg" width="600"></a>
+
+<a href="../../assets/drafts/ac208a0c-55b3-49ba-8587-064ee92a7dfb.jpg"><img src="../../assets/drafts/ac208a0c-55b3-49ba-8587-064ee92a7dfb.jpg" alt="HUQBpvpbsAE5hDU.jpg" width="600"></a>
+
+</details>
+
 
 </details>
 
@@ -939,7 +953,7 @@ CI/CD 파이프라인은 단순한 도구와 구성 파일의 집합이 아닙�
 19. git init: 빈 저장소를 생성할 수 있게 해줍니다
 
 
-![image.png](../../assets/drafts/bbebfa01-4aa6-4625-878b-d53a7ab68d92.png)
+<a href="../../assets/drafts/bbebfa01-4aa6-4625-878b-d53a7ab68d92.png"><img src="../../assets/drafts/bbebfa01-4aa6-4625-878b-d53a7ab68d92.png" alt="image.png" width="490"></a>
 
 </details>
 
@@ -1307,6 +1321,8 @@ staging을 남겨두면, 꼭 사람이 직접 테스트해야 할 때 테스터�
 
 ---
 
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 9d3a1871-531c-4603-9705-db90f90116ac -->
 <details>
 <summary><strong>풀 리퀘스트는 20세기의 유물이다.</strong></summary>
@@ -1322,3 +1338,7 @@ PR이 필요했던 건 사람이 더 자주, 더 작은 단위로 변경 사항�
 이제 리뷰 역량에 한계가 없으니, 변경 사항을 PR로 묶어서 이런 "미배포 코드 재고"를 만들 이유가 전혀 없다
 
 </details>
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인프라 · 운영 · 도구 목차](../../README.md#operations)　|　[← 이전 · 데브옵스](../notes.md)　|　[다음 · 데이터 엔지니어링 →](../../data-engineering/notes.md)
+<!-- /devtrack-footer -->

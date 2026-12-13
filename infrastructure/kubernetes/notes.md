@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # Kubernetes
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **16**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[인프라 일반](../notes.md) · [클라우드](../cloud/notes.md) · **Kubernetes** · [Docker](../docker/notes.md) · [리눅스](../linux/notes.md) · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
+<!-- /devtrack-header -->
 
 속성: Infra
 
@@ -32,7 +40,7 @@
 
 ---
 
-![image.png](../../assets/kubernetes/image-034.png)
+<a href="../../assets/kubernetes/image-034.png"><img src="../../assets/kubernetes/image-034.png" alt="image.png" width="533"></a>
 
 
 </details>
@@ -167,7 +175,7 @@ Karpenter를 사용하면 Pod가 대기 상태에 머무르는 동안 새 노드
 
 ---
 
-![image.png](../../assets/kubernetes/image-035.png)
+<a href="../../assets/kubernetes/image-035.png"><img src="../../assets/kubernetes/image-035.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -218,7 +226,7 @@ Pod 중심으로 생각하면 모든 것이 맞춰지기 시작합니다.
 이것이 이해되면,  
 배포(Deployments), 스케일링, 그리고 셀프 힐링이 마침내 이해가 됩니다.
 
-![image.png](../../assets/kubernetes/image-036.png)
+<a href="../../assets/kubernetes/image-036.png"><img src="../../assets/kubernetes/image-036.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -298,7 +306,7 @@ Ingress와 함께:
 
 Ingress는 마법이 아닙니다. 클러스터를 위한 트래픽 매니저일 뿐입니다.
 
-![image.png](../../assets/kubernetes/image-037.png)
+<a href="../../assets/kubernetes/image-037.png"><img src="../../assets/kubernetes/image-037.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -335,7 +343,7 @@ Pod와 Container 수준에서 작동합니다.
 - Admission controllers?
 - Kyverno나 OPA 같은 도구?
 
-![image.png](../../assets/kubernetes/image-038.png)
+<a href="../../assets/kubernetes/image-038.png"><img src="../../assets/kubernetes/image-038.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -379,7 +387,7 @@ Docker와 Kubernetes 네트워킹은 마법처럼 느껴질 수 있습니다. �
 
 쉽지 않은 여정이 될 테지만, 이를 통과하면 컨테이너 네트워킹 문제는 더 이상 무섭게 보이지 않을 것입니다 - 튜토리얼에서 얻은 지식을 바탕으로 기존 시스템을 디버깅하고 새로운 시스템을 설계하는 데 대한 정신적 모델을 갖게 될 테니까요
 
-![image.png](../../assets/kubernetes/image-039.png)
+<a href="../../assets/kubernetes/image-039.png"><img src="../../assets/kubernetes/image-039.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -450,7 +458,7 @@ Docker는 애플리케이션을 컨테이너로 패키징합니다. Kubernetes�
 
 다음 DevOps 인터뷰를 위해 이 손으로 쓴 치트 시트를 저장하세요
 
-![image.png](../../assets/kubernetes/image-040.png)
+<a href="../../assets/kubernetes/image-040.png"><img src="../../assets/kubernetes/image-040.png" alt="image.png" width="519"></a>
 
 ---
 
@@ -464,7 +472,7 @@ Docker는 애플리케이션을 컨테이너로 패키징합니다. Kubernetes�
 <summary><strong>Docker vs Kubernetes: Which one is better?</strong></summary>
 
 
-![image.png](../../assets/kubernetes/image-041.png)
+<a href="../../assets/kubernetes/image-041.png"><img src="../../assets/kubernetes/image-041.png" alt="image.png" width="600"></a>
 </details>
 
 ---
@@ -487,6 +495,8 @@ Docker는 애플리케이션을 컨테이너로 패키징합니다. Kubernetes�
 </details>
 
 ---
+
+<a name="devtrack-latest"></a>
 
 <!-- devtrack-draft-id: 51b9cc90-2b4e-4e80-a307-a3f031f0dc06 -->
 <details>
@@ -532,3 +542,7 @@ k8s에서, 당신은 앱을 파드로 실행합니다. 그것은 당신의 컨�
 
 ---
 
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인프라 · 운영 · 도구 목차](../../README.md#operations)　|　[← 이전 · 클라우드](../cloud/notes.md)　|　[다음 · Docker →](../docker/notes.md)
+<!-- /devtrack-footer -->

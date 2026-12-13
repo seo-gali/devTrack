@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # Redis
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [개발 · 설계 목차](../../README.md#development)　·　메모 **2**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[백엔드](../../backend/notes.md) · [프로그래밍 언어](../../programming-languages/notes.md) · [데이터베이스](../notes.md) · **Redis** · [Kafka](../kafka/notes.md) · [네트워크](../../networking/notes.md) · [보안](../../security/notes.md) · [시스템 디자인](../../system-design/notes.md) · [소프트웨어](../../software/notes.md) · [인터뷰 질문](../../interview/notes.md)
+<!-- /devtrack-header -->
 
 속성: Backend
 
@@ -30,6 +38,8 @@
 ---
 
 
+<a name="devtrack-latest"></a>
+
 <details>
 <summary><strong>바이브코딩하면서 Redis부터 붙이는 사람이 많습니다.</strong></summary>
 
@@ -53,3 +63,7 @@ Redis는 일단 넣는 기술이 아니라, 필요할 때 넣는 기술입니다
 
 ---
 
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[개발 · 설계 목차](../../README.md#development)　|　[← 이전 · 데이터베이스](../notes.md)　|　[다음 · Kafka →](../kafka/notes.md)
+<!-- /devtrack-footer -->

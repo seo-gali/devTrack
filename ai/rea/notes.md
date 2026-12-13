@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # REA
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **22**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · **REA**
+<!-- /devtrack-header -->
 
 속성: AI
 
@@ -59,7 +67,7 @@ REA를 사용할수록, REA는 점점 “멋진 리버스 엔지니어링 데모
 
 소프트웨어를 바깥에서 안으로 이해하는 진지한 에이전트 워크플로처럼 느껴집니다.
 
-![HUYKSPZXoAAs054.jpg](../../assets/drafts/f00b017c-b03e-4f07-aed7-f79753dab244.jpg)
+<a href="../../assets/drafts/f00b017c-b03e-4f07-aed7-f79753dab244.jpg"><img src="../../assets/drafts/f00b017c-b03e-4f07-aed7-f79753dab244.jpg" alt="HUYKSPZXoAAs054.jpg" width="600"></a>
 
 </details>
 
@@ -97,7 +105,7 @@ REA (Reverse Engineer Anything)는 오늘날 유용합니다...
 
 https://github.com/morluto/rea
 
-![HUH93PGbwAAgsUn.jpg](../../assets/drafts/735f883f-ad32-4f2b-9a76-24cd0d355bcb.jpg)
+<a href="../../assets/drafts/735f883f-ad32-4f2b-9a76-24cd0d355bcb.jpg"><img src="../../assets/drafts/735f883f-ad32-4f2b-9a76-24cd0d355bcb.jpg" alt="HUH93PGbwAAgsUn.jpg" width="600"></a>
 
 </details>
 
@@ -151,7 +159,7 @@ REA + ghidra + claude.
 3. 모든 발견에 증거를 대세요: 어떤 파일, 어떤 함수나 주소. 본 것과 추측은 구분하세요. 마지막에 10살 아이가 이해할 수 있는 말로 전체를 설명하세요.  
 4. 명확해지면, 내 프로젝트에서 비슷한 걸 만들기 위해 복사하지 않고 필요한 최소한의 부분을 알려주세요. 먼저 계획을 보여주고, 내가 동의한 후에 작성 시작하세요."
 
-![HUSOoAdasAEKFP0.png](../../assets/drafts/513725f9-1da7-46bb-828b-cd183046651d.png)
+<a href="../../assets/drafts/513725f9-1da7-46bb-828b-cd183046651d.png"><img src="../../assets/drafts/513725f9-1da7-46bb-828b-cd183046651d.png" alt="HUSOoAdasAEKFP0.png" width="600"></a>
 
 </details>
 
@@ -193,7 +201,7 @@ REA 구조: 에이전트 → REA MCP → Ghidra·Hopper·IDA·Chrome 브라우�
 전문가용이라기보다 일반인·바이브 코더용인 이유와, 앞으로 핵심 로직이 서버로 옮겨갈 수 있다는 전망
 
 
-![Screenshot 2026-10-13 215816.png](../../assets/drafts/14e98237-f5b2-4d23-b099-bc6a4951aaa8.png)
+<a href="../../assets/drafts/14e98237-f5b2-4d23-b099-bc6a4951aaa8.png"><img src="../../assets/drafts/14e98237-f5b2-4d23-b099-bc6a4951aaa8.png" alt="Screenshot 2026-10-13 215816.png" width="600"></a>
 
 </details>
 
@@ -321,11 +329,17 @@ https://x.com/Vincent_AINotes/status/2109533044407439607
 
 안드로이드 APK, iPhone 앱, Windows EXE, 펌웨어, 클로즈드 소스 소프트웨어도 문제없어
 
-![image.png](../../assets/drafts/4a8b02c6-ff9a-4891-a2cb-470858f6dd33.png)
+<details>
+<summary>🖼️ 첨부 이미지 3장 보기</summary>
 
-![image.png](../../assets/drafts/38c62d8d-1240-4076-ace3-9f96ae9a1896.png)
+<a href="../../assets/drafts/4a8b02c6-ff9a-4891-a2cb-470858f6dd33.png"><img src="../../assets/drafts/4a8b02c6-ff9a-4891-a2cb-470858f6dd33.png" alt="image.png" width="565"></a>
 
-![image.png](../../assets/drafts/f884ccb3-6019-4dc8-8e21-f8a6207ace17.png)
+<a href="../../assets/drafts/38c62d8d-1240-4076-ace3-9f96ae9a1896.png"><img src="../../assets/drafts/38c62d8d-1240-4076-ace3-9f96ae9a1896.png" alt="image.png" width="565"></a>
+
+<a href="../../assets/drafts/f884ccb3-6019-4dc8-8e21-f8a6207ace17.png"><img src="../../assets/drafts/f884ccb3-6019-4dc8-8e21-f8a6207ace17.png" alt="image.png" width="565"></a>
+
+</details>
+
 
 </details>
 
@@ -368,7 +382,7 @@ https://x.com/Vincent_AINotes/status/2109533044407439607
 
 지금 붙여넣어. 그다음 아래 기사 읽어서 REA 마스터해:
 
-![image.png](../../assets/drafts/dd7f3a4b-67d5-4838-a257-35bc6862eba1.png)
+<a href="../../assets/drafts/dd7f3a4b-67d5-4838-a257-35bc6862eba1.png"><img src="../../assets/drafts/dd7f3a4b-67d5-4838-a257-35bc6862eba1.png" alt="image.png" width="579"></a>
 
 </details>
 
@@ -534,7 +548,7 @@ REA 도구를 사용하여 분석하세요:
 </prompt>
 ```
 
-![image.png](../../assets/drafts/68dc487a-6b84-487f-b3d4-062858c6d746.png)
+<a href="../../assets/drafts/68dc487a-6b84-487f-b3d4-062858c6d746.png"><img src="../../assets/drafts/68dc487a-6b84-487f-b3d4-062858c6d746.png" alt="image.png" width="426"></a>
 
 </details>
 
@@ -598,6 +612,8 @@ BLA 프로젝트 주소: https://github.com/qybaihe/bla
 
 ---
 
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: dfd186fd-e445-480c-936b-125ac25f7793 -->
 <details>
 <summary><strong>AI 역방향 도구 정리</strong></summary>
@@ -623,3 +639,7 @@ BLA 프로젝트 주소: https://github.com/qybaihe/bla
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[AI 목차](../README.md)　|　[← 이전 · Jev](../jev/notes.md)
+<!-- /devtrack-footer -->

@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # Backend
+
+<!-- devtrack-header -->
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **96**개　·　[최신 메모 ↓](#devtrack-latest)
+
+**백엔드** · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
+<!-- /devtrack-header -->
 
 속성: Backend
 
@@ -68,7 +76,7 @@
 <summary><strong>데이터 정리 치트 시트</strong></summary>
 
 
-![image.png](../assets/backend/image-000.png)
+<a href="../assets/backend/image-000.png"><img src="../assets/backend/image-000.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -505,7 +513,7 @@ API 기본
 
 보이지 않으면 고칠 수 없습니다.
 
-![image.png](../assets/backend/image-001.png)
+<a href="../assets/backend/image-001.png"><img src="../assets/backend/image-001.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -668,7 +676,7 @@ Best For: Complex UIs, mobile apps, microservices aggregation, product teams ite
 - Use REST when simplicity, caching, and stability matter.
 - Use GraphQL when clients need flexibility and efficiency across many data sources.
 
-![image.png](../assets/backend/image-002.png)
+<a href="../assets/backend/image-002.png"><img src="../assets/backend/image-002.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -902,7 +910,7 @@ APIs
 
 https://x.com/i/status/2048000336049160404
 
-![image.png](../assets/backend/image-003.png)
+<a href="../assets/backend/image-003.png"><img src="../assets/backend/image-003.png" alt="image.png" width="543"></a>
 
 
 </details>
@@ -924,7 +932,7 @@ https://x.com/i/status/2048000336049160404
 
 최소 API와 컨트롤러 모두에서 작동하는 방식을 보고 싶으신가요?
 
-![image.png](../assets/backend/image-004.png)
+<a href="../assets/backend/image-004.png"><img src="../assets/backend/image-004.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -1141,7 +1149,7 @@ https://github.com/rennf93/fastapi-guard
 목표:  
 IP로만 차단하는 것이 아니라, 남용을 비용이 많이 들게 만드는 것.
 
-![image.png](../assets/backend/image-005.png)
+<a href="../assets/backend/image-005.png"><img src="../assets/backend/image-005.png" alt="image.png" width="600"></a>
 
 시작 신호:  
 • 사용자/IP/디바이스당 초당 요청 수
@@ -1187,7 +1195,7 @@ IP로만 차단하는 것이 아니라, 남용을 비용이 많이 들게 만드
 핵심 아이디어:  
 하나의 신호에 의존하지 말고 → 약한 신호들을 강력한 결정으로 결합하세요.
 
-![image.png](../assets/backend/image-006.png)
+<a href="../assets/backend/image-006.png"><img src="../assets/backend/image-006.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -1226,7 +1234,7 @@ IP로만 차단하는 것이 아니라, 남용을 비용이 많이 들게 만드
 실패가 재시도 불가능하다면, 메시지는 추가 조사를 위해 데드 레터 큐로 전송됩니다.  
 여러 번 재시도 후에도 실패하고 재시도 불가능하다고 판단된 메시지는 데드 레터 큐로 전송됩니다.
 
-![image.png](../assets/backend/image-007.png)
+<a href="../assets/backend/image-007.png"><img src="../assets/backend/image-007.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -1432,7 +1440,7 @@ Go가 백엔드에서 깡패 소리 듣는 건 외부 프레임워크 주렁주�
 정확한 결함은 뭐예요?  
 그리고 어떻게 고치나요?
 
-![image.png](../assets/backend/image-008.png)
+<a href="../assets/backend/image-008.png"><img src="../assets/backend/image-008.png" alt="image.png" width="600"></a>
 
 백엔드 개발하면서 쿠폰이나 결제 동시성 버그로 대형 사고 치기 싫으면 이 코드 스니펫은 꼭 킵해두길 바람. Node.js 환경에서 사용 여부 조회하고 갱신하는 사이에 틈새가 벌어지는 전형적인 race condition 예시임 ㅋㅋㅋ 단일 쿼리 안에서 atomic UPDATE를 치고 변경된 행의 개수(rows affected)를 검증하는 구조로 뼈대를 고쳐야 나중에 트래픽 몰려도 회사 돈 안 깨짐.
 
@@ -1658,7 +1666,7 @@ AI가 코드를 가져갈수록 이 계약은 더 중요해집니다.
 - API 및 버전 재고 관리: 모든 엔드포인트, 버전, 그림자 API를 추적하세요. 존재를 모르는 것을 보호할 수 없습니다.
 - 로깅, 탐지, 대응: 인증 결정과 이상 징후를 SIEM으로 푸시하세요. 401 급증 시 경고를 발생시켜 인시던트가 되기 전에 대응하세요.
 
-![image.png](../assets/backend/image-009.png)
+<a href="../assets/backend/image-009.png"><img src="../assets/backend/image-009.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -1750,7 +1758,7 @@ REST API를 설계할 때도 매우 중요합니다.
 
 API에서 멱등성을 처리하고 계신가요?
 
-![image.png](../assets/backend/image-010.png)
+<a href="../assets/backend/image-010.png"><img src="../assets/backend/image-010.png" alt="image.png" width="600"></a>
 
 참고: 멱등성 키는 작업 자체에서 원자적으로 저장 및 검사되어야 합니다. 검사 후 실행 방식은 경쟁 조건(race condition)을 발생시킬 수 있습니다. 동일한 키를 가진 두 요청이 동시에 검사를 통과하여 실행될 수 있습니다. 안전한 패턴은 멱등성 키를 특정 위치에 삽입하는 것입니다.
 
@@ -1780,7 +1788,7 @@ API에서 멱등성을 처리하고 계신가요?
 재시도가 저렴하다면 → 낙관적 사용  
 재시도가 비용이 많이 든다면 → 비관적 사용
 
-![image.png](../assets/backend/image-011.png)
+<a href="../assets/backend/image-011.png"><img src="../assets/backend/image-011.png" alt="image.png" width="600"></a>
 
 
 </details>
@@ -2665,7 +2673,7 @@ Java도 SQL도 둘 다 이해하고 있을 때에야 보이는 문제가 있습�
 
 실전 챌린지: 샤드당 3개의 복제본으로 5억 명의 사용자를 처리할 수 있는 데이터베이스를 설계하라.  
 
-![image.png](../assets/drafts/27292838-1121-46d7-8014-21af1fa911e0.png)  
+<a href="../assets/drafts/27292838-1121-46d7-8014-21af1fa911e0.png"><img src="../assets/drafts/27292838-1121-46d7-8014-21af1fa911e0.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3285,6 +3293,8 @@ p50은 거짓말을 합니다. 홉별 p95/p99를 추적하고, 무제한 팬아�
 </details>
 
 ---
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: f171cb88-12f4-4811-a081-17e8f2dc1132 -->
 <details>
 <summary><strong>𝗕𝗮𝗰𝗸𝗲𝗻𝗱 일을 오래 할수록, 비즈니스나 기술이 바뀌어도 많은 문제가 반복된다는 걸 깨닫게 된다.</strong></summary>
@@ -3315,8 +3325,12 @@ p50은 거짓말을 합니다. 홉별 p95/p99를 추적하고, 무제한 팬아�
 
 시스템 설계를 배우는 일의 상당 부분은 이 해결책들을 언제 도입하고, 언제는 아직 필요하지 않은지 판단하는 안목을 기르는 데 있다.
 
-![clip-20261210-213134-789.png](../assets/drafts/8b7ebfa3-c0de-4c18-834c-2adda06fc225.png)
+<a href="../assets/drafts/8b7ebfa3-c0de-4c18-834c-2adda06fc225.png"><img src="../assets/drafts/8b7ebfa3-c0de-4c18-834c-2adda06fc225.png" alt="clip-20261210-213134-789.png" width="600"></a>
 
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[개발 · 설계 목차](../README.md#development)　|　[다음 · 프로그래밍 언어 →](../programming-languages/notes.md)
+<!-- /devtrack-footer -->

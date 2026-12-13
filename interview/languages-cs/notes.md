@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 ## 언어 / 런타임 / 기본 CS (기초 개념 + 런타임 이해)
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **41**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[시스템 설계 / 아키텍처](../architecture/notes.md) · [성능 / 트러블슈팅 / 병목 분석](../performance/notes.md) · [데이터베이스 / 데이터 처리](../database/notes.md) · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · [인프라 / 운영 / DevOps](../infrastructure/notes.md) · **언어 / 런타임 / 기본 CS** · [메타 / 사고력 / 태도](../mindset/notes.md)
+<!-- /devtrack-header -->
 
 
 <details>
@@ -1005,6 +1013,8 @@
 ---
 
 
+<a name="devtrack-latest"></a>
+
 <details>
 <summary><strong>41. [URL 스키마의 더블 슬래시 유래] 소프트웨어 엔지니어 여러분: 왜 모든 URL이 https 다음에 <code>//</code> 로 시작하는 거죠??</strong></summary>
 
@@ -1038,6 +1048,7 @@
 ---
 
 
-<!-- migration-navigation:start -->  
-[인터뷰 질문](../README.md)  
-<!-- migration-navigation:end -->
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인터뷰 목차](../README.md)　|　[← 이전 · 인프라 / 운영 / DevOps](../infrastructure/notes.md)　|　[다음 · 메타 / 사고력 / 태도 →](../mindset/notes.md)
+<!-- /devtrack-footer -->

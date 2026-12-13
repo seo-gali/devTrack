@@ -1,4 +1,12 @@
+<a name="devtrack-top"></a>
+
 # Jev
+
+<!-- devtrack-header -->
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **27**개　·　[최신 메모 ↓](#devtrack-latest)
+
+[AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · **Jev** · [REA](../rea/notes.md)
+<!-- /devtrack-header -->
 
 속성: AI
 
@@ -51,7 +59,7 @@ diff를 붙여넣기 →
 
 누가 제대로 만들어서 실제 제품으로 서비스 할 수 있는지가 관건. (첨부는 연구개발중인 자체 모델과 비교해 본 내용)
 
-![image.png](../../assets/jev/image-160.png)
+<a href="../../assets/jev/image-160.png"><img src="../../assets/jev/image-160.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -306,7 +314,7 @@ Jev 다발을 엮어서 일종의 조건 반사 신경계 처럼 만들 수 있�
 
 굳이 모든 일에 LLM이 동원되는게 아니라 LLM에 반복적으로 혹은 유형적으로 가던 것들에 대해서는 LLM이 적절하게 (가중치를) 설계해 놓은 jev로 돌리는 방법이 있을 수 있을 것 같단 말임...
 
-![image.png](../../assets/jev/image-161.png)
+<a href="../../assets/jev/image-161.png"><img src="../../assets/jev/image-161.png" alt="image.png" width="538"></a>
 
 ---
 
@@ -695,7 +703,7 @@ LLM은 답변 공간이 열려 있을 때 새로운 언어를 작성합니다. J
 
 아래에 Jev에 대한 전체 분석을 인용했습니다. 세 가지 기본 요소, 병렬 배터리, 임계값, 그리고 적합하지 않은 곳을 다룹니다.
 
-![image.png](../../assets/jev/image-162.png)
+<a href="../../assets/jev/image-162.png"><img src="../../assets/jev/image-162.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -1031,7 +1039,7 @@ Jev가 모호한 판단을 내립니다. 코드는 실제 결정에 대한 책�
 - Jev가 컨텍스트에 가치 있는 것을 결정합니다.
 - LLM이 근거 있는 답변을 작성합니다.
 
-![image.png](../../assets/jev/image-163.png)
+<a href="../../assets/jev/image-163.png"><img src="../../assets/jev/image-163.png" alt="image.png" width="600"></a>
 </details>
 
 ---
@@ -1049,6 +1057,8 @@ Jev가 모호한 판단을 내립니다. 코드는 실제 결정에 대한 책�
 ---
 
 
+<a name="devtrack-latest"></a>
+
 <!-- devtrack-draft-id: 54089f70-dd37-4c86-a210-732b95b8bd36 -->
 <details>
 <summary><strong>RAG 대신에 Jev 등을 사용해 문서 검색을 한다는 논문 “Retriever-Free Retrieval”  </strong></summary>
@@ -1059,8 +1069,12 @@ Jev가 모호한 판단을 내립니다. 코드는 실제 결정에 대한 책�
 ③ 마지막으로 Multiple Choice로 단락을 재순위화  
 빠르고 비용도 비교적 저렴하다.  
 
-![image.png](../../assets/drafts/15838bba-a9f3-4d45-90b5-6339cf3d62ce.png)
+<a href="../../assets/drafts/15838bba-a9f3-4d45-90b5-6339cf3d62ce.png"><img src="../../assets/drafts/15838bba-a9f3-4d45-90b5-6339cf3d62ce.png" alt="image.png" width="600"></a>
 
 </details>
 
 ---
+
+<!-- devtrack-footer -->
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[AI 목차](../README.md)　|　[← 이전 · Claude](../claude/notes.md)　|　[다음 · REA →](../rea/notes.md)
+<!-- /devtrack-footer -->
