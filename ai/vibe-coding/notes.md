@@ -3,7 +3,7 @@
 # 바이브코딩
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **144**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **145**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · **바이브코딩** · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -4774,8 +4774,6 @@ AI 사용비용에 5를 들여
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 942ede80-a0ba-41ec-937f-c5909a07cabc -->
 <details>
 <summary><strong>지금 바이브 코딩으로 만든 저장소는 아마 필요한 것보다 2~4배 무거울 겁니다.</strong></summary>
@@ -4791,6 +4789,22 @@ GPT-6.3 Astra에서도 예전 설정과 규칙은 여전히 따라다니다가, 
 4. 먼저 읽기 전용 보고서를 보내라: 목표, 가정, 오래된 설정, 그리고 현재 파일 수와 줄 수, 예상 삭감량을 포함한 정리 계획. 모든 주장에 PROVEN 또는 GUESSED를 표시하고, 확인하지 않은 항목을 나열한 뒤 승인을 기다려라.
 5. 승인되면 브랜치를 따라. 먼저 현재 동작을 검증하는 최소한의 엔드투엔드 테스트를 추가한 다음, 중복 코드와 불필요한 조건문을 과감하게 제거하되 복잡성을 새 파일 10개에 흩뿌리지 마라.
 6. 처음 쓰는 사용자처럼 콜드 스타일로 테스트하고, 전과 후를 비교하며, 모든 실패를 보고하라.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: d30a58f9-40a4-40c2-88c9-ae2f35326748 -->
+<details>
+<summary><strong>코딩하다 보면 몇 시간씩 자리에 앉아만 있게 돼서, 45분마다 가볍게 스트레칭을 챙길 수 있는 작은 데스크톱 위젯을 만들었습니다.</strong></summary>
+
+평소에는 구석에 작은 타이머만 떠 있고, 시간이 다 되면 코믹북 스타일 알림창이 뜹니다. 목 풀기, 기지개, 물 마시기 3가지를 체크하면 바로 다음 45분이 시작됩니다.한국어, 영어, 일본어를 모두 지원하고 AI 에이전트용 SKILL.md도 같이 넣어두었습니다. 무료 오픈소스입니다.
+```
+textBuilt StretchQuest, a lightweight 45-minute break timer and comic-book stretch checklist for people who sit at their desk coding for hours.A small HUD stays in the corner of your screen, and when time is up, a pop-art checklist pops up so you remember to stretch your neck, stand up, and drink water.Supports English, Korean, and Japanese, and includes a SKILL.md for AI coding agents. Free & open 
+```
+
+<a href="../../assets/drafts/7e0e2c8e-255c-4687-8570-d5b4ee5cf982.png"><img src="../../assets/drafts/7e0e2c8e-255c-4687-8570-d5b4ee5cf982.png" alt="clip-20261214-201428-103.png" width="600"></a>
 
 </details>
 

@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **97**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **98**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -2396,8 +2396,6 @@ https://builder.atheros.ai/
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d38b8cd0-a5d6-4fa0-a77d-d3d340774320 -->
 <details>
 <summary><strong>상위 1% 디자인 엔지니어의 팁:</strong></summary>
@@ -2417,6 +2415,19 @@ https://builder.atheros.ai/
 
 </details>
 
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 4a2705bf-a49e-4909-920c-e63aec0506f8 -->
+<details>
+<summary><strong>트레일러 만들면서 알게된 화면 전환 연출</strong></summary>
+
+UI 연출에도 사용해도 좋을것같아요
+
+<a href="../assets/drafts/952f6860-a297-4d84-b27b-cfcb270b6b5c.gif"><img src="../assets/drafts/952f6860-a297-4d84-b27b-cfcb270b6b5c.gif" alt="tweet_2132315052426637426.gif" width="480"></a>
 
 </details>
 

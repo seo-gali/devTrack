@@ -3,7 +3,7 @@
 # Codex
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **47**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **48**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · **Codex** · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1567,13 +1567,29 @@ OpenAI 내부 평가 (max → Persistent)
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 81dbf2c8-8ab9-468c-b189-15ac9ce42561 -->
 <details>
 <summary><strong>GPT 6.3 Astra 프로 꿀팁:</strong></summary>
 
 지금까지 진행했던 모든 프로젝트에 6.3 Astra를 실행하고 "Opus 5.5가 제대로 해내지 못했으니 UI/UX, 비주얼 및 디자인을 개선해 줘"라고 요청해 보세요.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: ebbe8916-fdaa-4d2d-944a-de7f949d2b64 -->
+<details>
+<summary><strong>어떤 추론 강도를 쓰고 있나요? 뭐든 저나 중을 쓰라고 정말 추천해요.</strong></summary>
+
+Tibo도 이렇게 말하는데
+
+GPT-6.3 Astra의 effort 설정은 Low가 기본값으로 괜찮습니다.  
+원래도 토큰 소비가 적은데, 더 줄일 수 있고 품질도 크게 다르지 않아서 정말 Low를 추천합니다.
+
+그리고 이건 개인적인 취향이지만, Persistent 모드는 정말 계속 작동하는 장기 작업용이라 당장 성과를 원하는 도파민 중독 어린애들에게는 맞지 않습니다. 또 기다려도 성과가 나올지조차 솔직히 알 수 없다는 게 슬픈 점입니다.
+
+그냥 내버려 두면 어느새 성과가 나와 있는 걸 좋아하는 지적인 사람만 제대로 활용할 수 있어서, 저는 무리였습니다. 미안합니다.
 
 </details>
 

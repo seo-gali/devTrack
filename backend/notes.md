@@ -3,7 +3,7 @@
 # Backend
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **96**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **97**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **백엔드** · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -3293,8 +3293,6 @@ p50은 거짓말을 합니다. 홉별 p95/p99를 추적하고, 무제한 팬아�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: f171cb88-12f4-4811-a081-17e8f2dc1132 -->
 <details>
 <summary><strong>𝗕𝗮𝗰𝗸𝗲𝗻𝗱 일을 오래 할수록, 비즈니스나 기술이 바뀌어도 많은 문제가 반복된다는 걸 깨닫게 된다.</strong></summary>
@@ -3326,6 +3324,51 @@ p50은 거짓말을 합니다. 홉별 p95/p99를 추적하고, 무제한 팬아�
 시스템 설계를 배우는 일의 상당 부분은 이 해결책들을 언제 도입하고, 언제는 아직 필요하지 않은지 판단하는 안목을 기르는 데 있다.
 
 <a href="../assets/drafts/8b7ebfa3-c0de-4c18-834c-2adda06fc225.png"><img src="../assets/drafts/8b7ebfa3-c0de-4c18-834c-2adda06fc225.png" alt="clip-20261210-213134-789.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: b44fbd4b-172c-4330-b623-a532c0bc9a7b -->
+<details>
+<summary><strong>하찮은 HTTP status codes 이모티콘을 만들었습니다</strong></summary>
+
+<details>
+<summary>🖼️ 첨부 이미지 15장 보기</summary>
+
+<a href="../assets/drafts/2e70f29e-243a-4b6b-8c27-0b12fbfdf32f.png"><img src="../assets/drafts/2e70f29e-243a-4b6b-8c27-0b12fbfdf32f.png" alt="clip-20261214-201921-289.png" width="600"></a>
+
+<a href="../assets/drafts/349f6d7c-33d3-4777-926b-8d991eb35807.png"><img src="../assets/drafts/349f6d7c-33d3-4777-926b-8d991eb35807.png" alt="clip-20261214-201930-547.png" width="600"></a>
+
+<a href="../assets/drafts/6bf94eb7-e9f8-4140-ab8f-7f6afd189244.png"><img src="../assets/drafts/6bf94eb7-e9f8-4140-ab8f-7f6afd189244.png" alt="clip-20261214-201956-500.png" width="600"></a>
+
+<a href="../assets/drafts/21ce4be5-98ea-40f0-a5f0-dec5be1976ba.png"><img src="../assets/drafts/21ce4be5-98ea-40f0-a5f0-dec5be1976ba.png" alt="clip-20261214-202000-817.png" width="600"></a>
+
+<a href="../assets/drafts/2090ccd1-cde9-43e1-a760-69c3d9627aa2.png"><img src="../assets/drafts/2090ccd1-cde9-43e1-a760-69c3d9627aa2.png" alt="clip-20261214-202010-139.png" width="600"></a>
+
+<a href="../assets/drafts/4e8cf110-bd95-4bc6-b9b4-2c90d5b16940.png"><img src="../assets/drafts/4e8cf110-bd95-4bc6-b9b4-2c90d5b16940.png" alt="clip-20261214-202020-619.png" width="600"></a>
+
+<a href="../assets/drafts/b0753f51-6022-41db-a134-e938df15d0ed.png"><img src="../assets/drafts/b0753f51-6022-41db-a134-e938df15d0ed.png" alt="clip-20261214-202025-583.png" width="600"></a>
+
+<a href="../assets/drafts/f70814e4-382f-4b73-9a8c-390702b1cc77.png"><img src="../assets/drafts/f70814e4-382f-4b73-9a8c-390702b1cc77.png" alt="clip-20261214-202032-004.png" width="600"></a>
+
+<a href="../assets/drafts/729ccb61-97df-45ad-8f6e-b478ea7bca84.png"><img src="../assets/drafts/729ccb61-97df-45ad-8f6e-b478ea7bca84.png" alt="clip-20261214-202038-694.png" width="600"></a>
+
+<a href="../assets/drafts/73f11d92-1c11-43b6-9072-a1bd54fe56a6.png"><img src="../assets/drafts/73f11d92-1c11-43b6-9072-a1bd54fe56a6.png" alt="clip-20261214-202042-671.png" width="600"></a>
+
+<a href="../assets/drafts/bea5772c-ce63-48bf-9695-3c695ccc2d4a.png"><img src="../assets/drafts/bea5772c-ce63-48bf-9695-3c695ccc2d4a.png" alt="clip-20261214-202048-001.png" width="600"></a>
+
+<a href="../assets/drafts/c210155f-bda0-4bcb-a631-def9f0b81b17.png"><img src="../assets/drafts/c210155f-bda0-4bcb-a631-def9f0b81b17.png" alt="clip-20261214-202055-526.png" width="600"></a>
+
+<a href="../assets/drafts/77b3cbcf-5ed9-40b1-803c-e210fd2d756e.png"><img src="../assets/drafts/77b3cbcf-5ed9-40b1-803c-e210fd2d756e.png" alt="clip-20261214-202059-988.png" width="600"></a>
+
+<a href="../assets/drafts/c5d93f4a-92ae-412e-9349-405d0f7481ce.png"><img src="../assets/drafts/c5d93f4a-92ae-412e-9349-405d0f7481ce.png" alt="clip-20261214-202106-422.png" width="600"></a>
+
+<a href="../assets/drafts/6a5a090a-a9fd-4570-81a0-4bf84ff35cd9.png"><img src="../assets/drafts/6a5a090a-a9fd-4570-81a0-4bf84ff35cd9.png" alt="clip-20261214-202111-794.png" width="600"></a>
+
+</details>
+
 
 </details>
 

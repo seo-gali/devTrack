@@ -3,7 +3,7 @@
 # AI
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **199**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **201**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **AI 일반** · [LLM](llm-models/notes.md) · [프롬프트·컨텍스트](prompt-context/notes.md) · [RAG](rag/notes.md) · [바이브코딩](vibe-coding/notes.md) · [AX](AX/notes.md) · [AI 에이전트](agents/notes.md) · [MCP&Skill](mcp-skill/notes.md) · [Codex](codex/notes.md) · [Claude](claude/notes.md) · [Jev](jev/notes.md) · [REA](rea/notes.md)
 <!-- /devtrack-header -->
@@ -5586,8 +5586,6 @@ B: 끝나자마자 할 일 목록까지 공유하는 사람
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: efdde89e-b154-4bea-bb49-8dd75a7fb125 -->
 <details>
 <summary><strong>내가 팀원들에게 1인 1앱 개발 시킨 이유. (개발자 직군 아닙니다)</strong></summary>
@@ -5602,6 +5600,36 @@ B: 끝나자마자 할 일 목록까지 공유하는 사람
 
 이 모든 것이 어마어마한 배움의 과정이 됩니다.  
 비슷한거 해보고 싶은 팀장님들 계신다면 어떤 업무 앱을 만들지는 정해서 줘야됩니다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: ad85b95b-aa1c-4d69-90b7-67e83c2b4fb4 -->
+<details>
+<summary><strong>AI는 일종의 핑계고 불황이라 사람 더 갈아 넣겠다가 더 맞는듯한데.</strong></summary>
+
+불황이라 인력 감축의 핑계가 필요하던 차에 AI가 *발견*되었고, 이 발견이 인력 감축의 명분이 되었으며, 감축된 인력으로 현상 유지를 위해 AI의 투입이 가속화되고, 돈의 흐름이 막혀 불황이 가속되는 악순환 속에 우리가 놓여있다…고 저는 생각합니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 8f3fe02f-62ad-4e6c-b107-0c0cb0bfe6b1 -->
+<details>
+<summary><strong>AI 답변 그대로 복붙하는 사람들 제발 이것부터 확인해</strong></summary>
+
+1. 숫자랑 날짜는 원문 출처 한 번 더 찾아봄
+2. "출처 링크도 같이 달아줘"라고 요청하고 링크가 진짜 열리는지 확인함
+3. 법이나 세금, 제도 얘기는 최신 기준인지 따로 체크함
+4. 자신 있게 말하는 문장일수록 한 번 더 의심함
+5. 모르면 모른다고 말해달라고 처음부터 조건을 걺
+
+A: AI가 써준 보고서 그대로 올리는 사람  
+B: 핵심 숫자 세 개만이라도 검증하고 올리는 사람
+
+솔직히 AI 실수는 AI 탓이 아니라 올린 사람 탓으로 기억됨  
+틀린 숫자 한 번 걸리면 그동안 쌓은 신뢰 순식간에 날아감
 
 </details>
 
