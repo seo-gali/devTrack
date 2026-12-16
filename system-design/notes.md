@@ -3,7 +3,7 @@
 # 시스템 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **50**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **52**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · **시스템 디자인** · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1712,8 +1712,6 @@ LLM도 stateless입니다. 모든 호출은 새로 시작되며, 모델은 프�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: b0a8ceba-af14-44d7-b866-2bfdf2f87ba3 -->
 <details>
 <summary><strong>대부분의 엔지니어는 이것저것 모으며 시스템 설계를 배우려 합니다.</strong></summary>
@@ -1763,6 +1761,101 @@ https://newsletter.systemdesignclassroom.com/p/good-saga-design-starts-with-the-
 오래된 사실은 자신만만한 잘못된 결정으로 이어진다.
 
 <a href="../assets/drafts/b705a355-a712-4f7b-9349-c1d0fb6fa141.png"><img src="../assets/drafts/b705a355-a712-4f7b-9349-c1d0fb6fa141.png" alt="clip-20261206-224326-968.png" width="600"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: e2b8c735-d119-4271-b795-4e78fc046e53 -->
+<details>
+<summary><strong>AI 시대의 풀스택 시니어 아키텍트에게 요구되는 지식은 대체로 아래와 같은 느낌일 것 같네요.</strong></summary>
+
+■ 기술 기반
+
+・네트워크 기초 지식  
+・OS/컨테이너 지식  
+・분산 시스템 지식
+
+■ 클라우드·인프라
+
+・AWS 주요 서비스의 특성과 선정 지식  
+・AWS 멀티 계정 관리 지식  
+・Google Cloud나 Azure의 기초 지식  
+・IaC와 Policy as Code 지식  
+・비용 설계/최적화 지식
+
+■ 애플리케이션 설계
+
+・백엔드 아키텍처 지식  
+・프론트엔드 아키텍처 지식  
+・데이터베이스 설계와 데이터 스토어 선정 지식  
+・API 설계와 스키마(OpenAPI나 gRPC 등) 지식
+
+■ 명세·검증
+
+・스펙 주도 개발 지식  
+・테스트 설계 지식  
+・정적 분석/취약점 검증/침투 테스트 지식  
+・형식 검증 지식
+
+■ 운영·신뢰성
+
+・가용성/재해 대책 지식  
+・관측 가능성과 장애 대응 지식  
+・성능/용량 설계 지식
+
+■ 보안·거버넌스
+
+・위협 모델링과 다층 방어 지식  
+・인증/인가 지식  
+・클라우드 보안 서비스 지식  
+・소프트웨어 공급망 지식  
+・AI 에이전트나 LLM의 보안 지식  
+・컴플라이언스 지식
+
+■ 개발 프로세스
+
+・Git/GitHub 지식  
+・CI/CD와 릴리스 전략 지식  
+・AI 에이전트의 구조와 한계 지식
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 7ba4fc00-32ac-4fec-bb06-78d2f4feaaae -->
+<details>
+<summary><strong>9가지 개념으로 알아보는 AI 시스템 설계</strong></summary>
+
+직접 만드는 AI 앱 거의 대부분은 이 중 몇 가지를 사용합니다. 하나도 모른다면, 고장 나는 앱에 너무 많은 돈을 쓰고 있는 겁니다.
+
+비용: 답변 하나당 드는 비용 줄이기
+
+1. 모델 라우팅: 작은 라우터가 요청을 하나씩 읽고, 쉬운 요청은 저렴한 모델로, 어려운 요청은 성능 좋은 모델로 보냅니다. RouteLLM은 GPT-4 품질의 95%를 유지하면서 비용을 최대 85% 줄였습니다.
+
+2. 프롬프트 캐싱: 제공업체가 프롬프트의 앞부분을 기억합니다. 반복되는 앞부분은 약 10분의 1 가격이니, 절대 바뀌지 않는 내용을 앞에 두세요.
+
+3. 시맨틱 캐싱: 같은 질문을 다른 말로 했나요? 저장된 답변을 반환하고 모델은 건너뜁니다.
+
+안정성: 계속 돌아가게 하기
+
+4. 폴백: 모델이 시간 초과되거나 제공업체가 다운됩니다. 한 번 재시도한 뒤 백업 모델로 전환하세요.
+
+5. 내구성 있는 실행: 각 단계의 결과를 저장합니다. 에이전트가 6단계에서 중단되면 1단계가 아니라 6단계부터 다시 시작합니다.
+
+6. 사람의 승인: 결제나 삭제처럼 위험한 작업은 사람이 승인할 때까지 일시 중지됩니다.
+
+통제: 어디에 얼마를 쓸지 정하기
+
+7. 배치 처리: 기다릴 수 있는 작업은 배치로 처리합니다. 같은 모델, 절반 가격, 결과는 24시간 이내.
+
+8. 토큰 예산: 사용자마다, 에이전트마다 토큰과 지출 한도를 정해, 한 번의 무한 루프가 한 달 예산을 태워 버리지 못하게 합니다.
+
+9. 트레이드오프: 품질, 속도, 저비용. 세 가지를 다 얻기는 드물니, 앱 단위가 아니라 기능 단위로 선택하세요.
+
+이 중 대부분은 한곳에 있습니다. 앱과 모델 사이의 게이트웨이입니다.
+
+<a href="../assets/drafts/49d8e037-7ef7-46a6-b84c-83cc590451db.gif"><img src="../assets/drafts/49d8e037-7ef7-46a6-b84c-83cc590451db.gif" alt="tweet_2132897857283960875.gif" width="480"></a>
 
 </details>
 

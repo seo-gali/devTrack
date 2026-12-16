@@ -3,7 +3,7 @@
 # Programming Languages
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **23**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **24**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · **프로그래밍 언어** · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -836,8 +836,6 @@ WHERE를 빼먹은 UPDATE로 평생 잊지 못하게 됨.
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 04c353d0-7f70-4071-9a97-36eb29df3ebf -->
 <details>
 <summary><strong>자바 스프링 부트 개발자이신가요? 데이터베이스 엔티티를 REST API를 통해 직접 노출하지 마세요.</strong></summary>
@@ -917,6 +915,22 @@ WHERE를 빼먹은 UPDATE로 평생 잊지 못하게 됨.
 DTO는 애플리케이션이 데이터를 주고받는 방식을 정의합니다.
 
 DTO는 불필요한 보일러플레이트가 아닙니다. 안전하고 확장 가능하며 유지보수가 쉬운 애플리케이션을 구축하기 위한 중요한 아키텍처 경계입니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 0e27d9d7-5ab3-4316-8b3c-b6bbd2c6f9a6 -->
+<details>
+<summary><strong>아무도 더 이상 코드를 읽지 않으면 프로그래밍 언어는 중요하지 않다</strong></summary>
+
+AI가 생성한 코드를 더 이상 읽지 않아도 된다는 최근 입장은 도저히 이해할 수 없다. 이제 그냥 모든 걸 눈감고 출시하자는 건가?  
+AI가 실수 없이 코드를 만들고, 자체 테스트를 통해 모든 예외 상황까지 다 처리할 거라고 믿겠다는 건가?  
+그 정도면 엔지니어라고 할 수 있나? 완전히 말이 안 된다.  
+오히려 사람이 개발해 온 것처럼 한 번에 하나의 기능만 생성하고, 그 과정에서 코드 검토를 포함해 사람이 직접 동료 검토를 계속 해야 한다.  
+수천 줄을 한꺼번에 생성하면 당연히 이런 과정이 어려워진다. 결국 우리 모두에게 부메랑이 되어 돌아올 터무니없는 사고방식처럼 보인다.  
+언어를 배우고 코드를 직접 읽어라. 그 외의 다른 방식은 그저 위험하고 무책임해 보인다.
 
 </details>
 

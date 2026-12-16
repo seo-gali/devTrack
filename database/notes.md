@@ -3,7 +3,7 @@
 # 데이터베이스
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **66**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **67**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · **데이터베이스** · [Redis](redis/notes.md) · [Kafka](kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1719,8 +1719,6 @@ DuckDB는 분석 엔진으로, OLAP 쿼리를 실행하고 Parquet를 사용해 
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 2d27eccf-df92-4a7d-9085-bf29ec05a3fc -->
 <details>
 <summary><strong>이 5가지를 설명할 수 없다면 이력서에 PostgreSQL을 적지 마세요:</strong></summary>
@@ -1736,6 +1734,29 @@ DuckDB는 분석 엔진으로, OLAP 쿼리를 실행하고 Parquet를 사용해 
 5. 복제 지연: 읽기 전용 복제본은 기본 서버보다 몇 초 뒤처질 수 있습니다. 기본 서버에 쓰고 복제본에서 읽으면 클라이언트는 오래된 데이터를 보게 됩니다.
 
 <a href="../assets/drafts/ab09608b-2ed1-4a00-92ca-5821cd2461a2.png"><img src="../assets/drafts/ab09608b-2ed1-4a00-92ca-5821cd2461a2.png" alt="clip-20261213-234056-393.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: e7b7f3c6-16b5-482f-a09b-a19c5d2fc2ea -->
+<details>
+<summary><strong>업무 시스템의 DB 설계에서 “데이터는 물리 삭제하지 말고, 모든 테이블에 is_deleted 플래그(논리 삭제)를 두자”라는 규칙을 생각 없이 채택하면, 몇 년 뒤 개발팀이 지옥을 본다.</strong></summary>
+
+오조작에 대비해 이력을 남기고 싶은 의도는 이해한다.  
+다만 모든 테이블에 논리 삭제 플래그를 뿌려 놓으면, 앱 전체의 쿼리와 정합성이 조용히 썩어 간다.  
+개발자가 SQL을 한 곳 쓸 때마다 WHERE is_deleted = false를 빠뜨리면, 퇴사한 직원이나 해지한 고객이 화면에 되살아난다. 게다가 “같은 이메일 주소나 상품 코드로 재등록하려 하면, 삭제된 레코드의 유니크 제약에 걸려 에러가 난다”는 사고도 빈번히 발생한다.
+
+데이터의 보존과 시스템의 건전성을 양립시키려면, 논리 삭제를 만병통치약으로 쓰지 않는 설계가 통한다.
+
+・현재 유효한 데이터만 다루는 “현역 테이블”과, 삭제·변경된 이력을 보관하는 “아카이브(감사 로그) 테이블”을 물리적으로 분리한다
+
+・부득이 같은 테이블에서 논리 삭제를 쓰는 경우에는, 참거짓 플래그가 아니라 삭제 일시(deleted_at)를 두고, WHERE deleted_at IS NULL을 조건으로 한 부분 유니크 인덱스를 건다
+
+・개인정보(PII)를 포함한 데이터는 삭제 요청 시 플래그 변경만으로 끝내지 말고, 성명이나 연락처를 비가역적인 더미 문자열로 덮어써(익명화) 법규 리스크를 없앤다
+
+“지운 데이터를 하나의 플래그로 숨기는” 설계는, 시간이 지날수록 곳곳의 화면과 집계 로직에 불필요한 조건 분기를 계속 떠안기게 한다.
 
 </details>
 

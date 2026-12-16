@@ -3,7 +3,7 @@
 # 바이브코딩
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **145**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **149**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · **바이브코딩** · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -4793,8 +4793,6 @@ GPT-6.3 Astra에서도 예전 설정과 규칙은 여전히 따라다니다가, 
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d30a58f9-40a4-40c2-88c9-ae2f35326748 -->
 <details>
 <summary><strong>코딩하다 보면 몇 시간씩 자리에 앉아만 있게 돼서, 45분마다 가볍게 스트레칭을 챙길 수 있는 작은 데스크톱 위젯을 만들었습니다.</strong></summary>
@@ -4805,6 +4803,125 @@ textBuilt StretchQuest, a lightweight 45-minute break timer and comic-book stret
 ```
 
 <a href="../../assets/drafts/7e0e2c8e-255c-4687-8570-d5b4ee5cf982.png"><img src="../../assets/drafts/7e0e2c8e-255c-4687-8570-d5b4ee5cf982.png" alt="clip-20261214-201428-103.png" width="600"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 1b09eeb7-1478-49ea-9e18-78b8f8b19652 -->
+<details>
+<summary><strong>바이브코더들  제발 부탁인데 에이전트에게 절대 접근 권한을 주지 마세요</strong></summary>
+
+- AWS 루트
+- Stripe 대시보드
+- DNS 설정
+- 받은편지함
+- Terraform 상태
+
+</details>
+
+---
+<!-- devtrack-draft-id: 6fabba77-71b0-44a7-9000-0c080782f381 -->
+<details>
+<summary><strong>Claude Code한테 일 시켜 놓고 왔더니 auto mode에 막혀서 멈춰 있을 때</strong></summary>
+
+auto mode는 Claude가 하려는 작업이 위험한지 자동으로 검사해서 막거나 통과시키는 모드임
+
+2.1.347부터는 Claude가 막혀서 멈추면 허용할지 묻는 창이 뜸  
+터미널에서 ctrl+x 누르고 o를 누르면 막힌 명령이 이번 한 번만 허용됨 🔓
+
+누르기 전에 창에 뜬 명령이 내가 시킨 일이 맞는지 읽어야 함
+
+창이 안 뜰 때 허용하는 방법은 아래 문서에 나와 있음
+
+
+<a href="../../assets/drafts/df2d9ce1-8830-44b3-a188-6cf10541390a.png"><img src="../../assets/drafts/df2d9ce1-8830-44b3-a188-6cf10541390a.png" alt="image.png" width="600"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: a0611b83-dde4-4160-88ba-c681ce2e300c -->
+<details>
+<summary><strong>라이브러리 없이 AI로 구현하면 품질 보장이 걱정된다는 얘기, 연초쯤에는 아직 그게 더 우세했지만, 이제는 이미 지나간 얘기지.</strong></summary>
+
+구체적으로는 Opus 4.8의 5월 말 무렵이 전환점이었을 것 같아.
+
+외부 라이브러리를 쓰는 이유가 점점 줄어들고 있다.
+
+외부 라이브러리는 다양한 사용 사례에 대응하기 때문에, 대개 쓰지 않는 기능이 많다. 그만큼 버그나 취약점도 들어가기 쉽다.
+
+지금까지는 그래도 많은 사람이 쓰다 보니 ‘검증이 충분히 되어 있어서’ 직접 만드는 것보다 나았다.
+
+하지만 이제는 내 환경에서 AI로 최소한의 기능만 구현하면 되고, 테스트도 철저하게 작성할 수 있다.
+
+취약점 같은 외부 요인으로 인한 예상치 못한 버전 업그레이드도 막을 수 있고,  
+공급망 공격의 위험도 줄어든다.
+
+게다가 클로즈드 소스로 하면, 아마 오픈 소스를 쓰는 것보다 악의적인 제3자가 취약점을 찾아내기가 어려워질 것이다  
+(바이너리가 공개되어 있다면 별 상관없을지도 모른다)
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 0865450f-586c-4c33-b88b-273932c1450c -->
+<details>
+<summary><strong>바이브 코더 여러분, 앱을 출시하기 전에 이 체크리스트를 모두 완료하세요:</strong></summary>
+
+1. 인증
+2. 권한 부여
+3. 역할 기반 접근 제어
+4. API 보안
+5. 입력값 검증
+6. SQL 인젝션 방지
+7. XSS 방지
+8. CSRF 방지
+9. CORS 설정
+10. 요청 속도 제한
+11. 비밀 정보 관리
+12. 환경 변수
+13. 데이터베이스 권한
+14. 데이터 암호화
+15. 세션 관리
+16. 비밀번호 해싱
+17. 의존성 스캔
+18. 결제 검증
+19. 웹훅 보안
+20. 오류 처리
+21. 모바일 반응형 지원
+22. 크로스 브라우저 호환성
+23. 로딩 상태
+24. 빈 상태
+25. 폼 검증
+26. 접근성
+27. 코드 최적화
+28. 이미지 최적화
+29. 지연 로딩
+30. 캐싱
+31. 데이터베이스 인덱싱
+32. 페이지네이션
+33. SEO 최적화
+34. 단위 테스트
+35. 통합 테스트
+36. 엔드투엔드 테스트
+37. 부하 테스트
+38. 보안 테스트
+39. 데이터베이스 백업
+40. 오류 로깅
+41. 가동 시간 모니터링
+42. 성능 모니터링
+43. 개인정보 처리방침
+44. 서비스 이용약관
+45. 계정 삭제
+46. HTTPS 설정
+47. CI/CD 파이프라인
+48. 스테이징 환경
+49. 롤백 전략
+50. 재해 복구
+
+localhost에서 작동한다고 해서 앱이 프로덕션 환경에 배포할 준비가 된 것은 아닙니다.
+
+AI가 코드를 작성할 수는 있습니다. 하지만 배포하는 것에 대한 책임은 여전히 여러분에게 있습니다.
 
 </details>
 

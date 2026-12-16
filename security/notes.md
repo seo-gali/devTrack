@@ -3,7 +3,7 @@
 # 보안
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **69**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **71**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · **보안** · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -2126,8 +2126,6 @@ L5/6은 거의 L7과 같은 취급이라 알아둬야 한다는 느낌이지만,
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: aa12aab5-ea2c-4f47-a33f-778e68cf3138 -->
 <details>
 <summary><strong>지금 사이버 보안 분야에서 내가 목격하는 가장 큰 괴리 중 하나:</strong></summary>
@@ -2146,6 +2144,48 @@ L5/6은 거의 L7과 같은 취급이라 알아둬야 한다는 느낌이지만,
 점점 더 지속 불가능해지는 상황처럼 느껴진다.
 
 에이전트가 운영자의 권한을 그대로 물려받는 게 이 모든 문제의 근원이다. 개발자의 전체 자격 증명을 각각 가진 에이전트 5~10개가 병렬로 돌아간다는 건, 악성 웹페이지 하나가 프로덕션을 공격할 기회를 열 번 얻는다는 뜻이다. 에이전트마다 권한을 제한하고 짧은 유효 기간을 둔 자격 증명을 쓰는 것, 그게 유일하게 번거로움이 들지만 그만한 가치가 있는 조치다.
+
+
+</details>
+
+---
+<!-- devtrack-draft-id: 03255a3f-c69d-4a81-bfbf-c96346c1bb75 -->
+<details>
+<summary><strong>요즘 클로드, 코덱스 이용자 해킹 당하는 방식</strong></summary>
+
+Vite 개발 서버 취약점을 이용해서 에이전트 로그인 정보, API 키, SSH 개인키까지 털리는 사례가 급증하고 있습니다.
+
+Vite는 웹사이트나 웹앱 개발을 도와주는 로컬 임시 서버 도구 입니다.
+
+바이브코딩으로 클로드나 코덱스가 사이트, 앱 만들때 이걸 활용하는 경우가 있는데 외부접속이 열려있는 경우 탈탈 털린다고 하네요.
+
+딸깍 하시는 분들은 꼭 에이전트한테 Vite 보안 여부 체크 하시길
+
+개발 서버 쪽은 패치로 막히지만, VITE_ 접두사가 붙은 키는 서버를 거치지 않고 빌드된 JS에 그대로 들어가서 배포된 사이트에서는 계속 읽힙니다. 배포본에서 "sk-"로 검색해 보시면 바로 확인하실 수 있습니다.
+
+vite 외부접속 꼭 확인하세요!
+
+<a href="../assets/drafts/9018ced6-9bf3-4b68-b5ee-abbc006ba8f0.png"><img src="../assets/drafts/9018ced6-9bf3-4b68-b5ee-abbc006ba8f0.png" alt="image.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 24f8437a-0dce-480b-a3a9-bfae34b3cbae -->
+<details>
+<summary><strong>KrCERT - 최근 침해사고 급증에 따른 기업 보안점검 권고</strong></summary>
+
+https://krcert.or.kr/kr/bbs/view.do?bbsId=B0000133&pageIndex=1&nttId=73325&menuNo=205020
+
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
+
+<a href="../assets/drafts/f8e1efc6-61a5-47e3-9163-2124b5f9558c.png"><img src="../assets/drafts/f8e1efc6-61a5-47e3-9163-2124b5f9558c.png" alt="image.png" width="600"></a>
+
+<a href="../assets/drafts/e344e085-d0b0-4078-93d1-9d73fe85d1e6.png"><img src="../assets/drafts/e344e085-d0b0-4078-93d1-9d73fe85d1e6.png" alt="image.png" width="600"></a>
+
+</details>
 
 
 </details>

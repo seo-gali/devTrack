@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **98**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **99**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -2419,8 +2419,6 @@ https://builder.atheros.ai/
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 4a2705bf-a49e-4909-920c-e63aec0506f8 -->
 <details>
 <summary><strong>트레일러 만들면서 알게된 화면 전환 연출</strong></summary>
@@ -2428,6 +2426,22 @@ https://builder.atheros.ai/
 UI 연출에도 사용해도 좋을것같아요
 
 <a href="../assets/drafts/952f6860-a297-4d84-b27b-cfcb270b6b5c.gif"><img src="../assets/drafts/952f6860-a297-4d84-b27b-cfcb270b6b5c.gif" alt="tweet_2132315052426637426.gif" width="480"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 1791c1a8-dca1-4039-bf4b-15ba116cae77 -->
+<details>
+<summary><strong>디자인 엔지니어링 팁: 누군가 토스트를 읽는 동안 토스트를 유지하세요</strong></summary>
+
+커서 아래에서 타이머를 일시 중지하세요 
+```
+:hover { animation-play-state: paused }
+```
+
+<a href="../assets/drafts/11da3aa3-0917-4350-ac16-72ac28aa1aa4.gif"><img src="../assets/drafts/11da3aa3-0917-4350-ac16-72ac28aa1aa4.gif" alt="tweet_2132781462546268513.gif" width="480"></a>
 
 </details>
 

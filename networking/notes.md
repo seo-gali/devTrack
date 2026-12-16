@@ -3,7 +3,7 @@
 # Networking
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **20**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **22**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · **네트워크** · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -577,8 +577,6 @@ https://tailscale.com/
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: a4a7c3ad-7750-4996-a04e-8f20084e30e1 -->
 <details>
 <summary><strong>누군가 내 VPS에 SSH로 계속 접속을 시도하고 있는데, 지금까지 4개의 서로 다른 IP를 확인했어요.  예방 차원에서 뭘 해야 할지 조언해 줄 분 있나요?</strong></summary>
@@ -588,6 +586,69 @@ SSH 포트를 외부에 열어 두되 숨기고 싶다는 분들과, 이를 위�
 SSH 포트는 기본적으로 인터넷에 닫혀 있지만, 정해진 순서대로 다른 포트의 문을 두드리면 SSH가 여러분에게 열립니다.
 
 예를 들어 5643, 7634, 9826 세 개의 포트를 지정했다고 합시다. 이 포트들을 순서대로 트리거하면 시스템이 22번(또는 설정한 번호) SSH 포트를 잠시 여러분에게 열어 줍니다. 즉, 포트 번호와 순서가 숨겨진 SSH 포트를 찾아 여는 비밀번호 역할을 하며, SSH는 여러분의 IP에만 잠시 열리게 됩니다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 3c7c968a-d8ec-4b68-9aaf-f2dd96254a29 -->
+<details>
+<summary><strong>Tailscale을 이렇게 오래 썼는데, 그냥 내부망 구축에만 쓰는 건 정말 너무 아까운 일이야</strong></summary>
+
+Tailscale은 많은 사람들이 사용했을 거라 믿어, 나 자신도 충실한 사용자지만, 많은 사람들이 그냥 내부망 구축에만 쓰고 있어, 이건 정말 너무 아깝다
+
+집에 있는 NAS나 서버 같은 건 다 Tailscale을 통해 내부망을 구축해야 해, 이렇게 하면 네트워크 보안을 유지하면서도 언제든 집 안 장치에 연결할 수 있어
+
+하지만 내가 발견한 건 많은 사람들이 Tailscale의 가장 기본 기능인 내부망 구축 기능만 사용하고 있다는 거야, 그런데 사실 Tailscale에는 바로 쓸 수 있는 기능들이 꽤 있는데, 아는 사람이 별로 없어
+
+여기서는 내 사용 습관을 바탕으로 바로 쓸 수 있는 4가지 팁을 공유할게
+
+1. MagicDNS｜IP 주소 외우기 완전 작별
+    
+    많은 사람들이 내부망 장치를 연결할 때 아직도 100.x.x.x 같은 가상 IP를 외우고 있어, 사실 컨트롤 패널에서 MagicDNS만 켜면 앞으로는 장치 이름으로 바로 기기에 접근할 수 있어서 훨씬 편해
+    
+2. Tailscale Serve & Funnel｜제로 비용으로 내부망 서비스에 HTTPS 적용
+    
+    도메인을 사고 싶지 않고, 리버스 프록시나 인증서 설정도 귀찮을 때, 그냥 tailscale serve 명령어만 실행하면 로컬 포트를 자동으로 유효한 HTTPS 인증서가 붙은 내부망 주소로 리버스 프록시해줘
+    
+    만약 임시로 Tailscale을 설치하지 않은 외부 인원이 접근해야 한다면, tailscale funnel을 함께 쓰면 바로 공인망으로 뚫려
+    
+3. Tailscale SSH｜공개키 관리의 번거로움 없애기
+    
+    이 기능만 켜면 Tailscale 자체의 인증과 권한 제어를 통해 내부망의 SSH 연결을 장악할 수 있어서, 새 기기마다 SSH 공개키를 반복해서 복사하고 관리할 필요가 없어
+    
+4. Taildrop｜크로스 플랫폼 직연결 파일 전송
+    
+    휴대폰이나 컴퓨터의 공유 메뉴에서 Tailscale을 선택하기만 하면 포인트 투 포인트로 파일을 보낼 수 있고, 크기 제한도 없어
+    
+    두 기기가 같은 로컬 네트워크에 있으면 자동으로 로컬 Wi-Fi나 유선 직연결을 타서 공인망 대역폭을 안 먹고, 속도는 바로 네트워크 카드와 하드디스크 한계까지 꽉 차
+    
+
+사실 소프트웨어 사용은 다 이런 식이야, 많은 경우 우리는 설명서나 튜토리얼을 뒤질 게 귀찮아서 포기하곤 해
+
+하지만 이제는 달라졌어, AI가 생긴 후로는 설정도 쉽고, 배우는 것도 엄청 간단해졌어
+
+나는 모두에게 AI를 써서 소프트웨어 사용법을 배우거나, 아예 AI에게 직접 조작하게 하라고 강력히 추천해, 이렇게 하면 시간을 엄청 절약하면서도 유용한 방법들을 쓸 수 있어
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 5dcdfdf9-1138-45f4-9fc3-07ee6426c8b9 -->
+<details>
+<summary><strong>신입 시절, 이제 와서 물어보기 어려웠던 네트워크 이야기 5가지.</strong></summary>
+
+① localhost는 누구를 말하는 거야?  
+② 127.0.0.1과 0.0.0.0은 뭐가 달라?  
+③ 포트 80과 443은 무슨 번호야?  
+④ ipconfig와 ip addr은 뭐가 달라?  
+⑤ 프라이빗 IP의 192.168.x.x는 뭐야?
+
+① localhost＝지금 만지고 있는 내 PC  
+② 127.0.0.1은 나만 쓰는 주소, 0.0.0.0은 외부에서도 접속 가능  
+③ 80과 443＝웹사이트의 출입구 번호(443은 암호화 있음)  
+④ ipconfig는 Windows, ip addr은 Linux의 IP 확인 명령어  
+⑤ 192.168.x.x＝집이나 회사 안에서만 쓰는 로컬 주소
 
 </details>
 

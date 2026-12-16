@@ -3,7 +3,7 @@
 # Codex
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **48**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **50**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · **Codex** · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1576,8 +1576,6 @@ OpenAI 내부 평가 (max → Persistent)
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: ebbe8916-fdaa-4d2d-944a-de7f949d2b64 -->
 <details>
 <summary><strong>어떤 추론 강도를 쓰고 있나요? 뭐든 저나 중을 쓰라고 정말 추천해요.</strong></summary>
@@ -1590,6 +1588,59 @@ GPT-6.3 Astra의 effort 설정은 Low가 기본값으로 괜찮습니다.
 그리고 이건 개인적인 취향이지만, Persistent 모드는 정말 계속 작동하는 장기 작업용이라 당장 성과를 원하는 도파민 중독 어린애들에게는 맞지 않습니다. 또 기다려도 성과가 나올지조차 솔직히 알 수 없다는 게 슬픈 점입니다.
 
 그냥 내버려 두면 어느새 성과가 나와 있는 걸 좋아하는 지적인 사람만 제대로 활용할 수 있어서, 저는 무리였습니다. 미안합니다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 70f5400a-1fea-41ea-811f-b2851a07de1b -->
+<details>
+<summary><strong>어떤 추론 강도를 쓰고 있나요? 뭐든 저나 중을 쓰라고 정말 추천해요.</strong></summary>
+
+이렇게 보니 Tibo가 Medium을 추천한 건 확실히 맞았네요(다만 Low는 진짜 쓰지 마세요)
+
+Medium은 가성비가 압도적으로 1위입니다. Max의 1/5도 안 되는 토큰으로 지능의 약 90%를 얻을 수 있어요
+
+Low에서 Medium으로 바꾸면 작업 하나당 토큰을 4.8k개만 더 쓰는데, 지능 점수는 무려 +14.0점이나 폭등합니다(43.2 → 57.2)——  
+바로 전 세대 GPT-6.2 Sol Max 풀버전과 동등한 성능을 내면서도 토큰은 80% 절약하고, 속도는 거의 3배입니다
+
+<a href="../../assets/drafts/409e6b6e-0fd1-424f-af2a-21f262d10006.png"><img src="../../assets/drafts/409e6b6e-0fd1-424f-af2a-21f262d10006.png" alt="image.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: cda5632c-00e0-4580-b62c-d3def28091c0 -->
+<details>
+<summary><strong>☕️ GPT-6.3 Astra로 막 업그레이드했다면 딱 한 가지부터 해 보세요.</strong></summary>
+
+AI에게 자기 작업 환경을 한번 싹 정리해 달라고 하는 거에요 🧹
+
+예전에 설치한 스킬이나 AGENTS.md에 적어 둔 지침, 각종 규칙과 메모리 중에는 이전 모델의 부족한 부분을 보완하려고 추가한 게 꽤 있을 겁니다.
+
+모델이 똑똑해지면서 일부 지침은 오히려 토큰을 낭비하거나 AI가 제 실력을 발휘하는 데 걸림돌이 될 수도 있습니다.
+
+일일이 직접 확인할 필요 없이 아래 프롬프트를 그대로 복사해서 Codex에 붙여 넣어 보세요 👇
+
+```
+방금 GPT-6.3 Astra로 업그레이드했어. 현재 네 역량을 기준으로 내 AI 작업 환경을 다시 점검해 줘.
+네가 접근할 수 있는 모든 AGENTS.md 파일, Skills, Memory, MCP, 사용자 지정 지침과 모델 설정을 확인해 줘.
+특히 다음 6가지를 중점적으로 찾아줘.
+ 1 내용이 중복되거나 서로 충돌하는 지침
+ 2 이전 모델의 한계를 보완하려고 추가한 규칙
+ 3 이제는 네가 알아서 처리할 수 있어 생략해도 되는 중간 단계
+ 4 불필요한 도구 호출과 토큰 낭비
+ 5 현재 환경에 맞지 않는 오래된 모델 설정과 워크플로
+ 6 네가 스스로 판단할 여지를 지나치게 제한하는 지침
+내 개인적인 선호 사항, 업무상 요구사항, 중요한 메모리, 모든 안전 수칙과 권한 제한은 그대로 유지해 줘.
+점검 결과는 ‘유지 / 간소화 / 재작성 / 삭제 권장’ 네 가지로 분류해 줘.
+어떤 설정이 네 성능에 영향을 주고 있는지, 그 이유는 무엇인지, 어떻게 개선하면 좋을지 쉽게 설명해 줘.
+우선 아무것도 수정하지 말고 보고서만 보여 줘. 내가 ‘GO’라고 답하면 먼저 백업을 만든 뒤, 내가 승인한 개선 사항만 적용해 줘.
+```
+
+💡 AI 모델이 크게 업데이트될 때마다 이 프롬프트를 한 번씩 돌려 보세요.  
+모델이 업그레이드된 만큼 우리가 AI를 쓰는 방식도 가끔은 손볼 필요가 있으니까요.
+
 
 </details>
 

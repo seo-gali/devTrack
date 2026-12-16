@@ -3,7 +3,7 @@
 # CI/CD
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **30**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **31**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../../infrastructure/notes.md) · [클라우드](../../infrastructure/cloud/notes.md) · [Kubernetes](../../infrastructure/kubernetes/notes.md) · [Docker](../../infrastructure/docker/notes.md) · [리눅스](../../infrastructure/linux/notes.md) · [데브옵스](../notes.md) · **CI/CD** · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -1321,8 +1321,6 @@ staging을 남겨두면, 꼭 사람이 직접 테스트해야 할 때 테스터�
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 9d3a1871-531c-4603-9705-db90f90116ac -->
 <details>
 <summary><strong>풀 리퀘스트는 20세기의 유물이다.</strong></summary>
@@ -1338,6 +1336,21 @@ PR이 필요했던 건 사람이 더 자주, 더 작은 단위로 변경 사항�
 이제 리뷰 역량에 한계가 없으니, 변경 사항을 PR로 묶어서 이런 "미배포 코드 재고"를 만들 이유가 전혀 없다
 
 </details>
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 71d57bcc-fd6c-4416-819d-d9ed4a24edbc -->
+<details>
+<summary><strong>코드를 직접 작성하지 않는 사람일수록 Git이 필요합니다.</strong></summary>
+
+AI 덕분에 엔지니어가 아닌 사람도 사내에서 앱을 만들 수 있게 됐습니다. 다만 일단 작동하는 것이 먼저 만들어지다 보니, Git이나 GitHub가 왜 필요한지 설명을 들어도 와닿지 않는 사람이 많을 겁니다.
+
+저도 1년 넘게 코드를 거의 전부 Claude Code나 Codex에 작성시키고 있습니다. 직접 작성하지 않는 만큼, 어디가 바뀌었는지는 차이를 보지 않으면 알 수 없습니다. AI는 요청하지 않은 부분까지 고치는 경우도 있어서, 기록이 없으면 어제까지 작동하던 상태로 되돌리는 것도 힘듭니다.
+
+설명한다면 브랜치나 커밋 설명보다, AI가 망가뜨린 앱을 한 번에 원래대로 되돌리는 모습을 보여주는 편이 더 빠를 것 같습니다. 명령어는 AI에게 입력하게 하면 충분합니다(저도 세세한 옵션은 매번 잊어버리고 찾아봅니다 ㅋㅋ). 되돌릴 수 있다는 걸 알고 있으면, AI에게도 과감하게 맡길 수 있습니다.
+
+</details>
+
+---
 
 <!-- devtrack-footer -->
 [↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인프라 · 운영 · 도구 목차](../../README.md#operations)　|　[← 이전 · 데브옵스](../notes.md)　|　[다음 · 데이터 엔지니어링 →](../../data-engineering/notes.md)
