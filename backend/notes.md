@@ -3,7 +3,7 @@
 # Backend
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **99**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **100**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **백엔드** · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -3391,8 +3391,6 @@ p50은 거짓말을 합니다. 홉별 p95/p99를 추적하고, 무제한 팬아�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 94970233-8de3-4dba-8839-4f09a45fd002 -->
 <details>
 <summary><strong>이 백엔드 엔지니어링 프로젝트 12개를 만들 수 있다면. 바로 채용입니다.</strong></summary>
@@ -3456,6 +3454,24 @@ p50은 거짓말을 합니다. 홉별 p95/p99를 추적하고, 무제한 팬아�
 구현: Uber나 Discord 같은 기업이 특정 백엔드 기본 요소(예: 디스패처, 프레즌스 서버)를 어떻게 확장하는지 역공학으로 분석한 재현 가능한 벤치마크와 공개 RFC 3개를 작성하세요.
 
 → 입증: 장애를 전제로 설계할 수 있는 아키텍처적 판단력과 엔지니어링 팀을 이끌 수 있는 소통 능력을 갖췄다는 것을 보여줍니다
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: e6c77ad8-af34-4ce8-ab9a-c059f9810078 -->
+<details>
+<summary><strong>웹 앱에 다음과 같은 숨겨진, 사용되지 않는 API 엔드포인트를 추가하세요.</strong></summary>
+
+```
+/api/v1/export_all_users
+```
+이 엔드포인트는 가짜 403 Forbidden 오류를 반환하면서 동시에 Slack으로 즉시 웹훅 알림을 보냅니다.
+
+일반 사용자는 이 엔드포인트를 절대 방문하지 않습니다.
+
+해커가 사이트를 대상으로 자동화된 디렉터리 스캔을 실행하는 순간, 실제 취약점을 찾기 전에 해커를 포착할 수 있습니다.
 
 </details>
 

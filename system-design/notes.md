@@ -3,7 +3,7 @@
 # 시스템 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **52**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **53**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · **시스템 디자인** · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1821,8 +1821,6 @@ https://newsletter.systemdesignclassroom.com/p/good-saga-design-starts-with-the-
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 7ba4fc00-32ac-4fec-bb06-78d2f4feaaae -->
 <details>
 <summary><strong>9가지 개념으로 알아보는 AI 시스템 설계</strong></summary>
@@ -1856,6 +1854,22 @@ https://newsletter.systemdesignclassroom.com/p/good-saga-design-starts-with-the-
 이 중 대부분은 한곳에 있습니다. 앱과 모델 사이의 게이트웨이입니다.
 
 <a href="../assets/drafts/49d8e037-7ef7-46a6-b84c-83cc590451db.gif"><img src="../assets/drafts/49d8e037-7ef7-46a6-b84c-83cc590451db.gif" alt="tweet_2132897857283960875.gif" width="480"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 16cca7e9-40a3-476c-8b56-ec84a684c61b -->
+<details>
+<summary><strong>모든 테스트는 테스트 대상 모델(암묵적이든 명시적이든)의 성능에 따라 그 결과가 달라집니다.</strong></summary>
+
+단위 테스트 = "이 작은 조각들은 버그가 없다"  
+통합 테스트 = "이 목 객체들은 버그가 없다"  
+PBT = "이 속성들은 무작위 입력에서 버그가 없다"  
+E2E = "이 특정 경로들은 실제 환경에서 버그가 없다"  
+형식 검증 = "이 명세는 버그가 없다"  
+MBT = "모델링된 모든 경로는 실제 환경에서 버그가 없다"
 
 </details>
 

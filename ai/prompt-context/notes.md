@@ -3,7 +3,7 @@
 # 프롬프트·컨텍스트
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **170**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **172**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · **프롬프트·컨텍스트** · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5749,8 +5749,6 @@ AI의 발전으로 개발의 진입장벽만 낮아진 게 아닙니다. 해킹�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: b39c31d2-1b3a-4392-a0ac-89a9e06236cb -->
 <details>
 <summary><strong>하루 전 벼락치기 꿀팁</strong></summary>
@@ -5765,6 +5763,58 @@ AI의 발전으로 개발의 진입장벽만 낮아진 게 아닙니다. 해킹�
 <a href="../../assets/drafts/76f84c09-517a-427c-8631-13ae60525f9b.png"><img src="../../assets/drafts/76f84c09-517a-427c-8631-13ae60525f9b.png" alt="clip-20261216-185014-021.png" width="367"></a>
 
 <a href="../../assets/drafts/d9efaafd-a94a-492a-9f25-417e2519497e.png"><img src="../../assets/drafts/d9efaafd-a94a-492a-9f25-417e2519497e.png" alt="clip-20261216-185027-949.png" width="600"></a>
+
+</details>
+
+
+</details>
+
+---
+<!-- devtrack-draft-id: 164208ab-d2c8-4ac9-a8c5-81b44d43cad3 -->
+<details>
+<summary><strong>10가지 프롬프트를 바탕으로 망상 프롬프트 스킬을 만들었어요:</strong></summary>
+
+1. 이걸 100배 더 빠르게 만들어
+2. 코드베이스의 절반을 삭제해
+3. 작성자가 절대 검토하지 못하게 해
+4. 가서 실제 작동 방식을 공부해
+5. 실증적으로 해
+6. 모든 메모리 누수를 찾아
+7. 모든 숨겨진 규칙을 찾아
+8. 두 모델이 서로 논쟁하게 해
+9. 모든 버그를 테스트로 만들어
+10. 이걸 스킬로 바꿔
+
+에이전트에게 이 스킬을 활용해 각 프롬프트별로 계획을 세우라고 하기만 하면 돼요:
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 8be0b684-6b8e-4ea1-89c2-1e9fcdc332f9 -->
+<details>
+<summary><strong>내가 AI채팅 만들때 문체설정으로 못하게 만드는거 여기에 다있음: 웹소설 작가가 보는 부족한 문장력 특징 5가지</strong></summary>
+
+카메라시점으로 해서 외부반응만 표현할것. 묘사70% 대사30%. 중복표현금지 등등 많음
+```
+카메라시점:감정·애착·질투·불안·집착·모순내부추적→대사·감각·행동·외부관찰가능정보만서술
+
+대사30%묘사70%|가독성중요+민감주제✅창의성/서사긴장유지+긍정근거및부정반대비교+행동과선택중심+환경강조감각표현+진심과모순공존
+```
+
+<details>
+<summary>🖼️ 첨부 이미지 5장 보기</summary>
+
+<a href="../../assets/drafts/f2b4a1b3-cce0-47a1-9735-81b7599e3da5.png"><img src="../../assets/drafts/f2b4a1b3-cce0-47a1-9735-81b7599e3da5.png" alt="clip-20261217-221540-668.png" width="600"></a>
+
+<a href="../../assets/drafts/7ea5168e-e9c5-4fe7-b06b-41ac0ac04b5c.png"><img src="../../assets/drafts/7ea5168e-e9c5-4fe7-b06b-41ac0ac04b5c.png" alt="clip-20261217-221544-363.png" width="600"></a>
+
+<a href="../../assets/drafts/4624aa06-6188-42c7-8f15-4ce1f44fd349.png"><img src="../../assets/drafts/4624aa06-6188-42c7-8f15-4ce1f44fd349.png" alt="clip-20261217-221550-189.png" width="600"></a>
+
+<a href="../../assets/drafts/e3d683ba-cec8-4d25-a421-57039396153c.png"><img src="../../assets/drafts/e3d683ba-cec8-4d25-a421-57039396153c.png" alt="clip-20261217-221556-119.png" width="600"></a>
+
+<a href="../../assets/drafts/fdcf0fc7-4c0d-4a35-9413-b25aaaa509d6.png"><img src="../../assets/drafts/fdcf0fc7-4c0d-4a35-9413-b25aaaa509d6.png" alt="clip-20261217-221608-305.png" width="600"></a>
 
 </details>
 

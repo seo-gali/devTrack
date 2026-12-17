@@ -3,7 +3,7 @@
 # Infrastructure
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **3**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **5**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **인프라 일반** · [클라우드](cloud/notes.md) · [Kubernetes](kubernetes/notes.md) · [Docker](docker/notes.md) · [리눅스](linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · [데이터 엔지니어링](../data-engineering/notes.md) · [오픈소스](../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -49,8 +49,6 @@ VM은 정반대입니다. 각 VM은 하이퍼바이저 위에서 자체 커널�
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 697f0c5f-2519-4b91-a7c5-be598e869ca3 -->
 <details>
 <summary><strong>서버 부하가 급증하면 우선 “비인가 접근이나 DDoS, 스크래핑인가” 하고 외부 요인을 의심하게 되죠.</strong></summary>
@@ -60,6 +58,41 @@ VM은 정반대입니다. 각 VM은 하이퍼바이저 위에서 자체 커널�
 이는 누군가의 악의가 아니라, “업무 흐름”, “화면 사양”, “데이터 누적량”, “인프라 구성”이 시간이 지나면서 어긋난 결과로 발생합니다
 
 </details>
+<!-- devtrack-draft-id: 95da22d4-5b39-41b6-a23b-82d33f8879bc -->
+<details>
+<summary><strong>인프라 엔지니어 분들 중에서 “이건 공부해 둬서 정말 잘했어!”라고 할 만한 기술이 있나요?</strong></summary>
+
+- OS의 작동 원리（프로세스 관리, 가상 메모리, 파일 시스템）
+- TCP/IP
+- 컴퓨터 아키텍처（CPU, 메모리, I/O）
+
+이 정도 분야는 제 스스로 생각해도 꽤 공부했습니다.  
+저는 이걸 “원리원칙”의 작동 원리라고 부르고 있습니다.
+
+인프라 엔지니어도 분야가 다양해서 물리(DC나 랙 작업), 네트워크, 서버 OS, 클라우드 IaC, SRE 플랫폼, DB 미들웨어 등 분야에 따라 요구되는 것이 크게 다릅니다. 
+
+다만 전체적으로 봤을 때 이건 알아두는 게 좋겠다고 꼽는다면 TCP/IP와 Linux 기초가 아닐까 싶습니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 875a98e5-6a5d-465c-8ea8-0ff0ace0a0f8 -->
+<details>
+<summary><strong>운영체제를 이해하는 건 면접에만 유용한 게 아닙니다.</strong></summary>
+
+AI를 더 잘 활용하고, 성능을 개선하고, 더 효율적으로 디버깅하는 데 도움이 됩니다.
+
+그래서 운영체제 개념을 시각적으로 배울 수 있는 인터랙티브 앱을 만들었습니다.
+
+os-visualized.vercel.app
+
+<a href="../assets/drafts/5afe6218-574e-4b18-aaaa-2ae954f21386.png"><img src="../assets/drafts/5afe6218-574e-4b18-aaaa-2ae954f21386.png" alt="clip-20261217-220411-933.png" width="600"></a>
+
+</details>
+
+---
 
 <!-- devtrack-footer -->
 [↑ 맨 위로](#devtrack-top)　|　[전체 목차](../README.md)　|　[인프라 · 운영 · 도구 목차](../README.md#operations)　|　[다음 · 클라우드 →](cloud/notes.md)

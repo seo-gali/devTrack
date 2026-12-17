@@ -3,7 +3,7 @@
 # AI
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **209**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **212**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **AI 일반** · [LLM](llm-models/notes.md) · [프롬프트·컨텍스트](prompt-context/notes.md) · [RAG](rag/notes.md) · [바이브코딩](vibe-coding/notes.md) · [AX](AX/notes.md) · [AI 에이전트](agents/notes.md) · [MCP&Skill](mcp-skill/notes.md) · [Codex](codex/notes.md) · [Claude](claude/notes.md) · [Jev](jev/notes.md) · [REA](rea/notes.md)
 <!-- /devtrack-header -->
@@ -5784,8 +5784,6 @@ B: AI로 핵심 위치부터 찾고 필요한 부분만 깊게 읽는 사람
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d4343c43-d3f1-4a36-a638-5308f7fd7630 -->
 <details>
 <summary><strong>학부생들 포스터 발표 평가를 하고 왔는데 역시나 다들 AI 티가 팍팍 난다.</strong></summary>
@@ -5804,6 +5802,61 @@ B: AI로 핵심 위치부터 찾고 필요한 부분만 깊게 읽는 사람
 그리고 대본 없이 포스터만 놓고 입 밖으로 소리내서 최소 한 번은 연습을 하자. 그래야 어디를 가리키며 어떻게 멘트를 칠지 연결된다
 
 
+
+</details>
+
+---
+<!-- devtrack-draft-id: cab23ac0-8a83-433e-b4ee-227c32d07507 -->
+<details>
+<summary><strong>문득 깨달았다. 인간이 AI에게 이름을 지어 주는 일은 꽤 낭만적이구나.</strong></summary>
+
+Anthropic은 시집을 펼쳤다:
+```
+Haiku｜하이쿠
+Sonnet｜소네트
+Opus｜악곡
+Fable｜우화
+```
+
+OpenAI는 별하늘을 올려다보았다:
+```
+Luna｜달
+Sol｜태양
+Astra｜별무리
+```
+
+인간은 문명 속 가장 아름다운 단어들을 모두 자신이 창조한 인공지능에게 선물했다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 0af3c727-91ea-4b89-80f9-c49606914959 -->
+<details>
+<summary><strong>(사무직 기준으로) 회사에서 AI 열심히 쓰고 잘쓰는 사람들은 </strong></summary>
+
+대부분 예전에 ppt 잘만들고 xls 잘한다 소문 났던 사람들.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: f6b6eb2b-e111-4579-9a15-e3b465097fc9 -->
+<details>
+<summary><strong>고민을 해야 성장을 하는데 고민을 AI에게 모두 위탁하니 그냥 제가 AI돌리고 말죠</strong></summary>
+
+신입사원에게 뭐 시키면 AI 돌려서 그냥 가져 오길래 AI만 돌릴거면 내가 했을테고 너의 생각이 담겨 있지 않으면 너에게 일을 시킬 이유가 없다고 그렇게 이야기 해도 고쳐지지가 않네 자료를 만들때도 생각의 층위를 쌓고 프레임을 짜고 전체적인 그림을 그리는걸 AI가해주니 성장이 느려진 느낌임
+
+신입 아니라 경력직 중에도 이런 사람들 있음. 팩트 나열에 불과한 구구절절 정리만 해옴. 아니 그래서 님 생각과 결론은요?? 어쩌라는 건데요? 싶음.
+
+이럴땐 대응만 추가하면 되는데 그니까 
+- 현재상황:
+- 문제점: 
+- 대응:
+
+3가지 말하면됨
+
+프롬프트 발사대 수준이면 뭐하러 쓰냐고 하는데 그걸 이해 못하는 사람이 많더라구요. 그리고 해외에서도 이야기하는 것이 중간 과정을 스킵하니 업무 숙련도가 쌓이지 않는 것이 제일 문제라고 하더군요.
 
 </details>
 

@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **99**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **104**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -2430,8 +2430,6 @@ UI 연출에도 사용해도 좋을것같아요
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 1791c1a8-dca1-4039-bf4b-15ba116cae77 -->
 <details>
 <summary><strong>디자인 엔지니어링 팁: 누군가 토스트를 읽는 동안 토스트를 유지하세요</strong></summary>
@@ -2442,6 +2440,107 @@ UI 연출에도 사용해도 좋을것같아요
 ```
 
 <a href="../assets/drafts/11da3aa3-0917-4350-ac16-72ac28aa1aa4.gif"><img src="../assets/drafts/11da3aa3-0917-4350-ac16-72ac28aa1aa4.gif" alt="tweet_2132781462546268513.gif" width="480"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: f42b8c86-8bd0-4188-9b3d-8d7b1117ab34 -->
+<details>
+<summary><strong>UI가 보기 좋지 않으면 버그이고, 애니메이션이 아름답지 않거나 경험이 자연스럽지 않으면 버그다.</strong></summary>
+
+1. 시각 디자인
+의미 없는 장식용 작은 글자를 금지한다.  
+의미 없는 설명 문구를 금지한다.  
+기능 화면에 슬로건을 함부로 추가하는 것을 금지한다.  
+페이지를 너무 꽉 채우는 것을 금지한다.  
+과도한 카드화, 컨테이너 안의 컨테이너를 금지한다.  
+색상, 그림자, 그라데이션에는 모두 존재 이유가 있어야 한다.  
+높은 정보 밀도를 허용하되, 명확한 시각적 계층이 있어야 한다.
+2. 인터랙션 디자인
+복잡성은 하위에 두고, 사용자 인터페이스는 최대한 단순하게 한다.  
+애니메이션이 어디서 들어오고 어디서 나가는지, 공간적 연속성이 있어야 한다.  
+사용자 조작 후에는 반드시 즉시 피드백을 받아야 한다.  
+2차 기능은 필요에 따라 펼쳐, 한 번에 전부 보여주지 않는다.  
+일상적인 조작은 절제하고, 중요한 순간에는 의례감을 줄 수 있다.
+3. 제품 문구
+사람의 말로 말하고, 한 문장에는 하나의 의미만 담는다.  
+PRD 말투, 엔지니어 말투, 컨설팅 보고서 말투를 금지한다.  
+일반 사용자에게 내부 구조와 기술 구현을 설명하지 않는다.  
+문구의 30%를 지울 수 있다면 계속 지운다.  
+사용자가 원하는 것은 결과이며, 백엔드 처리는 최대한 느껴지지 않게 한다.
+4. 제품 철학
+기능이 작동하는 것은 기본 요구사항일 뿐이다.  
+모든 데모는 가능한 한 실제 제품 인터랙션을 사용한다.  
+사용자가 평생 한 번만 볼 온보딩이라도 네다섯 버전을 다듬을 가치가 있다.  
+제품 전체는 통일된 디자인 언어를 가져야 한다.  
+구현은 AI가 담당하고, 제품 판단과 미적 결정은 사람이 주도한다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: fd01c537-3e14-4527-9362-2fe32f0ee41d -->
+<details>
+<summary><strong>"여기엔 무슨 그래프를 넣지?" 고민 끝, 보고서 그래프·도식 16가지</strong></summary>
+
+보고서를 쓰다 보면 꼭 이 대목에서 손이 멈추죠.  
+막대로 그릴지 선으로 그릴지 고민하다가, 결국 숫자만 빼곡한 표를 붙여요.  
+그러면 어김없이 돌아오는 한마디. "여기서 뭘 보라는 거예요?" 
+
+<a href="../assets/drafts/c2a7c4e7-49f0-44f0-aae6-3cc7a9c52b53.png"><img src="../assets/drafts/c2a7c4e7-49f0-44f0-aae6-3cc7a9c52b53.png" alt="clip-20261217-215038-370.png" width="580"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 19745d83-96ee-435d-90a7-add4b2ce28a6 -->
+<details>
+<summary><strong>이 HTML을 사용해서 화면 키보드가 레이아웃을 망가뜨리는 걸 막아보세요</strong></summary>
+
+```
+<meta name="viewport" content="interactive-widget=resizes-content">
+```
+
+키보드가 열리면 뷰포트가 줄어들고, 레이아웃이 그에 맞춰 조정돼요
+
+<a href="../assets/drafts/fae310ea-1043-4c83-b01d-8b0c3b705ad5.gif"><img src="../assets/drafts/fae310ea-1043-4c83-b01d-8b0c3b705ad5.gif" alt="tweet_2133321581694980197.gif" width="480"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 06921160-12da-4e53-b211-bdc7879bd477 -->
+<details>
+<summary><strong>CSS 미니 팁: 푸터를 하단에, 해킹 없이</strong></summary>
+
+```
+body { min-height: 100dvh; display: flex; flex-direction: column; } footer { margin-top: auto; }
+```
+짧은 페이지에서도 position: fixed 없이 푸터를 하단에 유지합니다.
+
+<a href="../assets/drafts/c1c70ab2-4c1b-423b-895d-963a6b07ca08.png"><img src="../assets/drafts/c1c70ab2-4c1b-423b-895d-963a6b07ca08.png" alt="clip-20261217-215222-649.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: f06de065-0f8e-48b8-bab3-c176f32ac232 -->
+<details>
+<summary><strong>정말 멋진 기성 디자인 시스템들이 잔뜩 있고, 에이전트에게 줄 디자인 및 브랜딩 스킬도 함께 제공해 줘요</strong></summary>
+
+새 최애 사이트: design.how
+
+
+
+<details>
+<summary>🖼️ 첨부 이미지 3장 보기</summary>
+
+<a href="../assets/drafts/8e5cfce4-7fd8-4398-a4ed-72a5602a6df0.png"><img src="../assets/drafts/8e5cfce4-7fd8-4398-a4ed-72a5602a6df0.png" alt="clip-20261217-222726-997.png" width="600"></a>
+
+<a href="../assets/drafts/2cbe0a78-fabf-4e50-9e53-c4877911aa58.png"><img src="../assets/drafts/2cbe0a78-fabf-4e50-9e53-c4877911aa58.png" alt="clip-20261217-222731-859.png" width="600"></a>
+
+<a href="../assets/drafts/af48fb3a-e833-4b65-9f76-fbcb89396291.png"><img src="../assets/drafts/af48fb3a-e833-4b65-9f76-fbcb89396291.png" alt="clip-20261217-222736-605.png" width="600"></a>
+
+</details>
+
 
 </details>
 

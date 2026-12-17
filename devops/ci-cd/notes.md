@@ -3,7 +3,7 @@
 # CI/CD
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **31**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **32**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../../infrastructure/notes.md) · [클라우드](../../infrastructure/cloud/notes.md) · [Kubernetes](../../infrastructure/kubernetes/notes.md) · [Docker](../../infrastructure/docker/notes.md) · [리눅스](../../infrastructure/linux/notes.md) · [데브옵스](../notes.md) · **CI/CD** · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -1336,8 +1336,6 @@ PR이 필요했던 건 사람이 더 자주, 더 작은 단위로 변경 사항�
 이제 리뷰 역량에 한계가 없으니, 변경 사항을 PR로 묶어서 이런 "미배포 코드 재고"를 만들 이유가 전혀 없다
 
 </details>
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 71d57bcc-fd6c-4416-819d-d9ed4a24edbc -->
 <details>
 <summary><strong>코드를 직접 작성하지 않는 사람일수록 Git이 필요합니다.</strong></summary>
@@ -1347,6 +1345,32 @@ AI 덕분에 엔지니어가 아닌 사람도 사내에서 앱을 만들 수 있
 저도 1년 넘게 코드를 거의 전부 Claude Code나 Codex에 작성시키고 있습니다. 직접 작성하지 않는 만큼, 어디가 바뀌었는지는 차이를 보지 않으면 알 수 없습니다. AI는 요청하지 않은 부분까지 고치는 경우도 있어서, 기록이 없으면 어제까지 작동하던 상태로 되돌리는 것도 힘듭니다.
 
 설명한다면 브랜치나 커밋 설명보다, AI가 망가뜨린 앱을 한 번에 원래대로 되돌리는 모습을 보여주는 편이 더 빠를 것 같습니다. 명령어는 AI에게 입력하게 하면 충분합니다(저도 세세한 옵션은 매번 잊어버리고 찾아봅니다 ㅋㅋ). 되돌릴 수 있다는 걸 알고 있으면, AI에게도 과감하게 맡길 수 있습니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: b15abeab-961b-48eb-8f7b-403f3e971cf4 -->
+<details>
+<summary><strong>CI 속도를 3배 높인 방법</strong></summary>
+
+Glass 개발팀이 한 달치 CI 실행 기록을 살펴보니 프론트엔드 테스트 파일 하나에만 121초가 걸렸음. 머신을 아무리 늘려도 이 파일이 끝날 때까지는 기다려야 했던 것
+
+이 파일을 기능별로 쪼개고, 백엔드 테스트를 여러 머신에 분산하고, 서로 기다릴 필요가 없는 작업을 동시에 실행하니 도구를 바꾸지 않고도 빌드 시간이 6분에서 약 3분으로 줄어듦
+
+이후 JS 검사 도구 4개를 Bun으로 통합하고, jsdom의 CSS 스타일 계산과 Python 테스트마다 반복하던 앱 초기화 비용을 줄여 두 달 만에 전체 빌드 시간을 1분 50초로 단축
+
+PR에서는 변경의 영향을 받는 테스트만 돌려 피드백을 앞당기되, 병합 전에는 항상 전체 테스트를 실행함
+
+우리팀이 한 것
+
+1. 테스트 병렬화, 최적화로 연초 대비 20배 개선
+2. Pre commit / stacked pr에는 diff 기반 영향 테스트 선택기 구현하여 실행 범위 최소화
+3. 타입체커 린터 교체
+4. 자체 정적분석기로 동시성 에러 사전 검출
+
+병목은 의지와 통찰 뿐이란 걸 알게 됨
 
 </details>
 

@@ -3,7 +3,7 @@
 # 바이브코딩
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **149**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **151**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · **바이브코딩** · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -4862,8 +4862,6 @@ auto mode는 Claude가 하려는 작업이 위험한지 자동으로 검사해�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 0865450f-586c-4c33-b88b-273932c1450c -->
 <details>
 <summary><strong>바이브 코더 여러분, 앱을 출시하기 전에 이 체크리스트를 모두 완료하세요:</strong></summary>
@@ -4922,6 +4920,54 @@ auto mode는 Claude가 하려는 작업이 위험한지 자동으로 검사해�
 localhost에서 작동한다고 해서 앱이 프로덕션 환경에 배포할 준비가 된 것은 아닙니다.
 
 AI가 코드를 작성할 수는 있습니다. 하지만 배포하는 것에 대한 책임은 여전히 여러분에게 있습니다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 3fc85483-8019-4eca-a936-76b2cf215c13 -->
+<details>
+<summary><strong>바이브 코딩으로 앱을 만들었지만, “정말 이대로 출시해도 괜찮을까?” 하고 불안한 분들에게 추천합니다.</strong></summary>
+
+저는 개발의 마지막 단계에서 늘 AI에게 아래 프롬프트를 던져 품질 점검을 하고 있습니다.
+
+【출시 전 품질 감사 프롬프트】
+
+앱 전체의 소스 코드·설정·기능을 종합적으로 검토하고, 다음 관점에서 잠재적인 문제가 없는지 철저히 검증해 주세요.
+
+- 크래시나 치명적인 오류
+- 잠재적인 버그나 예외 처리 부족
+- 보안상의 취약점
+- 인증·인가의 미비
+- 악의적인 사용자의 부정 조작
+- 연타나 동시 조작 같은 예상치 못한 조작
+- 데이터의 소실, 손상, 불일치
+- 통신 장애나 외부 서비스 장애
+- 메모리 누수나 성능 저하
+- 개인정보나 기밀 정보의 유출
+- API 악용으로 인한 비용 증가
+- 기존 기능에 미치는 악영향
+
+정상 케이스뿐 아니라 비정상 케이스·경계 조건·악의적인 조작도 가정해 주세요.  
+발견한 문제는 심각도·해당 위치·발생 조건·영향 범위·수정 방법과 함께 보고해 주세요.  
+확인된 문제와 추측을 구분하고, 미검증 항목도 명시해 주세요. 우선 코드를 변경하지 말고, 감사 결과를 보고해 주세요.
+
+“동작하는 앱”과 “안심하고 출시할 수 있는 앱”은 별개입니다.  
+AI의 감사만으로 안전성을 보장할 수는 없지만, 출시 전 품질 점검으로 추천합니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 3292d4ac-2913-4181-bbe3-3fb051ccce3e -->
+<details>
+<summary><strong>서비스 운영에서 자동화의 기준은 속도가 아니라 재현성이다.</strong></summary>
+
+1. 입력 형태가 정해져 있는가
+2. 확인 기준이 문서로 남아 있는가
+3. 실패했을 때 알림이 가는가
+
+이 세 가지가 없으면 빠른 수작업에 가깝다.
 
 </details>
 

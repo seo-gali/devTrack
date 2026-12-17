@@ -3,7 +3,7 @@
 # Claude
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **163**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **167**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · **Claude** · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5071,8 +5071,6 @@ CLAUDE.md는 그 폴더에서 Claude Code를 열 때마다 자동으로 읽는 �
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 742a9d35-90e5-44fe-b5f9-14937a9072dd -->
 <details>
 <summary><strong>클로드로 html 작업먼저하고 ppt로 옮기는 거 진짜 좋슴돠 굳 아이디어</strong></summary>
@@ -5084,6 +5082,107 @@ CLAUDE.md는 그 폴더에서 Claude Code를 열 때마다 자동으로 읽는 �
 5. 3번째 사진처럼 ppt로 깔끔하게 변환해줌
 
 이 과정없이 바로 ppt 만들어달라고 하면 몹시 구린 결과물 줌
+
+</details>
+
+---
+<!-- devtrack-draft-id: 37941a4b-2a4e-4c96-abb3-743c87fd3744 -->
+<details>
+<summary><strong>Claude Code 사용자 여러분!! v2.1.348에 104가지 변경 사항이 적용됐는데, 그중 하나가 MEMORY.md의 작동 방식을 조용히 바꿉니다. </strong></summary>
+
+→ MEMORY.md는 더 이상 Claude에게 정확히 따라야 할 지침으로 전달되지 않습니다. 엄격한 규칙은 이제 CLAUDE.md에 적으세요  
+→ VS Code와 claude -p는 이제 사용자의 Claude 요금제에서 콘솔 API 키로 대화가 이어지기 전에 멈춥니다. 계속하려면: --fork-session 또는 --allow-account-switch  
+→ 사용량 한도에 도달한 상태에서 백그라운드 작업, 예약 작업 또는 팀원이 Claude를 깨울 때마다 사용량 한도 메시지가 반복되던 문제를 수정했습니다  
+→ 네트워크가 잠시 끊기면 HTTP MCP 서버의 도구가 사라지던 문제를 수정했습니다(2.1.347 회귀 버그)  
+→ 새로운 CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP: claude -p가 손상된 ~/.claude.json을 종료 대신 가장 최근의 정상 백업에서 복원합니다  
+→ UserPromptSubmit 훅이 이제 프롬프트와 함께 전송된 이미지와 문서를 받습니다
+
+다음 긴 작업 세션 전에 MEMORY.md를 확인하세요 
+
+</details>
+
+---
+<!-- devtrack-draft-id: 022a03b9-9ed4-4d8d-bad6-d35d1429f248 -->
+<details>
+<summary><strong>Claude Code가 주간 한도를 너무 빨리 소진한다면 서브에이전트를 살펴보세요.</strong></summary>
+
+서브에이전트의 프롬프트 캐시는 기본적으로 5분 동안 유휴 상태가 되면 만료됩니다. 서브에이전트가 테스트나 빌드를 기다리느라 그 시간보다 오래 대기하면, 다음 요청에서 전체 컨텍스트를 캐시에 다시 씁니다. Opus 5.5에서는 이 쓰기 비용이 캐시 읽기 비용의 25배입니다. 총 토큰 수는 정상으로 보이는데도 한도가 소진될 수 있습니다.
+
+@t3dotcodes나 @poteto의 pstack을 사용하는 @orca_build처럼 네이티브 Claude Code 서브에이전트를 실행하는 구성이라면 이 영향을 받습니다.
+
+해결책은 ~/.claude/settings.json에 한 줄을 추가하는 것입니다:
+
+`"subagentPromptCacheTtl": "1h"`
+
+저는 API 요금으로 제 로그를 다시 계산해 봤습니다. 지난 주간 리셋 이후 사용량이 약 57% 줄어듭니다.
+
+이 문제가 본인에게 해당하는지 알고 싶으신가요? 아래 프롬프트를 복사해서 에이전트에게 전달하세요:
+```
+~/.claude/projects의 지난 4주간 Claude Code 로그를 분석하고(각 메시지 ID는 한 번만 집계), 유휴 상태가 5분을 넘은 뒤 컨텍스트를 캐시에 다시 쓴 서브에이전트 요청을 찾아 주세요. 1시간 캐시 쓰기 요금이 더 높은 경우까지 포함해, 실제 주간 사용량과 API 비용을 subagentPromptCacheTtl이 "1h"일 때의 추정치와 비교해 주세요. 결과를 짧은 보고서로 요약하고, 이 설정을 바꿔야 하는지와 그 이유를 알려 주세요.
+```
+
+</details>
+
+---
+<!-- devtrack-draft-id: 9df56ea5-a97d-4b28-bb94-faa263acb2e6 -->
+<details>
+<summary><strong>Claude Code한테 “앞으로 이건 꼭 지켜”라고 말해 둔 규칙이 있으면 CLAUDE.md로 옮겨야 함</strong></summary>
+
+채팅으로 기억시킨 말은 Claude가 따로 쓰는 메모에 저장되는데  
+2.1.348 버전부터 이 메모는 꼭 그대로 따라야 하는 지시로 전달되지 않음
+
+/memory를 열면 저장된 메모를 볼 수 있음  
+그중 꼭 지킬 규칙만 골라 Claude한테 이렇게 말하면 됨 📌
+
+“이 규칙은 CLAUDE.md에 넣어 줘”
+
+CLAUDE.md는 Claude Code가 세션을 시작할 때마다 읽는 지시 파일임  
+여기 넣어도 100% 지키는 건 아니라서 규칙은 짧고 구체적으로 적는 게 좋음
+
+<a href="../../assets/drafts/3d3f23e8-765c-48a9-9572-f525a8a3a441.png"><img src="../../assets/drafts/3d3f23e8-765c-48a9-9572-f525a8a3a441.png" alt="clip-20261217-221203-149.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 49b69e6d-6ddb-43c6-9bcd-d1ee7e782399 -->
+<details>
+<summary><strong>에어비앤비 몰카 잡는 데 클로드가 마법을 부린 건 아니네요</strong></summary>
+
+1. 숙소 와이파이에 노트북 물리고 nmap으로 연결 기기 스캔함
+2. 본인들 기기 4개 빼고 남은 IP 카메라 칩셋에 영상 전송 포트(554, 8000) 열려 있는 걸 클로드한테 해석시킴
+3. 신호 세기 제일 강한곳 따라가 보니 침대 위 연기 감지기였음
+
+참고로 와이파이 쓰는 IP 캠이라 잡힌 거지 SD카드만 쓰는 오프라인 몰카는 못잡지 싶습니다
+
+2026년에 클로드가 에어비앤비 숙소 침대 위 연기 감지기 안에 카메라가 있는 걸 찾아냈다. 숙소 설명에는 "실내 카메라 없음"이라고 적혀 있었다
+
+침실 1개, 4박. 뭔가 수상해서 짐을 풀기 전에 노트북을 켰다:
+
+→ nmap으로 확인하니 Wi-Fi에 기기 9개가 연결돼 있었다. 그중 4개는 우리 것  
+→ 클로드에게 질문 하나: "여기 카메라 같은 게 있어?"  
+→ 정체 불명의 기기 1개: 저가형 IP 카메라에 쓰이는 Wi-Fi 칩  
+→ 열린 포트: 554 rtsp(실시간 영상) + 8000 onvif(카메라 제어)  
+→ 24시간 내내 업로드 속도 1.4Mbps, 하루 약 15GB를 클라우드 서버로 전송  
+→ 우리가 저녁 먹으러 나가 있는 동안에도 계속 업로드하고 있었다  
+→ 신호가 가장 강한 곳: 침실 천장, 침대 바로 위
+
+그 "연기 감지기"는 내내 영상을 스트리밍하고 있었다.
+
+건드리지 않았다. 제자리에 두고 사진을 찍고, 렌즈를 가린 뒤 나왔고, 에어비앤비와 경찰에 신고했다.
+
+핵심은 "와이파이에 몰래 붙어있는 기기를 컴퓨터로 찾아낸 뒤, AI(클로드)한테 분석시켜서 위치를 좁혀나가는 방법"입니다.
+
+1. 기기 목록 뽑기: 노트북에 무료 프로그램(nmap)을 깔아, 현재 숙소 와이파이에 연결된 모든 기기 목록을 스캔합니다.
+
+2. 정체 파악하기: 스캔 결과를 클로드(AI)에게 복붙해서 *"이 중에 카메라나 수상한 기기가 있는지 제조사 좀 찾아줘"*라고 시킵니다.
+
+3. 카메라 특징 확인: 수상한 기기가 영상 전송용 포트(554번)를 쓰고 있는지, 사람이 없는데도 데이터를 계속 업로드하고 있는지 확인합니다.
+
+4. 위치 좁히기: 집 평면도(대충 그린 그림도 가능)와 방별 와이파이 신호 세기를 클로드에게 알려주면, 클로드가 카메라가 숨겨진 구역을 찍어줍니다.
+
+5. 직접 찾아서 신고하기: 클로드가 알려준 구역에서 불을 끄고 폰 카메라로 적외선(IR) 불빛이나 작은 구멍을 찾습니다. 발견하면 뽑지 말고 사진부터 찍어 경찰/숙소 플랫폼에 신고합니다.
 
 </details>
 
