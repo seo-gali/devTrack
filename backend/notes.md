@@ -3,7 +3,7 @@
 # Backend
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **100**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **101**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **백엔드** · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -3458,8 +3458,6 @@ p50은 거짓말을 합니다. 홉별 p95/p99를 추적하고, 무제한 팬아�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: e6c77ad8-af34-4ce8-ab9a-c059f9810078 -->
 <details>
 <summary><strong>웹 앱에 다음과 같은 숨겨진, 사용되지 않는 API 엔드포인트를 추가하세요.</strong></summary>
@@ -3472,6 +3470,29 @@ p50은 거짓말을 합니다. 홉별 p95/p99를 추적하고, 무제한 팬아�
 일반 사용자는 이 엔드포인트를 절대 방문하지 않습니다.
 
 해커가 사이트를 대상으로 자동화된 디렉터리 스캔을 실행하는 순간, 실제 취약점을 찾기 전에 해커를 포착할 수 있습니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 7e633b45-ef2a-4724-a84b-a9f0a4badb73 -->
+<details>
+<summary><strong>엔지니어라면 제발 다음을 공부해 주세요:</strong></summary>
+
+- 넷플릭스의 카오스 엔지니어링
+- 구글의 SRE 책
+- 스트라이프의 API 설계
+- 클라우드플레어의 사후 분석 보고서
+- 디스코드의 데이터베이스 마이그레이션
+- 피그마의 포스트그레스 확장
+- 쇼피파이의 모듈형 모놀리식 아키텍처
+- 막대한 규모를 감당하는 왓츠앱의 소규모 팀
+- 지루하지만 안정적인 제로다의 기술 스택
+- 클라우드를 떠나는 37시그널스
+- 제프 딘의 지연 시간 수치
+
+2027년에 미친 듯이 뛰어난 엔지니어가 되려면 이 정도면 충분합니다.
 
 </details>
 

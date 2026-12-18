@@ -3,7 +3,7 @@
 # AI 에이전트
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **148**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **151**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · **AI 에이전트** · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -4880,8 +4880,6 @@ Workflow로 해결할 수 있는 문제에 Multi-Agent를 도입할 필요는 �
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: da51c42f-e5e5-4998-b8ea-efbd4efb612c -->
 <details>
 <summary><strong>대부분의 사람들은 Claude Code를 모든 걸 혼자 처리하는 에이전트 1개로 써요</strong></summary>
@@ -4931,6 +4929,76 @@ Workflow로 해결할 수 있는 문제에 Multi-Agent를 도입할 필요는 �
 구현자는 자기 작업을 스스로 평가하지 않아요
 
 실제 팀도 이렇게 제품을 출시해요
+
+</details>
+
+---
+<!-- devtrack-draft-id: 58e546ee-437d-4b14-931e-961a23817ae4 -->
+<details>
+<summary><strong>Codex나 Claude Code로 연구 데이터를 처리하려는 거라면, 먼저 파일 관리 습관을 들이는 걸 추천합니다.</strong></summary>
+
+프로젝트마다 폴더를 네 개씩 따로 만드세요:
+
+📁 raw_data: 원본 데이터, 읽기 전용.
+
+📁 scripts: 분석 프로그램, 수정 가능.
+
+📁 results: 실행 결과, 날짜나 버전별로 저장.
+
+📁 logs: 데이터 처리 과정, 매개변수, 수정 사유를 기록.
+
+이렇게 하면 또 하나의 장점이 있습니다:
+
+지도교수가 6개월 뒤에 갑자기 논문의 특정 그림이 어떻게 나왔는지 물어봐도, 수십 개의 Excel 파일과 채팅 기록을 뒤질 필요가 없습니다.
+
+해당 실행 기록만 찾으면 결과를 다시 생성할 수 있습니다.
+
+특히 여러 명이 함께하는 프로젝트라면, Agent가 유일한 원본 데이터에서 직접 작업하게 하지 마세요.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 99455333-136a-4918-84bf-201c8ff4f01f -->
+<details>
+<summary><strong>요즘 에이전트 AI 앱이 많이 출시되는데, 일을 맡기자니 계정 정보나 접근 키를 맡겨야되는데</strong></summary>
+
+앱 별로 등록하고 관리하자니 힘들기도하고, 유출 시 대응이 어려울 것 같아 고민하다가 아예 생각을 바꿔봄.
+
+Azure Key Vault(MS Azure의 키 저장소)를 이미 쓰고있으니 에이전트 AI 앱이 이걸 읽도록 하면 되겠구나.
+
+현재는 피클이랑 그록 봇에 적용했는데 연동이 잘 됨.
+
+에이전트 AI 앱 여러개 가지고있으면 Key Vault로 일괄 관리하는거 고민해볼만함.
+
+AI 에이전트 앱 보안이 걱정되시는 분들 주목!
+
+채팅창에 API 키, 토큰을 직접 붙여넣지 않고, Azure Key Vault에서 안전하게 시크릿을 읽어 쓰는 방법을 정리한 공개 가이드입니다.
+
+AI 에이전트(피클, 그록봇, 클로드 듀엣, 뮤즈 등에서 테스트되었습니다.
+
+https://github.com/gnh1201/agent-azure-keyvault-guide
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 7332e1d5-883d-4130-b02d-eecb081b7b5f -->
+<details>
+<summary><strong>내가 이랄라고 Google AI Pro 질러따 쓸만한 모델들 무한 저장햇</strong></summary>
+
+남는 드라이브 용량 활용 좋네요!  
+무료 Google Colab에 드라이브 마운트해서 허깅페이스 → 구글 드라이브로 직통 저장하면 내 PC 용량·인터넷 하나도 안 쓰고 몇 분 만에 백업돼서 훨씬 편합니다! (ComfyUI 체크포인트·LoRA 백업할 때도 꿀이에요)
+
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
+
+<a href="../../assets/drafts/b906f129-bf9f-40f8-be5f-570663c76f7f.png"><img src="../../assets/drafts/b906f129-bf9f-40f8-be5f-570663c76f7f.png" alt="clip-20261218-231126-852.png" width="600"></a>
+
+<a href="../../assets/drafts/1167a509-31fd-429d-83f5-813fab147e98.png"><img src="../../assets/drafts/1167a509-31fd-429d-83f5-813fab147e98.png" alt="clip-20261218-231152-686.png" width="600"></a>
+
+</details>
+
 
 </details>
 

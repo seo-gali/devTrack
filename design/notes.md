@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **104**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **107**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -2520,8 +2520,6 @@ body { min-height: 100dvh; display: flex; flex-direction: column; } footer { mar
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: f06de065-0f8e-48b8-bab3-c176f32ac232 -->
 <details>
 <summary><strong>정말 멋진 기성 디자인 시스템들이 잔뜩 있고, 에이전트에게 줄 디자인 및 브랜딩 스킬도 함께 제공해 줘요</strong></summary>
@@ -2541,6 +2539,95 @@ body { min-height: 100dvh; display: flex; flex-direction: column; } footer { mar
 
 </details>
 
+
+</details>
+
+---
+<!-- devtrack-draft-id: a87be181-6e24-4cd3-a3bf-3148f4fd2ecf -->
+<details>
+<summary><strong>디자이너 사행시</strong></summary>
+
+디자인 수정해주세요  
+자간 수정해주세요  
+이것 좀 수정해주세요  
+너무 수정했나? 원래대로 해주세요
+
+2026년 12월에 맞게 내가 다시 써볼게
+
+디자인 제가 AI로 다 해왔어요  
+자세히는 몰라도 큰 틀은 제가 다 잡았거든요  
+이 느낌 살려서 좀만 손봐주세요  
+너무 오래 안걸리죠?
+
+디자인 그거 AI 몇 번 돌리면 되던데  
+자의식이 너무 강한거 아니에요?  
+이 정도는 저희도 할 줄 안다고요  
+너무 작품의 퀄리티에만 집중해서 늦게 주시면 저희도 곤란하다고요. 예술 하시는거 아니잖아요?
+
+실제로 회의에서 들은 말임을 밝힙니다  
+저렇게 딸깍 해서 나온 결과물은 진짜 최악이었는데 윗분들 눈에는 기가 막혔나봄(P) 우리들은 기가 막히고(N)
+
+유독 디자인 하는 분들한테만 박하게 구는 결정권자가 계실때 얘기고 지금은 달라졌긴 합니다
+
+</details>
+
+---
+<!-- devtrack-draft-id: e90ad080-9413-4eb2-9f0f-61cbbd82379f -->
+<details>
+<summary><strong>화면 깨짐 8가지, CSS 한 줄씩으로 손보는 법입니다. 북마크해 두고 증상별로 꺼내 쓰세요.</strong></summary>
+
+1. 박스가 밀릴 때 · `min-width: 0`
+가로 flex 안에서 제목 때문에 오른쪽 버튼이 사라지면 제목을 감싼 flex 자식에 넣으세요.  
+developer.mozilla.org/en-US/docs/Web…
+2. 긴 URL · `overflow-wrap: anywhere`
+공백 없는 링크가 말풍선을 뚫을 때. 줄 끝에 안 들어가는 긴 문자열도 꺾입니다.  
+developer.mozilla.org/en-US/docs/Web…
+3. 제목 한 글자만 덜렁 · `text-wrap: balance`
+두세 줄짜리 제목의 줄 길이를 고르게 맞춥니다. 긴 본문보다는 카드 제목에 써보세요.  
+developer.mozilla.org/en-US/docs/Web…
+4. 흔들리는 가격표 · `font-variant-numeric: tabular-nums`
+숫자가 바뀔 때마다 금액이 움찔하면 숫자 폭을 통일하세요. 해당 기능을 지원하는 폰트에서 작동합니다.  
+developer.mozilla.org/en-US/docs/Web…
+5. 이미지가 늦게 뜰 때 · `aspect-ratio: 16 / 9`
+너비만 정한 썸네일 박스에 높이 자리를 미리 잡아두면 아래 글이 덜 밀려요. 실제 이미지 비율에 맞추세요.  
+developer.mozilla.org/en-US/docs/Web…
+6. 가려진 소제목 · `scroll-padding-top: 64px`
+목차를 눌렀는데 제목이 상단 바에 숨으면 스크롤 컨테이너에 적용하세요. 64px은 실제 바 높이로 바꾸면 됩니다.  
+developer.mozilla.org/en-US/docs/Web…
+7.  모달 뒤가 움직일 때 · `overscroll-behavior: contain`
+팝업 내용을 끝까지 내린 뒤 뒤쪽 페이지까지 스크롤되면 팝업 안의 스크롤 영역에 넣으세요.  
+developer.mozilla.org/en-US/docs/Web…
+8. 좌우로 튀는 본문 · `scrollbar-gutter: stable`
+스크롤바가 생길 때 본문이 밀리면 미리 자리를 비워두세요. 화면 위에 겹치는 스크롤바에는 효과가 없습니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 59f093f0-ac36-45bd-b417-21cbf257b1e9 -->
+<details>
+<summary><strong>웹사이트나 화면 만들어 달라고 할 때, 촌스럽고 기본 디자인만 나와서 답답할 때 쓰기 좋은 무료 사이트</strong></summary>
+
+"getdesign"라는 곳인데,  
+Apple, Airbnb, Claude, Cursor, Notion, Stripe 같은 유명 서비스 135곳의  
+웹 UI 디자인 스타일(색감, 글꼴, 버튼, 여백 규칙)을 AI가 바로 알아듣는 문서로 정리해 둠.
+
+단순 이미지가 아니라 실제 웹 화면 UI 시연까지 라이트/다크 모드로 눈으로 바로 볼 수 있음.
+
+쓰는 법도 간단함
+
+- 로그인 없이 마음에 드는 브랜드 하나 고르기
+- 디자인 시연 화면 보고 스타일 확인한 뒤
+문서 복사하기
+- 내가 쓰는 ChatGPT, Claude, Gemini 채팅창에
+붙여넣고 "이 스타일로 내 페이지 만들어 줘" 하기
+
+디자이너 아니어도 유명 서비스 느낌 그대로 웹 UI 뽑아낼 수 있고,  
+무료 디자인 시스템 135종 열람·복사는 전부 0원임  
+진짜 앱이나 웹사이트 개인이 만들어버리는 세상이 왔다는게 넘 신기하기도 함.
+
+https://getdesign.md/
 
 </details>
 

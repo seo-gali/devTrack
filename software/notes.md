@@ -3,7 +3,7 @@
 # 소프트웨어
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **31**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **32**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · **소프트웨어** · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -821,8 +821,6 @@ AI 시대에도 통하는 말이다.
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 80c66a32-b290-44a8-b48f-d12a2e934920 -->
 <details>
 <summary><strong>소프트웨어 엔지니어링은 여전히 건재하다</strong></summary>
@@ -838,6 +836,27 @@ AI에 가장 푹 빠진 개발자들이야말로 가장 합리적이고 실용�
 → 작성자와 같은 제공자의 리뷰 불가
 
 지금 당장 강제해야 할 최소한의 기준이다
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: d2b7b31b-fd68-4ef9-9068-8ef87d5b0b8e -->
+<details>
+<summary><strong>다들 AI가 소프트웨어 엔지니어를 몰아낼 거라고 예측한다. </strong></summary>
+
+실제 기업들을 가까이서 지켜보면, 오히려 정반대가 일어날 것 같다. 소프트웨어 엔지니어들이 결국 거의 모든 다른 업무 영역까지 장악하게 된다는 것이다.
+
+소프트웨어와 시스템, AI 워크플로를 이해하고, 회계나 디자인, 운영 업무까지 배울 만큼 호기심이 있는 사람은 이미 완전히 다른 차원의 생산성을 발휘하고 있다.
+
+소프트웨어 활용 능력은 20년 전 엑셀처럼 필수 역량이 되어가고 있다. 기업들은 비즈니스 도메인에 관심을 가진 엔지니어들을 두고 쟁탈전을 벌이게 될 것이다.
+
+그리고 실제로 해당 소프트웨어 엔지니어들은 그러한 작업을 위해 수백 개의 에이전트를 보유하고 있으므로, 하루 종일 편안하게 기계와 대화하며 시간을 보냅니다.
+
+논리적 사고력의 문제입니다. 논리적 사고력이 부족한 사람들은 인공지능이 수행할 수 있는 논리적 과정으로 단계를 나누어 분석하는 데 어려움을 겪습니다.
+
+
 
 </details>
 

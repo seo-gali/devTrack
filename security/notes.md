@@ -3,7 +3,7 @@
 # 보안
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **71**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **73**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · **보안** · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -2170,8 +2170,6 @@ vite 외부접속 꼭 확인하세요!
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 24f8437a-0dce-480b-a3a9-bfae34b3cbae -->
 <details>
 <summary><strong>KrCERT - 최근 침해사고 급증에 따른 기업 보안점검 권고</strong></summary>
@@ -2187,6 +2185,77 @@ https://krcert.or.kr/kr/bbs/view.do?bbsId=B0000133&pageIndex=1&nttId=73325&menuN
 
 </details>
 
+
+</details>
+
+---
+<!-- devtrack-draft-id: 1ca623d4-978f-4197-b944-21f0685cd730 -->
+<details>
+<summary><strong>사이버보안을 배우는 대부분의 사람은 무엇을 만들어야 하는지 묻습니다.</strong></summary>
+
+실제로 도움이 되는 것은 이것입니다.
+
+- 나만의 TCP SYN 포트 스캐너 만들기 (Nmap 같은 것)
+- 나만의 패킷 스니퍼와 프로토콜 디코더 만들기 (Wireshark 같은 것)
+- 나만의 ARP 로컬 네트워크 탐색 도구 만들기
+- 나만의 DNS 서브도메인 열거 도구 만들기 (Subfinder 같은 것)
+
+- 나만의 HTTP 가로채기 프록시 만들기 (Burp Suite 같은 것)
+- 나만의 웹 경로 및 매개변수 퍼저 만들기 (ffuf 같은 것)
+- 나만의 자동화된 SQLi 및 XSS 스캐너 만들기
+
+- 나만의 Git 비밀 정보 탐지기 만들기 (Gitleaks 같은 것)
+- 나만의 정적 코드 규칙 스캐너 만들기 (Semgrep 같은 것)
+- 나만의 의존성 CVE 취약점 검사기 만들기
+
+- Argon2id + AES-GCM으로 나만의 비밀번호 금고 만들기 (Vaultwarden 같은 것)
+- 나만의 비밀번호 해시 감사 도구 만들기 (Hashcat 같은 것)
+
+- 처음부터 나만의 TLS 1.3 핸드셰이크 클라이언트 만들기
+- 나만의 암호화된 VPN 터널 만들기 (WireGuard 같은 것)
+- 나만의 SSH 클라이언트와 서버 만들기
+- 나만의 종단 간 암호화 메신저 만들기 (Signal 프로토콜)
+
+- 나만의 웹 애플리케이션 방화벽 만들기 (Cloudflare WAF 같은 것)
+- 나만의 SSH 무차별 대입 공격 차단기 만들기 (Fail2ban 같은 것)
+- nftables를 기반으로 나만의 Linux 방화벽 CLI 만들기
+- 나만의 저상호작용 SSH 및 HTTP 허니팟 만들기
+
+- 나만의 파일 무결성 모니터링 데몬 만들기
+- 신뢰할 수 없는 코드를 위한 나만의 seccomp 시스템 콜 샌드박스 만들기
+- 나만의 SIEM 로그 상관관계 분석 및 알림 엔진 만들기
+- 나만의 피싱 및 동형 문자 도메인 탐지기 만들기
+
+- 나만의 격리된 악성코드 실행 샌드박스 만들기
+- 나만의 ELF/PE 바이너리 디스어셈블러 만들기
+- 나만의 커버리지 기반 퍼저 만들기 (AFL 같은 것)
+
+- 나만의 로컬 인증 기관과 ACME 클라이언트 만들기
+- 나만의 제로 트러스트 메시 액세스 프록시 만들기 (Tailscale 같은 것)
+- 나만의 OAuth2 및 OIDC 신원 서버 만들기
+- 나만의 TOTP 2단계 인증 앱 만들기
+
+- 나만의 간접 프롬프트 인젝션 방화벽 만들기
+- AI 에이전트를 위한 나만의 MCP 도구 권한 샌드박스 만들기
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: d5df9502-4a30-4ad4-affd-dc5ac0067263 -->
+<details>
+<summary><strong>우리 정부나 민간이나 그동안 제대로 해오지 않았던 것 중 하나가 바로 ‘키 관리(Key Management)’입니다. 지난해 쿠팡 사태에서도 키 관리가 문제였지요.</strong></summary>
+
+그동안 많은 개발자들이 각종 API 키를 자신의 PC에 저장해 둔 채 개발해 왔습니다. 심지어 소스코드에 키를 직접 삽입하는 이른바 ‘하드코딩(Hardcoding)’도 적지 않았습니다.
+
+문제는 AI를 활용한 해킹으로 개발자 PC가 뚫릴 경우 이러한 키들이 고스란히 노출될 수 있다는 것입니다. AI는 이렇게 탈취한 키를 활용해 각종 시스템에 자동으로 접속을 시도합니다. 정상적인 인증 절차를 거쳐 접근하기 때문에 탐지하고 차단하기도 쉽지 않겠지요.
+
+실제로 모 기업은 지난해 쿠팡 사태를 계기로 전사적으로 수만 개에 달하는 API 키와 기타 크리덴셜(Credentials)을 교체했다고 합니다.
+
+당시에는 키 교체 작업으로 인해 직원들의 불평이 상당했다고 합니다. 그런데 최근 시스템을 모니터링해 보면 교체 이전의 키를 이용한 접속 시도가 상당수 발견된다고 합니다.
+
+주요 키와 크리덴셜은 서둘러 교체하십시오! 그리고 KMS(Key Management System) 등을 통해 체계적으로 관리하십시오!
 
 </details>
 

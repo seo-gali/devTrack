@@ -3,7 +3,7 @@
 # 프롬프트·컨텍스트
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **172**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **174**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · **프롬프트·컨텍스트** · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5790,8 +5790,6 @@ AI의 발전으로 개발의 진입장벽만 낮아진 게 아닙니다. 해킹�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 8be0b684-6b8e-4ea1-89c2-1e9fcdc332f9 -->
 <details>
 <summary><strong>내가 AI채팅 만들때 문체설정으로 못하게 만드는거 여기에 다있음: 웹소설 작가가 보는 부족한 문장력 특징 5가지</strong></summary>
@@ -5817,6 +5815,42 @@ AI의 발전으로 개발의 진입장벽만 낮아진 게 아닙니다. 해킹�
 <a href="../../assets/drafts/fdcf0fc7-4c0d-4a35-9413-b25aaaa509d6.png"><img src="../../assets/drafts/fdcf0fc7-4c0d-4a35-9413-b25aaaa509d6.png" alt="clip-20261217-221608-305.png" width="600"></a>
 
 </details>
+
+
+</details>
+
+---
+<!-- devtrack-draft-id: 79f58178-1584-4a58-8cd5-6e3557efb1ee -->
+<details>
+<summary><strong>최신 모델들에 대해 제가 가장 불만인 건, 자기가 작성하는 내용을 받는 사람이 어떤 맥락을 알고 있는지 여전히 모델링하지 못한다는 거예요.</strong></summary>
+
+자기가 알고 있고 모델도 알고 있으면, 받는 사람도 당연히 알고 있을 거라고 생각하는 거죠.
+
+```markdown
+"다른 사람이나 에이전트와 소통할 때는 언제나 상대의 관점을 모델링하라. 
+상대는 이미 무엇을 알고 있는가? 무엇을 알아야 하는가? 무엇을 몰라야 하는가? 
+무엇을 추론할 것인가?
+
+소통 내용을 다듬는 데 도움이 되는 정보와 실제로 전달해야 할 정보를 구분하라. 
+사적인 맥락, 동기, 제약, 내부 검토 내용은 기본적으로 비공개로 취급하라.
+
+글자당 명확성을 극대화하라. 
+다른 당사자에게 보낼 메시지를 작성할 때는 사전 맥락을 전혀 모르는 새로운 에이전트에게 검토를 맡기라. 
+새로운 에이전트(매 라운드마다!)가 추가 설명 없이도 모든 세부 사항, 함의, 
+의도된 행동을 이해할 때까지 이 과정을 반복하고 개선하라. 
+그런 다음 더 압축하면 명확성, 완전성 또는 자연스러움이 희생될 때까지 계속 줄이고 다시 테스트하라."
+```
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 665745cd-c35b-451c-b1fc-34af23516048 -->
+<details>
+<summary><strong>이 프롬프트를 가장 좋아하는 최첨단 AI 모델에 보내 보세요</strong></summary>
+
+“내 코드베이스 감사를 조율해. 근본적인 존재론적 문제를 우회하기 위해 코드를 작성해 둔 모든 곳을 나열해.”
 
 
 </details>

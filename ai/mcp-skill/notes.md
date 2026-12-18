@@ -3,7 +3,7 @@
 # MCP&Skill
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **49**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **50**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · **MCP&Skill** · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1553,8 +1553,6 @@ https://pickle.com/m/a91xlUxD7fkQWNq33uzqAA
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 4cc0d29c-de8d-42d8-b61f-645d302f33b1 -->
 <details>
 <summary><strong>🧩스킬,플러그인 좋다고 아무거나 다 깔지 마씨오🧩 </strong></summary>
@@ -1575,6 +1573,29 @@ Codex는 설명부터 줄이고, 그래도 많으면 스킬이 목록에서 빠�
 뭐 이거 아니더라도 그냥 대화창에  
 "깔려 있는 스킬이랑 플러그인 중에 안 쓰거나 겹치는 거 목록으로 뽑아 줘 지우기 전에 나한테 먼저 확인받고"  
 치고 ai랑 같이 정리하면 됨
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 57bee87a-07ef-4dae-9c57-b98295126c38 -->
+<details>
+<summary><strong>𝗠𝗖𝗣 𝘃𝘀 𝗔𝗣𝗜. 그 차이를 아시나요?</strong></summary>
+
+𝗔𝗣𝗜는 소프트웨어 시스템들이 특정 엔드포인트, 요청, 응답을 통해 어떻게 통신하는지를 정의합니다. 애플리케이션이 다른 시스템의 데이터에 접근하거나 기능을 실행할 수 있도록 구조화된 방식을 제공합니다.
+
+𝗠𝗖𝗣는 AI 애플리케이션이 외부 도구, 데이터, 리소스를 발견하고 사용할 수 있도록 표준화된 방식을 제공합니다. 모든 AI 클라이언트에 맞춤형 연동을 구축하는 대신, MCP 서버가 공통 프로토콜을 통해 기능을 제공합니다.
+
+MCP는 API를 대체하지 않습니다. API를 기반으로 구현할 수 있는 기능들을 AI 애플리케이션이 어떻게 발견하고 상호작용하는지를 표준화합니다.
+
+하지만 AI 에이전트가 시스템에 접근하기 쉬워진다는 것은 또 다른 과제를 낳습니다. 에이전트가 무엇을 접근할 수 있고 무엇을 할 수 있는지를 통제하는 것입니다.
+
+AI 에이전트를 회사 데이터베이스에 연결한다고 상상해 보세요. 어떤 데이터를 읽을 수 있도록 허용해야 할까요? 어떤 쿼리를 실행하도록 해야 할까요? 모델에 얼마나 많은 데이터를 반환해야 할까요?
+
+이는 MCP만으로는 해결할 수 없는 아키텍처 설계상의 결정 사항입니다.
+
+<a href="../../assets/drafts/f59ec244-137b-4f80-b451-6e78c1c12c89.gif"><img src="../../assets/drafts/f59ec244-137b-4f80-b451-6e78c1c12c89.gif" alt="tweet_2133546368434356493.gif" width="480"></a>
 
 </details>
 
