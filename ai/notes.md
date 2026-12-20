@@ -3,7 +3,7 @@
 # AI
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **226**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **228**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **AI 일반** · [LLM](llm-models/notes.md) · [프롬프트·컨텍스트](prompt-context/notes.md) · [RAG](rag/notes.md) · [바이브코딩](vibe-coding/notes.md) · [AX](AX/notes.md) · [AI 에이전트](agents/notes.md) · [MCP&Skill](mcp-skill/notes.md) · [Codex](codex/notes.md) · [Claude](claude/notes.md) · [Jev](jev/notes.md) · [REA](rea/notes.md)
 <!-- /devtrack-header -->
@@ -6162,8 +6162,6 @@ ai충들 자기들이 유일무이한 무언가 만들고 있다고착각하는�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 1fd5ef89-9ae7-469b-bf39-5ad533fcd93e -->
 <details>
 <summary><strong>AI요약과 헨드폰 때문에 박살난 어휘력/문해력을 완전 복구하는 현실적인 방법 5개 (해결편!) </strong></summary>
@@ -6181,6 +6179,30 @@ ai충들 자기들이 유일무이한 무언가 만들고 있다고착각하는�
 5. 짧은 글이라도 주장의 '결론'이랑 '근거'를 구분하면서 읽는다.
 타임라인 읽듯 자극적인 문장에만 반응하는 대신, '그래서 근거가 뭔지', '그러나 뒤에 뭐가 바뀌는지' 흐름 표시를 따라가는 '구조적 독해'를 해보는 거임. 이 습관 하나만 들여도 선동이나 어그로성 글에 훨씬 덜 휘둘림!  
 원래 문해력은 책 백 권 몰아 읽는다고 갑자기 트이는 게 아니라, 짧은 글이라도 내 머리로 씹어서 삼키는 과정을 몇 주만 반복해도 확 돌아온다고 함..!
+
+</details>
+
+---
+<!-- devtrack-draft-id: b62f3d2a-ea22-4e0e-a761-2032ecbfd150 -->
+<details>
+<summary><strong>프로그래머들이 바보 같다고 할 수도 있겠죠. 인공지능을 만들어 놓고 자기 일자리를 없앴으니까.</strong></summary>
+
+하지만 프로그래머들은 예전에 오픈 소스라는 또 다른 이상한 것도 만들었어요! 소프트웨어 업계 말고는 어디에서도 자기가 만든 걸 나중에 남들에게 공짜로 나눠 주는 사람은 못 보잖아요😂
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: fe650a9a-cb16-4257-b740-a1d1cfac0dfb -->
+<details>
+<summary><strong>AI에 가장 적합한 프로그래밍 언어가 안 나오면 이상하다고 생각하고 있었어.</strong></summary>
+
+Anthropic이 프로그래밍 언어 “Rattle”을 공개했습니다.  
+AI가 코드의 대부분을 작성하는 시대를 내다보고, 프로그램이 명세대로 동작한다는 것을 수학적으로 증명할 수 있는 언어입니다.  
+Rust의 10배 디버그 빌드 속도를 목표로 하고 있다고 합니다. 현재는 연구 프리뷰입니다!
+
+https://github.com/anthropics/rattle
 
 </details>
 

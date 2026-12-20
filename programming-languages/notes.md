@@ -3,7 +3,7 @@
 # Programming Languages
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **25**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **26**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · **프로그래밍 언어** · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -933,8 +933,6 @@ AI가 실수 없이 코드를 만들고, 자체 테스트를 통해 모든 예�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 0d5b935e-88da-4fde-ab27-4a41f586f8da -->
 <details>
 <summary><strong>🔐 Java의 Spring Security 필터 — 백엔드 개발자가 꼭 알아야 할 개념!</strong></summary>
@@ -961,6 +959,25 @@ AI가 실수 없이 코드를 만들고, 자체 테스트를 통해 모든 예�
 
 💡 기억하세요: 인증 = 당신은 누구인가요?  
 권한 부여 = 무엇을 접근할 수 있나요?
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 085caaae-6f3b-4deb-99aa-ee8e3281f8ff -->
+<details>
+<summary><strong>에이전트가 모든 코드를 작성하는 시대에도 서버 측 JavaScript가 여전히 관련성을 유지하려면 다음이 필요합니다:</strong></summary>
+
+1. 메모리 사용량 줄이기
+2. CPU 사용량 줄이기
+3. 스레드 간에 객체 공유하기
+
+사전 컴파일은 1과 2를 해결합니다. 그리고 3도 머지않았습니다.
+
+저는 몇 년 동안 백엔드에 Node를 써 왔는데, 사람들이 JavaScript를 쓰는 이유는 배우기 쉽고 프론트엔드 개발자들도 백엔드 코드를 작성하고 유지보수하기 쉽게 해 주기 때문이라고만 생각했어요.
+
+이제 AI가 모든 걸 작성하다 보니, 백엔드에 JavaScript를 쓸 이유가 없어 보여요. 제가 놓친 게 있을지도 모르겠네요.
 
 </details>
 

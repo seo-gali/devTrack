@@ -3,7 +3,7 @@
 # Networking
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **22**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **25**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · **네트워크** · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -632,8 +632,6 @@ Tailscale은 많은 사람들이 사용했을 거라 믿어, 나 자신도 충�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 5dcdfdf9-1138-45f4-9fc3-07ee6426c8b9 -->
 <details>
 <summary><strong>신입 시절, 이제 와서 물어보기 어려웠던 네트워크 이야기 5가지.</strong></summary>
@@ -649,6 +647,63 @@ Tailscale은 많은 사람들이 사용했을 거라 믿어, 나 자신도 충�
 ③ 80과 443＝웹사이트의 출입구 번호(443은 암호화 있음)  
 ④ ipconfig는 Windows, ip addr은 Linux의 IP 확인 명령어  
 ⑤ 192.168.x.x＝집이나 회사 안에서만 쓰는 로컬 주소
+
+</details>
+
+---
+<!-- devtrack-draft-id: 66ff28e1-996a-4e16-a6ad-03bad716a8a3 -->
+<details>
+<summary><strong>서버 운영하시면 그냥 노출을 하지마세요. 제발요.</strong></summary>
+
+실무자로서 보안에 제일 중요한 건 우리집에 들어오는 경로 자체를 줄이는 일.  
+VPC + LB 패턴 반복해서 얘기하는 게, 들어오는 문이 단 하나로 제한되기 때문인데,  
+인스턴스에 퍼블릭 IP를 직접 할당하면, (닫혀있다고 해도) 문이 무한개인 집 같은 거라고 생각함.
+
+똑같은 원리임, 집에서 포트 포워딩을 왜 해요... TailScale 쓰세요. 근데 헤비하게 쓰기 시작하면 TailScale도 어질어질하긴 함.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 0604981b-e411-490f-9780-63215f98b7dd -->
+<details>
+<summary><strong>내 VPS에서 SSH를 이렇게 잠가 둡니다:</strong></summary>
+
+1. 키 인증만 허용 (비밀번호 로그인 비활성화)
+2. root 로그인 비활성화
+3. 22번 포트 닫기
+4. Tailscale을 통해서만 접속
+
+공개 SSH 없음, 스캐너/무차별 대입 공격 없음
+
+설정하는 데 10분이면 되고, 나중에 분명 고마워하게 될 거예요 
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 077f35b4-7f27-47b2-8fdc-7cdd2e17280e -->
+<details>
+<summary><strong>내 VPS 보안 체크리스트 + AI 에이전트로 VPS를 점검할 수 있는 프롬프트👇</strong></summary>
+
+1. 모든 웹 트래픽을 Cloudflare 뒤로 보내기
+    - 80/443 포트에서 Cloudflare IP만 허용하거나, Cloudflare Tunnel을 사용하고 두 포트를 완전히 닫기
+2. 방화벽에서 기본적으로 모든 인바운드 트래픽 차단하기
+    - 서버에 도달하기 전에 트래픽을 차단하는 제공업체의 방화벽(예: Hetzner)을 선호함
+    - 규칙이 IPv4와 IPv6 모두를 포함하도록 확인하기
+    - Docker: 컨테이너 포트를 호스트에 공개하면 UFW 규칙을 우회할 수 있음. 호스팅 제공업체의 방화벽을 사용하는 또 다른 좋은 이유임.
+3. 22번 포트 접근 제한/차단하기
+    - 고정 IP에서만 접근하도록 제한하거나, SSH 접근에 Tailscale 사용하기
+    - 어떤 이유로든 SSH를 공용 인터넷에 공개해야 한다면 비표준 포트 사용하기. 자동화된 스캐너를 줄이려고 33668 같은 포트를 사용함
+4. SSH 비밀번호 인증 비활성화하고 SSH 키 사용하기
+5. 직접 루트 로그인 비활성화하기
+    - sudo 권한이 있는 별도 사용자 만들기
+    - SSH를 통한 루트 로그인 비활성화하기
+6. DB, Redis, 관리자 패널을 공용 인터넷에서 접근할 수 없게 유지하기
+7. 서버를 최신 상태로 유지하기
+    - 자동 보안 업데이트 활성화하기(Debian/Ubuntu에서는 unattended-upgrades)
+
+이 간단한 단계들을 따르면 VPS는 아마 인터넷의 90%보다 더 안전해질 것임
 
 </details>
 

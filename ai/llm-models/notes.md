@@ -3,7 +3,7 @@
 # LLM
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **27**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **29**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · **LLM** · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -684,8 +684,6 @@ LiteLLM의 기능 세트는 요청 라우팅, 비용 통제, 신뢰성을 아우
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 7ee15de4-8db6-45da-bfa3-f6aca093bf97 -->
 <details>
 <summary><strong>로컬 AI가 답이라는 말에 공감하면서도, 막상 노트북 앞에서 무엇부터 깔아야 할지 모르는 분들이 많으실 것 같다. </strong></summary>
@@ -700,6 +698,287 @@ LiteLLM의 기능 세트는 요청 라우팅, 비용 통제, 신뢰성을 아우
 5. 웹서치가 필요 없다면 개인적으로 문서작업 로컬로도 어느정도 커버 가능하다.
 
 <a href="../../assets/drafts/33d38adb-8066-4bc4-90fc-c29bab6a08ae.png"><img src="../../assets/drafts/33d38adb-8066-4bc4-90fc-c29bab6a08ae.png" alt="clip-20261218-234225-825.png" width="600"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 7f1c68c0-bc27-47b8-be3b-923e6069267b -->
+<details>
+<summary><strong>AI를 오래 쓰면 내 업무에 맞게 알아서 학습될 거라고 믿는 사람이 아직 많다.</strong></summary>
+
+특히 로컬 LLM을 깔고 꾸준히 대화하면 나만의 비서로 최적화될 거라고 기대한다.  
+하지만 일반 대화는 모델 가중치를 바꾸지 않는다.  
+메모리·커스텀 지침이나 규칙 파일처럼 따로 저장해 둔 기준이 없으면, 대화를 백 번 반복해도 매번 같은 설명을 다시 쳐야 한다.  
+내 업무에 맞게 만드는 건 대화 횟수가 아니라 대화 밖에 꺼내 둔 구조다.  
+자주 쓰는 출력 형식, 금지할 표현, 예시 문서 세 가지만 마크다운 파일 한 장에 모아 두면 결과가 바로 달라진다.  
+그 파일은 쓰는 모델이 바뀌어도 그대로 들고 갈 수 있다.  
+AI를 길들이려고 시간을 쏟기 전에, 내 업무 기준을 문서 한 장으로 고정하는 편이 훨씬 빠르다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 823d94f3-bd1e-40c0-8901-1ba8aea77f2b -->
+<details>
+<summary><strong>로컬 AI 입문자를 위한 AI 모델 이름 읽는 법 총정리</strong></summary>
+
+허깅페이스에서 AI 모델을 다운로드하려고 하면 처음부터 난관에 부딪힌다.
+
+`Qwen3-30B-A3B-Instruct-2507-Q4_K_M.gguf`
+
+도대체 이게 무슨 뜻일까?
+
+모델 이름 하나에 개발사, 규모, 연산 구조, 학습 방식, 압축 방식 등 상당히 많은 정보가 담겨 있다.
+
+로컬 AI에 관심 있는 분들을 위해 핵심 용어들을 정리해 봤다.
+
+1. AI 개발사와 모델명
+    
+    ■ 미국
+    
+    - OpenAI → GPT
+    - Anthropic → Claude
+    - Google → Gemini, Gemma
+    - Meta → Llama
+    - xAI → Grok
+    - Microsoft → Phi
+    - NVIDIA → Nemotron
+    
+    ■ 중국
+    
+    - Alibaba → Qwen
+    - Tencent → Hunyuan
+    - DeepSeek → DeepSeek
+    - Moonshot AI → Kimi
+    - http://Z.ai → GLM
+    - MiniMax → MiniMax
+    - Baidu → ERNIE
+    - Xiaomi → MiMo
+    
+    ■ 기타
+    
+    - Mistral AI → Mistral, Mixtral
+    - LG AI연구원 → EXAONE
+    - 네이버 → HyperCLOVA X
+2. 7B, 30B, 70B는 무엇인가?
+    
+    B는 Billion으로 AI가 학습한 파라미터의 개수를 의미한다.
+    
+    - 7B → 70억 개
+    - 14B → 140억 개
+    - 30B → 300억 개
+    - 70B → 700억 개
+    - 120B → 1,200억 개
+    - 671B → 6,710억 개
+    - 1T → 1조 개
+    
+    일반적으로 같은 세대와 구조에서는 규모가 클수록 성능이 향상되는 경향이 있다.
+    
+    다만 학습 데이터와 아키텍처의 발전으로 최신 30B 모델이 구형 70B 모델을 뛰어넘기도 한다.
+    
+3. Dense와 MoE
+    
+    ■ Dense
+    토큰을 처리할 때 대부분의 파라미터를 사용하는 구조.
+    
+    ■ MoE (Mixture of Experts)
+    여러 전문가 네트워크 중 필요한 일부만 선택해 연산하는 구조.
+    
+    예를 들어 Qwen3-30B-A3B는
+    
+    - 전체 파라미터 305억 개
+    - 활성 파라미터 33억 개
+    - 전문가 128개 중 8개 활성화
+    
+    여기서 A는 Active를 의미한다.
+    
+    텐센트의 Hunyuan-A13B 역시 전체 800억 개 중 130억 개를 활성화한다.
+    
+    MoE는 모델의 규모를 크게 유지하면서 연산량을 줄일 수 있다는 장점이 있다.
+    
+    다만 전체 모델을 저장할 메모리는 여전히 필요하다.
+    
+4. 양자화(Quantization)
+    
+    AI 모델 내부의 숫자를 표현하는 정밀도를 낮춰 용량과 메모리 사용량을 줄이는 기술이다.
+    
+    쉽게 비유하면
+    
+    ```markdown
+    3.1415926535
+    3.14159
+    3.14
+    3.1
+    3
+    ```
+    
+    이런 식으로 숫자의 정밀도를 줄이는 개념이다.
+    
+    30B 모델의 이론적인 가중치 용량을 계산하면
+    
+    - FP32 → 120GB
+    - FP16/BF16 → 60GB
+    - 8bit → 30GB
+    - 6bit → 22.5GB
+    - 4bit → 15GB
+    - 3bit → 11.25GB
+    - 2bit → 7.5GB
+    - 1bit → 3.75GB
+    
+    계산 공식은 간단하다.
+    
+    `모델 크기(B) × 비트 수 ÷ 8 = 용량(GB)`
+    
+    실제 파일은 추가 정보와 혼합 정밀도 적용으로 더 커질 수 있다.
+    
+    압축률이 높아질수록 성능 손실도 주의해야 한다.
+    
+5. 양자화 모델 이름 읽는 법
+    - Q8_0 → 고품질
+    - Q6_K → 품질 중시
+    - Q5_K_M → 품질과 용량의 균형
+    - Q4_K_M → 가장 무난한 선택지
+    - Q4_K_S → 용량 절약형
+    - Q3_K_M → 저용량
+    - Q2_K → 고압축
+    - IQ4_XS → 용량 효율을 높인 4비트 계열
+    - IQ2_XXS → 초저용량
+    - IQ1_S → 극단적인 압축
+    
+    Q4_K_M을 분해하면
+    
+    ```markdown
+    Q = 양자화
+    4 = 주로 4비트 사용
+    K = K-Quant 방식
+    M = Medium 구성
+    ```
+    
+    처음 시작한다면 Q4_K_M을 기준으로 비교해 보는 것이 좋다.
+    
+6. Unsloth와 Dynamic Quantization
+    
+    Unsloth는 AI 학습과 추론을 최적화하고 양자화 모델을 배포하는 팀이다.
+    
+    UD-Q4_K_XL에서 UD는 Unsloth Dynamic을 의미한다.
+    
+    중요한 가중치에는 높은 정밀도를 유지하고 나머지 부분을 더 압축하는 방식이다.
+    
+    실제 Qwen3-30B-A3B-Instruct-2507의 파일 용량을 비교해 보면
+    
+    - Q8_0 → 32.5GB
+    - Q6_K → 25.1GB
+    - Q5_K_M → 21.7GB
+    - Q4_K_M → 18.6GB
+    - UD-Q4_K_XL → 17.7GB
+    - IQ4_XS → 16.4GB
+    - Q3_K_M → 14.7GB
+    - Q2_K → 11.3GB
+    
+    같은 모델에 같은 4비트 계열이라도 용량과 성능이 달라진다.
+    
+7. 파일 형식과 양자화 기술
+    - GGUF → CPU와 GPU를 함께 활용하기 편리한 모델 형식
+    - Safetensors → 모델 가중치 저장 형식
+    - AWQ → 중요한 가중치의 정보를 보존하는 양자화
+    - GPTQ → 양자화 오차를 최소화하는 방식
+    - EXL2 → 혼합 비트 양자화 형식
+    - NVFP4 → 엔비디아의 4비트 부동소수점 형식
+    - BPW → 가중치당 평균 비트 수
+    1. 모델의 용도와 학습 방식
+    - Base → 기본 사전학습 모델
+    - Instruct → 사용자 지시 수행 특화
+    - Chat → 대화 특화
+    - Thinking → 심층 추론
+    - Non-Thinking → 빠른 일반 응답
+    - Hybrid → 추론과 일반 응답 전환
+    - Coder → 코딩 특화
+    - VL → 이미지와 텍스트 이해
+    - Omni → 다양한 형태의 데이터 처리
+    - Embedding → 문서 검색과 의미 분석
+    - Reranker → 검색 결과 재정렬
+8. 검열과 무검열 모델
+    - Aligned → 개발자의 행동 및 안전 기준을 따르도록 조정
+    - Uncensored → 답변 거부 제한을 완화
+    - Abliterated → 답변 거부와 관련된 내부 특성을 약화
+    - Unfiltered → 필터링 제한을 줄였다는 의미
+    
+    무검열 모델은 창작이나 자유로운 대화에 장점이 있다.
+    
+    다만 제작자의 수정 방식에 따라 기존 추론 능력이 저하되기도 한다.
+    
+    무검열이라는 명칭에는 공통된 성능 인증 기준이 없다.
+    
+9. 모델 개조 및 학습 용어
+    - Fine-Tuning → 추가 학습
+    - LoRA → 경량화된 추가 학습
+    - QLoRA → 양자화 모델 기반 LoRA 학습
+    - Distill → 대형 모델의 능력을 다른 모델에 학습시키는 지식 증류
+    - Merge → 여러 모델의 가중치 결합
+    - RL → 보상을 활용한 강화학습
+10. 컨텍스트(Context)
+    
+    AI가 한 번에 참고할 수 있는 문맥의 크기다.
+    
+    - 8K → 약 8천 토큰
+    - 32K → 약 3만 토큰
+    - 128K → 약 13만 토큰
+    - 256K → 약 26만 토큰
+    - 1M → 약 100만 토큰
+    
+    토큰은 AI가 문장을 처리하는 기본 단위다.
+    
+    컨텍스트가 클수록 논문, 사업보고서, 대규모 코드, 장편소설 등을 처리하기 유리하다.
+    
+    긴 문맥에서 필요한 정보를 정확하게 회수하는 능력도 중요하다.
+    
+11. 하드웨어 및 속도 관련 용어
+    - VRAM → 그래픽카드 메모리
+    - RAM → 시스템 메모리
+    - KV Cache → 이전 문맥의 연산 결과를 저장하는 공간
+    - Offloading → 모델 일부를 시스템 메모리 등에 분산
+    - tok/s → 초당 생성 토큰 수
+    - TTFT → 첫 응답까지 걸리는 시간
+    - Prefill → 입력 문맥 처리
+    - Decode → 답변 생성
+    - MTP → 여러 미래 토큰 예측
+    - Speculative Decoding → 토큰을 미리 예측하고 검증해 생성 속도를 높이는 기술
+12. 로컬 AI 관련 프로그램
+    - Hugging Face → AI 모델 공유 플랫폼
+    - llama.cpp → 로컬 AI 추론 엔진
+    - Ollama → 모델 관리 및 실행
+    - LM Studio → GUI 기반 모델 실행
+    - vLLM → 고성능 AI 추론 서버
+    - Open WebUI → ChatGPT 스타일 대화 환경
+    - OpenCode → AI 코딩 에이전트
+13. 이제 실제 모델 이름을 해석해 보자.
+    
+    `Qwen3-30B-A3B-Instruct-2507-Q4_K_M.gguf`
+    
+    ```markdown
+    Qwen → 알리바바
+    3 → 3세대
+    30B → 전체 약 300억 파라미터
+    A3B → 약 30억 파라미터 활성화
+    Instruct → 사용자 지시 수행 특화
+    2507 → 2025년 7월 버전
+    Q4_K_M → 4비트 계열 양자화
+    GGUF → 모델 파일 형식
+    ```
+    
+
+이 정도만 알아도 허깅페이스에서 자신에게 적합한 AI 모델을 찾기가 훨씬 수월해진다.
+
+로컬 AI를 사용하다 보면 처음에는 무조건 큰 모델을 돌려보고 싶어진다.
+
+하지만 실제로 여러 모델을 설치하고 비교하다 보면 추론 능력, 응답 속도, 메모리 사용량, 컨텍스트, 도구 호출 정확도 사이의 균형이 얼마나 중요한지 깨닫게 된다.
+
+특히 코딩이나 퀀트 연구처럼 반복 작업이 많은 분야에서는 70B 모델이 한 번 답변할 시간에 30B 모델이 코드를 작성하고 테스트하고 수정하는 작업까지 끝내는 경우도 있다.
+
+앞으로 개인용 AI의 발전에서 주목해야 할 기술은 MoE, 저비트 양자화, 메모리 효율화, 추론 가속 기술이라고 생각한다.
+
+과거 데이터센터에서나 가능했던 AI 작업들이 점점 개인의 컴퓨터 안으로 들어오고 있다.
 
 </details>
 

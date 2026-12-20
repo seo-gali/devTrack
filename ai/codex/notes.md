@@ -3,7 +3,7 @@
 # Codex
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **52**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **55**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · **Codex** · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1689,8 +1689,6 @@ AI가 알아서 코드 짜고 문서를 뽑아주는 시대에는 프롬프트 �
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 9a404fbb-212e-4120-9377-6a16330f0d69 -->
 <details>
 <summary><strong>Codex로 GPT-6.3 Astra의 긴 작업을 돌릴 때는 절대 메인 대화창에 끼어들어 진행 상황을 묻지 마세요</strong></summary>
@@ -1704,6 +1702,56 @@ AI가 알아서 코드 짜고 문서를 뽑아주는 시대에는 프롬프트 �
 현재 작업의 맥락을 이어받아 별도의 사이드 창에서 답변해 주니까, 실행 중인 작업을 방해하지도 않고 메인 대화 기록에도 남지 않아요
 
 방향이 빗나가서 당장 멈추라고 해야 할 때만 메인 대화창에서 끼어들어요
+
+</details>
+
+---
+<!-- devtrack-draft-id: 1cd5d11a-77f1-4e12-8230-c35efe21e128 -->
+<details>
+<summary><strong>GPT-6.3 Astra의 노력 수준은 천차만별이다. 각각이 고유한 강점을 가진 별개의 모델처럼 느껴진다</strong></summary>
+
+1. Light: 일상적인 대화를 나누는 4o 같다. 꽤 공감 능력이 있고, 매우 빠르며, 밝다. Computer Use에 아주 좋은 노력 수준이다
+
+2. Medium: Gemini 4 Neon과 매우 비슷하다. 복잡한 내용을 설명하는 데 뛰어나고 창의적이다. 긍정적인 성격을 지녔고 더 높은 수준들만큼 신중하지 않다. 큰 그림을 짜는 데 있어서는 더 높은 수준들보다 더 똑똑해 보이고, Medium의 코드도 더 깔끔하고 단순하게 느껴진다. 사이드 채팅에서 실행해 현재 작업을 논의하고 실행 모델의 진행을 조율하는 걸 좋아한다
+
+3. High/Extra High: 소통 방식이 Fable과 많이 닮았는데, 로봇 같고 엄격하다. 이 노력 수준은 작업을 실행하고 코드 리뷰를 하는 데 더 낫다. 가끔 이유 없이 신중해지며, 워크플로를 꼼꼼히 관리하지 않으면 과도한 설계 문제가 시작되는 수준이다
+
+4. Max/Persistent: 세세한 관리와 장시간 작업에 집착하는 자폐인들이다. 대화용으로 만들어진 게 아니다. 길고 철저한 버그 사냥, 한 줄씩 코드를 다시 쓰는 작업, 테스트 작성, 다른 모델의 작업을 감사하는 데 좋다. 코드를 작성할 때 항상 맞는 노력 수준은 아니다
+
+</details>
+
+---
+<!-- devtrack-draft-id: 643370de-38c9-46bc-9450-af5f726cad62 -->
+<details>
+<summary><strong>ChatGPT 통합 후 어떤 모델을 골라야 할지 모르겠다면 여기 보세요👇</strong></summary>
+
+
+⚡ GPT-6.2 Sol Instant: 일상 대화, 번역, 간단한 질문 답변, 문구 수정.
+
+🧠 GPT-6.2 Sol High: 심층 상담, 논리적 분석, 철학적 탐구, 의견 토론.
+
+🛠️ GPT-6.3 Astra Low: 문서 작성, 표 만들기, PPT 제작, 웹페이지 구축.
+
+🚀 GPT-6.3 Astra Medium: 복잡한 프로그래밍, 심층 조사, 데이터 분석, 난이도 높은 작업.
+
+🤖 Dots: 급하지 않은 일, 장기 프로젝트, 반복 작업은 백그라운드에서 계속 처리하도록 맡기세요.
+
+이렇게 조합해서 사용하면 일상에서 필요한 대부분의 요구를 충족할 수 있습니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 9e4e6be5-f986-4c4c-9e11-90e12af9861c -->
+<details>
+<summary><strong>많은 개발자가 Codex에 GPT-6.3 Astra를 연결해 긴 작업을 돌릴 때, </strong></summary>
+
+중간에 끼어들어 “지금 어디까지 했어?”라고 묻는 버릇이 있는데, 사실 이게 가장 성과를 망치는 나쁜 습관이다.
+
+이런 진행 상황 확인 말을 메인 대화 흐름에 집어넣는 순간, 원래 깔끔하던 컨텍스트가 순식간에 엉뚱한 방향으로 끌려가고, 이후 추론은 더 쉽게 빗나가고 같은 곳을 맴돌게 된다.
+
+올바른 방법은 `/btw`나 `/side`를 바로 치는 것이다. 그러면 현재 작업 맥락을 자동으로 이어받아 별도의 격리된 사이드 창을 열어 답해 주며, 메인 대화 기록을 전혀 오염시키지 않는다. 거의 400개의 북마크를 받은 이 작은 생존 습관 하나.
 
 </details>
 

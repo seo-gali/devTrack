@@ -3,7 +3,7 @@
 # 보안
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **73**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **80**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · **보안** · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -2241,8 +2241,6 @@ https://krcert.or.kr/kr/bbs/view.do?bbsId=B0000133&pageIndex=1&nttId=73325&menuN
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d5df9502-4a30-4ad4-affd-dc5ac0067263 -->
 <details>
 <summary><strong>우리 정부나 민간이나 그동안 제대로 해오지 않았던 것 중 하나가 바로 ‘키 관리(Key Management)’입니다. 지난해 쿠팡 사태에서도 키 관리가 문제였지요.</strong></summary>
@@ -2256,6 +2254,235 @@ https://krcert.or.kr/kr/bbs/view.do?bbsId=B0000133&pageIndex=1&nttId=73325&menuN
 당시에는 키 교체 작업으로 인해 직원들의 불평이 상당했다고 합니다. 그런데 최근 시스템을 모니터링해 보면 교체 이전의 키를 이용한 접속 시도가 상당수 발견된다고 합니다.
 
 주요 키와 크리덴셜은 서둘러 교체하십시오! 그리고 KMS(Key Management System) 등을 통해 체계적으로 관리하십시오!
+
+</details>
+
+---
+<!-- devtrack-draft-id: 67d35ef0-ee87-4176-aa23-951e8850acee -->
+<details>
+<summary><strong>살다보면 할 수 있는 미친짓, 절대 따라하지 마십시오. Don't try this at home</strong></summary>
+
+1. 나 혼자 쓸 Web브라우저로 접속해서 쓸 서비스를 내 서버에 올려두고 운영한다.
+2. 공유기는 개쩌니까 포트포워딩으로 내 서버까지 포트를 개방해준다.
+3. 그 서비스는 시스템 권한을 가지고 있는 계정으로 돌린다.
+4. 서비스에서 Shell을 쓸 수 있는 스크립트나 명령어를 두고 AI가 알아서 프롬프트 인젝션을 막아줄거라고 믿는다.
+5. 로그인 기능은 달아놨으니까 안심해도 된다.
+6. 로그는 남기지 않아도 되고, 비밀번호 틀릴 경우 재반복 밴같은건 없어도 상관없다.
+7. 이왕이면 서비스하다가 죽을때를 대비해서 ssh 포트도 열어주자.
+8. 다른 프로그램이나 이런 것들도 다 같은 계정의 다른 폴더에서 작업하자.
+9. .env 파일 같은거 웹서비스 루트에 넣어두고 apikey를 넣어두자. 
+10. 어차피 공유기가 잘 막아줄거니까 서버역할을 할 컴퓨터의 방화벽 설정은 안해도 상관없다.
+
+누군가가 실제로 벌인 일입니다. (저일수도 있고 아닐수도 있고..)
+
+1. 혼자 쓸 서비스면 Tailscale이라도 달아서 최대한 외부에서 격리될 수 있도록 세팅합시다.
+
+2. 외부(불특정 다수)에 오픈을 해야 한다면 클라우드플레어의 터널을 이용해서 내 서버의 IP를 숨기도록 합시다.
+
+3. 서버역할을 할 컴퓨터의 OS 방화벽단에서 추가적으로 방화벽 설정을 합시다.
+
+4. .env파일이 웹서비스 되는 폴더 루트에 있어서 접근할 수 있게 하지 마세요.
+
+5. 포트포워딩과 공유기 처리는 정말 어쩔 수 없는 수준에서만, 그마저도 가능하다면 Whitelist로 처리합니다 (안하는게 좋습니다)
+
+6. 외부에서 접근 가능한 서비스는 무조건 로그를 만들어야 하고, 로그인 기능등은 5회이상 미일치 발생하면 해당 IP는 밴을 하고 별도의 경보를 알릴만한 세팅을 합시다.
+
+7. 웹서비스로 붙이는 서비스들은 가능하면 별도의 계정에서 실행되도록 하여 혹시 모를 문제가 발생해도 그 안에서 더 이상 옆으로 불이 번지지 않도록 해야 합니다. (권한 통제)
+
+8. 가능하면 1일에 한번정도는 로그 분석을 통해 이상한 일이 있는지 봐두면 좋고, 이상한 일이 보인다면 알릴 수 있는 세팅을 해두는 것이 좋습니다.
+
+9. ssh 포트는 절대 외부에 개방하지 마시고, id / pass로 로그인을 하는 기능은 막아두고, ssh 키를 이용한 인증만 허용하는 것이 좋습니다.
+
+10. 서비스에서 Shell을 실행할만한 일은 안만드는게 좋습니다. 부득이한 경우라도 안하는게 가장 좋습니다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 3f4dedb2-f371-4a29-843f-cc6b88312924 -->
+<details>
+<summary><strong>AI가 코드까지 짜주는 시대에 보안 공부하는 사람은 왜 더 귀해질까요?</strong></summary>
+
+도구 사용법만 아는 사람은 대체되기 쉽습니다.  
+시스템이 어디서 무너지는지 아는 사람은 다릅니다.
+
+보안 공부 순서를 12단계로 쪼개지 않고 6덩어리로 정리했습니다.
+
+① 바닥부터: 컴퓨터와 네트워크  
+운영체제, 프로세스와 스레드, 메모리, 자료구조와 알고리즘  
+TCP/IP, DNS, HTTP와 HTTPS, 포트와 방화벽  
+여기가 약하면 뒤에서 계속 막힙니다.  
+→ http://teachyourselfcs.com  
+→ http://linuxjourney.com  
+→ http://practicalnetworking.net
+
+② 문단속: Linux, Windows 권한  
+파일 권한, 계정 관리, Active Directory, 로그와 감사 정책, 시스템 강화  
+보안은 결국 "누가, 어디까지 들어갈 수 있나"의 문제입니다.  
+→ http://learn.microsoft.com  
+→ http://cisecurity.org
+
+③ 보안의 언어 익히기  
+CIA 3요소, 인증과 인가, 해시와 암호화, 공개키 기반 구조, 접근 제어, 위협 모델링  
+용어 구분이 먼저입니다. 인증과 인가는 다르고, 해시와 암호화도 다릅니다.  
+→ http://csrc.nist.gov  
+→ http://owasp.org
+
+④ 공격자 눈으로 보기  
+정찰, 취약점 점검, SQL 인젝션, XSS, CSRF, API 보안, 안전한 코딩  
+단, 연습은 허가된 실습 환경에서만 하셔야 합니다.  
+→ http://tryhackme.com  
+→ http://portswigger.net/web-security  
+→ http://hackthebox.com
+
+⑤ 클라우드와 관제  
+AWS·Azure·GCP의 IAM과 접근 정책, 잘못된 클라우드 설정, 컨테이너 보안  
+SIEM 로그 분석, 침입 탐지, 디지털 포렌식, 사고 대응까지  
+뚫는 법만큼, 뚫린 뒤 알아채는 법도 중요합니다.  
+→ http://aws.amazon.com/security  
+→ http://attack.mitre.org  
+→ http://wazuh.com
+
+⑥ AI 보안, 여기가 차별점입니다  
+프롬프트 인젝션 방어, LLM, RAG, AI 에이전트 보안, 데이터 오염과 모델 오염, 모델 추출  
+AI를 쓰는 회사는 늘고 있는데, AI를 지키는 사람은 아직 적습니다.  
+→ http://genai.owasp.org  
+→ 
+
+마지막은 프로젝트로 증명하기  
+로그 모니터링 대시보드, 피싱 탐지 시스템, 안전한 인증 시스템  
+셋 중 하나만 제대로 만들어도 공부한 티가 납니다.
+
+순서대로 전부 끝내려 하지 마세요.  
+한 덩어리 끝낼 때마다 작은 실습 하나씩 붙이는 게 오래갑니다.
+
+일단 저장해 두시고 순서 상관없이 관심 있는 것부터 하나씩 시작해 보세요.
+
+<a href="../assets/drafts/9e43c55a-bec7-4a38-9310-1d125f61fc68.png"><img src="../assets/drafts/9e43c55a-bec7-4a38-9310-1d125f61fc68.png" alt="clip-20261220-030457-223.png" width="600"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 00f40864-9de1-4e0f-84e2-e2108b2e705a -->
+<details>
+<summary><strong>어제 서버 여러 대에 tailscale을 설치했다.</strong></summary>
+
+그동안은 공용 키로 인증하고 특정 IP의 22번 포트를 열어 직접 접속했는데, 로그인하는 Mac의 공인 IP도 자주 바뀌어서 꽤 번거로웠다.  
+점프 호스트를 써도 점프 호스트에 접속할 IP와 포트 문제를 해결해야 하니 말이다.  
+이것저것 알아보니 AI가 tailscale을 추천하길래, 공인 IP를 쓰지 않고 22번 포트도 열지 않아도 되며 사설 IP 주소를 구성하면 모든 서버 노드와 MacBook을 서로 연결할 수 있다고 해서 설치해 봤다.  
+진짜 좋았다. 다만 지금은 좀 걱정된다. tailscale의 암호화가 뚫리면 서버 전부가 한 번에 털리는 거 아닌가……
+
+</details>
+
+---
+<!-- devtrack-draft-id: 88e43df3-75bf-49b6-8d0c-257ec48af09a -->
+<details>
+<summary><strong>개인용으로 운영중인 서버 1주간 공격 시도 내역</strong></summary>
+
+- SSH 로그인 실패 2만 건, IP 554곳. 침입 0
+- 방화벽 차단 3.3만 건, IP 8,110곳
+- 웹 취약점 탐색 2,844건(4일치): .env .git xmlrpc
+
+개인이 운영중인 아주 tiny한 서버도 이렇게 공격 당하고 있으니 다른 데는 오죽할까.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 41ca7242-22ee-4b6f-88f8-f1be27b080f8 -->
+<details>
+<summary><strong>Tailscale은 앞으로 심각한 보안 취약점의 진입점 중 하나가 될 가능성이 매우 높다</strong></summary>
+
+댓글창에 있는 일부 사람들은 장비에 공인 IP가 없고 22, 443 포트를 열지 않으면 아무 문제 없다고 생각한다
+
+보안에 대한 인식이 극히 피상적이며, 누군가의 말을 빌리자면 보안에 대한 이해도는 0에 가깝다
+
+오늘날 AI가 대세가 된 상황에서 연결 비용은 무한히 낮아졌지만, 신뢰는 무한히 확대되고 있다.
+
+보안 문제의 본질은 신뢰 문제이며, 데이터가 낮은 신뢰 영역에서 높은 신뢰 영역으로 흐르는 것은 악몽의 시작이다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: ed7cd970-f28e-4574-af14-5a2fc6c2cba4 -->
+<details>
+<summary><strong>제가 클라우드 개발을 주로 하고, 다른 사람들에게도 클라우드 에이전트를 권하는 이유 중 하나가 보안 때문이에요.</strong></summary>
+
+이건 보안 측면에서 상당히 중요하다고 생각합니다.
+
+개발자의 PC는 소스 코드, 시크릿, SSH 비밀 키, GitHub 액세스 토큰, 과거에 CSV로 다운로드한 개인정보 등 기밀 정보의 보고입니다.
+
+얼마 전 1Password 사건도 가짜 채용 면접에서 코딩 테스트를 받은 개발자의 PC가 악성코드에 감염되면서 GitHub 인증 토큰이 도난당한 것이 발단이었습니다.
+
+클라우드 에이전트에 개발을 완전히 이전하면, 애초에 로컬 PC에 GitHub SSH 비밀 키나 액세스 토큰을 저장할 필요조차 없어집니다.
+
+지금까지는 개발자의 PC를 어떻게 지킬 것인가를 생각해 왔지만, 애초에 개발자의 PC에 지킬 것을 두지 않는다는 발상입니다.
+
+이건 AI로 개발 효율을 높이는 것만큼이나 큰 이점이라고 생각합니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 1b0caff7-2f2f-4050-8c0e-ff5549fcf4a1 -->
+<details>
+<summary><strong>제로에서 시작하는 사이버보안 로드맵</strong></summary>
+
+```
+📂 네트워킹 기초
+│  ├─ 📂 TCP/IP
+│  ├─ 📂 DNS
+│  ├─ 📂 HTTP / HTTPS
+│  ├─ 📂 서브넷 분할
+│  ├─ 📂 VPN 및 방화벽
+│  └─ 📂 Wireshark
+├─ 📂 리눅스 기초
+│  ├─ 📂 명령줄
+│  ├─ 📂 파일 권한
+│  ├─ 📂 사용자 및 그룹
+│  ├─ 📂 프로세스 및 서비스
+│  ├─ 📂 SSH
+│  └─ 📂 로그 분석
+├─ 📂 스크립팅 및 프로그래밍
+│  ├─ 📂 Python
+│  ├─ 📂 Bash
+│  ├─ 📂 PowerShell
+│  ├─ 📂 Git 및 GitHub
+│  └─ 📂 정규 표현식
+├─ 📂 웹 보안 기초
+│  ├─ 📂 OWASP Top 10
+│  ├─ 📂 SQL 인젝션
+│  ├─ 📂 크로스 사이트 스크립팅(XSS)
+│  ├─ 📂 인증 취약점
+│  ├─ 📂 IDOR
+│  └─ 📂 Burp Suite
+├─ 📂 핵심 보안 도구
+│  ├─ 📂 Nmap
+│  ├─ 📂 Wireshark
+│  ├─ 📂 Burp Suite
+│  ├─ 📂 Metasploit
+│  ├─ 📂 John the Ripper
+│  ├─ 📂 Hashcat
+│  └─ 📂 Kali Linux
+├─ 📂 실습 플랫폼
+│  ├─ 📂 TryHackMe
+│  ├─ 📂 Hack The Box
+│  ├─ 📂 PortSwigger 웹 보안 아카데미
+│  ├─ 📂 PicoCTF
+│  ├─ 📂 OverTheWire
+│  └─ 📂 VulnHub
+├─ 📂 자격증
+│  ├─ 📂 CompTIA Security+
+│  ├─ 📂 CompTIA Network+
+│  ├─ 📂 구글 사이버보안 수료증
+│  ├─ 📂 eJPT
+│  └─ 📂 OSCP
+└─ 📂 진로 선택하기
+   ├─ 📂 레드팀 — 침투 테스트 및 버그 바운티
+   ├─ 📂 블루팀 — SOC 및 탐지
+   ├─ 📂 클라우드 보안 — AWS / Azure / GCP
+   ├─ 📂 DFIR — 디지털 포렌식 및 사고 대응
+   └─ 📂 GRC — 거버넌스, 위험 및 규정 준수
+```
 
 </details>
 
