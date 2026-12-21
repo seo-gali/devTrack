@@ -3,7 +3,7 @@
 # Infrastructure
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **5**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **6**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **인프라 일반** · [클라우드](cloud/notes.md) · [Kubernetes](kubernetes/notes.md) · [Docker](docker/notes.md) · [리눅스](linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · [데이터 엔지니어링](../data-engineering/notes.md) · [오픈소스](../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -76,8 +76,6 @@ VM은 정반대입니다. 각 VM은 하이퍼바이저 위에서 자체 커널�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 875a98e5-6a5d-465c-8ea8-0ff0ace0a0f8 -->
 <details>
 <summary><strong>운영체제를 이해하는 건 면접에만 유용한 게 아닙니다.</strong></summary>
@@ -89,6 +87,23 @@ AI를 더 잘 활용하고, 성능을 개선하고, 더 효율적으로 디버�
 os-visualized.vercel.app
 
 <a href="../assets/drafts/5afe6218-574e-4b18-aaaa-2ae954f21386.png"><img src="../assets/drafts/5afe6218-574e-4b18-aaaa-2ae954f21386.png" alt="clip-20261217-220411-933.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: a127c346-badb-4c8d-bf8d-74e4b017ccba -->
+<details>
+<summary><strong>낡은 노트북 한 대로 시작하는 첫 홈랩</strong></summary>
+
+- 🐧 Ubuntu Server: 데스크톱 없이 SSH만
+- 📦 Docker: 앱마다 컨테이너 하나씩
+- ☸️ k3s: 머신 한 대에서 돌아가는 진짜 Kubernetes
+- 📊 Grafana + Prometheus: 무엇이 고장 났는지 확인
+- 🔐 Tailscale: 포트를 열지 않고도 어디서든 접속
+
+주니어 인프라 직무에서 요구하는 대부분의 내용을 익히기에 충분합니다
 
 </details>
 

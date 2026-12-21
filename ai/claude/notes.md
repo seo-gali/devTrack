@@ -3,7 +3,7 @@
 # Claude
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **173**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **175**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · **Claude** · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5345,8 +5345,6 @@ http://claude.ai 웹과 데스크톱 앱, 클로드 코드, 클로드 듀엣 사
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 2ad907d2-92d8-420b-8272-0c99c1d1920f -->
 <details>
 <summary><strong>팀 ADHD를 위한 클로드 윤문 프롬프트 가져왔어요</strong></summary>
@@ -5455,6 +5453,49 @@ https://www.postype.com/@mweng1004/post/23924534?utm_source=link&utm_medium=soci
 피드백은 특정 문구를 금지하는 데 그치지 말고 오류가 발생한 이유를 파악하여 유사한 표현에 일반화합니다.
 충돌 시 우선순위: 사실·논리의 정확성 → 필수 정보와 안전·제약 → 어휘 적확성 → 독자의 이해와 의사결정 → 간결성·가독성 → 문체·수사적 아름다움. 사용자가 명시한 작업 형식을 존중합니다. 검토 기준을 출력 양식으로 오해하지 말고, 필요한 내용을 정확하고 직접적으로 전달합니다.
 ```
+
+</details>
+
+---
+<!-- devtrack-draft-id: 364a0f88-7cf7-4b6a-9cf4-dd9dc0a2e76f -->
+<details>
+<summary><strong>Claude Code 공식 팀이 새 아티클을 올렸는데 핵심이 완전히 바뀌었네요.</strong></summary>
+
+이제는 프롬프트 잘 쓰기가 아니라 환경 세팅이다.
+
+1. CLAUDE.md에 IMPORTANT, NEVER 도배 금지 
+2. /doctor prompt-audit 돌려서 옛날 지시문 싹 정리하기
+3. 매번 수동 승인 대신 Auto mode 켜고 위험한 명령만 차단
+4. 코드 짜기 전에 테스트부터 만들고 /verify로 직접 실행해서 검증
+
+아티클 맨 아래에 내 프로젝트 세팅을 알아서 점검해 주는  
+복붙 프롬프트까지 들어 있으니 바로 적용
+
+프롬프트 문장 다듬는 것보다 CLAUDE.md에 쌓인 묵은 규칙 비우고  
+테스트랑 자동 승인 환경 잡는 쪽이 훨씬 효과적이라는 공식 가이드 정리 
+
+예전 규칙이 길어질수록 오히려 성능 떨어지니 CLAUDE.md부터 한 번 정리하고 시작하면 됨
+
+
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: b2970d37-0c87-4a59-bd57-deb5497c936b -->
+<details>
+<summary><strong>Claude 유료 플랜인데 몇 마디 안 하고 한도가 바닥나는 진짜 이유 😵</strong></summary>
+
+웹, 데스크톱 앱, Claude Code가 5시간 한도와 주간 한도를 한 통으로 같이 씀  
+그래서 Claude Code 오래 돌린 날엔 일반 채팅 한도까지 같이 깎여 있음
+
+게다가 한 채팅방이 길어질수록 질문할 때마다 앞 대화 전체를 다시 읽어서 한도가 몇 배로 빨리 닳음
+
+요금제 올리기 전에 딱 3가지만 먼저 바꾸면 됨
+- 작업이 바뀌면 바로 새 채팅 열기
+- 단순 정리는 추론 강도 낮춰 두기
+- http://claude.ai 설정의 Usage 메뉴에서 남은 한도 확인하기 
 
 </details>
 

@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **109**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **110**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -2654,8 +2654,6 @@ https://getdesign.md/
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: f6743214-2223-4e92-9907-9864cad7c4b3 -->
 <details>
 <summary><strong>AI로 만든 제품은 처음엔 다 이렇게 생겼어요. 이렇게 어색한 AI 티를 없애요:</strong></summary>
@@ -2676,6 +2674,17 @@ https://getdesign.md/
 - 모든 상태 디자인하기
 
 제품도 이렇게 바뀐 모습처럼 보이게 하고 싶으신가요?
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: c4709d3e-a416-438a-810d-0c94c218ce96 -->
+<details>
+<summary><strong>에이전트 작업 카드 컴포넌트</strong></summary>
+
+<a href="../assets/drafts/6610c9e0-ecd6-4e3a-becf-0c18ae46f3eb.gif"><img src="../assets/drafts/6610c9e0-ecd6-4e3a-becf-0c18ae46f3eb.gif" alt="tweet_2134730808380313666.gif" width="480"></a>
 
 </details>
 

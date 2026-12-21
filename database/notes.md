@@ -3,7 +3,7 @@
 # 데이터베이스
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **67**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **70**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · **데이터베이스** · [Redis](redis/notes.md) · [Kafka](kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1738,8 +1738,6 @@ DuckDB는 분석 엔진으로, OLAP 쿼리를 실행하고 Parquet를 사용해 
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: e7b7f3c6-16b5-482f-a09b-a19c5d2fc2ea -->
 <details>
 <summary><strong>업무 시스템의 DB 설계에서 “데이터는 물리 삭제하지 말고, 모든 테이블에 is_deleted 플래그(논리 삭제)를 두자”라는 규칙을 생각 없이 채택하면, 몇 년 뒤 개발팀이 지옥을 본다.</strong></summary>
@@ -1757,6 +1755,65 @@ DuckDB는 분석 엔진으로, OLAP 쿼리를 실행하고 Parquet를 사용해 
 ・개인정보(PII)를 포함한 데이터는 삭제 요청 시 플래그 변경만으로 끝내지 말고, 성명이나 연락처를 비가역적인 더미 문자열로 덮어써(익명화) 법규 리스크를 없앤다
 
 “지운 데이터를 하나의 플래그로 숨기는” 설계는, 시간이 지날수록 곳곳의 화면과 집계 로직에 불필요한 조건 분기를 계속 떠안기게 한다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 091e3e8a-56a6-4653-8fa6-5c8810292f77 -->
+<details>
+<summary><strong>PostgreSQL이 지금 정말 너무 대단해졌다. 원래는 관계형 데이터베이스인데, 플러그인만 설치하면 흔한 데이터베이스를 거의 다 대체한다:</strong></summary>
+
+
+1. MySQL / MariaDB → PostgreSQL 본체 자체가 직접 대체
+2. Oracle / SQL Server → PostgreSQL + PL/pgSQL + FDW
+3. MongoDB → JSONB + FerretDB / DocumentDB
+4. Elasticsearch / OpenSearch → pg_search / pg_textsearch / pgroonga
+5. Pinecone / Milvus / Qdrant → pgvector / pgvectorscale / VectorChord
+6. Neo4j → Apache AGE
+7. InfluxDB / TDengine → TimescaleDB
+8. ClickHouse / Snowflake → pg_duckdb / pg_lake / pg_mooncake
+9. Redis 단순 캐시 → UNLOGGED 테이블 + pg_cron
+10. RabbitMQ / SQS → pgmq + SKIP LOCKED + LISTEN/NOTIFY
+11. GIS / 지리공간 데이터베이스 → PostGIS + pgRouting
+12. Firebase / BaaS → PostgREST + pg_graphql + RLS
+13. Airflow / Quartz → pg_cron / pg_timetable
+14. 분산 확장 → Citus
+
+예전에는 시스템 하나에 데이터베이스를 잔뜩 붙였는데, 이제는 많은 프로젝트가 PostgreSQL 하나로 다 해결한다. 과장을 좀 보태면, PostgreSQL은 이제 데이터베이스가 아니라 데이터베이스계의 운영체제다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 67385701-6dbf-4d3a-ae10-16974aead815 -->
+<details>
+<summary><strong>참고로 “WHERE 1 = 1”은 오래된 시스템에만 국한되지 않고, 검색 조건을 동적으로 구성할 때 쓰이는 기법이야.</strong></summary>
+
+일반적인 RDBMS에서는 이런 항진 조건이 최적화되기 때문에, 조건 자체로 인한 성능 영향은 보통 거의 없어.
+
+쿼리 빌더 등으로 검색 조건을 구성하는 방법도 있지만, 이런 작성 방식의 의도까지 알아두면 손해는 없다고 생각해
+
+“무엇을 하고 있는지”뿐만 아니라,  
+“왜 그렇게 하고 있는지”까지 이해하는 것. 이게 중요하지.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 50a95862-098b-48d2-a929-ef81f4cf79cb -->
+<details>
+<summary><strong>Spring Boot는 기본적으로 DB 연결에 HikariCP를 사용한다.</strong></summary>
+
+흔한 실수: "성능을 위해" maximum-pool-size를 100으로 설정하는 것.
+
+연결이 많다고 더 빠른 건 아니다. 데이터베이스에도 한계가 있다.
+
+작게 시작하고, 측정한 다음, 조정하라. Actuator의 hikaricp 메트릭을 살펴보라.
+
+Q. 프로덕션 환경에서 풀 크기, 대기, 킵얼라이브에 각각 얼마만큼의 값이 필요한가요?
+
+A. 모든 상황에 맞는 단일 값은 없습니다. 인스턴스당 10–20개 연결로 시작한 뒤, 활성, 유휴, 대기 중인 연결 수를 모니터링하세요.  
+모든 인스턴스의 총 연결 수도 고려하세요. 추측이 아니라 DB 지표를 기준으로 튜닝하세요.
 
 </details>
 

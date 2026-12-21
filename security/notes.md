@@ -3,7 +3,7 @@
 # 보안
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **80**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **82**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · **보안** · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -2421,8 +2421,6 @@ AI를 쓰는 회사는 늘고 있는데, AI를 지키는 사람은 아직 적습
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 1b0caff7-2f2f-4050-8c0e-ff5549fcf4a1 -->
 <details>
 <summary><strong>제로에서 시작하는 사이버보안 로드맵</strong></summary>
@@ -2483,6 +2481,51 @@ AI를 쓰는 회사는 늘고 있는데, AI를 지키는 사람은 아직 적습
    ├─ 📂 DFIR — 디지털 포렌식 및 사고 대응
    └─ 📂 GRC — 거버넌스, 위험 및 규정 준수
 ```
+
+</details>
+
+---
+<!-- devtrack-draft-id: da76ce52-83a1-45d6-b8fe-6e63fb3833e0 -->
+<details>
+<summary><strong>이제 안전해졌을까? </strong></summary>
+
+- Tailscale 뒤에서 SSH 운영
+- [80/443] 포트 외 모든 포트 닫음
+- 모든 서비스 앞에 Cloudflare WAF 배치
+- 봇 차단을 위해 Cloudflare Turnstile 추가
+- 모든 비밀 정보를 Infisical로 이전
+- 모든 API 키 교체
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: eeaf3753-b134-4643-a562-b68d549ba9a0 -->
+<details>
+<summary><strong>경험상 취약점은 더 많은 구성 요소가 얽혀 있는 곳에서 생깁니다. 예를 들면</strong></summary>
+
+- 80/443 포트로 외부에 노출된 소프트웨어. 우선 80 포트는 certbot/ACME 챌린지와 https로의 리다이렉트에만 사용하세요. 
+공개 서버에서는 다른 어떤 것도 이 포트를 사용하면 안 됩니다.  
+443 포트에서 서비스하는 소프트웨어는 알려진 제로데이 취약점까지 대비하려면 보안 감사, 침투 테스트, 정기적인 패키지/라이브러리 업데이트가 필요합니다.  
+그래도 유지보수가 중단된 패키지를 쓰거나, 단순히 운이 나빠서 봇 무리가 스캔하고 점검하는 과정에서 미공개 제로데이 취약점에 걸리면 해킹당할 수 있습니다.
+- 특정 IP나 0.0.0.0에 바인딩해서 포트를 열어 두면 안 되는 서비스가 없는지 확인하세요. 
+mysql, postgres, redis 등은 절대 인터넷에 노출하지 마세요. 그럴 만한 정당한 이유는 없습니다.
+- apache 및/또는 nginx 설정을 확인하세요. 
+그리고 다시 확인하세요. 필요한 항목만 남기고, 오래되어 쓰이지 않는 항목은 그대로 두지 마세요.
+- 작업 스케줄러로 매일 서버 업그레이드 가능 여부를 확인하세요. 그리고 매주 패치 적용 시간을 정해 두세요.
+- 가능하면 서버에 EDR이나 스캐너를 설치해서 시스템에 있는 항목 중 CVE에 해당하는 것이 있는지 확인하세요.
+- 코드를 다시 확인하세요. SQL 쿼리를 점검해서 바인딩되지 않은 매개변수가 없는지 확인하세요. 
+해킹당한 뒤 빠르게 털리는 사람들은 대부분 이런 식으로 털립니다.
+- 서비스에 대한 IP 접근을 제한하고, 오리진 IP 접근을 잠그세요.
+(즉, cloudflare IP를 화이트리스트에 추가하고, 애플리케이션 로그에 오리진 IP가 아니라 실제 방문자 IP가 기록되도록 하세요).
+- 방화벽을 사용하세요. linux에서는 UFW나 firewalld로 nftables를 관리하세요. 본인 IP를 제외한 모든 IP의 접근을 차단하세요.
+- ssh 비밀번호 로그인을 끄고 ssh 키만 사용하세요. ssh 키에는 암호를 설정하세요. 
+서버에서는 키와 비밀번호를 함께 쓰지 말고 키만 사용하세요. 둘 다 쓰면 자동화에 지장을 주고 일을 더 어렵게 만들면서 보안상 이득은 거의 없습니다.  
+사실 ssh 키를 요구하면서 비밀번호 로그인도 허용해 두면 더 위험할 수 있습니다.  
+과거에는 일부 취약점으로 인해 서버가 비밀번호 인증으로 되돌아가면서 공격자가 ssh 키를 우회할 수 있게 된 경우가 있었거든요.  
+실제로 뭘 하는지 잘 모른다면 sshd 설정 오류로도 이런 일이 생길 수 있습니다.
+- 백업을 복원해 보세요. 복원 테스트를 하지 않은 백업은 사실상 백업이 아닙니다.
 
 </details>
 

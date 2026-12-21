@@ -3,7 +3,7 @@
 # MCP&Skill
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **50**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **51**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · **MCP&Skill** · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1577,8 +1577,6 @@ Codex는 설명부터 줄이고, 그래도 많으면 스킬이 목록에서 빠�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 57bee87a-07ef-4dae-9c57-b98295126c38 -->
 <details>
 <summary><strong>𝗠𝗖𝗣 𝘃𝘀 𝗔𝗣𝗜. 그 차이를 아시나요?</strong></summary>
@@ -1596,6 +1594,35 @@ AI 에이전트를 회사 데이터베이스에 연결한다고 상상해 보세
 이는 MCP만으로는 해결할 수 없는 아키텍처 설계상의 결정 사항입니다.
 
 <a href="../../assets/drafts/f59ec244-137b-4f80-b451-6e78c1c12c89.gif"><img src="../../assets/drafts/f59ec244-137b-4f80-b451-6e78c1c12c89.gif" alt="tweet_2133546368434356493.gif" width="480"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: c7b4ff7a-6cf4-4b22-8a34-b8e56c836c4c -->
+<details>
+<summary><strong>AI 쓰면서 스킬 잘 몰라서 사용 못하는 분들 필독</strong></summary>
+
+요즘 AI 툴들 성능은 다 좋아졌는데, 막상 내 작업에 맞는 스킬을 어디서 찾고  
+어떻게 붙이는지 몰라 기본만 쓰는 경우 많을 거임.
+
+"Skills Directory"는 말 그대로 백과사전처럼  
+전 세계 AI 에이전트용 스킬 4,450개를 한눈에 모아둔 곳임.
+
+무엇보다 한국어 화면을 지원해서 영어 장벽 없이 쓰기 엄청 편해보이는듯.
+
+디자인·UI, 애니메이션, AI·에이전트, 마케팅, 문서 파일(PDF·워드·엑셀·HWP), 글쓰기,  
+리서치까지 20개 카테고리로 깔끔하게 정리되어 있음.
+
+그냥 목록만 나열된 게 아니라 다른 사람들이 실제로 몇번이나 설치했는지,  
+별점은 몇 개인지 순으로 정렬해서 검증된 스킬부터 골라볼 수 있음.
+
+마음에 드는 스킬 찾으면 설치 명령 복사 버튼 한번만 누르면 명령어 한 줄이 바로 복사됨.
+
+개인 상황에 맞게 적합한 스킬 찾아서 영상 제작이든, 뭐든 실생활 삶의 질 높이시길
+
+https://skillsdirectory.app/ko/
 
 </details>
 

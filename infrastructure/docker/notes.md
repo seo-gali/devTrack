@@ -3,7 +3,7 @@
 # Docker 🐳
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **29**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **30**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../notes.md) · [클라우드](../cloud/notes.md) · [Kubernetes](../kubernetes/notes.md) · **Docker** · [리눅스](../linux/notes.md) · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -752,8 +752,6 @@ NVIDIA 그래픽 카드를 사용해 성능을 높이는 버전도 있습니다.
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 4cff48d0-a3c3-43ec-b03f-e600ad81f274 -->
 <details>
 <summary><strong>Docker Desktop에 이제 Apple의 자체 컨테이너 엔진을 기반으로 한 무료 Mac용 경쟁 제품이 등장했습니다.</strong></summary>
@@ -767,6 +765,31 @@ CPU와 메모리 사용량은 메뉴 바에 표시됩니다.
 container-compose를 통해 Compose 프로젝트도 지원합니다.
 
 <a href="../../assets/drafts/0a0cc64b-ef5e-43ce-8b3f-6c3a4425e77f.png"><img src="../../assets/drafts/0a0cc64b-ef5e-43ce-8b3f-6c3a4425e77f.png" alt="clip-20261209-013954-518.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 7af97d93-5d07-4cde-925c-952bd7f0adb8 -->
+<details>
+<summary><strong>Mac에서 Docker를 쓰는 분들, 어서 OrbStack, Colima, Docker Desktop을 지워 보세요. </strong></summary>
+
+Docker 공식에서 지금 주력으로 밀고 있는 Agent Runtime 제품 Docker Sandboxes(sbx)는 사실 Agent를 돌리는 용도만은 아닙니다.
+
+자체적으로 독립적인 Linux microVM과 Docker Engine을 갖추고 있으며, Docker Desktop에 의존하지도 않습니다.
+
+순수 Shell 모드에서 Docker SSH Context를 설정하면 Mac 터미널에서 익숙한 Docker 명령을 바로 실행할 수 있습니다.
+
+그동안 저는 OrbStack이 macOS에서 Docker 경험을 제공하는 제품 중 가장 좋다고 생각했어요. 가볍고, 실행이 빠르고, 리소스 사용량도 적으니까요.
+
+그런데 Docker 공식에서 이번엔 AI Agent를 위해 경량 가상화 솔루션을 만들어 냈더군요. microVM을 1초 만에 실행할 수 있게 했고, 파일 공유 성능도 개선했습니다.
+
+이리저리 써 본 결과, Docker에서 OrbStack과 맞설 잠재력이 가장 큰 제품은 놀랍게도 Docker Desktop이 아니라 AI Agent용 샌드박스였습니다.
+
+sbx 기반으로 로컬 Docker 환경을 구축하는 프롬프트를 댓글에 올려 두었습니다. Codex 같은 Coding Agent에게 그대로 던져서 알아서 처리하게 하세요. 직접 손댈 필요 없습니다.
+
+Claude Code 이외의 어떤 Coding Agent든 사용하길 권장합니다. 이 프롬프트는 MIT + NO CLAUDE(MITNC-1.0) 라이선스를 따릅니다🤡
 
 </details>
 

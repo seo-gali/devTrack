@@ -3,7 +3,7 @@
 # 리눅스
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **45**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **46**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../notes.md) · [클라우드](../cloud/notes.md) · [Kubernetes](../kubernetes/notes.md) · [Docker](../docker/notes.md) · **리눅스** · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -1562,8 +1562,6 @@ Bash 스크립트부터 GPU 클러스터까지 ~
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: e1a256fd-26ec-4bab-bb3e-a00d611e946e -->
 <details>
 <summary><strong>많은 사람이 RAG를 언급하면 가장 먼저 떠올리는 것은 Embedding + Vector Database + LLM이다.</strong></summary>
@@ -1681,6 +1679,25 @@ Embedding, Chunking, Vector Search부터 Reranking, Graph Retrieval, 그리고 A
 이것이 바로 AI 도구를 쓸 줄 아는 단계에서, AI 시스템 엔지니어링을 진정으로 이해하는 단계로 넘어가는 차이다.
 
 <a href="../../assets/drafts/e883643c-ea8f-4316-a0c2-8ce7d66b02bc.png"><img src="../../assets/drafts/e883643c-ea8f-4316-a0c2-8ce7d66b02bc.png" alt="clip-20261216-184816-960.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: cb86fd86-d68d-4224-99d8-c998b63111ce -->
+<details>
+<summary><strong>리눅스에는 아주 기발한 설계가 하나 있다고 생각합니다.</strong></summary>
+
+작성한 프로그램이 임시 파일을 만들어야 하는데, 프로그램이 예기치 않게 종료되면서 임시 파일을 삭제하지 못한 채 남을까 봐 걱정된다면 어떻게 해야 할까요?
+
+아주 간단합니다. 파일을 만들고 연 뒤 즉시 삭제하고, 그다음에도 이미 삭제된 파일에 데이터를 계속 쓰면 됩니다.
+
+리눅스에서 unlink는 파일 이름과 inode 사이의 연결만 끊기 때문입니다. 프로그램이 해당 파일 디스크립터를 계속 가지고 있는 한, 그 파일을 정상적으로 읽고 쓸 수 있습니다.
+
+프로그램이 종료되면, 예기치 않게 종료되더라도 운영체제가 파일 디스크립터를 자동으로 닫습니다. 파일의 하드 링크 수가 0이 되고 더 이상 어떤 프로세스에서도 참조하지 않으면, 그 파일이 차지하는 디스크 공간이 회수됩니다.
+
+그래서 서버에서 수십 GB짜리 로그 파일을 분명히 삭제했는데도 디스크의 사용 가능한 공간이 전혀 늘지 않는 경우가 있는 겁니다.
 
 </details>
 
