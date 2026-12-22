@@ -3,7 +3,7 @@
 # Infrastructure
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **6**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **7**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **인프라 일반** · [클라우드](cloud/notes.md) · [Kubernetes](kubernetes/notes.md) · [Docker](docker/notes.md) · [리눅스](linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · [데이터 엔지니어링](../data-engineering/notes.md) · [오픈소스](../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -91,8 +91,6 @@ os-visualized.vercel.app
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: a127c346-badb-4c8d-bf8d-74e4b017ccba -->
 <details>
 <summary><strong>낡은 노트북 한 대로 시작하는 첫 홈랩</strong></summary>
@@ -104,6 +102,28 @@ os-visualized.vercel.app
 - 🔐 Tailscale: 포트를 열지 않고도 어디서든 접속
 
 주니어 인프라 직무에서 요구하는 대부분의 내용을 익히기에 충분합니다
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: c815c031-6d0b-415b-980e-b0f8af3bb422 -->
+<details>
+<summary><strong>코딩은 확실히 끝났다 하지만 이제 뭘 해야 하지? 전기기사나 배관공이 되라고?</strong></summary>
+
+우리 대부분은 웹 개발 말고는 컴퓨터 과학을 제대로 탐구해 보지도 않았다.
+
+- 데이터베이스가 내부적으로 어떻게 작동하는지 배우기
+- 처음부터 컴파일러 만들기
+- 운영체제/ 네트워킹/ 하드웨어 이해하기
+- 임베디드 시스템과 하드웨어 분야에 뛰어들기
+- 로봇공학과 분산 시스템 탐구하기
+- GPU가 실제로 어떻게 작동하는지 배우기
+
+우리 대부분이 겨우 표면만 살짝 건드려 본 공학의 세계가 아직 무궁무진하다.
+
+우리는 CRUD 앱을 만드는 법을 배웠고, AI가 그걸 30초 만에 하는 걸 보고, 공학의 한 분야 전체가 끝났다고 결론 내렸다
 
 </details>
 

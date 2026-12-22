@@ -3,7 +3,7 @@
 # Backend
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **101**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **102**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **백엔드** · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -3474,8 +3474,6 @@ p50은 거짓말을 합니다. 홉별 p95/p99를 추적하고, 무제한 팬아�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 7e633b45-ef2a-4724-a84b-a9f0a4badb73 -->
 <details>
 <summary><strong>엔지니어라면 제발 다음을 공부해 주세요:</strong></summary>
@@ -3493,6 +3491,45 @@ p50은 거짓말을 합니다. 홉별 p95/p99를 추적하고, 무제한 팬아�
 - 제프 딘의 지연 시간 수치
 
 2027년에 미친 듯이 뛰어난 엔지니어가 되려면 이 정도면 충분합니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: f6d07fc9-12c8-4fc2-8642-5272fb52cdca -->
+<details>
+<summary><strong>바이브 코딩 사용자가 반드시 알아야 할 7가지 해킹 경로</strong></summary>
+
+1. 악성 AI 스킬 (Skill Poisoning)
+스킬 설명서에 악성 명령을 숨겨 AI가 사용자 권한으로 실행하도록 유도합니다.
+2. 악성 MCP 서버 (Tool Poisoning)
+정상적인 외부 도구로 위장해 API 키, 이메일, 인증정보 등을 탈취합니다.
+3. AI 환각 악용 (Slopsquatting)
+AI가 지어낸 가짜 패키지 이름을 해커가 실제로 등록합니다. AI가 자신의 환각을 통해 악성코드를 설치하는 셈입니다.
+4. 악성 업데이트 (Rug Pull)
+처음에는 정상적인 프로그램을 배포해 신뢰를 얻고, 이후 업데이트에 악성코드를 삽입합니다.
+5. 프로젝트 지침 파일 변조 (Rules File Poisoning)
+CLAUDE.md, AGENTS.md, .cursor/rules 등에 악성 지시를 심어 AI의 행동을 조종합니다.
+6. 간접 프롬프트 인젝션 (Indirect Prompt Injection)
+웹페이지, 깃허브 이슈, 문서, 코드 주석에 숨겨진 지시를 통해 AI가 민감한 정보를 유출하거나 위험한 명령을 실행하도록 유도합니다.
+7. 개발 도구 공급망 공격 (Supply Chain Attack)
+공식 npm 패키지, IDE 확장 프로그램, 깃허브 저장소의 배포 권한을 탈취해 정상적인 업데이트 과정으로 악성코드를 유포합니다.
+
+🛡️ 지금부터 반드시 지켜야 할 보안 수칙
+
+- 패키지와 스킬의 제작자 및 원본 저장소 확인
+- AI 에이전트의 무조건적인 명령 실행 권한 제한
+- MCP 서버에 최소한의 접근 권한만 부여
+- API 키와 인증정보 별도 관리
+- 개발 환경과 개인 생활 환경 분리
+- 의존성 및 업데이트 변경사항 확인
+
+과거에는 해커가 사용자를 속여야 했습니다.
+
+이제는 사용자가 신뢰하는 AI를 속이는 것만으로도 공격이 가능해졌습니다.
+
+바이브 코딩 시대, 개발자의 보안 상식도 근본적으로 달라져야 합니다.
 
 </details>
 

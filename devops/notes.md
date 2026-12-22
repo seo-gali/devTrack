@@ -3,7 +3,7 @@
 # DevOps
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **23**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **24**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../infrastructure/notes.md) · [클라우드](../infrastructure/cloud/notes.md) · [Kubernetes](../infrastructure/kubernetes/notes.md) · [Docker](../infrastructure/docker/notes.md) · [리눅스](../infrastructure/linux/notes.md) · **데브옵스** · [CI/CD](ci-cd/notes.md) · [데이터 엔지니어링](../data-engineering/notes.md) · [오픈소스](../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -661,8 +661,6 @@ Ansible → AWS/Azure/GCP → 코드형 인프라(IAC) → 모니터링 → Prom
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 4a2c87e3-8169-4053-b67f-a6af99ff8b82 -->
 <details>
 <summary><strong>난이도별 DevOps 도구 순위:</strong></summary>
@@ -685,6 +683,369 @@ Ansible → AWS/Azure/GCP → 코드형 인프라(IAC) → 모니터링 → Prom
 🟢 GitHub Actions - 쉬움  
 🟢 Docker Compose - 쉬움  
 🟢 Bash - 쉬움  
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 7f0fd04d-76f6-48d1-800f-75c225bfb44b -->
+<details>
+<summary><strong>𝗗𝗘𝗩𝗢𝗣𝗦 𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥 𝗥𝗢𝗔𝗗𝗠𝗔𝗣 𝟮𝟬𝟮𝟳</strong></summary>
+
+① 컴퓨터 과학 및 IT 기초
+
+- 컴퓨터의 작동 원리
+- 운영체제
+- 컴퓨터 구조
+- CPU, RAM 및 저장장치
+- 프로세스와 스레드
+- 파일 시스템
+- 가상화
+- 클라이언트-서버 아키텍처
+- 소프트웨어 개발 생명주기(SDLC)
+- 명령줄 기초
+
+② 네트워킹 기초
+
+- OSI 모델
+- TCP/IP 모델
+- IP 주소 지정 및 서브넷팅
+- DNS 및 DHCP
+- HTTP 및 HTTPS
+- TCP 및 UDP
+- SSH
+- 라우팅 및 스위칭
+- 방화벽
+- VPN
+- 로드 밸런싱
+- 리버스 프록시
+- 네트워크 문제 해결
+
+③ 리눅스 관리
+
+- 리눅스 배포판
+- 리눅스 파일 시스템 계층 구조
+- 필수 리눅스 명령어
+- 파일 권한
+- 사용자 및 그룹 관리
+- 프로세스 관리
+- 패키지 관리
+- Bash 스크립팅
+- Systemd 및 서비스
+- SSH 구성
+- Cron 작업
+- 로그 관리
+- 리눅스 서버 관리
+
+④ 윈도우 및 서버 관리
+
+- 윈도우 서버 기초
+- PowerShell
+- 액티브 디렉터리
+- 그룹 정책
+- 윈도우 서비스
+- 사용자 관리
+- 서버 구성
+- 원격 관리
+- 윈도우 네트워킹
+- 서버 모니터링
+
+⑤ 프로그래밍 및 스크립팅
+
+- Python
+- Bash
+- PowerShell
+- YAML
+- JSON
+- JavaScript 기초
+- 자료구조
+- 함수
+- 오류 처리
+- 정규 표현식
+- API 연동
+- 자동화 스크립팅
+
+⑥ 버전 관리 및 협업
+
+- Git 기초
+- GitHub
+- GitLab
+- Bitbucket
+- 브랜치 전략
+- 병합 및 리베이스
+- 풀 리퀘스트
+- 코드 리뷰
+- Git 워크플로
+- Git 훅
+- 저장소 관리
+- 릴리스 관리
+
+⑦ CI/CD 기초
+
+- 지속적 통합
+- 지속적 전달
+- 지속적 배포
+- 빌드 자동화
+- 자동화된 테스트
+- 파이프라인 구성
+- 배포 전략
+- 아티팩트 관리
+- 파이프라인 보안
+- 환경 관리
+- 롤백
+- 릴리스 자동화
+
+⑧ CI/CD 도구
+
+- Jenkins
+- GitHub Actions
+- GitLab CI/CD
+- CircleCI
+- Travis CI
+- Azure DevOps
+- Argo CD
+- Tekton
+- Buildkite
+- SonarQube
+- Nexus Repository
+- JFrog Artifactory
+
+⑨ Docker를 활용한 컨테이너화
+
+- 컨테이너 기초
+- Docker 아키텍처
+- Docker Engine
+- Docker 이미지
+- Docker 컨테이너
+- Dockerfile
+- Docker 볼륨
+- Docker 네트워킹
+- Docker Compose
+- 컨테이너 레지스트리
+- 멀티 스테이지 빌드
+- 컨테이너 보안
+- 컨테이너 최적화
+
+⑩ 쿠버네티스 & 컨테이너 오케스트레이션
+
+- 쿠버네티스 아키텍처
+- 파드
+- 노드
+- 디플로이먼트
+- 레플리카셋
+- 서비스
+- 네임스페이스
+- 컨피그맵
+- 시크릿
+- 인그레스
+- 퍼시스턴트 볼륨
+- 스테이트풀셋
+- 데몬셋
+- 헬름
+- 쿠버네티스 네트워킹
+- 수평 파드 오토스케일링
+- 쿠버네티스 보안
+
+⑪ 클라우드 컴퓨팅
+
+- 클라우드 컴퓨팅 기초
+- IaaS, PaaS, SaaS
+- 퍼블릭, 프라이빗, 하이브리드 클라우드
+- AWS
+- Microsoft Azure
+- Google Cloud Platform
+- 가상 머신
+- 클라우드 스토리지
+- 클라우드 네트워킹
+- 신원 및 액세스 관리(IAM)
+- 오토 스케일링
+- 로드 밸런싱
+- 서버리스 컴퓨팅
+- 클라우드 비용 최적화
+
+⑫ 코드형 인프라(IaC)
+
+- 인프라 자동화
+- 테라폼
+- OpenTofu
+- 앤서블
+- 풀루미
+- 클라우드포메이션
+- 구성 관리
+- 인프라 프로비저닝
+- 테라폼 모듈
+- 상태 관리
+- 원격 백엔드
+- 앤서블 플레이북
+- 인프라 버전 관리
+- 코드형 정책
+
+⑬ 모니터링 & 관찰 가능성
+
+- 모니터링 기초
+- 메트릭
+- 로그
+- 분산 추적
+- 프로메테우스
+- 그라파나
+- 데이터독
+- 뉴 렐릭
+- ELK 스택
+- 오픈텔레메트리
+- 로키
+- 알림 관리
+- 애플리케이션 성능 모니터링(APM)
+- 가동 시간 모니터링
+- 장애 감지
+
+⑭ 𝗗𝗲𝘃𝗦𝗲𝗰𝗢𝗽𝘀 및 인프라 보안
+
+- DevSecOps 기초
+- 안전한 CI/CD 파이프라인
+- IAM 및 접근 제어
+- 시크릿 관리
+- SSH 보안
+- TLS/SSL
+- 네트워크 보안
+- 컨테이너 보안
+- Kubernetes 보안
+- 취약점 스캔
+- 의존성 스캔
+- SAST 및 DAST
+- 소프트웨어 공급망 보안
+- Snyk
+- Trivy
+- HashiCorp Vault
+
+⑮ 고급 DevOps 및 SRE
+
+- 사이트 신뢰성 엔지니어링(SRE)
+- 서비스 수준 지표(SLI)
+- 서비스 수준 목표(SLO)
+- 서비스 수준 협약(SLA)
+- 오류 예산
+- 고가용성
+- 내결함성
+- 재해 복구
+- 백업 전략
+- 블루-그린 배포
+- 카나리 배포
+- 롤링 배포
+- 카오스 엔지니어링
+- 장애 관리
+- 용량 계획
+- 성능 최적화
+
+⑯ 마이크로서비스 및 분산 시스템
+
+- 마이크로서비스 아키텍처
+- 모놀리식 아키텍처와 마이크로서비스 아키텍처 비교
+- API 게이트웨이
+- 서비스 디스커버리
+- 리버스 프록시
+- 메시지 큐
+- 이벤트 기반 아키텍처
+- RabbitMQ
+- Apache Kafka
+- Redis
+- gRPC
+- 서비스 메시
+- Istio
+- 분산 추적
+- 복원력 패턴
+
+⑰ 𝗚𝗶𝘁𝗢𝗽𝘀 & 𝗣𝗹𝗮𝘁𝗳𝗼𝗿𝗺 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴
+
+- GitOps 기초
+- 선언형 인프라
+- Argo CD
+- Flux CD
+- 내부 개발자 플랫폼
+- 플랫폼 엔지니어링
+- 개발자 셀프 서비스
+- Kubernetes 오퍼레이터
+- Backstage
+- 골든 패스
+- 인프라 템플릿
+- 정책 적용
+- 자동 프로비저닝
+
+⑱ 𝗠𝗮𝘀𝘁𝗲𝗿 𝗛𝗮𝘃𝗲 𝗕𝗲 𝗗𝗲𝘃𝗢𝗽𝘀 & 𝗖𝗹𝗼𝘂𝗱 𝗧𝗼𝗼𝗹𝘀
+
+- Linux
+- Git
+- GitHub
+- Jenkins
+- GitHub Actions
+- GitLab CI/CD
+- Docker
+- Kubernetes
+- Helm
+- Terraform
+- Ansible
+- AWS
+- Azure
+- Google Cloud
+- Prometheus
+- Grafana
+- Argo CD
+- Vault
+- Nginx
+- SonarQube
+- OpenTelemetry
+
+⑲ 𝗥𝗲𝗮𝗹-𝗪𝗼𝗿𝗹𝗱 𝗗𝗲𝘃𝗢𝗽𝘀 𝗣𝗿𝗼𝗷𝗲𝗰𝘁 𝗠𝗮𝗸𝗲
+
+- Ansible로 서버 설정 자동화하기
+- GitHub Actions로 CI/CD 파이프라인 구축하기
+- Docker로 애플리케이션 컨테이너화하기
+- 마이크로서비스 애플리케이션을 Kubernetes에 배포하기
+- Terraform으로 AWS 인프라 프로비저닝하기
+- Prometheus와 Grafana로 모니터링 대시보드 구축하기
+- Jenkins로 자동 배포 구성하기
+- Argo CD로 GitOps 구현하기
+- 보안이 강화된 CI/CD 파이프라인 구축하기
+- 고가용성 웹 애플리케이션 배포하기
+- 중앙 집중식 로깅 구현하기
+- 엔드투엔드 클라우드 인프라 플랫폼 구축하기
+
+⑳ 𝗗𝗲𝘃𝗢𝗽𝘀 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿 𝗖𝗮𝗿𝗲𝗲𝗿 𝗦𝗽𝗲𝗰𝗶𝗮𝗹𝗶𝘇𝗮𝘁𝗶𝗼𝗻𝘀
+
+- DevOps 엔지니어
+- 클라우드 엔지니어
+- 사이트 신뢰성 엔지니어(SRE)
+- 플랫폼 엔지니어
+- 인프라 엔지니어
+- 클라우드 보안 엔지니어
+- Kubernetes 엔지니어
+- 빌드 및 릴리스 엔지니어
+- 자동화 엔지니어
+- DevSecOps 엔지니어
+- 클라우드 아키텍트
+
+𝗬𝗼𝘂𝗿 𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴 𝗦𝘁𝗿𝗮𝘁𝗲𝗴𝘆:
+
+1. Linux와 네트워킹을 마스터하세요.
+2. Python과 Bash 스크립팅을 배우세요.
+3. Git과 버전 관리를 이해하세요.
+4. CI/CD 파이프라인을 마스터하세요.
+5. Docker와 Kubernetes를 배우세요.
+6. 클라우드 플랫폼을 선택하세요.
+7. Terraform과 Ansible을 마스터하세요.
+8. 모니터링과 관찰 가능성을 배우세요.
+9. DevSecOps와 SRE를 이해하세요.
+10. 프로덕션 환경에 바로 적용할 수 있는 인프라 프로젝트를 구축하세요.
+
+𝗬𝗼𝘂𝗿 𝗴𝗼𝗮𝗹:
+
+DevOps 도구를 배우는 데 그치지 마세요.
+
+인프라 자동화, 안정적인 배포 파이프라인 구축, 클라우드 환경 관리, 컨테이너 오케스트레이션, 분산 시스템 모니터링, 애플리케이션 보안, 프로덕션 인프라 확장 방법을 배우세요.
+
+목표는 애플리케이션을 수동으로 배포하는 방식에서 벗어나, 자동화되고 안정적이며 안전하고 확장 가능한 엔지니어링 시스템을 구축하는 것입니다.
+
+이 로드맵을 저장하고 오늘 DevOps 엔지니어링 여정을 시작하세요.
 
 </details>
 

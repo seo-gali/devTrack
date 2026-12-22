@@ -3,7 +3,7 @@
 # 소프트웨어
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **32**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **35**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · **소프트웨어** · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -840,8 +840,6 @@ AI에 가장 푹 빠진 개발자들이야말로 가장 합리적이고 실용�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d2b7b31b-fd68-4ef9-9068-8ef87d5b0b8e -->
 <details>
 <summary><strong>다들 AI가 소프트웨어 엔지니어를 몰아낼 거라고 예측한다. </strong></summary>
@@ -857,6 +855,56 @@ AI에 가장 푹 빠진 개발자들이야말로 가장 합리적이고 실용�
 논리적 사고력의 문제입니다. 논리적 사고력이 부족한 사람들은 인공지능이 수행할 수 있는 논리적 과정으로 단계를 나누어 분석하는 데 어려움을 겪습니다.
 
 
+
+</details>
+
+---
+<!-- devtrack-draft-id: 8536675e-f629-4135-8299-b42eac9cac50 -->
+<details>
+<summary><strong>소프트웨어에서는 복잡성을 더하기는 매우 쉽지만 없애기는 매우 어렵다. </strong></summary>
+
+시스템의 엔트로피를 억제하려면 끊임없이 인지적 에너지를 쏟아야 한다.
+
+여기에는 LLM 열역학에 관한 일종의 법칙이 있는 것 같다.  
+모델은 세부 사항에 집착할 정도로 세심하게 프롬프트를 주지 않는 한, 코드베이스의 엔트로피를 항상 증가시킨다는 법칙 말이다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 6564d9b8-126f-4ef6-a556-8d8443bc1051 -->
+<details>
+<summary><strong>지금 우리 소프트웨어 엔지니어의 일은 AI가 생성한 코드/제품에서 헛소리를 걷어내는 거야</strong></summary>
+
+LLM을 내버려 두고 제대로 모니터링하지 않으면, 온갖 형태의 노이즈를 만들어 내
+
+- 불필요한 기능
+- 정신없이 바쁜 UI - 아는 사람은 알아
+- 과도하게 설계된 헛소리 코드
+
+지난 3개월 동안 내 업무의 상당 부분은 이런 노이즈를 가능한 한 개발 초기에 잡아내는 거야
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: d7de2aea-f905-4874-960e-54baa11a4b9e -->
+<details>
+<summary><strong>전통적인 소프트웨어 엔지니어링의 대부분은 사실상 해결됐다. 남은 어려운 문제들은 이것이다:</strong></summary>
+
+- 장시간 지속되는 내구성 있는 에이전트(30초짜리 에이전트가 아니라)
+- 코드가 실제로 작동한다는 걸 입증하는 진짜 RL 환경과 평가
+- 쓰기 권한과 신뢰할 수 없는 입력을 동시에 가진 에이전트의 보안
+- 대규모 추론과 KV 캐시
+- 작업을 검증 가능하게 수행할 수 있는 가장 작은 모델로 똑똑하게 라우팅하기
+- 긴 세션에 걸친 컨텍스트/메모리 엔지니어링
+- 저지연 멀티모달 UX
+- AI 속도에 맞춰 코드 디버깅하기
+- 모델 내부 구조와 제어
+
+CRUD와 기본적인 에이전트 루프는 이미 범용 기술이다.
+
+하나를 골라 앞으로 3년 동안 깊이 파고들어라.
 
 </details>
 

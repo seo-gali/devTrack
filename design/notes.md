@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **110**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **111**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -2678,13 +2678,22 @@ https://getdesign.md/
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: c4709d3e-a416-438a-810d-0c94c218ce96 -->
 <details>
 <summary><strong>에이전트 작업 카드 컴포넌트</strong></summary>
 
 <a href="../assets/drafts/6610c9e0-ecd6-4e3a-becf-0c18ae46f3eb.gif"><img src="../assets/drafts/6610c9e0-ecd6-4e3a-becf-0c18ae46f3eb.gif" alt="tweet_2134730808380313666.gif" width="480"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 851c91e6-cf41-4934-8798-73ccb9146a55 -->
+<details>
+<summary><strong>CLI 진행률 표시줄</strong></summary>
+
+<a href="../assets/drafts/a2b21487-9973-4d5c-b710-c3cd6ad74397.gif"><img src="../assets/drafts/a2b21487-9973-4d5c-b710-c3cd6ad74397.gif" alt="tweet_2135142192515850297.gif" width="480"></a>
 
 </details>
 

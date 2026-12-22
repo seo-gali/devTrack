@@ -3,7 +3,7 @@
 # 데이터베이스
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **70**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **71**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · **데이터베이스** · [Redis](redis/notes.md) · [Kafka](kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1798,8 +1798,6 @@ DuckDB는 분석 엔진으로, OLAP 쿼리를 실행하고 Parquet를 사용해 
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 50a95862-098b-48d2-a929-ef81f4cf79cb -->
 <details>
 <summary><strong>Spring Boot는 기본적으로 DB 연결에 HikariCP를 사용한다.</strong></summary>
@@ -1814,6 +1812,45 @@ Q. 프로덕션 환경에서 풀 크기, 대기, 킵얼라이브에 각각 얼�
 
 A. 모든 상황에 맞는 단일 값은 없습니다. 인스턴스당 10–20개 연결로 시작한 뒤, 활성, 유휴, 대기 중인 연결 수를 모니터링하세요.  
 모든 인스턴스의 총 연결 수도 고려하세요. 추측이 아니라 DB 지표를 기준으로 튜닝하세요.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 973b271c-118a-479e-86f9-a34013249f3c -->
+<details>
+<summary><strong>SQL이 시대에 뒤떨어졌다고 15년이나 떠들다가, 결국 다 다시 PostgreSQL로 되돌리게 된 건가?</strong></summary>
+
+2010년쯤만 해도 관계형 데이터베이스는 공룡이나 다름없었다.
+
+SQL은 낡았고.  
+스키마는 제약이 심했고.  
+조인은 비용이 많이 들었고.  
+NoSQL이 미래였다.
+
+개발자들은 씨발 쓸 이유도 전혀 없는 애플리케이션에 MongoDB를 갖다 붙이기 시작했다.
+
+그러다 문제가 터졌다.
+
+데이터 중복, 일관성 없는 레코드, 애플리케이션 수준에서 처리해야 하는 관계, 점점 복잡해지는 쿼리.
+
+관계형 데이터베이스가 수십 년 동안 처리해 온 일을 애플리케이션 코드로 처리하기 시작했다.
+
+그러는 동안 PostgreSQL은 계속 발전했다.
+
+- JSONB를 이용한 문서 저장
+- 전문 검색
+- pgvector를 이용한 벡터 검색
+- 고급 인덱싱
+- ACID 트랜잭션
+- PostGIS를 이용한 지리공간 쿼리
+
+이제 PostgreSQL은 애초에 그런 데이터베이스가 필요 없었던 애플리케이션에서 여러 특화 데이터베이스를 대체하고 있다.
+
+문제는 NoSQL이 아니었다. 업계의 유행에 맹목적으로 따라간 개발자들이 문제였다.
+
+멀쩡히 잘 작동하던 기술을 시대에 뒤떨어졌다고 선언하고, 불필요한 복잡성을 끌어들인 다음, 씨발 우리가 직접 만들어 낸 문제를 해결하는 데 몇 년을 쏟아부었다.
 
 </details>
 

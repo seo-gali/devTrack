@@ -3,7 +3,7 @@
 # Kubernetes
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **16**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **17**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../notes.md) · [클라우드](../cloud/notes.md) · **Kubernetes** · [Docker](../docker/notes.md) · [리눅스](../linux/notes.md) · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -496,8 +496,6 @@ Docker는 애플리케이션을 컨테이너로 패키징합니다. Kubernetes�
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 51b9cc90-2b4e-4e80-a307-a3f031f0dc06 -->
 <details>
 <summary><strong>쿠버네티스는 아름답습니다.</strong></summary>
@@ -542,6 +540,29 @@ k8s에서, 당신은 앱을 파드로 실행합니다. 그것은 당신의 컨�
 
 ---
 
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: ac203996-11f3-43a2-ab84-dda7297868b6 -->
+<details>
+<summary><strong>대부분의 엔지니어는 Kubernetes 네트워킹을 거꾸로 배웁니다.</strong></summary>
+
+패킷이 실제로 브라우저에서 Pod까지 어떻게 이동하는지 이해하기 전에 YAML 매니페스트를 외우죠.
+
+5개 계층으로 정리한 전체 K8s 트래픽 흐름입니다:
+
+1. 외부 트래픽: HTTPS (443) → DNS → 클라우드 로드 밸런서
+2. 엣지 및 라우팅: cert-manager (TLS) + Ingress / Gateway API (/api vs /)
+3. 서비스 디스커버리: CoreDNS + kube-proxy (ClusterIP, NodePort, LoadBalancer, ExternalName)
+4. Pod 네트워크 (CNI): 노드 간 NAT 없이 Pod마다 고유 IP를 부여하는 플랫 라우팅
+5. 애플리케이션 계층: Frontend → Backend → Redis, NetworkPolicies로 접근 제한
+
+다이어그램 하나. 모든 면접 질문에 답합니다.
+
+<a href="../../assets/drafts/32d824a3-6797-43d6-9b9b-0a0804e991bc.png"><img src="../../assets/drafts/32d824a3-6797-43d6-9b9b-0a0804e991bc.png" alt="clip-20261223-001240-684.png" width="600"></a>
+
+</details>
+
+---
 
 <!-- devtrack-footer -->
 [↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인프라 · 운영 · 도구 목차](../../README.md#operations)　|　[← 이전 · 클라우드](../cloud/notes.md)　|　[다음 · Docker →](../docker/notes.md)

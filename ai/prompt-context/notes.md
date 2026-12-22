@@ -3,7 +3,7 @@
 # 프롬프트·컨텍스트
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **183**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **185**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · **프롬프트·컨텍스트** · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -6049,8 +6049,6 @@ AI한테 게임 만들게 하는 건 실패했지만, 그때 나온 성과 중 �
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d0069de2-cc55-4cc7-8a11-2ca662ad2479 -->
 <details>
 <summary><strong>나는 코드를 이렇게 읽어.</strong></summary>
@@ -6062,6 +6060,83 @@ Opus 5.5 서브에이전트를 활용해 탐색하고, 정보를 수집하거나
 ```
 
 <a href="../../assets/drafts/1071a6b6-d60d-43c7-8168-2b70680828f7.gif"><img src="../../assets/drafts/1071a6b6-d60d-43c7-8168-2b70680828f7.gif" alt="tweet_2134489382040097036.gif" width="480"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 48d8860f-bb3c-4464-8a61-ea3b29a455c3 -->
+<details>
+<summary><strong>"왼쪽으로 이동시켜" 라는 짧은 프롬프트를 소개하면서 또 포테토 언니(멋있으면 다 언니!)가 바이럴을 탔다.</strong></summary>
+
+사실 이 말은 갑자기 나타난 말은 아니고 DevOps 이후에 등장한 말이다.
+
+그럼 도대체 왼쪽으로 이동한다는 말이 무엇인가?
+
+이 말을 이해하려면 SDLC(Software Development LifeCycle)에 대한 이해가 필요하다.
+
+SDLC는 소프트웨어를 만들고 운영하는 전 과정이다.
+
+소프트웨어 개발은
+
+```markdown
+기획 → 설계 → 개발 → 테스트 → 배포 → 운영
+```
+
+이렇게 여섯 단계를 거친다.
+
+이 단계를 시간 순서대로 왼쪽에서 오른쪽으로 늘어놓으면, '왼쪽으로 이동'이라는 말이 이해되기 시작한다.
+
+왼쪽은 기획과 설계 같은 SDLC의 앞 단계를 뜻한다.
+
+오른쪽은 배포와 운영처럼 뒤 단계다.
+
+그래서 "왼쪽으로 이동시켜"란 말은 원래 뒤에서 하던 일을 앞 단계로 당겨 일찍 한다는 걸 뜻한다.
+
+테스트나 보안 검토를 출시 직전이 아니라 개발 초반부터 함께 진행하는 식으로 말이다.
+
+데브옵스 개념이 등장한 당시엔 클라우드와 CI/CD 덕분에 개발자 생산성이 크게 올랐다.
+
+그 결과 조직 구조가 바뀌었다.
+
+QA(품질 보증)와 보안 절차가 SDLC 왼쪽으로 이동했고(shift left),
+
+코드를 만든 개발자가 운영까지 직접 맡게 됐다.
+
+'you build it, you run it'이 가능해진 시점이다.
+
+당연히 조직 구조도 개편되었다.
+
+지금 AI 시대에도 비슷한 일이 다시 벌어지고 있다.
+
+AI 덕분에 코딩이 더 이상 병목이 아니게 되면서 개발이 아닌 나머지 부분이 병목이 되고,
+
+압박은 제품 관리, 디자인, QA 같은 다른 조직으로 옮겨 간다.
+
+결국 코딩이 빨라질수록 무엇을 만들지 정하는 기획과 설계를 다지고,  
+테스트와 리뷰, 배포 같은 뒤 단계까지 앞으로 당겨 미리 챙기는 일이 중요해진다.
+
+<a href="../../assets/drafts/285b8991-08fc-4837-8420-ac6a3ccdddc4.png"><img src="../../assets/drafts/285b8991-08fc-4837-8420-ac6a3ccdddc4.png" alt="image.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 6a093215-6df4-4377-937f-537f3481db88 -->
+<details>
+<summary><strong>Opus 5.6을 사용하기 전에 에이전트에게 이 프롬프트를 주세요:</strong></summary>
+
+```
+이 링크에 제공된 내용을 읽고, 내 업무에 어떻게 적용할 수 있을지 생각한 다음, 우리가 함께 일하는 방식을 조정하기 위해 나에게 질문해 주세요. 링크는 여기 있습니다: 
+https://claude.dev/blog/getting-the-most-out-of-opus-5-6/
+```
+
+```markdown
+https://claude.dev/blog/rethinking-claude-code-best-practices/ 및 
+https://claude.dev/blog/getting-the-most-out-of-opus-5-6/ 참조
+Opus 5.6과 최신 Claude Code 버전에 대한 모범 사례를 따르고 있는지 확인하기 위해 
+CLAUDE.md, 스킬, 모든 규칙(필요하면 코드 주석도 포함)을 포함한 저장소를 감사하세요.
+```
 
 </details>
 
