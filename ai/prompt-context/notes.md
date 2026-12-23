@@ -3,7 +3,7 @@
 # 프롬프트·컨텍스트
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **185**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **187**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · **프롬프트·컨텍스트** · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -6120,8 +6120,6 @@ AI 덕분에 코딩이 더 이상 병목이 아니게 되면서 개발이 아닌
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 6a093215-6df4-4377-937f-537f3481db88 -->
 <details>
 <summary><strong>Opus 5.6을 사용하기 전에 에이전트에게 이 프롬프트를 주세요:</strong></summary>
@@ -6136,6 +6134,46 @@ https://claude.dev/blog/rethinking-claude-code-best-practices/ 및
 https://claude.dev/blog/getting-the-most-out-of-opus-5-6/ 참조
 Opus 5.6과 최신 Claude Code 버전에 대한 모범 사례를 따르고 있는지 확인하기 위해 
 CLAUDE.md, 스킬, 모든 규칙(필요하면 코드 주석도 포함)을 포함한 저장소를 감사하세요.
+```
+
+</details>
+
+---
+<!-- devtrack-draft-id: d517c43c-eac5-44e3-88fe-db0b25939fb3 -->
+<details>
+<summary><strong>Claude Code나 Codex에서 파일 찾기가 느린 사람들을 위해 Google이 SpannerCG를 공개했다</strong></summary>
+
+AI는 코드를 작성하기 전 파일 검색에 토큰 예산의 40~60%를 쓰기도 한다  
+SpannerCG는 함수와 호출 경로, 저장소 간 의존 관계를 그래프로 만들어 Spanner에 저장하고, MCP를 통해 직접 조회할 수 있는 구조인 듯하다
+
+1 무엇이 달라졌나  
+사내 A/B 테스트에서는 일반 검색과 비교해 입력 토큰이 최대 50%, 도구 호출이 최대 65% 줄었다  
+한 번 인덱스를 만들면 팀에서 공유할 수 있고, 클론하지 않은 저장소도 가로질러 조회할 수 있다
+
+2 설치 방법(Node.js 22.16 이상)  
+Claude Code, Codex, Google Antigravity용 공식 플러그인이 준비되어 있다  
+GitHub의 cloudspannerecosystem/spannercg에서 각 에이전트에 추가할 수 있다
+
+3 놓치기 쉬운 부분  
+공유 운영에는 Spanner 인스턴스와 권한이 필요하며, 한 대의 PC에서 시험해 보려면 로컬용 Spanner Omni도 선택할 수 있다
+
+rtk, Pony Tail, Headroom 같은 토큰 절감 도구는 입출력에 영향을 주지만
+
+Serena나 CodeGraph처럼 코드 자체를 이해하는 데 드는 토큰을 줄이는 걸 Google이 내놓았다는 건 흥미롭다
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 8dd0470d-0cdf-4c4b-8290-528c66729894 -->
+<details>
+<summary><strong>어떤 종류의 AI 제품을 만들고 있다면, 이 프롬프트가 opus 5.6과 astra 6.3에 유용할 겁니다:</strong></summary>
+
+```
+LLM을 통해 비결정적으로 구현하는 편이 더 낫고 더 최소한의 구현으로 가능할 법한, 과도하게 설계된 결정적 구현이 코드에 있는지 점검하세요.
+
+또한 그 반대 방향의 문제도 점검하되, 불필요한 경우에도 비결정적 구현을 결정적으로 바꾸고 싶어 하는 강한 편향이 있다는 점을 명심하세요.
 ```
 
 </details>

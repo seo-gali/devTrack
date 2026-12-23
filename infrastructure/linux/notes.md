@@ -3,7 +3,7 @@
 # 리눅스
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **46**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **47**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../notes.md) · [클라우드](../cloud/notes.md) · [Kubernetes](../kubernetes/notes.md) · [Docker](../docker/notes.md) · **리눅스** · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -1683,8 +1683,6 @@ Embedding, Chunking, Vector Search부터 Reranking, Graph Retrieval, 그리고 A
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: cb86fd86-d68d-4224-99d8-c998b63111ce -->
 <details>
 <summary><strong>리눅스에는 아주 기발한 설계가 하나 있다고 생각합니다.</strong></summary>
@@ -1698,6 +1696,43 @@ Embedding, Chunking, Vector Search부터 Reranking, Graph Retrieval, 그리고 A
 프로그램이 종료되면, 예기치 않게 종료되더라도 운영체제가 파일 디스크립터를 자동으로 닫습니다. 파일의 하드 링크 수가 0이 되고 더 이상 어떤 프로세스에서도 참조하지 않으면, 그 파일이 차지하는 디스크 공간이 회수됩니다.
 
 그래서 서버에서 수십 GB짜리 로그 파일을 분명히 삭제했는데도 디스크의 사용 가능한 공간이 전혀 늘지 않는 경우가 있는 겁니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 1223fd83-b45f-46cc-86f2-42f1a8e8cee3 -->
+<details>
+<summary><strong>여러분은 업무에서 Linux + 어떤 조합을 가장 많이 사용하나요?</strong></summary>
+
+- Linux + iptables → 방화벽
+- Linux + SSH 키 → 안전한 원격 접속
+- Linux + auditd → 감사 로깅
+- Linux + SELinux → 강제 접근 제어
+- Linux + fail2ban → 무차별 대입 공격 방어
+- Linux + tcpdump → 패킷 캡처
+- Linux + Nmap → 네트워크 탐색
+- Linux + Burp Suite → 웹 애플리케이션 테스트
+- Linux + Metasploit → 익스플로잇 테스트
+- Linux + Suricata → 침입 탐지
+- Linux + Wazuh → 보안 모니터링
+- Linux + osquery → 엔드포인트 가시성
+- Linux + Falco → 런타임 위협 탐지
+- Linux + Trivy → 취약점 스캔
+- Linux + Vault → 비밀 정보 관리
+- Linux + YARA → 악성코드 탐색
+- Linux + Volatility → 메모리 포렌식
+- Linux + Ghidra → 리버스 엔지니어링
+
+같은 커널. 다른 사고방식.  
+조합이 다르면 → 보안 역할도 달라진다.
+
+Linux는 변하지 않았다.  
+Linux를 지키는 방식(그리고 공격하는 방식)이 달라진 것이다.
+
+방화벽 규칙부터 포렌식 조사까지 ~  
+Linux는 여전히 사이버 보안의 핵심 역량이다.
 
 </details>
 

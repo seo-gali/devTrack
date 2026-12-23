@@ -3,7 +3,7 @@
 # Docker 🐳
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **30**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **31**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../notes.md) · [클라우드](../cloud/notes.md) · [Kubernetes](../kubernetes/notes.md) · **Docker** · [리눅스](../linux/notes.md) · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -769,8 +769,6 @@ container-compose를 통해 Compose 프로젝트도 지원합니다.
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 7af97d93-5d07-4cde-925c-952bd7f0adb8 -->
 <details>
 <summary><strong>Mac에서 Docker를 쓰는 분들, 어서 OrbStack, Colima, Docker Desktop을 지워 보세요. </strong></summary>
@@ -790,6 +788,17 @@ Docker 공식에서 지금 주력으로 밀고 있는 Agent Runtime 제품 Docke
 sbx 기반으로 로컬 Docker 환경을 구축하는 프롬프트를 댓글에 올려 두었습니다. Codex 같은 Coding Agent에게 그대로 던져서 알아서 처리하게 하세요. 직접 손댈 필요 없습니다.
 
 Claude Code 이외의 어떤 Coding Agent든 사용하길 권장합니다. 이 프롬프트는 MIT + NO CLAUDE(MITNC-1.0) 라이선스를 따릅니다🤡
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 976066c1-28d4-40fb-bda4-29b1708b0906 -->
+<details>
+<summary><strong>Docker 필수 명령어</strong></summary>
+
+<a href="../../assets/drafts/1610e804-4566-49d7-98ee-763d81286ef1.png"><img src="../../assets/drafts/1610e804-4566-49d7-98ee-763d81286ef1.png" alt="clip-20261223-205505-301.png" width="598"></a>
 
 </details>
 

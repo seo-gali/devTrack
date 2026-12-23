@@ -3,7 +3,7 @@
 # Claude
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **182**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **183**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · **Claude** · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5612,8 +5612,6 @@ https://claude.dev/blog/rethinking-claude-code-best-practices/ 및 https://claud
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: ddaff406-6259-401a-b95b-8664cfc6e5b3 -->
 <details>
 <summary><strong>Claude에 규칙을 더 추가하지 마세요. 오히려 더 나빠지고 있을 가능성이 큽니다</strong></summary>
@@ -5636,6 +5634,26 @@ https://claude.dev/blog/rethinking-claude-code-best-practices/ 및 https://claud
 제 규칙 파일 4개에 담긴 내용을 정리한 결과, 1,268단어에서 427단어로 줄었습니다
 
 마지막으로 규칙을 삭제한 게 언제인가요?
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: d04d2686-6b0a-4c06-a71a-a1347b4ea5be -->
+<details>
+<summary><strong>Opus5.6×의 사용 한도가 2배로 늘어난 지금이기에. 이걸 Claude Code에 읽혀서 연말 대청소를 해야 합니다.</strong></summary>
+
+저는 하루 동안
+- 스킬과 메모리를 약 36만 자 줄였고
+- 프로젝트 기록에서 처음에 읽는 양을 87% 줄였으며
+- CLAUDE.md 등의 지시서를 8개 수정했고
+- 훅 43개를 수정했으며
+- MCP 15개를 점검했고
+- 일회용 스크립트 54개를 정리했으며
+- GitHub Actions에서 자동 테스트 226건을 모두 통과시켰습니다.
+
+모르는 사이에 Claude의 성능이 떨어지지 않도록 유지 보수는 중요합니다.
 
 </details>
 

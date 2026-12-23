@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **111**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **114**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -2687,13 +2687,66 @@ https://getdesign.md/
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 851c91e6-cf41-4934-8798-73ccb9146a55 -->
 <details>
 <summary><strong>CLI 진행률 표시줄</strong></summary>
 
 <a href="../assets/drafts/a2b21487-9973-4d5c-b710-c3cd6ad74397.gif"><img src="../assets/drafts/a2b21487-9973-4d5c-b710-c3cd6ad74397.gif" alt="tweet_2135142192515850297.gif" width="480"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 99648c53-ed78-451b-b33e-3a79668687b5 -->
+<details>
+<summary><strong>css 팁: font-size-adjust</strong></summary>
+
+대체 폰트가 실제 폰트보다 더 크거나 작게 보일 수 있어요. 같은 font-size인데도 다르게 보이죠.
+
+```
+𝚋𝚘𝚍𝚢 {
+  𝚏𝚘𝚗𝚝-𝚏𝚊𝚖𝚒𝚕𝚢: "𝙸𝚗𝚝𝚎𝚛", 𝙰𝚛𝚒𝚊𝚕, 𝚜𝚊𝚗𝚜-𝚜𝚎𝚛𝚒𝚏;
+  𝚏𝚘𝚗𝚝-𝚜𝚒𝚣𝚎-𝚊𝚍𝚓𝚞𝚜𝚝: 𝟶.𝟻𝟻;   /* 𝙸𝚗𝚝𝚎𝚛의 𝚡-𝚑𝚎𝚒𝚐𝚑𝚝 */
+}
+```
+
+폰트 스택의 모든 폰트가 같은 x-height로 맞춰져요. 실제 폰트가 로드될 때 크기가 덜 튀어요.
+
+<a href="../assets/drafts/abb83ff7-ae36-447b-b0f4-8523fbeb7a32.gif"><img src="../assets/drafts/abb83ff7-ae36-447b-b0f4-8523fbeb7a32.gif" alt="tweet_2135308110809935893.gif" width="480"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: d4c9b744-f77d-436f-9f4d-0bcadac40734 -->
+<details>
+<summary><strong>iOS 앱을 순식간에 10배 더 네이티브하게 느껴지게 만드는 SwiftUI 모디파이어 5가지:</strong></summary>
+
+1. 손쉽게 햅틱 피드백을 추가하는 .sensoryFeedback()
+2. 애니메이션 카운터를 만드는 .contentTransition(.numericText())
+3. 매끄럽게 스냅되는 캐러셀을 만드는 .scrollTargetBehavior(.viewAligned)
+4. 깔끔한 반응형 카드를 만드는 .containerRelativeFrame()
+5. 살아 움직이는 SF Symbols를 만드는 .symbolEffect()
+
+다음 화면을 만들 때 참고할 수 있도록 북마크해 두세요 
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: e0f8eb0d-6556-4a0c-9c00-cefd10e23a5c -->
+<details>
+<summary><strong>디자인 팁: 코드와 ID에는 슬래시가 있는 0을 사용하세요.</strong></summary>
+
+```
+.𝚌𝚘𝚍𝚎 {
+  𝚏𝚘𝚗𝚝-𝚟𝚊𝚛𝚒𝚊𝚗𝚝-𝚗𝚞𝚖𝚎𝚛𝚒𝚌: 𝚜𝚕𝚊𝚜𝚑𝚎𝚍-𝚣𝚎𝚛𝚘;
+}
+```
+
+플렉스 산스, 인터, 대부분의 UI 폰트에서 0과 O는 똑같이 둥근 모양입니다.  
+프로모션 코드나 주문 ID를 입력할 때 사람들이 잘못 입력하곤 합니다
+
+<a href="../assets/drafts/020f3c70-90d9-4d4b-90dc-22979d252abc.gif"><img src="../assets/drafts/020f3c70-90d9-4d4b-90dc-22979d252abc.gif" alt="tweet_2135408175600058662.gif" width="480"></a>
 
 </details>
 

@@ -3,7 +3,7 @@
 # 오픈소스
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **13**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **14**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../infrastructure/notes.md) · [클라우드](../infrastructure/cloud/notes.md) · [Kubernetes](../infrastructure/kubernetes/notes.md) · [Docker](../infrastructure/docker/notes.md) · [리눅스](../infrastructure/linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · [데이터 엔지니어링](../data-engineering/notes.md) · **오픈소스**
 <!-- /devtrack-header -->
@@ -300,8 +300,6 @@ https://github.com/kwsch/PKHeX
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: c6194010-73e8-47e3-b9be-4583b45786e5 -->
 <details>
 <summary><strong>누군가 브라우저에서 픽셀 아트 이모지를 그려주는 4700만 개 파라미터짜리 초소형 디퓨전 모델을 학습시켰어요</strong></summary>
@@ -310,6 +308,36 @@ https://github.com/kwsch/PKHeX
 
 https://huggingface.co/spaces/cfahlgren1/slack-moji  
 
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 1f1ac88d-13c1-4195-8d17-02a047e76eaa -->
+<details>
+<summary><strong>Codex 구독을 해지하기 전에 남은 한도가 아까워서, AI에게 도트 그림 코드를 미친 듯이 쓰게 했더니 15,000점이 나와 버렸습니다. </strong></summary>
+
+전부 무료이고 상업적 이용도 가능하니(CC0) 공개합니다🎉
+
+이미지 파일은 0장. HTML/JS 코드만으로 12fps로 움직이는 도트 그림 도감입니다.
+
+・3,000종 × 5가지 화풍(8bit / 16bit / 1bit / 하이비트 / 아이소메트릭)  
+・JS / SVG 원클릭 복사 붙여넣기  
+・PNG / 스프라이트 시트 / 움직이는 GIF / ZIP으로 일괄 저장  
+・Claude Code나 Cursor에서 바로 호출할 수 있는 llms.txt 포함
+
+크레딧 표기나 연락도 필요 없으니, 게임 제작이든 웹사이트든 바이브 코딩 소재든 마음껏 가져가세요💪
+
+웹 도감(검색·5획 스타일 비교·다운로드 전부 여기서 할 수 있어요):  
+https://goemon-labs.github.io/pixel-grove/
+
+GitHub(CC0·자유롭게 사용하세요):  
+https://github.com/goemon-labs/pixel-grove
+
+AI 에이전트용 llms.txt도 올려 두었으니, Cursor나 Claude Code에 URL만 넘기면 바로 가져올 수 있어요🫡
+
+<a href="../assets/drafts/83fdb64c-3f0c-4eb9-ad1d-ac9e7b5f66aa.png"><img src="../assets/drafts/83fdb64c-3f0c-4eb9-ad1d-ac9e7b5f66aa.png" alt="clip-20261223-210916-058.png" width="600"></a>
 
 </details>
 

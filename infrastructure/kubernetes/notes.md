@@ -3,7 +3,7 @@
 # Kubernetes
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **17**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **18**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../notes.md) · [클라우드](../cloud/notes.md) · **Kubernetes** · [Docker](../docker/notes.md) · [리눅스](../linux/notes.md) · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -540,8 +540,6 @@ k8s에서, 당신은 앱을 파드로 실행합니다. 그것은 당신의 컨�
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: ac203996-11f3-43a2-ab84-dda7297868b6 -->
 <details>
 <summary><strong>대부분의 엔지니어는 Kubernetes 네트워킹을 거꾸로 배웁니다.</strong></summary>
@@ -559,6 +557,38 @@ k8s에서, 당신은 앱을 파드로 실행합니다. 그것은 당신의 컨�
 다이어그램 하나. 모든 면접 질문에 답합니다.
 
 <a href="../../assets/drafts/32d824a3-6797-43d6-9b9b-0a0804e991bc.png"><img src="../../assets/drafts/32d824a3-6797-43d6-9b9b-0a0804e991bc.png" alt="clip-20261223-001240-684.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 1f062ec8-afad-4715-ae2b-bfb85fe4c0d6 -->
+<details>
+<summary><strong>쿠버네티스가 실제로 어떻게 작동하는지, 노트북 다이어그램 하나로 시각화했습니다 ☸️</strong></summary>
+
+100페이지짜리 문서를 스크롤하며 보지 마세요. kubectl apply부터 실행 중인 파드까지 전체 아키텍처를 이렇게 나눠 살펴봅니다:
+
+1️⃣ 클라이언트 진입점:  
+kubectl apply가 API 서버에 HTTPS 요청을 보냅니다. 선언적 상태가 탄생합니다.
+
+2️⃣ 컨트롤 플레인(두뇌):  
+• API 서버: 정문입니다. 인증, 인가, 어드미션 컨트롤을 처리합니다.  
+• etcd: 분산 키-값 저장소입니다. API 서버와 통신하는 유일한 구성 요소입니다.  
+• 스케줄러: 노드를 필터링하고 점수를 매겨 파드를 바인딩합니다.  
+• 컨트롤러 매니저: "원하는 상태와 현재 상태"를 24시간 내내 비교하는 조정 루프입니다.
+
+3️⃣ 워커 노드(근육):  
+• kubelet: API 서버를 감시하며 파드 수명 주기를 관리하는 노드 에이전트입니다.  
+• 컨테이너 런타임(CRI): 이미지를 가져오고 컨테이너를 실행합니다.  
+• kube-proxy: iptables / IPVS / eBPF 라우팅을 관리해 서비스 간 통신을 가능하게 합니다.  
+• 파드: 애플리케이션이 실제로 실행되는 최소 스케줄링 단위입니다.
+
+다음 DevOps 작업, 시스템 설계 준비, 아키텍처 검토 때 참고할 수 있도록 북마크해 두세요!
+
+경험상 쿠버네티스 아키텍처에서 가장 많이 오해되는 부분은 무엇인가요?
+
+<a href="../../assets/drafts/e1f653fc-c97f-49a0-8a37-57ad2fdb6bcb.png"><img src="../../assets/drafts/e1f653fc-c97f-49a0-8a37-57ad2fdb6bcb.png" alt="clip-20261223-210956-662.png" width="600"></a>
 
 </details>
 

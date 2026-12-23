@@ -3,7 +3,7 @@
 # AX
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **41**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **42**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · **AX** · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1306,8 +1306,6 @@ AI 활용의 본질은 AI를 도입하는 것이 아니라, AI가 작동하는 �
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 24e38207-c7e8-4d91-ab64-c7c26b0631e8 -->
 <details>
 <summary><strong>서비스 운영에서 자동화의 기준은 속도가 아니라 재현성이다</strong></summary>
@@ -1349,6 +1347,26 @@ AI 활용의 본질은 AI를 도입하는 것이 아니라, AI가 작동하는 �
 AI 자동화도 마찬가지다. 모델이 얼마나 똑똑한지보다, 같은 요청에 같은 품질의 결과가 반복해서 나오는지가 먼저다.
 
 자동화의 목적은 사람을 빠르게 만드는 게 아니라, 운영을 사람에게 덜 기대게 만드는 것이다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: dace73fa-06a0-49f7-913f-eddc3d244ecd -->
+<details>
+<summary><strong>내년 트렌드 책 키워드 중 하나가 '바이브 워킹'임.</strong></summary>
+
+근데 AI한테 일 시키는 게 익숙해져도 회사가 바로 빨라지진 않음.
+
+왜냐면 AI가 주로 줄여주는 건 '만드는 시간'이라서.  
+확인받고, 물어보고, 결정 기다리는 시간은 사람 일정에 묶여 있음.
+
+그래서 도구보다 일하는 순서를 먼저 바꿔보면 좋음.
+
+- 만들기 전에 결정할 사람이 뭘 보는지 물어보기
+- 완성본 전에 짧은 방향부터 확인받기
+- 자주 묻는 자료는 한곳에 모아두기
 
 </details>
 

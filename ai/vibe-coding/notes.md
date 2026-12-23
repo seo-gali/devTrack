@@ -3,7 +3,7 @@
 # 바이브코딩
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **163**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **166**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · **바이브코딩** · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5352,8 +5352,6 @@ AI로 앱을 만드는 건 쉽습니다.
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 81f58b7a-6ac7-45d2-a7a0-ebbbf7d4de06 -->
 <details>
 <summary><strong>나는 스타트업에서 AI 엔지니어(AI 안 만듦) 포지션을 맡고 있는 신입 개발자다. 하루 루틴 공유해 봄</strong></summary>
@@ -5368,6 +5366,54 @@ AI로 앱을 만드는 건 쉽습니다.
 8. 2~3시 취침
 
 이젠 개발자아니고 ok버튼임.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 1415f0ad-764d-45af-80a4-0d3802c48e83 -->
+<details>
+<summary><strong>바이브코딩할 때 제일 위험한 순간이 AI가 "겸사겸사 주변 코드도 리팩토링해 드릴게요" 할 때임.</strong></summary>
+
+안 시킨 파일까지 건드리기 시작하면 기존 정상 로직이 조용히 깨지면서 디버깅 지옥으로 직행함.
+
+에이전트 규칙 첫 줄에 "요청한 범위 밖 파일 절대 수정 금지" 박아두는 게 정답률 올리는 가장 싼 방법임.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 965b0206-5a05-474e-a6fb-855bece5985e -->
+<details>
+<summary><strong>바이브코더들 제발 부탁이니 에이전트에 절대 주지 마세요</strong></summary>
+
+- SSH 키
+- 비밀번호 관리자
+- 회사 카드
+- GitHub 조직 관리자 권한
+- Apple ID
+- 본인 Gmail
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 286853ea-dbc7-46c8-82db-ec0ed8a0670a -->
+<details>
+<summary><strong>AI 코딩에서 무한 루프를 발견한 것 같아. 😂</strong></summary>
+
+코드 검토해 달라고 하면 문제 10개를 찾아내.
+
+10개 다 고치고 다시 봐 달라고 하면 5개를 더 찾아내.
+
+그것도 고치고 다시 검토해 달라고 하면 3개를 더 찾아내.
+
+모델을 바꾸면 개선할 수 있는 점들이 완전히 새롭게 쭉 나와.
+
+그래서 난 거기 앉아서 “계속해”를 계속 입력하고 있어.
+
+가끔은 AI가 내가 프로젝트를 끝내도록 내버려 둘 날이 올까 싶어.
+
+예전에는 버그를 하나라도 남김없이 없애는 게 목표라고 생각했어. 이제는 적당히 괜찮은 수준에서 손 떼는 때를 아는 게 목표야.
 
 </details>
 

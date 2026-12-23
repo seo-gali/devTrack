@@ -3,7 +3,7 @@
 # 데이터베이스
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **71**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **72**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · **데이터베이스** · [Redis](redis/notes.md) · [Kafka](kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1816,8 +1816,6 @@ A. 모든 상황에 맞는 단일 값은 없습니다. 인스턴스당 10–20�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 973b271c-118a-479e-86f9-a34013249f3c -->
 <details>
 <summary><strong>SQL이 시대에 뒤떨어졌다고 15년이나 떠들다가, 결국 다 다시 PostgreSQL로 되돌리게 된 건가?</strong></summary>
@@ -1851,6 +1849,22 @@ NoSQL이 미래였다.
 문제는 NoSQL이 아니었다. 업계의 유행에 맹목적으로 따라간 개발자들이 문제였다.
 
 멀쩡히 잘 작동하던 기술을 시대에 뒤떨어졌다고 선언하고, 불필요한 복잡성을 끌어들인 다음, 씨발 우리가 직접 만들어 낸 문제를 해결하는 데 몇 년을 쏟아부었다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 502316a0-6c37-4409-9952-e174a567af11 -->
+<details>
+<summary><strong>솔직히 외부 키(참조 제약)는 실무에서 거의 써본 적 없어. 앱 쪽에서 데이터에 불일치가 생기지 않도록 매번 제어하고 있어.</strong></summary>
+
+마찬가지로. 테이블 수많은 & 구성 복잡 너무, 엄격하게 외래 키 치면 테스트 데이터 만드는 것도 고생이었습니다.
+
+앱 측에서 제어해야하는 것이 지론입니다. 하지만 가끔 신인이 외래 키가 있는 가치가치의 테이블 설계 내고 왔을 때에는 부정하기가 어려워서 "일단 그것으로 해보고 고생한다고 생각해"라는 것이 굉장합니다.
+
+이상적으로는 사용하는 것이 좋은 것은 이해하고 있습니다만, 테스트 데이터 괴롭힐 때 방해가 되어서 사용하는 것을 그만뒀습니다
+
 
 </details>
 

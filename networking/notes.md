@@ -3,7 +3,7 @@
 # Networking
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **25**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **26**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · **네트워크** · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -680,8 +680,6 @@ VPC + LB 패턴 반복해서 얘기하는 게, 들어오는 문이 단 하나로
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 077f35b4-7f27-47b2-8fdc-7cdd2e17280e -->
 <details>
 <summary><strong>내 VPS 보안 체크리스트 + AI 에이전트로 VPS를 점검할 수 있는 프롬프트👇</strong></summary>
@@ -704,6 +702,23 @@ VPC + LB 패턴 반복해서 얘기하는 게, 들어오는 문이 단 하나로
     - 자동 보안 업데이트 활성화하기(Debian/Ubuntu에서는 unattended-upgrades)
 
 이 간단한 단계들을 따르면 VPS는 아마 인터넷의 90%보다 더 안전해질 것임
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: e104e003-d25a-4b24-b288-89837681f397 -->
+<details>
+<summary><strong>URL을 입력하고 Enter를 누르면 무슨 일이 일어날까?</strong></summary>
+
+1. DNS: 서버의 IP 주소를 찾는다
+2. TCP: 연결을 연다
+3. TLS: 암호화를 합의한다
+4. HTTP: 페이지를 요청한다
+5. 렌더링: HTML을 픽셀로 바꾼다
+
+<a href="../assets/drafts/7d09ca06-3b44-4ee4-aeee-da6a4da3db10.gif"><img src="../assets/drafts/7d09ca06-3b44-4ee4-aeee-da6a4da3db10.gif" alt="tweet_2135333899597390266.gif" width="480"></a>
 
 </details>
 

@@ -3,7 +3,7 @@
 # 데이터 엔지니어링
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **9**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **10**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../infrastructure/notes.md) · [클라우드](../infrastructure/cloud/notes.md) · [Kubernetes](../infrastructure/kubernetes/notes.md) · [Docker](../infrastructure/docker/notes.md) · [리눅스](../infrastructure/linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · **데이터 엔지니어링** · [오픈소스](../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -201,8 +201,6 @@ Marvell이 칩 회사에서 AI 인프라 플랫폼 회사로 진화하고 있다
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 5a463f67-ed67-413e-83eb-0f3d1a4bc859 -->
 <details>
 <summary><strong>드릴다운 분석(Drill Down Analysis ) = 문제를 여럿으로 세분화하면서 분석하는 기법</strong></summary>
@@ -217,6 +215,25 @@ Marvell이 칩 회사에서 AI 인프라 플랫폼 회사로 진화하고 있다
 • 기업 데이터 및 비즈니스 분석: BI(Business Intelligence) 툴과 결합하여 복잡한 숫자 뒤의 진짜 원인과 인사이트를 대화하듯 찾아냅니다. 예: 스마트리온 AXIS의 자동 드릴다운  
 • IT 시스템 및 MSA(마이크로서비스) 모니터링: 장애가 발생했을 때 챗봇에게 물어보면 전체 시스템 상태에서 특정 서버, 컨테이너, API 에러 로그까지 계층적으로 파고들어 원인을 진단합니다.  
 • 클라우드 데이터 및 렌탈 관리: Amazon Quick 같은 지능형 분석 에이전트를 통해 전문 지식 없이도 자연어로 데이터 계층을 탐색합니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 72f61fb2-7d94-4dfb-a5d1-d58178324bc8 -->
+<details>
+<summary><strong>어떤 직무든 기본기 익히라는 말은 항상 있구나 (당연하지)</strong></summary>
+
+2027년 데이터 엔지니어링 전망 - AI 에이전트가 데이터를 읽고 직접 행동하는 시대
+
+잘못된 이메일을 1만 통 보낸 뒤에 원본 테이블을 복구해도 이미 보낸 이메일은 되돌릴 수 없음
+
+에이전트가 고객의 구매, 상담 이력을 분석해 직접 환불까지 실행하면, 지금까지 사람이 대시보드에서 확인하던 지표가 환불 직전에 실행되는 자동 검증 규칙으로 바뀔 전망
+
+데이터 엔지니어의 일도 정확한 테이블을 제공하는 데서 에이전트가 한 번에 어디까지 실행할 수 있는지 정하고, 잘못 실행한 작업의 영향을 수습하는 데까지 넓어질 것으로 예상
+
+https://news.hada.io/topic?id=39471
 
 </details>
 

@@ -3,7 +3,7 @@
 # Backend
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **102**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **104**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **백엔드** · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -3495,8 +3495,6 @@ p50은 거짓말을 합니다. 홉별 p95/p99를 추적하고, 무제한 팬아�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: f6d07fc9-12c8-4fc2-8642-5272fb52cdca -->
 <details>
 <summary><strong>바이브 코딩 사용자가 반드시 알아야 할 7가지 해킹 경로</strong></summary>
@@ -3530,6 +3528,64 @@ CLAUDE.md, AGENTS.md, .cursor/rules 등에 악성 지시를 심어 AI의 행동�
 이제는 사용자가 신뢰하는 AI를 속이는 것만으로도 공격이 가능해졌습니다.
 
 바이브 코딩 시대, 개발자의 보안 상식도 근본적으로 달라져야 합니다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: a34c7ea1-5465-4553-a16b-5b49ac3afddd -->
+<details>
+<summary><strong>캐싱, 속도 제한, 게이트웨이 장애에 걸친 클라이언트 요청을 매핑하는 15개의 HTTP 응답 코드.</strong></summary>
+
+"주문하기"에서 504 오류가 발생했다고 해서 주문이 실패한 것은 아닙니다.  
+서버가 게이트웨이가 대기를 포기하기 전에 주문을 저장했을 수도 있습니다.  
+따라서 두 번째 주문을 보내는 대신 동일한 멱등성 키를 사용하여 다시 시도하는 것이 좋습니다.
+
+
+
+<a href="../assets/drafts/68a71a8e-52cd-4b78-b07f-b4e2139ce5fb.gif"><img src="../assets/drafts/68a71a8e-52cd-4b78-b07f-b4e2139ce5fb.gif" alt="tweet_2135366746437795862.gif" width="480"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: f9a55908-06fd-42db-b9ad-0b06cc1a6ab8 -->
+<details>
+<summary><strong>3,000달러짜리 부트캠프는 필요 없어. 필요한 건 실제 프로덕션 환경의 기초를 8주 동안 제대로 익히는 거야.</strong></summary>
+
+- 아무도 실제 서비스에 안 쓰는 CRUD 데모 만드는 거 그만해
+- 부하가 걸릴 때 PostgreSQL이 실제로 쿼리를 어떻게 실행하는지 배워
+- HTTP, 인증, 요청 속도 제한, API 멱등성을 마스터해
+- Redis 캐싱, 큐, 분산 락을 이해해
+- 헬스 체크와 롤백이 있는 실제 서비스 하나를 컨테이너로 만들어 배포해
+- 새벽 2시에 장애가 나도 디버깅할 수 있게 로그, 메트릭, 트레이스를 연결해
+- 시니어 엔지니저처럼 지연 시간 예산과 장애 유형을 문서화해
+- 그 프로덕션급 백엔드 하나를 채용 담당자 앞에 내놔
+
+처음 다섯 가지를 하는 정확한 방법은 이거야 (100% 무료):
+
+1. SQL 내부 동작과 쿼리 실행 계획을 마스터해
+postgresqltutorial{.}com에 가.  
+B-트리 인덱스, 복합 키 순서, 조인, EXPLAIN ANALYZE가 어떻게 작동하는지 배워. 로컬에 더미 행 500만 개를 넣고 4초 걸리는 쿼리를 12밀리초 걸리는 쿼리로 바꿔.
+
+2. 실제 API와 백엔드 엔지니어링을 배워
+developer{.}mozilla{.}org/en-US/docs/Web/HTTP와 owasp{.}org/API-Security에 가.  
+튜토리얼 지옥은 피해. JWT/세션 인증, 커서 기반 페이지네이션, 멱등성 키, 적절한 HTTP 상태 코드를 갖춘 REST API 하나를 만들어.
+
+3. Redis 캐싱과 백그라운드 작업을 추가해
+redis{.}io/learn에 가.  
+캐시 어사이드, TTL 지터, 슬라이딩 윈도우 기반 요청 속도 제한, 재시도와 데드레터 처리를 갖춘 비동기 워커 큐를 구현해.
+
+4. 컨테이너와 무중단 배포의 기초로 배포해
+docs{.}docker{.}com/get-started와 kubernetes{.}io/docs/tutorials에 가.  
+깔끔한 멀티 스테이지 Dockerfile을 작성하고, 라이브니스/레디니스 프로브를 추가하고, 롤링 재시작을 테스트해서 배포할 때 실제 트래픽이 끊기지 않게 해.
+
+5. 고장 나기 전에 모든 것을 계측해
+opentelemetry{.}io/docs와 prometheus{.}io/docs에 가.  
+대시보드에서 p95 지연 시간, 오류율, 느린 쿼리를 추적해. 부하 테스트로 네 서비스에 직접 장애를 일으켜 보고 병목을 고쳐.
+
+2027년에는 대부분의 지원자가 AI에게 프롬프트를 줘서 React 페이지를 생성할 수 있어. 새벽 3시에 잠긴 데이터베이스 테이블을 디버깅할 수 있는 사람은 거의 없어.
+
 
 </details>
 

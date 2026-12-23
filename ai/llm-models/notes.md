@@ -3,7 +3,7 @@
 # LLM
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **29**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **30**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · **LLM** · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -717,8 +717,6 @@ AI를 길들이려고 시간을 쏟기 전에, 내 업무 기준을 문서 한 �
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 823d94f3-bd1e-40c0-8901-1ba8aea77f2b -->
 <details>
 <summary><strong>로컬 AI 입문자를 위한 AI 모델 이름 읽는 법 총정리</strong></summary>
@@ -979,6 +977,20 @@ AI를 길들이려고 시간을 쏟기 전에, 내 업무 기준을 문서 한 �
 앞으로 개인용 AI의 발전에서 주목해야 할 기술은 MoE, 저비트 양자화, 메모리 효율화, 추론 가속 기술이라고 생각한다.
 
 과거 데이터센터에서나 가능했던 AI 작업들이 점점 개인의 컴퓨터 안으로 들어오고 있다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 2f2668ad-d790-41cb-a38d-d7a0876a758b -->
+<details>
+<summary><strong>LLM이 만든 코드가 스파게티 코드가 되지 않게 하는 가장 간단한 방법은 </strong></summary>
+
+각 패키지가 하나의 레이어에 속하고 레이어 간 순서가 절대 뒤집히지 않도록 패키지 그래프를 생성하게 하는 것이다.  
+그런 다음 의존성과 레이어 구조가 합리적으로 맞을 때까지 반복한다.
+
+<a href="../../assets/drafts/3ccbb8f2-5db6-42a8-887d-927817b4ac71.png"><img src="../../assets/drafts/3ccbb8f2-5db6-42a8-887d-927817b4ac71.png" alt="clip-20261223-211740-622.png" width="600"></a>
 
 </details>
 
