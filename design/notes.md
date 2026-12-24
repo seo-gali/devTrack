@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **114**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **119**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -2731,8 +2731,6 @@ https://getdesign.md/
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: e0f8eb0d-6556-4a0c-9c00-cefd10e23a5c -->
 <details>
 <summary><strong>디자인 팁: 코드와 ID에는 슬래시가 있는 0을 사용하세요.</strong></summary>
@@ -2747,6 +2745,96 @@ https://getdesign.md/
 프로모션 코드나 주문 ID를 입력할 때 사람들이 잘못 입력하곤 합니다
 
 <a href="../assets/drafts/020f3c70-90d9-4d4b-90dc-22979d252abc.gif"><img src="../assets/drafts/020f3c70-90d9-4d4b-90dc-22979d252abc.gif" alt="tweet_2135408175600058662.gif" width="480"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: ab6f70b6-effb-43eb-bd76-d1262525d54c -->
+<details>
+<summary><strong>내 대시보드 기본값:</strong></summary>
+
+- 페이지 제목에는 자간 -0.015em, 큰 숫자에는 -0.03em을 적용한 Inter 폰트
+- 밝은 배경색은 F7F8FA, 카드는 FFFFFF
+- 진한 텍스트는 16191D, 은은한 텍스트는 697180
+- 활성 및 정상 상태는 15A35A 초록, 링크는 2F6FE8 파랑
+- 세련된 아이콘은 언제나 Phosphor
+- 테두리 둥글기: 8px, 10px, 12px
+
+<a href="../assets/drafts/ab749aa6-cc60-4607-9fba-2d53b7836858.png"><img src="../assets/drafts/ab749aa6-cc60-4607-9fba-2d53b7836858.png" alt="clip-20261224-174652-573.png" width="600"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: acd66342-6acb-49c0-a6f1-d8e3d3e16945 -->
+<details>
+<summary><strong>디자인 시스템은 조금씩 지저분해집니다. 누군가 조금 더 밝은 회색이 필요해서 눈으로 하나 골라 쓰고 넘어갑니다. </strong></summary>
+
+화면은 여전히 괜찮아 보이니 아무도 눈치채지 못합니다.
+
+이 작은 화면에는 그런 문제가 네 가지 있습니다:
+
+1. 거의 같지만 다른 색. 누군가 제목 아래 회색을 눈으로 골랐습니다. 디자인 시스템의 색처럼 보이지만 별개의 색입니다. 진짜 색으로 바꾸세요.
+2. 중복. 박스와 그 아래 선은 같은 회색을 쓰는데, 이름이 두 개로 저장되어 있습니다. 하나만 남기세요.
+3. 건너뛴 레이어. "Editor"의 회색은 고정된 색이라 다크 모드로 바꿔도 바뀌지 않습니다. 대신 시스템의 텍스트 색을 사용하세요.
+4. Figma와 코드. 버튼은 Figma에서는 한 파란색이고 코드에서는 다른 파란색입니다. 어느 쪽이 맞는지 합의한 다음 나머지를 고치세요.
+
+AI 에이전트는 파일에 이미 있는 것을 그대로 복사하기 때문에 이 문제를 더 악화시킵니다.
+
+자신의 화면 중 하나에서 해보세요. 회색 하나를 골라 정말 시스템의 색인지 확인하세요.
+
+<a href="../assets/drafts/df342e9f-b714-4848-b83b-972d199752ec.png"><img src="../assets/drafts/df342e9f-b714-4848-b83b-972d199752ec.png" alt="clip-20261224-175141-320.png" width="600"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 1b5a7af2-278f-4323-978d-5ba138dd925d -->
+<details>
+<summary><strong>이 상태 칩들의 모든 움직임은 스프링으로 구현돼요. </strong></summary>
+
+- 어두운 알약 모양 하나가 칩들 사이를 미끄러져요(강성 300, 감쇠 26). 토글 5개를 따로 두는 게 아니에요
+- 알약이 얼마나 덮고 있는지에 따라 텍스트와 아이콘이 흰색으로 바뀌어요
+- 라벨 교체 = 블러로 교체: 기존 라벨은 6px 블러 + 0.86으로 축소, 새 라벨은 0.82에서 블러가 풀리며 등장
+- 배지 너비는 새 라벨에 맞게 스프링처럼 늘어나요
+- 누르면 0.94로 축소되고, 손을 떼면 CSS linear() 이징으로 스프링처럼 복귀해요
+- 완료 표시는 stroke-dashoffset으로 체크 표시를 그려요
+
+<a href="../assets/drafts/1f424229-a7ee-4e2f-9ad2-e0529327c02d.gif"><img src="../assets/drafts/1f424229-a7ee-4e2f-9ad2-e0529327c02d.gif" alt="tweet_2135687499930648727.gif" width="480"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 0cc16cf6-9ea8-4934-ac60-410a7c2fd3fb -->
+<details>
+<summary><strong>사이드바에는 어떤 스타일을 써야 할까?</strong></summary>
+
+오늘은 사이드바를 다뤄보겠습니다. 데스크톱에서 흔히 쓰이는 세 가지 스타일은 사이드바와 페이지의 계층 관계에 따라 구분됩니다.
+
+1. 분할(Divided): 페이지와 같은 계층에 있으며 가는 선으로 구분합니다. 주문, 표, 콘솔처럼 정보가 밀집된 화면에 적합하며, 접으면 아이콘 한 열만 남습니다.
+
+2. 플로팅(Floating): 사이드바가 페이지 위에 떠 있습니다. 캔버스, 지도, 프로세스 편집기처럼 창을 가득 채우는 제품에 적합합니다. 접으면 왼쪽 상단의 제목 표시줄로 줄일 수 있으며, 뒤쪽 페이지는 움직이지 않습니다.
+
+3. 인셋(Inset): 사이드바가 아래 계층에 있고 페이지가 카드 형태로 그 위에 놓입니다. 목록과 상세 정보를 동시에 볼 때 적합하며, 콘텐츠 관리 백오피스가 그 예입니다. 상세 정보를 열면 오른쪽 카드나 분할 화면 컨테이너가 나타나 기존 페이지와 나란히 표시됩니다.
+
+4. 모바일(Mobile): 사이드바는 기본적으로 숨겨져 있습니다. 진입점이 적으면 화면 너비의 대부분을 차지하는 서랍형 메뉴를 쓰고, 진입점이 많으면 전체 화면 메뉴를 씁니다. 페이지를 오른쪽으로 밀면 아래 계층의 메뉴가 나타납니다. 자주 쓰는 주요 진입점이 몇 개뿐이면 하단 탭 바를 우선 사용하세요.
+
+간과하기 쉬운 세부 사항 3가지도 있습니다:
+1. 접기 버튼은 항상 같은 버튼이며, 같은 수평선 위에 유지합니다.
+2. 모서리 요소에서 양쪽까지의 거리가 같아야 하며, 안쪽 모서리 반경 = 바깥쪽 모서리 반경 − 간격입니다.
+3. 두 번째 패널을 열었을 때 너비가 부족하면 먼저 사이드바를 자동으로 접어 메인 콘텐츠가 밀리지 않게 합니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: ebfe10f5-e0f6-45ab-9562-12c64cc62fd2 -->
+<details>
+<summary><strong>에이전트 스윔레인 카드 컴포넌트, 하위 에이전트가 포함된 에이전트</strong></summary>
+
+컴포넌트 하나에 정보가 이렇게 많은데 읽기도 너무 편하고 깔끔하다니 미쳤다  
+이 재능을 제 혈관에 주입해 주세요
+
+<a href="../assets/drafts/a4ea5ee7-a809-49af-87f8-210c65ab86b1.gif"><img src="../assets/drafts/a4ea5ee7-a809-49af-87f8-210c65ab86b1.gif" alt="tweet_2135661345726947384.gif" width="480"></a>
 
 </details>
 

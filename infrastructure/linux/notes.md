@@ -3,7 +3,7 @@
 # 리눅스
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **47**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **49**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../notes.md) · [클라우드](../cloud/notes.md) · [Kubernetes](../kubernetes/notes.md) · [Docker](../docker/notes.md) · **리눅스** · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -1700,8 +1700,6 @@ Embedding, Chunking, Vector Search부터 Reranking, Graph Retrieval, 그리고 A
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 1223fd83-b45f-46cc-86f2-42f1a8e8cee3 -->
 <details>
 <summary><strong>여러분은 업무에서 Linux + 어떤 조합을 가장 많이 사용하나요?</strong></summary>
@@ -1733,6 +1731,41 @@ Linux를 지키는 방식(그리고 공격하는 방식)이 달라진 것이다.
 
 방화벽 규칙부터 포렌식 조사까지 ~  
 Linux는 여전히 사이버 보안의 핵심 역량이다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: d8240c42-bb97-43af-a896-101edc3a4d53 -->
+<details>
+<summary><strong>요즘은 리눅스 설치하면 입력기 문제보다 일단 AI에이전트부터 찾게 되는데 </strong></summary>
+
+걍 에이전트에 시키면 됨
+
+시스템 분석 시키고 한국어 입력기 설치해달라고 하고
+
+짜증나게 여기서는 설정을 어떻게 하고 입력기를 어떻게 올리고 할 필요가 없음
+
+근데 그 짜증나는 설정이 뭔지 알아야함
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 91ce02d6-af3c-4122-8b64-8e20290c4c88 -->
+<details>
+<summary><strong>모든 사이버 보안 초보자가 알아야 할 리눅스 명령어 10가지:</strong></summary>
+
+- `ss` : 네트워크 소켓
+- `ps` : 프로세스
+- `top` : 시스템 활동
+- `ip` : 네트워킹
+- `dig` : DNS
+- `grep` : 로그 검색
+- `find` : 파일 찾기
+- `lsof` : 열린 파일
+- `tcpdump` : 패킷
+- `last` : 로그인 기록
 
 </details>
 

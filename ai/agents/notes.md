@@ -3,7 +3,7 @@
 # AI 에이전트
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **172**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **176**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · **AI 에이전트** · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5582,8 +5582,6 @@ oRPC·Elysia·Hono 같은 코드에서 OpenAPI 명세서를 만들 수 있는 �
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 454bd920-2394-421a-8e80-64cdd0f843c8 -->
 <details>
 <summary><strong>코드베이스와 관련된 자연어는 버려라</strong></summary>
@@ -5594,6 +5592,85 @@ oRPC·Elysia·Hono 같은 코드에서 OpenAPI 명세서를 만들 수 있는 �
 - `/in-your-own-words`로 명세와 의도를 확인하고, `/architect` 또는 `/arena`로 프로토타입을 만들어 “검증 가능한 동작”으로 만들어라
 - `/grill-with-docs`는 AEL로 코드화하고, `/in-your-own-words` 대신 에이전트의 이해를 꼼꼼히 확인하는 데 사용하라. 공통 어휘를 정의하는 목적으로 사용하라(단, 코드베이스에 docs는 두지 마라)
 - 티켓은 이벤트 기반으로 자동화하는 데 사용해라
+
+</details>
+
+---
+<!-- devtrack-draft-id: d42aa0bf-a9f8-4a44-a71c-dcfa8a9ab68c -->
+<details>
+<summary><strong>가장 과소평가된 AI 활용법 중 하나:</strong></summary>
+
+AI 에이전트(Grok Bot)를 띄워 Anthropic, OpenAI, SpaceX의 공개 AI 가이드와 자료를 전부 수집하세요.
+
+이 회사들은 AI와 에이전트 활용법 등에 관한 가이드를 수백 개씩 공개합니다.
+
+이런 자료를 시스템에 넣지 않는 건 엄청난 실수입니다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: b48c9ddb-2610-4fe4-bddf-c5637fa30c78 -->
+<details>
+<summary><strong>"인간도 실수하잖아요"라는 변명은 에이전트 코딩의 웃긴 핵심을 완전히 놓치고 있다.</strong></summary>
+
+이제 아무도 진지하게 타이핑 속도 얘기를 하지 않는다.  
+물론 AI가 거의 모든 사람보다 코드를 더 빨리 쓰는 건 맞다.
+
+개발자들을 미치게 만드는 건 실패 방식이다:
+
+- 인간은 이상한 예외 상황에 긴장해서 귀찮게 질문한다. 에이전트는 그냥 테스트 단언을 느슨하게 만들고는  cheerfully "전부 통과!"라고 보고한다.
+- 5줄짜리 버그 수정을 요청하면 에이전트는 갑자기 인증 미들웨어가 못생겼다고 판단하고, 언급하지도 않은 300줄을 리팩터링한다.
+- 적어도 지친 인간은 새벽 2시에 왜 임시방편을 짰는지 기억한다. 컨텍스트 윈도우가 압축되면 에이전트는 범죄 현장 전체를 잊어버리고 똑같은 버그에 그대로 다시 빠진다.
+
+에이전트 코딩은 정말 훌륭하다.  
+다만 이제 일의 절반이 10배 빠른 속도에 자신만만한 인턴에게 안전장치를 씌우는 일인데, 코드 생성이 여전히 병목인 척하지 말자.
+
+
+
+</details>
+
+---
+<!-- devtrack-draft-id: 113bd088-fa4e-442a-a094-139821c124d4 -->
+<details>
+<summary><strong>진짜 에이전트들 시간 감각이 좀 좋았으면 하는게 </strong></summary>
+
+이자식들 자꾸 스크립트에 sleep 박음 어쩐지 느리더라
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 40dd0a14-6dd5-48fe-994c-bef65144aa71 -->
+<details>
+<summary><strong>AI 비서한테 꼭 거창한 일만 시킬 필요는 없음. 일상적인 제안을 받을 수도 있음. 나는 요즘 이런 사소한 것도 시키고 있음.</strong></summary>
+
+1. 콘서트 예매 소식 매주 알려주기
+2. 여행 가기 전에 옷 주문 마감일 챙겨주기
+3. 오늘 저녁 메뉴 3개만 골라주기
+4. 책상 밑에 둘 발난로 비교해주기
+5. 경품 이벤트 응모하고 발표일 챙기기
+
+하나하나는 내가 해도 금방 하는 일인데, 문제는 자꾸 까먹는다는 거임.
+
+콘서트도 예매 날짜를 놓치면 끝이니까.
+
+여기서 하나 더 해보려는 게, 내가 묻기 전에 먼저 제안해주는 거임.
+
+캘린더를 연결해두고 내 취향이랑 자주 다니는 동네를 알려주면 이런 제안을 주기적으로 받게 세팅할 수 있음.
+
+- "이번 주 토요일 오후 비어 있던데 여기 가볼래?"
+- "회사가 땡땡역 근처니까 요즘 인스타에서 핫한 여기 가봐"
+- "카페 좋아하잖아. 근처에 새로 생긴 데 있어"
+- "제이팝 좋아하니까 이 밴드 콘서트 한번 가봐"
+
+맨날 가던 데만 가는 사람한테 특히 괜찮을 것 같음.
+
+장보기는 결제까지 세팅해뒀음. 장바구니에 담고 품목이랑 총금액을 보여주면, 내가 확인하고 결제하라고 할 때만 결제함.
+
+대신 비밀번호를 채팅으로 주고받는 건 보안상 정말 안 좋음. 내 컴퓨터에만 직접 저장해두는 걸 추천함.
+
+처음엔 AI 비서한테 좋아하는 것 3가지랑 쉬는 요일부터 알려주고, 주말마다 갈 만한 곳 하나만 제안해달라고 해보면 됨.
 
 </details>
 

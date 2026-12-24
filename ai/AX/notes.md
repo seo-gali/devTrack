@@ -3,7 +3,7 @@
 # AX
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **42**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **44**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · **AX** · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1351,8 +1351,6 @@ AI 자동화도 마찬가지다. 모델이 얼마나 똑똑한지보다, 같은 
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: dace73fa-06a0-49f7-913f-eddc3d244ecd -->
 <details>
 <summary><strong>내년 트렌드 책 키워드 중 하나가 '바이브 워킹'임.</strong></summary>
@@ -1367,6 +1365,44 @@ AI 자동화도 마찬가지다. 모델이 얼마나 똑똑한지보다, 같은 
 - 만들기 전에 결정할 사람이 뭘 보는지 물어보기
 - 완성본 전에 짧은 방향부터 확인받기
 - 자주 묻는 자료는 한곳에 모아두기
+
+</details>
+
+---
+<!-- devtrack-draft-id: d5b402d8-5eb3-402c-9517-05e92e6ee8fa -->
+<details>
+<summary><strong>AI를 쓰면 일 못하는 사람도 일을 잘하게 될까?</strong></summary>
+
+오히려 일 잘하는 사람에게 일이 더 몰린다. 그 소수가 지치면 조직이 흔들린다.  
+안타깝게도 학계부터 산업현장 곳곳에서 이미 많이 일어나고 있는 일이며,
+
+이래서 오히려 AI 때문에 채용을 유지하거나 더욱 늘려야 한다는 생각임.
+
+경험많은 시니어나 ’일잘러‘들은 AI로 더더 짧은 시간에 더더더 많은 일을 쳐낼수 있지만 결국 육체적으로 AI가 쏟아내는 정보량을 감당못해 번아웃이 오는 시점이 올 수 밖에 없음.
+
+게다가 더더 최악은 신입이나 경험이 부족한 사람이나 ‘일못하는 사람’들이 AI로 만들어낸,  ‘최소한의 검토와 검증조차 거치지 않은‘ 수 많은 Slope 들까지 모조리 떠안다가
+
+결국 지쳐서 핵심인력이 떠나고, 그 아래 뒷받침해줄 사람이 없어 다같이 망할 수도 있는 구조임.
+
+그래서 진짜 AX가 되려면 ‘AI로 결과물을 빠르게 뽑내는 것’ 보다, AI가 쏟아내는 정보를 ‘사람이 제어’할 수 있는 수준에서 매니징이 되어야 할꺼고
+
+결국 그럴려면 AI를 사용한 업무 흐름 곳곳에 사람 검증자와 협업자들을 업무 단계별, 능력별로 더욱 촘촘히 배치해야한다는 생각임.
+
+이대로 사람줄이고 AI에게 다 맡기다가 어딘가 크게 한번 사고가 터질까 무섭다
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 8b860137-58f3-4ab2-aeb7-5d1ecdafdf80 -->
+<details>
+<summary><strong>코드를 하며 바꿔야할 고정 관념.</strong></summary>
+
+1. 기존 개발자: '이게 될까?' 라는 생각버리고 모든게 된다 믿고 AI에게 맡겨야 함. 의지적으로 본인을 바꿔야함.
+2. 신생 바이브코더:  '안될리가 없지' 라는 생각 조심하고 본인이 코드를 봐도 모른다는걸 무서워해야 함.
+
+AI한테 다 맡기면 나중에 뭐가 어떻게 돌아가는지 아무도 모르겠다는거 진짜 공감합니다
 
 </details>
 

@@ -3,7 +3,7 @@
 # Claude
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **183**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **185**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · **Claude** · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5638,8 +5638,6 @@ https://claude.dev/blog/rethinking-claude-code-best-practices/ 및 https://claud
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d04d2686-6b0a-4c06-a71a-a1347b4ea5be -->
 <details>
 <summary><strong>Opus5.6×의 사용 한도가 2배로 늘어난 지금이기에. 이걸 Claude Code에 읽혀서 연말 대청소를 해야 합니다.</strong></summary>
@@ -5654,6 +5652,48 @@ https://claude.dev/blog/rethinking-claude-code-best-practices/ 및 https://claud
 - GitHub Actions에서 자동 테스트 226건을 모두 통과시켰습니다.
 
 모르는 사이에 Claude의 성능이 떨어지지 않도록 유지 보수는 중요합니다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 2915290b-abf5-458e-ba25-b79005926e9d -->
+<details>
+<summary><strong>클로드 코드 한도가 왜 빨리 다는지, 이제 /usage에서 f만 누르면 바로 고쳐요.</strong></summary>
+
+Pro나 Max 플랜을 쓰다 보면 어느 MCP나 스킬이 토큰을 잡아먹는지 감으로 찾기 어렵거든요.  
+/usage를 열면 최근 사용량에서 10% 이상을 차지한 항목을 비율로 보여주고, 바로 아래 줄에 해결책까지 띄워줘요.
+
+■ /usage로 10초 만에 한도 새는 곳 막기
+
+1. /usage 입력 후 d(24시간)·w(7일) 키로 토큰 먹는 범인 찾기
+2. 하단에 'f to fix'가 뜨면 f 키 눌러 /effort 조정·CLAUDE.md 정리 바로 적용
+3. 세션 블록의 Prompt cache 줄에서 캐시가 살아있는지, 왜 깨졌는지 확인
+
+리모트 컨트롤이 켜져 있으면 f 단축키만 잠깐 잠겨요.  
+한도 아낀다고 매번 감으로 끄고 켜기 전에 /usage 한 번 열어보는 게 훨씬 덜 억울하죠.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: db4c0fe5-5170-43b5-a73e-7f43f33a68fd -->
+<details>
+<summary><strong>Claude를 쓰는 모든 사람은 1월 1일 전에 이걸 해야 합니다:</strong></summary>
+
+저처럼 게으르고, 병목 지점을 일일이 찾아다니지 않고도 느려 터진 앱을 100배 더 빠르게 만들고 싶다면, 그냥 Claude에 이 프롬프트를 넣어 보세요:
+
+```
+이걸 100배 더 빠르게 만들어. 
+새 브랜치에서 로컬로 작업해. 
+최대 50라운드까지 진행하고, 라운드마다 커밋해. 
+각 버전의 전체 실행 시간을 몇 번씩 측정해. 
+원본부터 시작해. 매 라운드마다 가장 느린 부분을 고쳐. 
+동작은 그대로인 채 가장 빠른 버전을 유지해. 
+성능 향상이 오차 범위 수준이면 멈춰.
+```
+
+우리 테스트에서는 300배 이상 빨라졌습니다: Opus 5.6으로 이 루프를 돌리니, 대시보드에서 전송 버튼을 누른 뒤 기다리던 시간이 최대 3초에서 0.01초 미만으로 줄었습니다.
 
 </details>
 

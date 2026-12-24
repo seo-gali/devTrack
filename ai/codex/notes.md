@@ -3,7 +3,7 @@
 # Codex
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **56**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **57**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · **Codex** · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1754,8 +1754,6 @@ AI가 알아서 코드 짜고 문서를 뽑아주는 시대에는 프롬프트 �
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 1dccfad2-54ef-4481-9edb-f0b7ce2edb0b -->
 <details>
 <summary><strong>Codex를 자주 쓰는 분들, 이 두 가지 정말 짜증 나는 문제를 겪어 본 적 있나요?</strong></summary>
@@ -1788,6 +1786,46 @@ AI가 알아서 코드 짜고 문서를 뽑아주는 시대에는 프롬프트 �
     ```
     
     Codex가 아예 인터넷에 연결되지 않는다면, 두 번째 프롬프트는 이 컴퓨터를 조작할 수 있는 다른 AI 코딩 어시스턴트에게 보내도 됩니다
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: ee93cf8b-abb1-4e0e-ab80-4659c8caa743 -->
+<details>
+<summary><strong>챗GPT 답변이 매번 아쉬웠다면 설정에 이 15줄부터 넣어보세요</strong></summary>
+
+한 번 넣어두면 질문할 때마다 길게 설명 안 해도 돼서 편해요
+
+📌 답변 방식
+1. 결론부터 말하고 근거는 뒤에 붙여줘
+2. 길어지면 요약 → 세부 내용 → 할 일 순서로 정리해줘
+3. 어려운 용어는 일반인도 알게 쉽게 풀어줘
+4. 새로운 개념은 실제 상황 예시로 보여줘
+5. 금액, 기간, 비율은 되도록 숫자로 말해줘
+
+📌 정확도
+6. 확실하지 않으면 사실과 추정을 구분해줘
+7. 가격, 정책, 뉴스는 최신 정보를 확인하고 답해줘
+8. 내 질문의 전제가 틀렸으면 그것부터 바로잡아줘
+9. 중요한 답변은 빠진 조건이나 계산 실수를 한 번 더 점검해줘
+
+📌 결정할 때
+10. 내 말에 무조건 맞장구치지 말고 허점을 짚어줘
+11. 중요한 결정은 반대 의견과 실패할 이유도 알려줘
+12. 선택지가 여러 개면 장단점을 비교하고 하나만 추천해줘
+
+📌 나한테 맞게
+13. 일반적인 정답보다 내 목표, 예산, 시간을 먼저 봐줘
+14. 정보가 부족하면 짐작하지 말고 나한테 먼저 물어봐줘
+15. 아이디어로 끝내지 말고 바로 할 수 있는 다음 행동까지 알려줘
+
+✅ 넣는 곳  
+챗GPT 설정 → 개인 맞춤 설정 → 맞춤형 지침
+
+15개가 많다 싶으면 1번, 6번, 10번만 먼저 넣어보세요  
+저는 이 세 개가 제일 쓸모 있어 보였어요
 
 </details>
 

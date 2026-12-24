@@ -3,7 +3,7 @@
 # LLM
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **30**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **31**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · **LLM** · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -981,8 +981,6 @@ AI를 길들이려고 시간을 쏟기 전에, 내 업무 기준을 문서 한 �
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 2f2668ad-d790-41cb-a38d-d7a0876a758b -->
 <details>
 <summary><strong>LLM이 만든 코드가 스파게티 코드가 되지 않게 하는 가장 간단한 방법은 </strong></summary>
@@ -991,6 +989,43 @@ AI를 길들이려고 시간을 쏟기 전에, 내 업무 기준을 문서 한 �
 그런 다음 의존성과 레이어 구조가 합리적으로 맞을 때까지 반복한다.
 
 <a href="../../assets/drafts/3ccbb8f2-5db6-42a8-887d-927817b4ac71.png"><img src="../../assets/drafts/3ccbb8f2-5db6-42a8-887d-927817b4ac71.png" alt="clip-20261223-211740-622.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 866a1ad3-3d95-42b8-bcce-8c2a06af63b3 -->
+<details>
+<summary><strong>LLM 최적화 개념 9가지</strong></summary>
+
+이 중 몇 가지라도 모른다면, 더 느린 AI에 최대 4배나 더 많은 돈을 내고 있는 겁니다.
+
+1. 메모리
+    - KV 캐시
+    모델은 이전 토큰에 대해 이미 수행한 계산을 저장해 두므로, 새 토큰마다 프롬프트 전체를 처음부터 다시 읽지 않습니다.
+    - PagedAttention
+    가능한 가장 긴 답변에 맞춰 거대한 메모리 블록 하나를 미리 확보하는 대신, 답변이 길어질수록 KV 캐시 메모리를 작은 페이지 단위로 할당합니다.
+    - 양자화
+    모델 가중치를 16비트에서 8비트 또는 4비트로 줄입니다. GPU 메모리가 훨씬 적게 필요하고 더 빠르게 실행되며, 작업 품질은 조금만 확인하면 됩니다.
+2. 속도
+    - FlashAttention
+    거대한 행렬을 이리저리 옮기는 대신, GPU의 가장 빠른 메모리 안에서 작은 타일 단위로 어텐션 계산을 수행합니다. 계산은 완전히 동일하지만 기다리는 시간은 훨씬 줄어듭니다.
+    - 투기적 디코딩
+    작고 빠른 모델이 앞으로 몇 개의 토큰을 예측하면, 큰 모델이 한 번의 패스로 모두 검증합니다. 큰 모델의 품질은 유지하면서 더 빨리 답을 얻습니다.
+    - 슬라이딩 윈도우 어텐션
+    각 토큰은 전체 이력이 아니라 고정된 수의 이전 토큰만 참조하므로, 입력이 길어져도 단어가 늘어날 때마다 속도가 느려지지 않습니다.
+- 확장성^
+    - 연속 배치
+    요청 하나가 끝나는 즉시 새 요청이 그 GPU 슬롯을 바로 차지합니다. 아무도 배치에서 가장 느린 응답을 기다릴 필요가 없습니다.
+    - 전문가 혼합(MoE)
+    모델을 더 작은 하위 네트워크로 나누고 토큰마다 그중 몇 개만 활성화하므로, 매 단계마다 나머지 모델은 유휴 상태로 남습니다.
+    - 텐서 병렬 처리
+    하나의 큰 모델을 여러 GPU에 나누어 배치해, 단일 GPU의 메모리가 부족할 때 여러 GPU가 각 층을 함께 계산하도록 합니다.
+
+vLLM과 SGLang 같은 엔진은 이 중 거의 모든 기능을 기본으로 제공합니다. 그래서 이런 개념을 알면 지연 시간이나 GPU 요금이 급증할 때 어떤 설정을 조정해야 하는지 알 수 있습니다.
+
+<a href="../../assets/drafts/44f20bbc-48a1-4617-84a5-f21335bc0086.gif"><img src="../../assets/drafts/44f20bbc-48a1-4617-84a5-f21335bc0086.gif" alt="tweet_2135793178758246724.gif" width="480"></a>
 
 </details>
 

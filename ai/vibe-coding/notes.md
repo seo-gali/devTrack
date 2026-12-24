@@ -3,7 +3,7 @@
 # 바이브코딩
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **166**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **170**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · **바이브코딩** · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5395,8 +5395,6 @@ AI로 앱을 만드는 건 쉽습니다.
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 286853ea-dbc7-46c8-82db-ec0ed8a0670a -->
 <details>
 <summary><strong>AI 코딩에서 무한 루프를 발견한 것 같아. 😂</strong></summary>
@@ -5414,6 +5412,67 @@ AI로 앱을 만드는 건 쉽습니다.
 가끔은 AI가 내가 프로젝트를 끝내도록 내버려 둘 날이 올까 싶어.
 
 예전에는 버그를 하나라도 남김없이 없애는 게 목표라고 생각했어. 이제는 적당히 괜찮은 수준에서 손 떼는 때를 아는 게 목표야.
+
+</details>
+
+---
+<!-- devtrack-draft-id: f4805a04-3e60-4812-b0da-51ad6f1895e6 -->
+<details>
+<summary><strong>AI한테 "예약 화면 만들어 줘" 하면 다 챙겨 줄 줄 알았죠?</strong></summary>
+
+부탁을 좁게 듣고 제일 작은 것만 만들 때가 있거든요.  
+사용자가 날짜를 안 고르고 누르면 어쩌죠?  
+근데 한 줄만 더하면 돼요. 뭘까요?  
+"빈칸으로 눌렀을 때 화면도 넣어 줘"  
+지금 만든 화면, 빈칸으로 눌러 봤어요?
+
+그래서 다 만들고 나면 아무것도 안 고르고 확인부터 눌러 보는 게 좋은 것 같아요.  
+만들어 달라고 할 때 "날짜 안 고르면 뭐라고 뜨게 할까?"도 같이 물어보면 좀 덜 놓치고요.
+
+</details>
+
+---
+<!-- devtrack-draft-id: c0018ca4-6ba5-412b-9796-5938896bb04a -->
+<details>
+<summary><strong>긴 회의록 붙이고 AI한테 물을 때 질문은 어디에 적으세요?</strong></summary>
+
+맨 위에 적으면 손해일 수 있거든요.  
+중요한 약속을 빼먹으면 어쩌죠?  
+근데 고치는 법은 쉬워요. 뭘까요?  
+글 먼저 붙이고 질문은 맨 밑에 적으세요.  
+클로드 회사 시험에선 답이 최대 30% 나아졌대요.  
+오늘은 질문을 밑으로 내려 보세요.
+
+</details>
+
+---
+<!-- devtrack-draft-id: fcf8da38-791a-413d-a08b-de767a6f89d3 -->
+<details>
+<summary><strong>AI한테 "짧게 써 줘"만 적으면 알아들을 줄 알았죠?</strong></summary>
+
+왜 짧아야 하는지는 모르거든요.  
+그러다 휴무 날짜까지 빼면 어쩌죠?  
+근데 한마디만 더하면 돼요. 뭘까요?  
+"가게 문에 붙일 거라 지나가며 읽어요"  
+클로드 회사도 이유를 같이 적으라고 해요.  
+방금 시킨 일, 이유도 적었나요?
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 27f680b5-dec3-4670-b5e3-1adfa23f8d5c -->
+<details>
+<summary><strong>ai로 개발을 하면, 그때 그때 새로운 로직의 코드를 많들기 때문에 비슷한 코드의 중복이 상당히 많이 발생하게 되고, </strong></summary>
+
+비슷한 로직이지만 데이터가 흐름이 특이한 상황에 들어가면 다른 결과를 만드는 원인이 되기도 합니다.
+
+중복을 제거할 것은
+
+- 비슷한 코드
+- 비슷한 테스트
+- 비슷한 기능
 
 </details>
 
