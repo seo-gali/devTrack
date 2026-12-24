@@ -3,7 +3,7 @@
 # Backend
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **104**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **102**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **백엔드** · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -2289,33 +2289,6 @@ GET 보기, POST 같은 메서드를 식당 주문에 빗댄 설명이 입문자
 
 ---
 
-<!-- devtrack-draft-id: ab8fd71e-3373-462b-a438-8c1d21386205 -->
-<details>
-<summary><strong>Node.js 24 업데이트 후 npm 의존성 동기화 및 GitHub 반영</strong></summary>
-
-```
-# 1. package-lock.json 의존성 정보 동기화
-npm install --package-lock-only --ignore-scripts
-
-# 2. 잠금 파일 기준 의존성 설치 및 검증
-npm ci --ignore-scripts
-
-# 3. 변경 파일 및 Git 상태 확인
-git diff -- package.json package-lock.json
-git status
-
-# 4. 변경된 잠금 파일 커밋
-git add package-lock.json
-git commit -m "fix: sync npm lockfile for Node.js 24"
-
-# 5. GitHub 원격 저장소에 반영
-git push origin main
-```
-
-</details>
-
----
-
 <!-- devtrack-draft-id: cfa14365-abb2-46d9-b68b-da2ca68240bd -->
 <details>
 <summary><strong>모든 백엔드 개발자가 배워야 할 상위 10가지:</strong></summary>
@@ -2335,35 +2308,6 @@ git push origin main
 
 ---
 
-
-<!-- devtrack-draft-id: 104dff81-9759-4d11-87e3-ccfffa4fc30f -->
-<details>
-<summary><strong>모든 개발자가 알아야 할 백엔드 개념</strong></summary>
-
-• 🌐 HTTP → 클라이언트와 서버 간 통신  
-• 🔗 API → 서로 다른 시스템 간 인터페이스  
-• 🔐 인증 → 당신은 누구인가요?  
-• 🛡️ 권한 부여 → 무엇에 접근할 수 있나요?  
-• 🧠 미들웨어 → 요청과 응답 사이의 로직  
-• 💾 캐싱 → 자주 사용되는 데이터 저장  
-• 📄 페이지네이션 → 대량 데이터를 청크 단위로 반환  
-• 🚦 속도 제한 → 요청 빈도 제어  
-• 📝 로깅 → 애플리케이션 이벤트 기록  
-• ❤️ 헬스 체크 → 서비스가 정상 작동하는지 확인  
-• 🔄 로드 밸런서 → 서버 간 트래픽 분산  
-• 📦 큐 → 작업을 비동기적으로 처리  
-• 🔁 재시도 → 실패한 작업을 다시 시도  
-• ⏱️ 타임아웃 → 너무 오래 걸리는 요청 중지  
-• 🔒 유효성 검사 → 입력값이 올바른지 확인  
-• 🗄️ 데이터베이스 인덱스 → 데이터 조회 속도 향상  
-• 🔗 데이터베이스 트랜잭션 → 관련 작업을 일관되게 유지  
-• 🧩 웹훅 → 이벤트에 대해 다른 시스템 알림  
-• 📡 WebSocket → 실시간 양방향 통신  
-• 🔍 모니터링 → 시스템 상태 및 성능 추적
-
-</details>
-
----
 
 <!-- devtrack-draft-id: 6376dee6-bcbc-42f4-b521-e44f6767e864 -->
 <details>

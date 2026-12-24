@@ -3,7 +3,7 @@
 # MCP&Skill
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **55**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **54**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · **MCP&Skill** · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -439,43 +439,6 @@ MCP 프로토콜은 에이전틱 AI가 제대로 작동하지 않을 때 만들�
 - 안을 비교하고 싶을 때 → `/arena`  
 - 양을 처리하고 싶을 때·진짜 best of n을 정하고 싶을 때 → `/swarm`  
 - 내놓기 전에 허점을 찾고 싶을 때 → `/interrogate`  
-
-</details>
-
----
-
-<!-- devtrack-draft-id: a6bb9f20-c146-4291-816f-2303f6c79905 -->
-<details>
-<summary><strong>GOOGLE이 CLAUDE에게 당신의 CHROME 열쇠를 줬습니다.</strong></summary>
-
-그리고 공식입니다. 바로 Chrome 팀에서 나온 겁니다.  
-
-이름은 Chrome DevTools MCP입니다.  
-
-AI를 연결하면 이제 이렇게 할 수 있습니다:  
-
-→ 웹사이트를 열고 스스로 탐색하기  
-→ 클릭하고 양식을 채우기  
-→ 화면 캡처하기  
-→ 콘솔 오류 읽기  
-→ 모든 네트워크 요청 보기  
-→ 당신의 웹사이트가 왜 느린지 알려주기  
-
-총 63개의 도구입니다.  
-
-이전에는: 오류를 복사해서 ChatGPT에 붙여넣고, 시도하고, 다시 복사하고...  
-
-이제는: "내 웹사이트가 왜 이렇게 오래 걸리는지 확인해 줘."  
-
-그러면 AI가 Chrome을 열고, 속도를 측정하고, 문제를 고쳐줍니다.  
-
-Claude, Cursor, Copilot, Gemini에서 작동합니다.  
-
-Claude Code에서는 명령어 2개로 설치할 수 있습니다.  
-
-나중에 볼 수 있도록 저장해 두세요.  
-
-https://github.com/ChromeDevTools/chrome-devtools-mcp  
 
 </details>
 

@@ -3,7 +3,7 @@
 ## 인프라 / 운영 / DevOps (실제 운영 환경 대응)
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **40**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **39**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [시스템 설계 / 아키텍처](../architecture/notes.md) · [성능 / 트러블슈팅 / 병목 분석](../performance/notes.md) · [데이터베이스 / 데이터 처리](../database/notes.md) · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · **인프라 / 운영 / DevOps** · [언어 / 런타임 / 기본 CS](../languages-cs/notes.md) · [메타 / 사고력 / 태도](../mindset/notes.md)
 <!-- /devtrack-header -->
@@ -65,35 +65,6 @@
     
     확장
     round-robin, least connections, IP hash 등이 사용됩니다.
-    ```
-    
-
-</details>
-
----
-
-
-<details>
-<summary><strong>4. [CORS] 프론트엔드는 <code>localhost:3000</code>에 있고 백엔드는 <code>localhost:8000</code>에 있습니다. 왜 CORS 오류가 발생하나요?</strong></summary>
-
-4. [CORS] 프론트엔드는 `localhost:3000`에 있고 백엔드는 `localhost:8000`에 있습니다. 왜 CORS 오류가 발생하나요?
-    
-    ```
-    CORS 오류가 여기서 발생하는 이유는 
-    브라우저가 동일 출처 정책(same origin policy) 하에서 
-    서로 다른 포트의 localhost를 별개의 출처로 취급하기 때문입니다. 
-    3000 포트의 프론트엔드가 8000 포트의 백엔드에 허가 없이 호출할 수 없습니다. 
-    백엔드 측에서 프론트엔드 URL이나 개발용으로 *로 설정한 
-    Access-Control-Allow-Origin 헤더를 추가하여 이를 수정하세요. 
-    필요에 따라 메서드와 헤더도 허용하세요.
-    
-    A. 서로 다른 origin이기 때문입니다.
-    
-    이유
-    포트가 다르면 동일 출처 정책에 의해 다른 origin으로 간주됩니다.
-    
-    확장
-    Access-Control-Allow-Origin 헤더 설정으로 해결합니다.
     ```
     
 

@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **119**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **118**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -92,25 +92,6 @@ https://www.logochakchak.site/
 6. [http://recent.design](http://recent.design/) — 오늘 출시된 최고의 것들, 매일 새로고침.
 7. [http://posts.design](http://posts.design/) — 한 곳에 모인 가장 날카로운 소셜 포스트 디자인.
 8. [http://navbar.gallery](http://navbar.gallery/) — 복사할 가치 있는 모든 네브바 패턴.
-
----
-
-
-</details>
-
----
-
-
-<details>
-<summary><strong>UI/UX 디자이너 여러분, AI 코딩을 위한 최고의 DESIGN.md 리소스 중 일부를 북마크해두셔야 할 것들입니다:</strong></summary>
-
-
-스타일 → [http://styles.refero.design](http://styles.refero.design/)  
-디자인 시스템 → [http://neuform.ai](http://neuform.ai/)  
-UI 컴포넌트 → [http://typeui.sh](http://typeui.sh/)  
-웹 디자인 → [http://aura.build](http://aura.build/)[디자인.md](http://xn--2z1bu26abc.md/) → [http://design-md.hyperbrowser.ai](http://design-md.hyperbrowser.ai/)  
-디자인 리소스 → [http://designmd.supply](http://designmd.supply/)  
-오픈 디자인 → [http://open-design.ai](http://open-design.ai/)[디자인.md](http://xn--2z1bu26abc.md/) → [http://designmd.me](http://designmd.me/)
 
 ---
 

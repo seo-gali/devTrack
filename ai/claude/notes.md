@@ -3,7 +3,7 @@
 # Claude
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **182**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **173**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · **Claude** · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -317,28 +317,6 @@ Claude Code가 적절한 상황에 규칙 파일을
 → "Concise" 모드를 선택하세요
 
 이 기능은 세션 동안 응답을 간결하게 유지하며, 설명은 요청할 때만 제공합니다.
-
----
-
-
-</details>
-
----
-
-
-<details>
-<summary><strong>Claude에서 토큰을 절약하는 팁: 30초도 안 걸리는 코드 설정 변경.</strong></summary>
-
-
-단 하나의 설정 옵션만 바꾸면 됩니다:
-
-```java
-→ "/config" 실행
-→ "Output" 검색
-→ "Concise" 모드 선택
-```
-
-응답을 훨씬 더 짧게 유지하며, 요청할 때만 세부 사항에 들어갑니다.
 
 ---
 
@@ -1098,22 +1076,6 @@ ANSI 색상 코드를 제외한 실제 표시 폭으로 정렬하고 한글 폭�
 
 
 <details>
-<summary><strong>Claude Coders: 이 Opus 5.5 지시 정리 프롬프트를 *지금* 실행하세요. <code>/claude-api prompt-audit</code></strong></summary>
-
-
-당신의 기술, [AGENTS.md](http://agents.md/), CLAUDE.md를 최적화하고 Opus 5.5를 제한하는 안티-패턴을 제거합니다.
-
-결과가 놀랍습니다. 가장 보람찬 5분이 될 거예요.
-
----
-
-
-</details>
-
----
-
-
-<details>
 <summary><strong>Claude에게 당신의 vibecoded 웹사이트를 수정해달라고 말할 20가지 사항.</strong></summary>
 
 
@@ -1298,30 +1260,6 @@ Claude Code 입력창에 이렇게 넣으시면 됩니다.
 위와 같이 claude.md뿐만 아니라 스킬, 에이전트, 커맨드에 적힌 지침, 옛날 경로, 모순된 지침 등 전체적으로 점검해줍니다!
 
 예전에 가져온 프롬프트를 계속 쓰고 계셨거나, 잘하라고 규칙을 계속 쌓아두셨다면.. 이번에 한 번 돌려보세요!!
-
----
-
-
-</details>
-
----
-
-
-<details>
-<summary><strong>Claude Coders: 지금 이 Opus 5.5 명령어를 실행하세요</strong></summary>
-
-
-```
-/insights
-```
-
-opus 5.5는 당신의 지난 200번 세션을 읽고 보고서를 작성해줍니다:
-
-→ 당신이 실제로 무엇에 몰두하고 있는지  
-→ 어디서 계속 막히고 있는지  
-→ 당신이 한 번도 건드려보지 않은 기능들
-
-또 다른 Claude Code 스레드를 읽기 전에 실행하세요:
 
 ---
 
@@ -1555,57 +1493,6 @@ Claude에게 메시지를 보낼 때마다, 그는 채팅의 처음부터 모든
 Pro나 Max 플랜을 쓰고 있다면, 한도에 도달하는 데도 훨씬 더 오래 걸려.
 
 다음 세션에 참고해둬 
-
-</details>
-
----
-
-<!-- devtrack-draft-id: 0c6b4202-e783-4f6b-ab4b-ae25f6a2575e -->
-<details>
-<summary><strong>statusline으로 깔--끔하게 확인해보세요!!</strong></summary>
-
-**1. 세션의 모델이 Opus인지, Sonnet인지 Haiku인지**
-
-**2. 5시간 리밋은 얼마나 남았는지**
-
-**3. 주간 리밋은 얼마나 남았는지** 
-
-**4. effort는 지금 어떤걸로 되었는지** 
-
-```
-🎨 statusline 디자인 공유드립니다.
-
-(댓글에 프롬프트 적어뒀고, 클로드코드에 그냥 복붙하시기만하면 클로드가 바로 만들어서 적용까지 해줍니다!)
-
-복붙해서 설정할 수 있는 statusline 프롬프트 5종 준비했습니다.
-
-statusline은 클로드코드 화면 아래에 붙는 상태 표시줄인데요.
-
-현재 모델, 컨텍스트 사용량, 사용 한도와 초기화까지 남은 시간 등…
-
---> 클코에서 작업할 때 유용한 정보를 화면 아래에 띄워줍니다.
-
-[1번 statusline]
-🌿 민트색 진행 막대가 들어간 미니멀 한 줄로 보이는 statusline입니다.
-
-[2번 statusline]
-🟪 파스텔 톤인 라벤더, 민트색을 하이라이트 블럭으로 나눠서 깔끔하게 보이는 statusline입니다.
-
-[3번 statusline]
-🌌 차분한 남색 구간이 하나의 띠처럼 이어지고 알록달록한 것보다 정돈된 스타일의 statusline입니다.
-
-[4번 statusline]
-🔵 5시간, 주간 사용량을 도트바로 나란히 정렬되어있고 얼마나 썼고 언제 초기화되는지 보기 좋은 statusline입니다.
-
-[5번 statusline]
-🍋 라임색 모델 배지에 시안, 보라색 게이지 그리고 컨텍스트와 한도 정보를 나눠 보여주는 가장 눈에 띄는 3줄로 구성된 statusline입니다.
-
---> 프롬프트는 댓글에 번호별로 달아두겠습니다.
-
-마음에 드는 번호의 프롬프트를 /statusline부터 통째로 복사해서 클로드 코드에 넣어보세요!
-```
-
-<a href="../../assets/drafts/e318aa4a-c849-4cf4-8f90-10da81ebf257.jpg"><img src="../../assets/drafts/e318aa4a-c849-4cf4-8f90-10da81ebf257.jpg" alt="HUHY--EbAAAuddo.jpg" width="600"></a>
 
 </details>
 
@@ -2485,30 +2372,6 @@ https://github.com/anthropics/claude-code/releases/tag/v2.1.317
 
 ---
 
-<!-- devtrack-draft-id: 0eea4630-2c3d-4065-8400-96b0aaefdd4d -->
-<details>
-<summary><strong>Claude Code에서 가장 짜증 나는 일: 같은 프로젝트인데, 밟았던 함정 다음번에도 다시 밟아야 함.</strong></summary>
-
-Anthropic에서 공식 플러그인 claude-md-management를 출시했는데, 프로젝트 메모리 CLAUDE.md를 전담 관리하는 거야.  
-
-주로 두 가지 문제를 해결함:  
-CLAUDE.md를 자동으로 검토해서, 오래된 거나 누락된 프로젝트 규칙을 찾아냄  
-현재 세션에서 유효한 경험을 추출함. 디버깅 방법, 자주 쓰는 명령어, 코드 규범 포함  
-수정 제안을 생성해서, 확인 후 파일에 기록함  
-
-설치: /plugin install claude-md-management@claude-plugins-official  
-
-세션 끝난 후 실행: /revise-claude-md  
-
-내 생각엔 이게 맹목적으로 컨텍스트를 늘리는 것보다 더 실용적일 것 같아. 하지만 문제는: 프로젝트 경험이 쌓일수록 CLAUDE.md가 점점 더 비대해져서, 오히려 Agent 효율에 악영향을 미칠까?  
-
-GitHub: https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-md-management  
-
-
-</details>
-
----
-
 <!-- devtrack-draft-id: 16fe8316-6740-43f7-98b6-0140d3b4f066 -->
 <details>
 <summary><strong>Claude Code에서 '/insights' 명령어를 사용해보세요.</strong></summary>
@@ -2754,30 +2617,6 @@ UI에서 데이터베이스까지 데이터가 어떻게 흐르는지,
 
 ---
 
-<!-- devtrack-draft-id: 235b7515-89a3-434f-9f5f-a193f5a41af9 -->
-<details>
-<summary><strong>Claude Code 쓸 때 혼자 다 시키지 말고, '지휘자(Fable 5.2) + 일꾼(Opus 5.5)'으로 역할 나누면 작업 효율이 확 달라집니다.</strong></summary>
-
-설정 딱 3단계면 끝납니다.  
-
-1️⃣ 메인 모델 지정  
-Claude Code에서 `/model fable` 입력 → 지휘자를 Fable 5.2로 설정  
-
-2️⃣ 일꾼 에이전트 분리 (`.claude/agents/worker.md`)  
-파일 상단에 `model: opus` 명시  
-(이걸 안 적으면 일꾼도 메인과 같은 Fable로 돌아갑니다)  
-
-3️⃣ 작업 분배 프롬프트  
-"너는 지휘자야. 계획·설계만 하고 구현은 Opus 일꾼한테 맡겨. 보고 올라오면 확인하고 내 결정 필요할 때만 멈춰."  
-
-작은 수정은 메인 대화에서 바로 치고, 큰 작업만 일꾼에게 쪼개 넘기는 게 속도·한도 면에서 제일 깔끔합니다.  
-
-<a href="../../assets/drafts/4a5aa562-b584-49f7-8d73-2e528a1aa3cb.png"><img src="../../assets/drafts/4a5aa562-b584-49f7-8d73-2e528a1aa3cb.png" alt="image.png" width="600"></a>
-
-</details>
-
----
-
 <!-- devtrack-draft-id: 20f9d96d-9e7e-4277-8b5b-5ffd2091460f -->
 <details>
 <summary><strong>Fable 5.2를 지휘자로, Opus 5.5를 일꾼으로 쓰는 설정은 세 단계면 됩니다.</strong></summary>
@@ -2843,26 +2682,6 @@ advisor fable
 
 끄고 싶을 때는:  
 /advisor off  
-
-</details>
-
----
-
-<!-- devtrack-draft-id: 174a34e6-e98e-4a71-8b4b-cd65bdf73d0c -->
-<details>
-<summary><strong>Claude Code 작업의 모든 단계에서 가장 비싸고 강력한 모델을 사용할 필요는 없습니다!</strong></summary>
-
-Fable 5.2를 중요한 결정과 민감한 상황에 대한 조언자로만 활용할 수 있습니다.  
-
-예를 들어, 이 세 가지 상황에서:  
-
-- 코딩을 시작하기 전에: 기술적 접근 방식과 제안된 아키텍처를 검토하도록 요청하세요.  
-- 반복적인 오류가 발생할 때: 여러 번 문제를 겪을 때, 경로를 수정하도록 도움을 받으세요.  
-- 작업을 마무리하기 전에: 프로젝트의 민감한 부분을 검토하여 잠재적 결함을 식별하도록 하세요.  
-
-이 설정으로 주요 모델이 일상적인 작업과 실행을 담당하고, Fable은 전문적인 조언과 검토가 필요할 때만 개입합니다.  
-
-이렇게 하면 더 강력한 모델을 지속적으로 사용하지 않고도 중요한 결정에서 그 능력을 활용할 수 있습니다.  
 
 </details>
 
@@ -4483,19 +4302,6 @@ https://code.claude.com/docs/en/mcp
 </details>
 
 ---
-<!-- devtrack-draft-id: 72e9cba5-a3f3-414f-bf44-1b7d7e8906d5 -->
-<details>
-<summary><strong>이 스킬을 Claude에 복사해서 하네스 안티패턴을 스캔하세요:</strong></summary>
-
-```markdown
-/claude-api harness-audit
-```
-
-Claude의 성능을 제한할 수 있는 에이전트 하네스의 흔한 안티패턴을 다룹니다.
-
-</details>
-
----
 <!-- devtrack-draft-id: d46785c3-e04a-460b-9f03-d0b59af84886 -->
 <details>
 <summary><strong>Anthropic이 방금 당신의 프롬프트가 돈을 낭비하고 있다는 걸 증명했다.</strong></summary>
@@ -4575,19 +4381,6 @@ haiku 서브에이전트로 파일을 읽고 각 섹션에 태그를 달아: 매
 `/claude-api prompt-audit`: 프롬프트나 CLAUDE.md 등을 점검
 
 `/claude-api harness-audi`t: 하네스 코드 전체를 점검
-
-</details>
-
----
-<!-- devtrack-draft-id: feef6e4c-ba3b-43d3-bd74-4560e99d0f72 -->
-<details>
-<summary><strong>Claude Code에서 자동 모드를 올바르게 설정하려면 `/auto-mode-setup`을 실행할 것을 강력히 권장합니다</strong></summary>
-
-이 명령어는:
-- 프로젝트와 최근 세션을 분석합니다
-- 신뢰할 수 있는 서비스, 저장소, 인프라를 식별합니다
-- 맞춤형 보안 규칙을 제안합니다
-- 변경 사항을 적용하기 전에 검토하고 승인할 수 있게 해줍니다
 
 </details>
 

@@ -3,7 +3,7 @@
 # Jev
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **27**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **26**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · **Jev** · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -137,24 +137,6 @@ review()\
 중요한 건 속도야, 속도가 필요 없으면 LLM으로도 할 수 있으니까
 
 ---
-
-
-</details>
-
----
-
-
-<details>
-<summary><strong>Jev 사용 방법:</strong></summary>
-
-
-1. 공식 사이트에서 waitlist 가입 신청, 기본적으로 신청 당일에 승인됨.  
-🔗：[https://typesafe.ai](https://typesafe.ai/)
-2. Codex에게 말하기: npx skills add typesafe-ai/skills –skill typesafe-ai 설치.
-3. 대시보드로 돌아가서 API Key 생성.
-4. prompt에서 “use the TypeSafe skill”이라고 한 문장 말하기.
-
-테스트해봤는데, Jev는 정말 빠름! 현재 멀티모달만 지원하지만, 이미 많은 기존 시나리오가 다시 활성화될 거라는 느낌이 듦!!!
 
 
 </details>

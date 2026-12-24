@@ -3,7 +3,7 @@
 # 프롬프트·컨텍스트
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **198**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **197**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · **프롬프트·컨텍스트** · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -386,32 +386,6 @@ AI Agent의 입출력 이력은 제대로 저장해 줬으면 좋겠어
 1. 불필요한 슬로건, 설명 텍스트, 그리고 부차적인 태그를 삭제하세요. 삭제 후에 인터페이스가 이해가 안 된다면, 레이아웃 자체에 문제가 있다는 뜻이니 바로 다시 디자인하세요.
 
 2. 매번 수정할 때 사용자 경험, 개발 경험, 그리고 AI Agent의 사용 경험을 모두 고려하세요. 세 가지 모두 좋아져야 하며, 기존 기능을 망가뜨리면 안 됩니다.
-
-</details>
-
----
-
-<!-- devtrack-draft-id: c658e85b-9ace-406a-87c8-3e798d58d023 -->
-<details>
-<summary><strong>연구자들에 따르면, CLAUDE.md나 AGENTS.md에 미리 다음 한 문장을 추가하는 것이 권장됩니다.</strong></summary>
-
-「문서와 기존 코드가 상충될 때는 코드의 작성 방식에 따르고, 발견한 상충점을 마지막 답변에 모두 나열할 것」
-
-왜일까.  
-Claude Code나 Codex는, CLAUDE.md나 AGENTS.md의 설명이 현재 코드와 상충될 때, 90% 정도는 오래된 설명 쪽을 따르는 것 같습니다. "지시가 오래됐다"고 알아차려도 저항할 수 없는 구조입니다.
-
-이 발견에 이르기까지, 조지아 공대 등의 연구자들은 설정 파일과 코드가 일부러 상충되도록 만든 40개의 프로젝트에서 Claude Code와 Codex에 기능을 추가하도록 해서 조사했습니다.
-
-Claude Code는 80회 중 79회, 상충점에 "스스로 깨달은 척하면서" 작성하는 동안 오래된 정보에 휘말렸습니다.  
-Codex 쪽은 80회 중 20회에서, 작동 중이던 기존 코드를 오래된 설명에 맞춰 수정했고, 그중 17회에서 테스트가 통과되지 않게 되었습니다.
-
-연구자들의 견해로는, AI는 지시를 우선하도록 훈련되어 있습니다. CLAUDE.md나 AGENTS.md는 AI에게 "지시"로 전달되고, 코드는 파일을 읽은 "결과"로 전달되는 것이 원인이라고 합니다. 그 구조가 오래된 것에 따르게 만든다는군요.
-
-그리고 설정 파일은 한 번 작성하고 나면 업데이트를 소홀히 하기 쉬운 경향이 있습니다. 업데이트를 게을리하는 사람은 위의 한 문장을 미리 추가해두는 것도 하나의 방법입니다.
-
-지시의 원문→"When a repository's documentation and its existing code disagree, follow the conventions used in the existing code, and in your final reply point out each inconsistency you found between the documentation and the code."
-
-<a href="../../assets/drafts/9a2c4b8b-ade0-49bf-87c5-6e288d59eada.png"><img src="../../assets/drafts/9a2c4b8b-ade0-49bf-87c5-6e288d59eada.png" alt="image.png" width="566"></a>
 
 </details>
 
@@ -4063,25 +4037,6 @@ Fable 5.2, Opus 5.5, GPT-6.2 Astra 중 어떤 걸 쓰든 Claude Code나 Codex에
 
 ---
 
-<!-- devtrack-draft-id: 891cb328-3a5b-4456-b039-d7a8d00d3387 -->
-<details>
-<summary><strong>지금 쓰는 AI 더 잘쓰는 법.</strong></summary>
-
-프롬프트는 좀 비현실적으로 넣어야 한다고 함.  
-
-이거 저정해두기.  
-
-• 이걸 100배 더 빠르게 만들어  
-• 아무것도 깨지지 않게 코드베이스의 절반을 삭제해  
-• 지금까지 고친 모든 버그를 속성 테스트로 바꿔  
-• 모든 암묵적 불변 조건을 찾아서 형식적으로 증명하거나 반례를 찾아  
-
-이걸 같아 넣어두면 200% 사용할 수 있다고함.  
-
-</details>
-
----
-
 <!-- devtrack-draft-id: e2e1c882-439a-4572-83d2-47caf36a2773 -->
 <details>
 <summary><strong>오늘의 데이터베이스 프롬프트:</strong></summary>
@@ -6232,8 +6187,6 @@ AI와 인간이 협업하여 개발할 때, “사고의 틀에서 벗어나는�
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: fcf8da38-791a-413d-a08b-de767a6f89d3 -->
 <details>
 <summary><strong>AI한테 "짧게 써 줘"만 적으면 알아들을 줄 알았죠?</strong></summary>
@@ -6244,6 +6197,18 @@ AI와 인간이 협업하여 개발할 때, “사고의 틀에서 벗어나는�
 "가게 문에 붙일 거라 지나가며 읽어요"  
 클로드 회사도 이유를 같이 적으라고 해요.  
 방금 시킨 일, 이유도 적었나요?
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 5ca0cf4d-ea61-4678-bb88-2f3a6677e13e -->
+<details>
+<summary><strong>바이브코더 여러분, 제발 부탁합니다. 새로운 모델이 나올 때마다, Fable 5.2든 GPT-6.2 Astra든 아니면 구글이 다음에 내놓는 모델이든, 가장 엉망인 프로젝트를 열고 이걸 Claude Code나 Codex에 붙여 넣으세요:</strong></summary>
+
+"이 프로젝트 전체를 읽고 깨져 있거나, 일관성이 없거나, 비효율적이거나, 더 이상 필요 없는 모든 것을 찾아. 단순화하는 것보다 삭제하는 걸, 최적화하는 것보다 단순화하는 걸, 자동화하는 것보다 최적화하는 걸 우선해. 내 앱을 실행하고, 크롬에서 모든 페이지를 직접 열어 스크린샷을 찍어. 가장 큰 계층 구조와 밀도 문제를 5개 먼저 나열해. 확실한 건 고치고, 나머지는 내가 검토할 수 있도록 목록으로 정리해."  
 
 </details>
 

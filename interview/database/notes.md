@@ -3,7 +3,7 @@
 ## 데이터베이스 / 데이터 처리 (데이터 구조, 처리 전략)
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **30**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **28**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [시스템 설계 / 아키텍처](../architecture/notes.md) · [성능 / 트러블슈팅 / 병목 분석](../performance/notes.md) · **데이터베이스 / 데이터 처리** · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · [인프라 / 운영 / DevOps](../infrastructure/notes.md) · [언어 / 런타임 / 기본 CS](../languages-cs/notes.md) · [메타 / 사고력 / 태도](../mindset/notes.md)
 <!-- /devtrack-header -->
@@ -608,34 +608,6 @@
 
 
 <details>
-<summary><strong>25. [도커 데이터 휘발성 결함] 당신은 Docker에서 Redis를 실행합니다. <code>docker compose down</code>, <code>docker compose up</code> 모든 캐시 데이터가 사라지고 세션 저장소가 지워져 사용자들이 로그아웃되었습니다. 뭐를 잊어버렸나요?</strong></summary>
-
-25. [도커 데이터 휘발성 결함] 당신은 Docker에서 Redis를 실행합니다. `docker compose down`, `docker compose up` 모든 캐시 데이터가 사라지고 세션 저장소가 지워져 사용자들이 로그아웃되었습니다. 뭐를 잊어버렸나요?
-    
-    ```json
-    볼륨 마운트 없음 = 영속성 없음.  
-    컨테이너 사라짐 -> Redis 데이터 사라짐 -> 모두 로그아웃.
-    
-    A. 컨테이너 내부 데이터 레이어를 호스트 장치에 영구 보존하기 위한 
-    볼륨 마운트(Volume Mount) 설정을 누락했습니다.
-    
-    이유
-    Docker 컨테이너의 기본 파일 시스템은 격리되어 있으며 일시적(Ephemeral)인 생명주기를 가집니다. 
-    볼륨을 명시적으로 연결하지 않으면, `down` 명령으로 컨테이너가 파괴될 때 Redis가 디스크에 기록했던 
-    모든 영속성 데이터(RDB/AOF 파일)가 함께 소멸하여 새로 구동 시 빈 메모리 상태로 시작되기 때문입니다.
-    
-    확장
-    호스트의 디렉토리 또는 명명된 볼륨(Named Volume)을 컨테이너의 Redis 데이터 디렉토리(`/data`)에 
-    매핑하여 컨테이너의 생성/파괴와 무관하게 데이터의 영속성(Persistence)을 강제해야 합니다.
-    ```
-    
-
-</details>
-
----
-
-
-<details>
 <summary><strong>26. [식별자 설계 전략] 두 명의 백엔드 엔지니어가 사용자 ID를 저장했습니다. 디자인 A — INT AUTO_INCREMENT / 디자인 B — UUID. 앱은 전 세계적으로 확장될 것으로 예상됩니다. 어느 것을 선택하시겠습니까?</strong></summary>
 
 26. [식별자 설계 전략] 두 명의 백엔드 엔지니어가 사용자 ID를 저장했습니다. 디자인 A — INT AUTO_INCREMENT / 디자인 B — UUID. 앱은 전 세계적으로 확장될 것으로 예상됩니다. 어느 것을 선택하시겠습니까?
@@ -791,33 +763,6 @@
     찾아야 하므로, 인덱스의 검색 효율성이 극도로 떨어져 인덱스 풀 스캔이나 
     비효율적인 파일 정렬이 발생하게 됩니다. 
     (동등 조건은 앞쪽에, 범위/정렬 조건은 뒤쪽에 배치하는 것이 인덱스 설계의 기본 원칙입니다.)
-    ```
-    
-
-</details>
-
----
-
-
-<details>
-<summary><strong>31. [글로벌 식별자 선택 전략] 두 명의 백엔드 엔지니어가 사용자 ID를 저장했습니다. 디자인 A : INT AUTO INCREMENT. 디자인 B : UUID. 이 앱은 전 세계적으로 확장될 것으로 예상됩니다. 어느 쪽을 선택하시겠어요?</strong></summary>
-
-31. [글로벌 식별자 선택 전략] 두 명의 백엔드 엔지니어가 사용자 ID를 저장했습니다. 디자인 A : INT AUTO INCREMENT. 디자인 B : UUID. 이 앱은 전 세계적으로 확장될 것으로 예상됩니다. 어느 쪽을 선택하시겠어요?
-    
-    ```
-    UUID는 조정 없이 전역적으로 고유하며, 순차적 누수가 없고, 샤딩이 깨지지 않습니다.
-    
-    A. 전 세계적인 글로벌 확장(Scale-out)을 고려하여 디자인 B(UUID)를 선택합니다.
-    
-    이유
-    여러 국가와 리전에 걸쳐 데이터베이스가 샤딩(Sharding)되는 환경에서 INT AUTO INCREMENT를 사용하면 
-    각 노드가 동일한 번호를 생성하여 충돌이 발생합니다. 반면 UUID는 중앙 서버의 발급 조율 없이도 
-    로컬에서 충돌 확률이 0에 수렴하는 전역 고유 식별자를 즉시 생성할 수 있어 분산 시스템에 완벽히 적합하기 때문입니다.
-    
-    확장
-    단, 순수 UUID v4는 무작위성 때문에 B-Tree 인덱스에 삽입될 때 디스크 단편화(Page Split)를 일으켜 
-    성능이 크게 저하됩니다. 따라서 글로벌 확장이 필요하다면 시간 순 정렬이 가능한 UUID v7 이나 
-    트위터의 Snowflake, ULID 같은 순차적 고유 식별자 방식을 채택하는 것이 현대적인 모범 사례입니다.
     ```
     
 

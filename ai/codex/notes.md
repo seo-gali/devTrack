@@ -3,7 +3,7 @@
 # Codex
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **59**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **58**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · **Codex** · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1667,19 +1667,6 @@ AI에게 자기 작업 환경을 한번 싹 정리해 달라고 하는 거에요
 🤖 Dots: 급하지 않은 일, 장기 프로젝트, 반복 작업은 백그라운드에서 계속 처리하도록 맡기세요.
 
 이렇게 조합해서 사용하면 일상에서 필요한 대부분의 요구를 충족할 수 있습니다.
-
-</details>
-
----
-<!-- devtrack-draft-id: 9e4e6be5-f986-4c4c-9e11-90e12af9861c -->
-<details>
-<summary><strong>많은 개발자가 Codex에 GPT-6.3 Astra를 연결해 긴 작업을 돌릴 때, </strong></summary>
-
-중간에 끼어들어 “지금 어디까지 했어?”라고 묻는 버릇이 있는데, 사실 이게 가장 성과를 망치는 나쁜 습관이다.
-
-이런 진행 상황 확인 말을 메인 대화 흐름에 집어넣는 순간, 원래 깔끔하던 컨텍스트가 순식간에 엉뚱한 방향으로 끌려가고, 이후 추론은 더 쉽게 빗나가고 같은 곳을 맴돌게 된다.
-
-올바른 방법은 `/btw`나 `/side`를 바로 치는 것이다. 그러면 현재 작업 맥락을 자동으로 이어받아 별도의 격리된 사이드 창을 열어 답해 주며, 메인 대화 기록을 전혀 오염시키지 않는다. 거의 400개의 북마크를 받은 이 작은 생존 습관 하나.
 
 </details>
 

@@ -3,7 +3,7 @@
 # CI/CD
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **35**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **34**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../../infrastructure/notes.md) · [클라우드](../../infrastructure/cloud/notes.md) · [Kubernetes](../../infrastructure/kubernetes/notes.md) · [Docker](../../infrastructure/docker/notes.md) · [리눅스](../../infrastructure/linux/notes.md) · [데브옵스](../notes.md) · **CI/CD** · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -123,62 +123,6 @@ hotfix → 프로덕션 빠르게 수정
 ‣ Monitoring (production visibility)
 
 <a href="../../assets/ci-cd/image-021.png"><img src="../../assets/ci-cd/image-021.png" alt="image.png" width="600"></a>
-
----
-
-
-</details>
-
----
-
-
-<details>
-<summary><strong>🧠 Git 기술 - 난이도 분해 🔥</strong></summary>
-
-
-➕ git add -> 🟢 쉬움
-
-💾 git commit -> 🟢 쉬움
-
-📥 git pull -> 🟢 쉬움 (⚠️ 숨겨진 복잡성)
-
-📤 git push -> 🟢 쉬움
-
-📦 git clone -> 🟢 쉬움
-
-🌿 브랜칭 -> 🟡 쉬움–중간
-
-🔀 병합 -> 🟡 쉬움–중간
-
-🧾 git log -> 🟢–🟡 쉬움–중간
-
-🔄 git stash -> 🟡 쉬움–중간
-
-🔗 리모트 (origin/upstream) -> 🟡 쉬움–중간
-
-⚔️ 병합 충돌 -> 🟠 중간
-
-🧠 리베이스 -> 🟠 중간
-
-🔍 bisect -> 🟠 중간
-
-🧹 cherry-pick -> 🟠 중간
-
-🧱 reset -> 🟠 중간
-
-🪄 revert -> 🟠 중간
-
-🔍 reflog -> 🟠 중간
-
-🔒 훅 -> 🔴 어려움
-
-🧬 서브모듈 -> 🔴 어려움
-
-🧬 인터랙티브 리베이스 -> 🔴 어려움
-
-🧠 히스토리 디버깅 -> 🟣 매우 어려움
-
-⚙️ 리포지토리 전략 (모노 vs 멀티) -> ☠️ 극한
 
 ---
 

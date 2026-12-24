@@ -3,7 +3,7 @@
 # 데이터베이스
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **71**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **69**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · **데이터베이스** · [Redis](redis/notes.md) · [Kafka](kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -255,24 +255,6 @@ DB에는 최소한 SQL/테이블 설계/데이터 마이그레이션/튜닝의 4
 좋은 시스템 설계는 데이터 문제를 적합한 도구에 맞추는 것으로 시작합니다.
 
 <a href="../assets/database/image-080.png"><img src="../assets/database/image-080.png" alt="image.png" width="600"></a>
-
-
-</details>
-
----
-
-
-<details>
-<summary><strong>2026년 PostgreSQL 인터뷰의 90%는 이 7가지 포인트로 귀결됩니다:</strong></summary>
-
-
-1. 인덱스: btree vs GIN/GiST, 복합 순서, 그리고 왜 쿼리가 여전히 순차 스캔을 하는지.
-2. EXPLAIN (ANALYZE, BUFFERS): 계획 읽기, 나쁜 노드 찾기, 추측 대신 그걸 고치기.
-3. MVCC + vacuum: 죽은 튜플, autovacuum 조절, 그리고 팽창이 어떻게 랜덤 지연으로 나타나는지.
-4. 락: 행 vs 테이블 락, 락 대기열, 그리고 pg_locks/pg_stat_activity로 블로킹 디버깅.
-5. 격리 수준: READ COMMITTED vs REPEATABLE READ, 어떤 이상을 수용할지, SERIALIZABLE이 언제 해로운지.
-6. WAL + 복제: 체크포인트, 스트리밍 복제본, 지연, 그리고 무엇이 페일오버를 망치는지 (동기 vs 비동기).
-7. 스키마 설계: 제약 조건, FK 트레이드오프, 파티셔닝, 그리고 언제 비정규화가 영리한 쿼리를 이기는지.
 
 
 </details>
@@ -1165,36 +1147,6 @@ AI한테 내 데이터를 맡긴다는 게 솔직히 무서웠는데, 이 도구
 
 Rails 방식이라면 매번 on user.id = foo.user_id 같은 걸 써야 하니까.  
 
-
-</details>
-
----
-
-<!-- devtrack-draft-id: 3fd6760c-87a2-43e8-89fc-8b8c62da030d -->
-<details>
-<summary><strong>요즘 Claude Code로 DB까지 설계하시는 분들 많으시죠?</strong></summary>
-
-저도 여러 앱을 만들다 보니 DB 설계가 은근히 신경 쓰입니다. 코드는 다시 짜면 되는데 DB는 운영하다 구조를 바꾸려면 일이 꽤 커지거든요.  
-
-Claude Code용 Database Architect 에이전트가 공개됐네요.  
-
-단순히 SQL만 짜주는 게 아니라  
-
-1. 테이블 구조, PK/FK, 인덱스 설계  
-2. PostgreSQL, MySQL, MongoDB 등 DB 선택  
-3. 멀티테넌시, RLS 등 데이터 격리 설계  
-4. 쿼리 성능과 확장성 검토  
-5. 마이그레이션과 롤백 계획  
-
-설치는 쉬워요 터미널에서 한 줄이면 됩니다. (요즘 대부분이 이렇긴 하지만 ㅎ)  
-
-npx claude-code-templates@latest --agent database/database-architect  
-
-설치 후 Claude Code에서 이렇게 요청하면 됩니다.  
-
-"database-architect 에이전트로 현재 DB 구조를 분석하고, 테이블 관계와 인덱스, 성능 개선안을 검토해 줘. 변경은 하지 말고 설계안부터 보여줘."  
-
-운영 중인 DB라면 바로 수정하지 말고 검토부터 시키는 게 좋겠죠.  
 
 </details>
 

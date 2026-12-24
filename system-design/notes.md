@@ -3,7 +3,7 @@
 # 시스템 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **52**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **51**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · **시스템 디자인** · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1000,23 +1000,6 @@ GitHub가 플랫폼을 어떻게 구축하고 스케일링하는지
 - KISS → 단순함이 최고다
 - YAGNI → 지금 필요 없는 기능은 만들지 않는다
 - 느슨한 결합 → 다른 부분에 미치는 영향을 최소화하는 설계
-
-</details>
-
----
-
-<!-- devtrack-draft-id: 207f04c6-4c63-44a3-8ca0-3de18f897762 -->
-<details>
-<summary><strong>6줄로 본 시스템 설계:</strong></summary>
-
-느린 읽기 → 캐시 추가  
-느린 쓰기 → 큐 추가  
-트래픽 과다 → 로드 밸런서  
-DB 부하 → 읽기 복제본  
-파일 → 오브젝트 스토리지 + CDN  
-모든 게 고장 → 재시도, 타임아웃, 로그
-
-여기서 시작하세요. 나머지는 세부 사항입니다.
 
 </details>
 

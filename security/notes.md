@@ -3,7 +3,7 @@
 # 보안
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **101**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **100**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · **보안** · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -332,22 +332,6 @@ https://github.com/RationalEyes/claude-skills-security-guide
 
 https://github.com/efij/awesome-claude-code-security  
 특징은 Claude Code의 공격과 방어 자료, 점검 도구, 관리 기준을 한곳에 모은 목록이고, 도구 하나를 고르기 전에 지도부터 보라는 게 인사이트이며, 뭘 먼저 써야 할지 막막할 때 맞아요.
-
-</details>
-
----
-
-<!-- devtrack-draft-id: f9e96173-868c-408e-bafc-02d87ab2b7e1 -->
-<details>
-<summary><strong>카페 wi-fi 는 방화벽을 카페에 설치 안해두면 위험하겠다 생각이 든게</strong></summary>
-
-지금은 없어진 집근처 카x베네 wi-fi 라우터가 악성코드 감염되어 있어서
-
-비보안(http) 통신은 중간에서 가로채 도박 사이트 배너 띄우고 그랬음.
-
-보안(https) 통신은 문제가 없었음.
-
-그래서 https가 왜 중요한지 그때 다시 상기시켜줬지
 
 </details>
 
