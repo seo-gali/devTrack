@@ -3,7 +3,7 @@
 ## 시스템 설계 / 아키텍처 (분산 구조, 확장성, 설계 선택 판단)
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **64**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **65**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **시스템 설계 / 아키텍처** · [성능 / 트러블슈팅 / 병목 분석](../performance/notes.md) · [데이터베이스 / 데이터 처리](../database/notes.md) · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · [인프라 / 운영 / DevOps](../infrastructure/notes.md) · [언어 / 런타임 / 기본 CS](../languages-cs/notes.md) · [메타 / 사고력 / 태도](../mindset/notes.md)
 <!-- /devtrack-header -->
@@ -1812,8 +1812,6 @@ D) AWS SQS (관리형, 서버리스)
 ---
 
 
-<a name="devtrack-latest"></a>
-
 <details>
 <summary><strong>65. [REST API 채택의 적기] 지금 알고 있는 모든 것을 알면서도 오늘날 언제 REST를 선택하시겠어요?</strong></summary>
 
@@ -1841,7 +1839,25 @@ D) AWS SQS (관리형, 서버리스)
 
 ---
 
+<a name="devtrack-latest"></a>
 
+<details>
+<summary><strong>2. 당신은 실시간 채팅 앱을 만들어야 합니다. 어떤 스택을 선택하시겠어요?</strong></summary>
+
+2. 당신은 실시간 채팅 앱을 만들어야 합니다. 어떤 스택을 선택하시겠어요?
+    1. Node.js + WebSockets
+    2. Go + WebSockets
+    3. Elixir + Phoenix
+    4. Python + FastAPI
+    
+    ```markdown
+    1 or 2
+    ```
+    
+
+</details>
+
+---
 
 <!-- devtrack-footer -->
 [↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인터뷰 목차](../README.md)　|　[다음 · 성능 / 트러블슈팅 / 병목 분석 →](../performance/notes.md)

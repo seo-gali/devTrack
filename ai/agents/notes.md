@@ -3,7 +3,7 @@
 # AI 에이전트
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **150**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **151**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · **AI 에이전트** · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -4880,8 +4880,6 @@ https://github.com/microsoft/TokenEconomizer
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: f0a0120d-bda4-46e4-be28-af5f2f6587a8 -->
 <details>
 <summary><strong>AI한테 회사 계정 통째로 여는 건 진짜 생각해봐야 함</strong></summary>
@@ -4950,6 +4948,19 @@ AI 도입하면서 다들 여기서 막히고 있다는 얘기 같음
 회사에서 AI 연결해보려는 형들은 계정 전체 말고 폴더·저장소 하나만 열어서 시작해보셈
 
 <a href="../../assets/drafts/3c18bb56-3b35-4624-bf5a-bdf5c891e48c.png"><img src="../../assets/drafts/3c18bb56-3b35-4624-bf5a-bdf5c891e48c.png" alt="image.png" width="600"></a>
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 438ca16b-b0fc-4400-9c6b-cf2a90b770a4 -->
+<details>
+<summary><strong>에이전트 여러 개 쓰면 제일 먼저 필요한 건 일하는 에이전트가 아니라 관리하는 에이전트임</strong></summary>
+
+프로젝트마다 에이전트 만들어 놓으면 걔들이 어떻게 돌아가는지 내가 확인할 길이 있어야 함  
+결과만 받아보면 어디서 틀렸는지 모름  
 
 </details>
 

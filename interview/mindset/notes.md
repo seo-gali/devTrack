@@ -3,7 +3,7 @@
 ## 메타 / 사고력 / 태도 (개발자 역할 이해)
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **11**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **9**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [시스템 설계 / 아키텍처](../architecture/notes.md) · [성능 / 트러블슈팅 / 병목 분석](../performance/notes.md) · [데이터베이스 / 데이터 처리](../database/notes.md) · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · [인프라 / 운영 / DevOps](../infrastructure/notes.md) · [언어 / 런타임 / 기본 CS](../languages-cs/notes.md) · **메타 / 사고력 / 태도**
 <!-- /devtrack-header -->
@@ -252,6 +252,8 @@
 ---
 
 
+<a name="devtrack-latest"></a>
+
 <details>
 <summary><strong>9. [GraphQL 도입 실패 원인] 왜 일부 팀은 1년 후에 GraphQL 도입을 후회하나요?</strong></summary>
 
@@ -278,56 +280,6 @@
 </details>
 
 ---
-
-
-<details>
-<summary><strong>1. 크론 잡이 오후 2시에 하루에 한 번 실행되도록 설정되어 있습니다. 어느 날, 그것이 두 번 실행되었습니다.</strong></summary>
-
-1. 크론 잡이 오후 2시에 하루에 한 번 실행되도록 설정되어 있습니다. 어느 날, 그것이 두 번 실행되었습니다.
-    - 중복 서버 없음
-    - 수동 트리거 없음
-    - 재시도 없음
-    - 배포 없음
-    - 코드 변경 없음
-    
-    프로덕션에서 이것을 일으킬 수 있는 원인은 무엇일까요?
-    
-    ```markdown
-    크론탭과 타이머, 또는 OS와 앱, 또는 같은 박스에서 두 워커. 다른 옵션: 서버 시계가 뒤로 튀어서 오후 2시가 다시 발생했다. 
-    (DST는 새벽 1–2시에 그런 일을 하지만, 오후 2시에는 아니다.) 어쨌든, 작업에 락을 걸어서 이중 발사가 아무 일도 일으키지 않게 하라.
-    
-    가장 가능성이 높은 이유는 기계의 시계가 오후 2시경에 뒤로 점프한 것( NTP 수정 또는 DST)으로, 
-    그 분이 두 번 발생했고 cron이 일정을 다시 일치시켰습니다.
-    
-    덜 자주 발생하는 경우: 두 개의 crond 프로세스 또는 동일한 작업이 사용자 crontab과 /etc/cron.d에 모두 있는 경우.
-    ```
-    
-
-</details>
-
----
-
-
-<a name="devtrack-latest"></a>
-
-<details>
-<summary><strong>2. 당신은 실시간 채팅 앱을 만들어야 합니다. 어떤 스택을 선택하시겠어요?</strong></summary>
-
-2. 당신은 실시간 채팅 앱을 만들어야 합니다. 어떤 스택을 선택하시겠어요?
-    1. Node.js + WebSockets
-    2. Go + WebSockets
-    3. Elixir + Phoenix
-    4. Python + FastAPI
-    
-    ```markdown
-    1 or 2
-    ```
-    
-
-</details>
-
----
-
 
 <!-- devtrack-footer -->
 [↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인터뷰 목차](../README.md)　|　[← 이전 · 언어 / 런타임 / 기본 CS](../languages-cs/notes.md)

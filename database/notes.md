@@ -3,7 +3,7 @@
 # 데이터베이스
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **69**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **68**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · **데이터베이스** · [Redis](redis/notes.md) · [Kafka](kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1541,26 +1541,6 @@ https://well-structured-queries.vercel.app
 
 ---
 
-<!-- devtrack-draft-id: 141d7da9-7fa9-4e38-aa3e-11265bdf553c -->
-<details>
-<summary><strong>바이브코더들 서버나 db 함부로 운영하다 쫄딱 망함.</strong></summary>
-
-
-트로스트 사례를 보니 탈퇴한 회원 것까지 상담 고민이랑 증상 키워드, 서술형 내용까지 고스란히 DB에 묵혀두고 있었네. 남의 제일 아픈 속얘기까지 서버에 쌓아두다가 한 번 뚫리면 저렇게 통째로 날아가는 거다.
-
-솔직히 서비스 만들다 보면 "그냥 서버에 저장해 주면 편한데" 싶은 유혹이 매일 온다. 그게 마치 권력 같을거다. 게다가 로그인 붙이고 DB에 다 쌓아두면 기능 만들기도 쉽고 리텐션 잡기도 좋으니까.
-
-근데 나도 직짱 만들 때 굳이 번거롭게 서버 전송 0바이트(0B) 구조 고집한 이유가 딱 저거다.
-
-내 컴퓨터에서 도는 건 내가 털려도 남의 인생이 털릴 일은 없거든.
-
-데이터는 모으는 순간 부채다. 보관 안 하면 해킹당해도 줄 게 없음.
-
-결론 : 직짱 쓰시라
-
-https://x.com/zigzzang/status/2128804906132000951
-
-</details>
 <!-- devtrack-draft-id: 2886fc5b-37e4-4139-abb7-de6d543976e9 -->
 <details>
 <summary><strong>𝗣𝗼𝘀𝘁𝗴𝗿𝗲𝘀 𝘃𝘀 𝗗𝘂𝗰𝗸𝗗𝗕.</strong></summary>

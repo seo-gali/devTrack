@@ -3,7 +3,7 @@
 ## 인프라 / 운영 / DevOps (실제 운영 환경 대응)
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **39**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **38**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [시스템 설계 / 아키텍처](../architecture/notes.md) · [성능 / 트러블슈팅 / 병목 분석](../performance/notes.md) · [데이터베이스 / 데이터 처리](../database/notes.md) · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · **인프라 / 운영 / DevOps** · [언어 / 런타임 / 기본 CS](../languages-cs/notes.md) · [메타 / 사고력 / 태도](../mindset/notes.md)
 <!-- /devtrack-header -->
@@ -65,35 +65,6 @@
     
     확장
     round-robin, least connections, IP hash 등이 사용됩니다.
-    ```
-    
-
-</details>
-
----
-
-
-<details>
-<summary><strong>5. [Preflight 문제] CORS는 <code>/api/users</code> 에 대해서는 작동하지만 동일한 서버에서 <code>/api/orders</code> 에 대해서는 실패합니다. 둘 다 동일한 백엔드 코드를 사용합니다. 왜 그런가요?</strong></summary>
-
-5. [Preflight 문제] CORS는 `/api/users` 에 대해서는 작동하지만 동일한 서버에서 `/api/orders` 에 대해서는 실패합니다. 둘 다 동일한 백엔드 코드를 사용합니다. 왜 그런가요?
-    
-    ```
-    / api / orders 경로는 서버 구성에서 다른 실행 경로입니다. 
-    > / api / orders 가 비단순 요청(예: POST 또는 DELETE)인 경우, 
-    브라우저는 숨겨진 사전 요청(Preflight, OPTIONS) 요청을 보냅니다. 
-    서버나 역방향 프록시가 해당 OPTIONS 요청을 차단하면, 
-    실제 '코드'가 실행되지 않고 CORS 오류가 발생합니다. 
-    > / api / users 는 아마도 사전 요청이 필요 없는 
-    단순 GET 요청이기 때문에 작동할 것입니다.
-    
-    A. Preflight 요청 처리 실패입니다.
-    
-    이유
-    POST/DELETE 요청은 OPTIONS 요청을 먼저 보내며, 이 응답이 차단되면 실패합니다.
-    
-    확장
-    서버 또는 프록시에서 OPTIONS 허용 설정이 필요합니다.
     ```
     
 
@@ -850,37 +821,6 @@
 
 
 <details>
-<summary><strong>33. [포트 기반 동일 출처 정책] 모든 주니어 개발자의 첫 번째 CORS 순간: 프론트엔드는 <code>localhost:3000</code>, 백엔드는 <code>localhost:8000</code>. 둘 다 로컬에서 실행 중인데 여전히 CORS 오류 발생. 왜?</strong></summary>
-
-33. [포트 기반 동일 출처 정책] 모든 주니어 개발자의 첫 번째 CORS 순간: 프론트엔드는 `localhost:3000`, 백엔드는 `localhost:8000`. 둘 다 로컬에서 실행 중인데 여전히 CORS 오류 발생. 왜?
-    
-    ```bash
-    CORS 오류는 브라우저가 동일 출처 정책을 강제하기 때문에 발생합니다: 
-    localhost:3000과 localhost:8000은 포트가 다르기 때문에 서로 다른 출처로 간주되므로, 
-    백엔드는 Access-Control-Allow-Origin 헤더를 통해 프론트엔드의 출처를 명시적으로 허용해야 합니다.
-    
-    A. 브라우저의 동일 출처 정책(Same-Origin Policy) 체계에서 '포트 번호의 다름'은 
-    완전히 다른 출처(Origin)로 취급되기 때문입니다.
-    
-    이유
-    브라우저는 보안을 위해 출처를 '프로토콜(http) + 호스트명(localhost) + 포트번호(:3000)'의 세 가지 조합으로 
-    완벽히 일치할 때만 동일 출처로 판단합니다. 따라서 호스트가 같더라도 3000번 포트의 프론트가 
-    8000번 포트의 백엔드로 자원을 요청하는 것은 허가되지 않은 교차 출처(Cross-Origin) 요청으로 
-    간주되어 브라우저 단에서 선제적으로 차단(CORS 오류)하는 것입니다.
-    
-    확장
-    이 문제를 해결하려면 백엔드(8000) 측 프레임워크 설정에서 CORS 미들웨어를 활성화하고, 
-    응답 헤더에 `Access-Control-Allow-Origin: http://localhost:3000`을 명시적으로 추가하여 
-    해당 프론트엔드 출처의 접근을 인가해야 합니다.
-    ```
-    
-
-</details>
-
----
-
-
-<details>
 <summary><strong>34. [소프트웨어 기본 포트 컨벤션] 왜 항상? :3000 for Node / :8080 for Java / :5432 for Postgres / :6379 for Redis / :27017 for MongoDB 일까요?</strong></summary>
 
 34. [소프트웨어 기본 포트 컨벤션] 왜 항상? :3000 for Node / :8080 for Java / :5432 for Postgres / :6379 for Redis / :27017 for MongoDB 일까요?
@@ -1039,8 +979,6 @@
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <details>
 <summary><strong>17. [파일 시스템 비교] ext4, xfs, btrfs 파일 시스템의 차이점은 무엇인가?</strong></summary>
 
@@ -1055,6 +993,29 @@
     
     확장
     서버의 용도(일반 웹 서버 vs 데이터베이스 서버)에 따라 최적의 파일 시스템을 선택합니다.
+    ```
+    
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<details>
+<summary><strong>24. [프로세스 강제 종료] 리눅스에서 프로세스를 종료하거나 중단하는 방법은 무엇인가?</strong></summary>
+
+24. [프로세스 강제 종료] 리눅스에서 프로세스를 종료하거나 중단하는 방법은 무엇인가?
+    
+    ```
+    A. kill 명령어를 사용하여 프로세스에 시그널(Signal)을 보냅니다.
+    
+    이유
+    SIGTERM(15)으로 안전한 종료를 유도하고, 응답이 없는 경우 
+    SIGKILL(9)을 통해 강제로 프로세스를 중단시킵니다.
+    
+    확장
+    pkill이나 killall을 사용하면 PID 대신 이름으로 프로세스를 일괄 종료할 수 있습니다.
     ```
     
 

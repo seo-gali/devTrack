@@ -3,7 +3,7 @@
 # 데이터 엔지니어링
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **9**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **8**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../infrastructure/notes.md) · [클라우드](../infrastructure/cloud/notes.md) · [Kubernetes](../infrastructure/kubernetes/notes.md) · [Docker](../infrastructure/docker/notes.md) · [리눅스](../infrastructure/linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · **데이터 엔지니어링** · [오픈소스](../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -142,20 +142,6 @@ The Data Engineering Handbook은
 - 독점 데이터  
 - 네트워크 효과  
 - 물리적 구성 요소
-
-</details>
-
----
-
-<!-- devtrack-draft-id: 1cd2e995-7d0e-4694-84b0-4a71c26f4c43 -->
-<details>
-<summary><strong>엔지니어가 &quot;성능 개선에서 가장 먼저 확인하는 곳&quot; 5선</strong></summary>
-
-- DB 쿼리」 → 대체로 여기
-- N+1 문제」 → 흔함
-- 캐시」 → 효과 큼
-- 불필요한 처리」 → 의외로 많음
-- 네트워크」 → 간과하기 쉬움
 
 </details>
 

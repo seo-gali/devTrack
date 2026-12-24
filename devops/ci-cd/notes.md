@@ -35,41 +35,6 @@
 
 
 <details>
-<summary><strong>훌륭한 데브옵스/SRE 엔지니어가 되고 싶으신가요?</strong></summary>
-
-
-1. 리눅스 및 시스템 기초  
-프로세스, 메모리, 파일 시스템, 네트워킹, CLI를 이용한 디버깅 등 실제 시스템 작동 방식
-2. 네트워킹  
-DNS, HTTP/HTTPS, TCP/IP, 포트, 로드 밸런싱, 실제 트래픽 흐름 방식
-3. 클라우드 (하나를 골라서 깊이 파고들어 보세요)  
-AWS/GCP/Azure, IAM, VPC, 스케일링, 스토리지 - 서비스가 아니라 기본 원리를 이해해야 합니다.
-4. 컨테이너  
-Docker, 이미지, 네트워킹, 볼륨, 컨테이너를 실행할 때 실제로 일어나는 일들
-5. 쿠버네티스  
-Pod, 스케줄링, 서비스, 배포, 디버깅 등 단순히 kubectl 명령어만 사용하는 것이 아닙니다.
-6. 코드형 인프라(Infrastructure as Code)  
-Terraform이나 유사 도구를 사용하여 상태, 모듈 등을 관리하고, 인프라를 제대로 관리하세요. 수동 클릭은 필요 없습니다.
-7. CI/CD  
-파이프라인, 빌드, 배포, 롤백, 코드가 프로덕션 환경에 도달하는 과정
-8. 관찰 가능성  
-로그, 메트릭, 추적, 알림, 문제 발생 시 디버깅 방법
-9. 신뢰성  
-타임아웃, 재시도, 속도 제한, 오류 처리, 시스템 안정화
-10. 비용 및 효율성  
-기본 재무 운영, 청구서 이해, 낭비 제거, 인프라 사용 최적화
-11. 공학적 사고  
-도구만 쫓지 말고 시스템을 이해하고, 고장 원인과 해결 방법을 알아라.
-
----
-
-
-</details>
-
----
-
-
-<details>
 <summary><strong>Git Flow</strong></summary>
 
 
@@ -272,192 +237,6 @@ wrkflw run .github/workflows/ci.yml || exit 1
 - `run` → CI 실행 재현
 - `-event` → 트리거 조건 검증
 - `-runtime emulation` → 빠른 테스트
-
----
-
-
-</details>
-
----
-
-
-<details>
-<summary><strong>터미널 하나로 단일 머신 진단 완료, 더 이상 htop, iostat, nettop 같은 걸 잔뜩 열 필요 없음.</strong></summary>
-
-
-Rust로 작성된 시스템 진단 TUI, CPU, 메모리, 디스크, GPU, 전원, 서비스, 네트워크 등을 커버하는 12개 탭 페이지, macOS와 Linux 모두 실행 가능. Insights 페이지는 스왑 떨림, 좀비 프로세스, 디스크 꽉 찬 거 같은 이상을 자동으로 감지해서, 아주 쉬운 말로 무슨 문제가 생겼는지 알려줌. Timeline 페이지는 타임라인을 드래그해서 전체 세션의 임의 시점 상태를 되돌아볼 수 있음. 읽기 전용, 프로세스 안 죽이고 설정도 안 바꿈, 새로고침할 때 CPU 점유율 0.5% 이하로 억제.
-
-[https://github.com/matthart1983/syswatch](https://github.com/matthart1983/syswatch)
-
-### 1. 기능 구조 (12개 탭)
-
-| 탭 | 기능 | 대체 도구 |
-| --- | --- | --- |
-| Overview | 전체 시스템 요약 | 없음 (통합 대시보드) |
-| CPU | CPU 사용량 상세 | htop, mpstat |
-| Memory | 메모리 상태 | free, vm_stat |
-| Disks | 디스크 IO | iostat |
-| Filesystems | 파일시스템 상태 | df |
-| Procs | 프로세스 | htop, ps |
-| GPU | GPU 상태 | ioreg / sysfs |
-| Power | 전력/배터리 | pmset |
-| Services | 서비스 상태 | systemctl |
-| Net | 네트워크 | nettop |
-| Timeline | 시간 기반 상태 조회 | 없음 |
-| Insights | 이상 감지 | 없음 |
-
----
-
-### 2. 핵심 차별점
-
-### (1) Insights (이상 탐지)
-
-- 스왑 쓰래싱
-- 좀비 프로세스
-- 디스크 용량 부족
-- 메모리 압박
-- 과도한 load
-
-→ 단순 수치가 아니라 **문제 원인을 자연어로 설명**
-
----
-
-### (2) Timeline (세션 리플레이)
-
-- ← / → 키로 과거 상태 조회
-- 모든 패널이 동일 시점으로 동기화
-
-→ `htop` 계열에는 없는 기능
-
----
-
-### (3) 통합 UI
-
-- CPU / 메모리 / IO / 네트워크 / 서비스 한 화면
-- 다중 터미널 필요 없음
-
----
-
-### (4) 낮은 오버헤드
-
-- 새로고침 시 CPU 사용량 < 0.5%
-
----
-
-### (5) 안전성
-
-- read-only
-- 프로세스 kill / 설정 변경 없음
-
----
-
-### 3. 지원 환경
-
-- OS: macOS / Linux
-- 언어: Rust
-- 의존성:
-    - Rust 1.75+
-    - Linux: 추가 의존성 없음
-    - macOS: 시스템 프레임워크 링크
-
----
-
-### 4. 설치 및 실행
-
-```
-git clone https://github.com/matthart1983/syswatch.git
-cd syswatch
-cargo build--release
-./target/release/syswatch
-```
-
-옵션:
-
-```
-syswatch--tick500# 2Hz
-syswatch--tab procs# 특정 탭으로 시작
-```
-
----
-
-### 5. 주요 키 바인딩
-
-| 키 | 기능 |
-| --- | --- |
-| 1~9 | 각 탭 이동 |
-| 0 / - / + | Net / Timeline / Insights |
-| Tab | 탭 순환 |
-| ↑ ↓ | 항목 선택 |
-| s | 정렬 변경 |
-| ← → | 타임라인 이동 |
-| p | 일시정지 |
-| q | 종료 |
-
----
-
-### 6. 설계 철학 (명확한 제한)
-
-- 멀티 호스트 ❌ → 단일 머신 전용
-- 데몬 ❌ → 실행 중 세션만 존재
-- 자동 조치 ❌ → 관측만 수행
-- 로그 분석 ❌ → 상태 기반 진단
-- UI 꾸미기 ❌ → 수치 중심
-
----
-
-### 7. v0.1 범위 vs 향후 계획
-
-### v0.1
-
-- 12개 탭 완성
-- macOS / Linux 지원
-- 실시간 데이터 수집
-
-### v0.2 예정
-
-- Snapshot / Diff
-- Recording / Replay
-- 필터 / 설정
-
----
-
-### 8. 제한 사항 (권한/플랫폼)
-
-- 일부 기능은 sudo 필요:
-    - 팬 속도
-    - GPU 상세 전력
-    - 온도 (macOS 일부)
-- Apple Silicon GPU:
-    - 일부 지표만 제공
-
----
-
-## 실행 방안
-
-### 1. 실제 사용 시 포지션
-
-- 장애 징후 감지 초기 단계
-- "느리다", "이상하다" 같은 상황에서 1차 진단
-
----
-
-### 2. 기존 도구 대비 적용 전략
-
-| 상황 | 권장 |
-| --- | --- |
-| 전체 상태 확인 | SysWatch |
-| 특정 프로세스 디버깅 | htop |
-| 로그 분석 | journalctl |
-| 네트워크 심층 분석 | iftop |
-
----
-
-### 3. 당신 환경 기준 (백엔드/인프라)
-
-- Kafka / Influx / Collector 병목 확인
-- CPU vs IO vs 네트워크 병목 구분
-- OOM / swap thrash 감지
-- 서비스 상태(systemd) 즉시 확인
 
 ---
 
@@ -1156,64 +935,6 @@ orny/paths-filter@0e4a8c6effa4802afeda77dc8d303f8176d7dfad처럼 특정 SHA에 �
 
 ---
 
-<!-- devtrack-draft-id: fe804e4e-1a97-4a4a-9040-c05ebf97b11d -->
-<details>
-<summary><strong>백엔드, 프론트엔드도 CI 환경을 구축하고 컨테이너 환경을 이해해야하는 시대에 뭘 배워야할까? </strong></summary>
-
-CI라 하면 보통은 빌드 시스템 구축에 집중하는데,  
-요즘같이 사건사고가 많은 때에 최소한의 CI, 컨테이너에 대한 이해도가 필요하다.  
-특히 보안...!  
-
-예를 들면 다음과 같다.  
-
-Jenkins 같은 CI 서버를 컨테이너로 띄우면 빌드 중에 이미지를 만들어야 해서 호스트의 docker.sock을 컨테이너에 마운트하는 경우가 많다.  
-예제대로 설정 한 줄만 넣으면 빌드가 잘 돌아간다.  
-
-그 CI 컨테이너의 빌드 도구 하나에 취약점이 있어서 누군가 컨테이너 셸을 얻었다고 해보자.  
-컨테이너 안이니까 피해도 그 안에서 끝날 것 같다.  
-그런데 마운트된 소켓으로는 호스트의 Docker에 무슨 명령이든 보낼 수 있다.  
-
-쿠버네티스에서도 비슷한 일이 생긴다.  
-배치 작업을 띄우려고 서비스 어카운트에 Pod 생성 권한을 줬다면, 그 토큰을 가진 사람은 배치 작업과 상관없는 Pod도 마음대로 만들 수 있다.  
-배포 YAML의 환경 변수에 DB 비밀번호를 적어둔 Pod가 있다면, 목록만 보는 권한이라고 생각했던 Pod list 권한으로도 그 비밀번호가 그대로 보인다.  
-
-docker.sock은 마운트하지 말고 권한은 최소로 주라는 말은 한 번쯤 들어봤을 거다.  
-하지만 그런 설정으로 실제로 어디까지 갈 수 있는지 직접 해본 적이 없으면, 일정이 급할 때는 일단 돌아가는 설정을 고르기 쉽다.  
-그렇다고 회사 서버에서 공격을 해볼 수도 없고, 취약한 Docker와 쿠버네티스 환경을 혼자 만들어 연습하기도 번거롭다.  
-
-이런 공격을 직접 해보는 강의가 있다.  
-대기업에서 레드팀으로 일하는 mick3y 지식공유자님의 '레드팀을 위한 컨테이너 보안과 침투 테스트'다.  
-
-제목은 레드팀을 위한 강의지만, 공격에 쓰이는 설정은 개발자가 매일 만지는 docker run 옵션과 YAML이다.  
-
-Docker 쪽은 Docker in Docker에서 스토리지 드라이버가 겹치는 문제 때문에 소켓을 마운트하는 방식이 생긴 배경부터 설명하고, 소켓이 마운트된 컨테이너의 셸을 얻은 상태에서 탈출 실습을 한다.  
-
-소켓 파일을 찾고 docker ps로 호스트의 컨테이너 목록이 보이는 걸 확인한 다음, 호스트의 루트를 마운트한 컨테이너를 새로 띄워서 호스트 셸까지 얻는다.  
-
-쿠버네티스에서는 Pod 안에서 얻은 서비스 어카운트 토큰 하나로 어디까지 갈 수 있는지 실습한다.  
-먼저 이 토큰으로 무엇을 할 수 있는지 권한 목록을 확인하고, 가진 권한에 따라 다음 공격을 고른다.  
-Pod 생성 권한이 있으면 노드의 /etc를 마운트한 Pod를 띄워 파일을 외부 서버로 보낸다.  
-더 높은 권한의 서비스 어카운트를 지정해 Pod를 만들고, 그 Pod에 들어간 토큰까지 가져온다.  
-Secret을 만들고 읽는 권한만 있어도 다른 서비스 어카운트의 토큰을 손에 넣고, 그 토큰으로 DB 계정 정보까지 가져온다.  
-
-보통 이런 강의들은 결국 그래서 실습을 어떻게 하느냐가 문제인데,  
-이 강의는 실습 환경 역시 제공한다.  
-
-강의에서 전달해주는 실습 환경을 접속해서 실습을 해보면 된다.  
-브라우저로 접속해서 이메일 인증만 하면 바로 셸이 열려서, 가상화 설정이나 WSL, Docker Desktop, 클러스터 구성으로 시간을 쓰지 않아도 된다.  
-회사 서버를 건드릴 걱정 없이 수업을 따라 공격해보고, 몇 번이고 다시 해볼 수 있다.  
-
-실습을 마치고 나면 우리 팀 CI에 마운트한 docker.sock이나 서비스 어카운트에 준 권한을, 누군가 컨테이너 셸을 얻었다는 가정으로 다시 따져볼 수 있다.  
-
-Docker와 쿠버네티스로 서비스를 배포하면서 CI 설정이나 권한 YAML을 만지거나 리뷰하지만,  
-그 설정이 공격에 어떻게 쓰이는지 직접 해본 적은 없는 백엔드 개발자와 데브옵스 엔지니어분들께 추천드린다.  
-
-https://www.inflearn.com/course/container-security-a?partners=bec7867c35894d3f891e74a187583b2f&utm_campaign=94661&utm_medium=referral&utm_source=partners&utm_user=94661&cid=345513  
-
-</details>
-
----
-
 <!-- devtrack-draft-id: 80d7704a-4de1-4225-9b19-2afe14527717 -->
 <details>
 <summary><strong>GitHub Actions 무료 한도가 점점 부족해지고 있어요.</strong></summary>
@@ -1463,8 +1184,6 @@ push하기 전까지는 아무것도 내 컴퓨터 밖으로 나가지 않습니
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d9a94da7-7d00-4ade-a3b0-c3b5f2b6b52f -->
 <details>
 <summary><strong>Anthropic 에이전트 시대에 맞춰 다시 설계한 소스 컨트롤</strong></summary>
@@ -1506,6 +1225,87 @@ blame이나 경로 히스토리처럼 changeset만으로 답하기 어려운 정
 
 </details>
 
+
+</details>
+
+---
+
+<details>
+<summary><strong>GitHub Actions와 Jenkins의 장점</strong></summary>
+
+
+호스팅:  
+Jenkins는 자체 호스팅 방식으로, 실행을 위해 별도의 서버가 필요하지만, GitHub Actions는 GitHub에서 호스팅되며 GitHub 저장소 내에서 직접 실행됩니다.
+
+사용자 인터페이스:  
+Jenkins는 복잡하고 정교한 사용자 인터페이스를 가지고 있지만, GitHub Actions는 더 간소화되고 사용자 친화적인 인터페이스를 제공하여 간단한 수준부터 중간 수준의 자동화 작업에 더 적합합니다.
+
+비용:  
+Jenkins는 특히 대규모 및 복잡한 자동화 요구사항을 가진 조직에서 실행 및 유지보수 비용이 많이 들 수 있습니다. 반면 GitHub Actions는 오픈 소스 프로젝트에 대해 무료이며, 개인 저장소에 대해서는 계층화된 가격 모델을 적용하여 소규모 조직과 개별 개발자에게 더 접근하기 쉽습니다.
+
+
+</details>
+
+---
+
+<details>
+<summary><strong>젠킨스 인터뷰 질문</strong></summary>
+
+
+- 확장 가능한 Jenkins 아키텍처를 어떻게 설계하나요?
+- 마스터-에이전트 아키텍처란 무엇이며, Jenkins에서 어떻게 작동하나요?
+- Jenkins에서 여러 파이프라인을 효율적으로 어떻게 처리하나요?
+- Jenkins를 사용해 마이크로서비스를 위한 CI/CD 파이프라인을 어떻게 설계하나요?
+- 프로덕션 환경에서 Jenkins를 어떻게 보안하나요?
+- Jenkins에서 자격 증명을 어떻게 안전하게 관리하나요?
+- Jenkins를 GitHub/GitLab과 어떻게 통합하나요?
+- 웹훅을 사용해 파이프라인을 어떻게 트리거하나요?
+- Jenkins에서 파이프라인 실패를 어떻게 처리하나요?
+- Jenkins 빌드 문제를 어떻게 디버깅하나요?
+- 파이프라인 애즈 코드란 무엇이며, 어떻게 구현하나요?
+- Jenkins에서 공유 라이브러리를 어떻게 사용하나요?
+- Jenkins 파이프라인 성능을 어떻게 최적화하나요?
+- Jenkins에서 병렬 실행을 어떻게 처리하나요?
+- Jenkins 파이프라인에서 롤백 전략을 어떻게 구현하나요?
+- Jenkins를 Docker와 Kubernetes와 어떻게 통합하나요?
+- Jenkins 성능을 어떻게 모니터링하나요?
+- 일반적인 Jenkins 프로덕션 문제는 무엇인가요?
+- Jenkins에서 플러그인 관리를 어떻게 처리하나요?
+- 프로덕션 환경에서 Jenkins의 모범 사례는 무엇인가요?
+- 프로젝트에서 어떤 종류의 플러그인을 사용하고 있나요?
+- 젠킨스 이제 구리다고 욕해도 결국 현업에서는 이거 없으면 안 돌아가는 곳이 천지임. 단순히 빌드 돌리는 수준 넘어서 마스터 에이전트 구조나 보안, 쿠버네티스 연동까지 물어보는 거 보면 확실히 시니어 뽑는 기준인 듯. 공용 라이브러리랑 복구 전략까지 제대로 대답할 수 있으면 어디 가서 젠킨스 좀 친다고 명함 내밀어도 됨 ㅋㅋㅋ 도구 탓하기 전에 인프라 기본기부터 챙기는 게 먼저임.
+
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 9f2a13ce-e217-4e84-8970-47b6505c838e -->
+<details>
+<summary><strong>Node.js 버전 업데이트 후 의존성 동기화 및 배포</strong></summary>
+
+`git diff`로 변경 사항을 확인하고 `npm ci`가 성공한 경우에만 커밋 및 푸시를 진행하세요.
+
+```
+# 1. package-lock.json 의존성 정보 동기화
+npm install --package-lock-only --ignore-scripts
+
+# 2. 잠금 파일 기준 의존성 설치 및 검증
+npm ci --ignore-scripts
+
+# 3. 변경 파일 및 Git 상태 확인
+git diff -- package.json package-lock.json
+git status
+
+# 4. 변경된 잠금 파일 커밋
+git add package-lock.json
+git commit -m "fix: sync npm lockfile for Node.js 24"
+
+# 5. GitHub 원격 저장소에 반영
+git push origin main
+```
 
 </details>
 

@@ -3,7 +3,7 @@
 # Networking
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **26**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **27**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · **네트워크** · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -706,8 +706,6 @@ VPC + LB 패턴 반복해서 얘기하는 게, 들어오는 문이 단 하나로
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: e104e003-d25a-4b24-b288-89837681f397 -->
 <details>
 <summary><strong>URL을 입력하고 Enter를 누르면 무슨 일이 일어날까?</strong></summary>
@@ -719,6 +717,26 @@ VPC + LB 패턴 반복해서 얘기하는 게, 들어오는 문이 단 하나로
 5. 렌더링: HTML을 픽셀로 바꾼다
 
 <a href="../assets/drafts/7d09ca06-3b44-4ee4-aeee-da6a4da3db10.gif"><img src="../assets/drafts/7d09ca06-3b44-4ee4-aeee-da6a4da3db10.gif" alt="tweet_2135333899597390266.gif" width="480"></a>
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<details>
+<summary><strong>포트 포워딩</strong></summary>
+
+
+포트 포워딩은 내가 거의 매일 의지하게 되는 그런 트릭 중 하나입니다. 예를 들어, 내 마지막 기능 - 로컬 머신에서 원격 쿠버네티스 클러스터에 접근하기 -에서는 끝까지 포트 포워딩이었습니다. 이 기술을 익히는 것을 강력히 추천합니다. 나중에 나에게 감사하게 될 겁니다.
+
+- socat을 사용하여 포트 포워딩하기[https://labs.iximiuz.com/challenges/port-forwarding-using-socat](https://t.co/BMJ4tflgpL)
+- netcat을 사용하여 포트 포워딩하기[https://labs.iximiuz.com/challenges/port-forwarding-using-netcat](https://t.co/ANRAQITrvP)
+- 프록시 프로세스를 시작하지 않고 포트 포워딩하기
+    
+    <a href="../assets/cloud/image-018.png"><img src="../assets/cloud/image-018.png" alt="image.png" width="600"></a>
+    
+
 
 </details>
 

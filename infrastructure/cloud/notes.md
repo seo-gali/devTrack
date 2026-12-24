@@ -3,7 +3,7 @@
 # Cloud
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **16**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **15**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../notes.md) · **클라우드** · [Kubernetes](../kubernetes/notes.md) · [Docker](../docker/notes.md) · [리눅스](../linux/notes.md) · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -236,25 +236,6 @@ AI가 대신 통과해줄 수 있는 배지를 쫓는 걸 멈춰.
 23. 용량 계획 없음.
 24. 소유권 명확성 없음.
 25. 인프라를 사후 생각으로 다룸.
-
-
-</details>
-
----
-
-
-<details>
-<summary><strong>포트 포워딩</strong></summary>
-
-
-포트 포워딩은 내가 거의 매일 의지하게 되는 그런 트릭 중 하나입니다. 예를 들어, 내 마지막 기능 - 로컬 머신에서 원격 쿠버네티스 클러스터에 접근하기 -에서는 끝까지 포트 포워딩이었습니다. 이 기술을 익히는 것을 강력히 추천합니다. 나중에 나에게 감사하게 될 겁니다.
-
-- socat을 사용하여 포트 포워딩하기[https://labs.iximiuz.com/challenges/port-forwarding-using-socat](https://t.co/BMJ4tflgpL)
-- netcat을 사용하여 포트 포워딩하기[https://labs.iximiuz.com/challenges/port-forwarding-using-netcat](https://t.co/ANRAQITrvP)
-- 프록시 프로세스를 시작하지 않고 포트 포워딩하기
-    
-    <a href="../../assets/cloud/image-018.png"><img src="../../assets/cloud/image-018.png" alt="image.png" width="600"></a>
-    
 
 
 </details>

@@ -3,7 +3,7 @@
 # 오픈소스
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **14**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **15**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../infrastructure/notes.md) · [클라우드](../infrastructure/cloud/notes.md) · [Kubernetes](../infrastructure/kubernetes/notes.md) · [Docker](../infrastructure/docker/notes.md) · [리눅스](../infrastructure/linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · [데이터 엔지니어링](../data-engineering/notes.md) · **오픈소스**
 <!-- /devtrack-header -->
@@ -312,8 +312,6 @@ https://huggingface.co/spaces/cfahlgren1/slack-moji
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 1f1ac88d-13c1-4195-8d17-02a047e76eaa -->
 <details>
 <summary><strong>Codex 구독을 해지하기 전에 남은 한도가 아까워서, AI에게 도트 그림 코드를 미친 듯이 쓰게 했더니 15,000점이 나와 버렸습니다. </strong></summary>
@@ -338,6 +336,23 @@ https://github.com/goemon-labs/pixel-grove
 AI 에이전트용 llms.txt도 올려 두었으니, Cursor나 Claude Code에 URL만 넘기면 바로 가져올 수 있어요🫡
 
 <a href="../assets/drafts/83fdb64c-3f0c-4eb9-ad1d-ac9e7b5f66aa.png"><img src="../assets/drafts/83fdb64c-3f0c-4eb9-ad1d-ac9e7b5f66aa.png" alt="clip-20261223-210916-058.png" width="600"></a>
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: d30a58f9-40a4-40c2-88c9-ae2f35326748 -->
+<details>
+<summary><strong>코딩하다 보면 몇 시간씩 자리에 앉아만 있게 돼서, 45분마다 가볍게 스트레칭을 챙길 수 있는 작은 데스크톱 위젯을 만들었습니다.</strong></summary>
+
+평소에는 구석에 작은 타이머만 떠 있고, 시간이 다 되면 코믹북 스타일 알림창이 뜹니다. 목 풀기, 기지개, 물 마시기 3가지를 체크하면 바로 다음 45분이 시작됩니다.한국어, 영어, 일본어를 모두 지원하고 AI 에이전트용 SKILL.md도 같이 넣어두었습니다. 무료 오픈소스입니다.
+```
+textBuilt StretchQuest, a lightweight 45-minute break timer and comic-book stretch checklist for people who sit at their desk coding for hours.A small HUD stays in the corner of your screen, and when time is up, a pop-art checklist pops up so you remember to stretch your neck, stand up, and drink water.Supports English, Korean, and Japanese, and includes a SKILL.md for AI coding agents. Free & open 
+```
+
+<a href="../assets/drafts/7e0e2c8e-255c-4687-8570-d5b4ee5cf982.png"><img src="../assets/drafts/7e0e2c8e-255c-4687-8570-d5b4ee5cf982.png" alt="clip-20261214-201428-103.png" width="600"></a>
 
 </details>
 

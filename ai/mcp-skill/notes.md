@@ -3,7 +3,7 @@
 # MCP&Skill
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **57**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **58**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · **MCP&Skill** · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1728,8 +1728,6 @@ ASD-STE100 규칙으로 기술 문서를 명확하게 쓰고 AI 티 나는 문�
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d517c43c-eac5-44e3-88fe-db0b25939fb3 -->
 <details>
 <summary><strong>Claude Code나 Codex에서 파일 찾기가 느린 사람들을 위해 Google이 SpannerCG를 공개했다</strong></summary>
@@ -1751,6 +1749,68 @@ GitHub의 cloudspannerecosystem/spannercg에서 각 에이전트에 추가할 �
 rtk, Pony Tail, Headroom 같은 토큰 절감 도구는 입출력에 영향을 주지만
 
 Serena나 CodeGraph처럼 코드 자체를 이해하는 데 드는 토큰을 줄이는 걸 Google이 내놓았다는 건 흥미롭다
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 72e5ce33-7d8c-4f83-a829-25d8f575e41d -->
+<details>
+<summary><strong>AI PPT 다 좋은데, 회사 양식 맞추는 게 진짜 문제였음</strong></summary>
+
+새로 예쁘게 뽑아주는 건 많은데  
+우리 회사 템플릿에 옮기는 순간 줄이고 폰트고 다 깨지잖아
+
+앤트로픽이 직접 만든 공식 스킬 pptx는  
+이 기존 파일 고치는 쪽까지 따로 길을 만들어둠
+
+.pptx 파일이 어떻게든 엮이면 다 이 스킬 담당이라고 적혀 있음  
+새 발표자료·피치덱 만들기, 기존 파일 고치기  
+슬라이드 합치고 쪼개기  
+템플릿(.potx), 레이아웃, 발표자 노트, 메모까지
+
+설명서를 쉬운 말로 풀면 일마다 방식이 다름
+
+1. 새로 만들 때  
+pptxgenjs라는 도구로 스크립트를 짜서  
+덱을 처음부터 통째로 뽑음
+
+2. 기존 파일·템플릿 고칠 때  
+pptx 파일을 압축 풀듯 열어서  
+슬라이드 안쪽 파일을 직접 고치고 다시 묶는 방식  
+회사 양식 위에서 바로 손대는 길이 따로 있는 거
+
+3. 내용 읽을 때  
+슬라이드별로 글자를 뽑아주고  
+전체 슬라이드를 썸네일 격자 한 장으로 보여주는 스크립트도 있음  
+템플릿에서 어떤 레이아웃 쓸지 고르라고 넣어둔 거라고 함
+
+4. 마무리 점검  
+안 쓰는 슬라이드·이미지 싹 정리하는 스크립트에  
+파일 구조 검사해서 틀린 데랑 고치는 법까지 짚어주는 것도 들어있음
+
+이렇게 쓰면 됨  
+1. .pptx나 .potx 파일 올리거나 파일 이름 말하기  
+2. "덱", "슬라이드", "발표자료" 같은 말 넣어서 요청하기
+
+설명에 이런 말 나오면 무조건 이 스킬 쓰라고 박혀 있음  
+글자만 뽑아서 메일에 붙일 거여도 해당된다고
+
+어디에 써먹냐면  
+매주 같은 양식에 숫자만 바꿔 넣는 주간보고 PPT  
+지난 분기 발표자료에서 슬라이드 몇 장 복제해서 새로 짜는 일  
+남이 준 덱 내용만 빨리 훑어서 메일로 요약해야 할 때
+
+부업으로 강의자료·제안서 만드는 형들도  
+템플릿 하나 잡아두면 꽤 쓸만해 보임
+
+슬라이드 복붙 노가다가 존나 귀찮았던 거 생각하면 이건 좀 반가움 ㄷㄷ
+
+매주 PPT 만드는 형들은 회사 템플릿 파일 하나 올려서 지난주 자료 숫자 바꾸는 것부터 시켜보셈
+
+https://github.com/anthropics/skills/tree/main/skills/pptx
 
 </details>
 

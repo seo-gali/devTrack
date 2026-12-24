@@ -3,7 +3,7 @@
 # 시스템 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **51**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **52**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · **시스템 디자인** · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1837,8 +1837,6 @@ AI 애플리케이션을 설계할 때 겪는 어려움 중 하나는 비용, �
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d62865d5-7874-4e71-8c22-bb1eff6ed015 -->
 <details>
 <summary><strong>“당시 왜 이 타협을 선택했는가”라는 의사결정의 맥락만큼은, 사람이 메모 한 장으로 남기지 않는 한 영원히 사라진다.</strong></summary>
@@ -1855,6 +1853,22 @@ AI 애플리케이션을 설계할 때 겪는 어려움 중 하나는 비용, �
 - 중요한 기술 선정이나 업무 사양의 큰 분기점이 발생했을 때, 
 “①당시의 전제와 제약 ②검토한 A안·B안·C안 ③왜 B안을 선택했고 어떤 트레이드오프를 받아들였는가”를 마크다운 텍스트 1장(A4 반 페이지 정도)으로 정리해 Git 리포지토리에 남긴다
 - 과거의 ADR은 절대 다시 쓰지 않고, 방침이 바뀌면 “ADR-001을 폐지하고 ADR-015로 대체한다”고 이력으로 쌓아 간다
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 33ce49b8-df5a-4202-83f4-25c57a874a01 -->
+<details>
+<summary><strong>API 게이트웨이 vs 로드 밸런서 vs 리버스 프록시.</strong></summary>
+
+로드 밸런서는 인스턴스 간에 트래픽을 분산하고,  
+리버스 프록시는 라우팅 및 업스트림 통신을 처리하며,  
+API 게이트웨이는 인증, 속도 제한 및 할당량과 같은 API 관련 문제를 관리합니다. 
+
+<a href="../assets/drafts/5708047a-400d-43d0-b37f-e9bdd8781372.png"><img src="../assets/drafts/5708047a-400d-43d0-b37f-e9bdd8781372.png" alt="image.png" width="551"></a>
 
 </details>
 

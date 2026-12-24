@@ -3,7 +3,7 @@
 # AI
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **217**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **218**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **AI 일반** · [LLM](llm-models/notes.md) · [프롬프트·컨텍스트](prompt-context/notes.md) · [RAG](rag/notes.md) · [바이브코딩](vibe-coding/notes.md) · [AX](AX/notes.md) · [AI 에이전트](agents/notes.md) · [MCP&Skill](mcp-skill/notes.md) · [Codex](codex/notes.md) · [Claude](claude/notes.md) · [Jev](jev/notes.md) · [REA](rea/notes.md)
 <!-- /devtrack-header -->
@@ -5771,8 +5771,6 @@ AI가 알아서 코드 짜고 문서를 뽑아주는 시대에는 프롬프트 �
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <details>
 <summary><strong>로그나 히스토리를 남기는 스킬</strong></summary>
 
@@ -5791,6 +5789,29 @@ AI가 알아서 코드 짜고 문서를 뽑아주는 시대에는 프롬프트 �
 
 ---
 
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: c815c031-6d0b-415b-980e-b0f8af3bb422 -->
+<details>
+<summary><strong>코딩은 확실히 끝났다 하지만 이제 뭘 해야 하지? 전기기사나 배관공이 되라고?</strong></summary>
+
+우리 대부분은 웹 개발 말고는 컴퓨터 과학을 제대로 탐구해 보지도 않았다.
+
+- 데이터베이스가 내부적으로 어떻게 작동하는지 배우기
+- 처음부터 컴파일러 만들기
+- 운영체제/ 네트워킹/ 하드웨어 이해하기
+- 임베디드 시스템과 하드웨어 분야에 뛰어들기
+- 로봇공학과 분산 시스템 탐구하기
+- GPU가 실제로 어떻게 작동하는지 배우기
+
+우리 대부분이 겨우 표면만 살짝 건드려 본 공학의 세계가 아직 무궁무진하다.
+
+우리는 CRUD 앱을 만드는 법을 배웠고, AI가 그걸 30초 만에 하는 걸 보고, 공학의 한 분야 전체가 끝났다고 결론 내렸다
 
 </details>
 
