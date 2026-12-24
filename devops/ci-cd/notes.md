@@ -3,7 +3,7 @@
 # CI/CD
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **35**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **36**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../../infrastructure/notes.md) · [클라우드](../../infrastructure/cloud/notes.md) · [Kubernetes](../../infrastructure/kubernetes/notes.md) · [Docker](../../infrastructure/docker/notes.md) · [리눅스](../../infrastructure/linux/notes.md) · [데브옵스](../notes.md) · **CI/CD** · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -1280,8 +1280,6 @@ Jenkins는 특히 대규모 및 복잡한 자동화 요구사항을 가진 조�
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 9f2a13ce-e217-4e84-8970-47b6505c838e -->
 <details>
 <summary><strong>Node.js 버전 업데이트 후 의존성 동기화 및 배포</strong></summary>
@@ -1306,6 +1304,45 @@ git commit -m "fix: sync npm lockfile for Node.js 24"
 # 5. GitHub 원격 저장소에 반영
 git push origin main
 ```
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<details>
+<summary><strong>저는 Blue/Green 배포를 씁니다.</strong></summary>
+
+
+배포 때문에 서비스가 멈추는 게 정말 싫습니다.
+
+특히 고객이 쓰는 서비스라면, 몇 초의 다운타임도 치명적일 수 있습니다.
+
+Blue/Green은 기존 서비스는 그대로 두고, 새 버전을 먼저 띄워 테스트합니다.
+
+정상이면 트래픽만 새 버전으로 넘기고,
+
+문제가 생기면 바로 기존 버전으로 되돌리면 끝입니다.
+
+서비스를 끄고 배포하는 게 아니라, 새 버전을 준비한 뒤 교체하는 방식입니다.
+
+조금 번거롭더라도 운영해보면 왜 다들 Blue/Green 배포를 쓰는지 알게 됩니다.
+
+<a href="../../assets/system-design/image-056.png"><img src="../../assets/system-design/image-056.png" alt="image.png" width="600"></a>
+
+기본인데 지키지 않는 분들이 많은것 같습니다.  
+바이브코딩으로  
+자잘한 수정이라고 문제없을거라고 생각하고 배포하면 안됩니다.  
+우리가 모르는사이  
+느낌표, 따옴표 하나 잘못 들어가서  
+정상작동 안되는 경우가 많습니다. 심지어  
+AI가 이런실수를 할거라고 생각지도 못했는데  
+콤마를 잘못 쓴다거나 하는  
+이상한 실수를 자주 하곤 합니다.
+
+---
+
 
 </details>
 

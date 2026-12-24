@@ -3,7 +3,7 @@
 # 보안
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **108**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **109**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · **보안** · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -3483,8 +3483,6 @@ https://www.inflearn.com/course/container-security-a?partners=bec7867c35894d3f89
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <details>
 <summary><strong>요즘 보안 사고 뉴스를 보면 예전하고 좀 달라졌다.</strong></summary>
 
@@ -3545,6 +3543,35 @@ CLOUD SECURITY LAB 최일선 님의 "도커 마스터즈! CI/CD, DevSecOps로 �
 Next.js 서버를 직접 운영하고 모니터링하는 프론트엔드 개발자분들에게도 권하고 싶다.  
 내 파이프라인 보안을 남한테 미루지 않고 직접 챙겨두고 싶다면, 한 번 들어볼 만하다.
 
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 077f35b4-7f27-47b2-8fdc-7cdd2e17280e -->
+<details>
+<summary><strong>내 VPS 보안 체크리스트 + AI 에이전트로 VPS를 점검할 수 있는 프롬프트👇</strong></summary>
+
+1. 모든 웹 트래픽을 Cloudflare 뒤로 보내기
+    - 80/443 포트에서 Cloudflare IP만 허용하거나, Cloudflare Tunnel을 사용하고 두 포트를 완전히 닫기
+2. 방화벽에서 기본적으로 모든 인바운드 트래픽 차단하기
+    - 서버에 도달하기 전에 트래픽을 차단하는 제공업체의 방화벽(예: Hetzner)을 선호함
+    - 규칙이 IPv4와 IPv6 모두를 포함하도록 확인하기
+    - Docker: 컨테이너 포트를 호스트에 공개하면 UFW 규칙을 우회할 수 있음. 호스팅 제공업체의 방화벽을 사용하는 또 다른 좋은 이유임.
+3. 22번 포트 접근 제한/차단하기
+    - 고정 IP에서만 접근하도록 제한하거나, SSH 접근에 Tailscale 사용하기
+    - 어떤 이유로든 SSH를 공용 인터넷에 공개해야 한다면 비표준 포트 사용하기. 자동화된 스캐너를 줄이려고 33668 같은 포트를 사용함
+4. SSH 비밀번호 인증 비활성화하고 SSH 키 사용하기
+5. 직접 루트 로그인 비활성화하기
+    - sudo 권한이 있는 별도 사용자 만들기
+    - SSH를 통한 루트 로그인 비활성화하기
+6. DB, Redis, 관리자 패널을 공용 인터넷에서 접근할 수 없게 유지하기
+7. 서버를 최신 상태로 유지하기
+    - 자동 보안 업데이트 활성화하기(Debian/Ubuntu에서는 unattended-upgrades)
+
+이 간단한 단계들을 따르면 VPS는 아마 인터넷의 90%보다 더 안전해질 것임
 
 </details>
 

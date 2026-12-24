@@ -3,7 +3,7 @@
 # 시스템 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **52**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **47**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · **시스템 디자인** · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -656,44 +656,6 @@ Kafka. Redis. Kubernetes. Microservices.
 
 
 <details>
-<summary><strong>저는 Blue/Green 배포를 씁니다.</strong></summary>
-
-
-배포 때문에 서비스가 멈추는 게 정말 싫습니다.
-
-특히 고객이 쓰는 서비스라면, 몇 초의 다운타임도 치명적일 수 있습니다.
-
-Blue/Green은 기존 서비스는 그대로 두고, 새 버전을 먼저 띄워 테스트합니다.
-
-정상이면 트래픽만 새 버전으로 넘기고,
-
-문제가 생기면 바로 기존 버전으로 되돌리면 끝입니다.
-
-서비스를 끄고 배포하는 게 아니라, 새 버전을 준비한 뒤 교체하는 방식입니다.
-
-조금 번거롭더라도 운영해보면 왜 다들 Blue/Green 배포를 쓰는지 알게 됩니다.
-
-<a href="../assets/system-design/image-056.png"><img src="../assets/system-design/image-056.png" alt="image.png" width="600"></a>
-
-기본인데 지키지 않는 분들이 많은것 같습니다.  
-바이브코딩으로  
-자잘한 수정이라고 문제없을거라고 생각하고 배포하면 안됩니다.  
-우리가 모르는사이  
-느낌표, 따옴표 하나 잘못 들어가서  
-정상작동 안되는 경우가 많습니다. 심지어  
-AI가 이런실수를 할거라고 생각지도 못했는데  
-콤마를 잘못 쓴다거나 하는  
-이상한 실수를 자주 하곤 합니다.
-
----
-
-
-</details>
-
----
-
-
-<details>
 <summary><strong>더 빠른 배포를 위한 깔끔한 SaaS 스택</strong></summary>
 
 
@@ -1089,21 +1051,6 @@ AI는 체크리스트를 처리할 수 있습니다. 어떤 엣지 케이스가 
 
 ---
 
-<!-- devtrack-draft-id: 29658257-dfbc-4ff0-bcee-5d480252e0b6 -->
-<details>
-<summary><strong>브라우저 주소창에 엔터 한 번 치면 화면 뜨기 전까지 브라우저 안에서 8단계가 휙 지나감</strong></summary>
-
-너무 빠르고 눈에는 보이지 않아서 아무도 못 보는 그 단계들을  
-눈으로 볼 수 있도록 만들어봄 👀  
-
-비전공자·기획자·디자이너도 공부 하러 츄라이 해보시죠  
-
-https://browser.dreamshiplab.com  
-
-</details>
-
----
-
 <!-- devtrack-draft-id: b254ea98-605e-454d-bc4f-d3c98849311c -->
 <details>
 <summary><strong>시스템 디자인 인터뷰</strong></summary>
@@ -1405,32 +1352,6 @@ AI로 소프트웨어를 만드는 것은 한 가지 역량이고, 소프트웨�
 
 ---
 
-<!-- devtrack-draft-id: 823637cd-224d-433e-a0dc-dfc7ec6a404e -->
-<details>
-<summary><strong>좋은 엔지니어와 위대한 엔지니어의 차이:</strong></summary>
-
-좋은 엔지니어:  
-- 15개 프로그래밍 언어를 안다.  
-- 50개의 자격증을 보유하고 있다.  
-- 모든 인기 있는 프레임워크를 안다.  
-- Kubernetes 내부 구조를 설명할 수 있다.  
-- 20권의 시스템 설계 책을 읽었다.  
-
-훌륭한 엔지니어:  
-- 실제 문제를 이해한다.  
-- 간단하고 유지보수 가능한 코드를 작성한다.  
-- 무엇을 만들지 않아야 하는지 안다.  
-- 프로덕션 문제를 침착하게 디버깅한다.  
-- 전체 팀을 더 나아지게 만든다.  
-
-당신의 가치는 아는 기술의 양으로 측정되지 않는다.  
-
-그것은 당신이 해결할 수 있는 문제들로 측정된다.  
-
-</details>
-
----
-
 <!-- devtrack-draft-id: bc0d6ee0-6d1c-472a-9f6d-0aba7189ecc7 -->
 <details>
 <summary><strong>Stateful (상태 유지) VS Stateless (무상태) | 차이점을 알고 계신가요?</strong></summary>
@@ -1486,55 +1407,6 @@ LLM도 stateless입니다. 모든 호출은 새로 시작되며, 모델은 프�
 - 우아한 저하를 설계함.  
 
 마이크로서비스가 단순한 시스템을 불필요하게 복잡하게 만들 수 있다는 것을 안다.  
-
-</details>
-
----
-
-<!-- devtrack-draft-id: dca5835d-abca-46b5-9113-47f936e79907 -->
-<details>
-<summary><strong>SEO는 아주 간단해요. 사용자에게 도움이 되는 콘텐츠만 올리면 돼요. 하지만 진짜 SEO는 이렇습니다:</strong></summary>
-
-- 404 오류 페이지 수정  
-- 웹사이트 색인 문제 해결  
-- 브레드크럼 내비게이션 추가  
-- 깨진 링크 수정  
-- 웹사이트 크롤링 깊이 점검  
-- 고아 페이지 수정  
-- 핵심 웹 바이탈(Core Web Vitals) 최적화  
-- 정규 URL 지정 태그(Canonical) 점검  
-- 스키마 구조화 데이터 유형 검증  
-- 리디렉션 체인 제거  
-- 웹사이트의 핵심 엔티티(Entity) 정리  
-- 모바일 사용자 경험 개선  
-- 설명적인 앵커 텍스트 작성  
-- JavaScript 렌더링 상태 확인  
-- 키워드 잠식 문제 해결  
-- 웹사이트 내부 PageRank 가중치 흐름 분석  
-- 웹사이트의 출처 맥락(Source Context) 명확히 하기  
-- 콘텐츠 투입 정도와 독창성 점검  
-- 엔티티—속성—값(EAV) 간 관계 정리  
-- Google과 Bing의 키워드를 각각 연구  
-- 새 페이지를 만들기 전에 검색 결과(SERP)의 중복 정도 분석  
-- 핵심 주제와 주변 주제를 포함한 주제 지도(Topical Map) 구축  
-- 관련 콘텐츠 사이에 의미적 연관성 구축  
-- 쿼리 디스어브스 어 페이지(Query Deserves a Page, 검색어가 독립 페이지를 만들 가치가 있는지) 원칙을 적용해 불필요한 URL 생성 방지  
-- 검색량은 높지만 검색 결과의 경쟁력이 약한 키워드 발굴  
-- siteFocusScore와 siteRadius 지표를 참고해 웹사이트의 주제 집중도 점검  
-- 웹사이트 구조 깊숙이 묻혀 있는 고가치 페이지 찾아내기  
-- Microsoft Clarity를 사용해 트래픽이 많은 랜딩 페이지의 사용자 경험 장애 요소 진단  
-- Google Search Console을 통해 같은 키워드에 대응하는 순위 페이지의 변화 분석  
-- 주제 관련성, 과거 백링크, 스팸 신호 등의 차원에서 만료된 도메인 평가  
-- 경쟁사가 복제하기 어려운 독창적인 계산기, 데이터셋, 실용 도구 제작  
-- 제목과 검색 스니펫을 수정하기 전에 비슷한 순위 위치에서 모바일과 데스크톱의 클릭률(CTR) 비교  
-- NavBoost와 클릭 행동 관련 문서를 연구하되, 검색 순위를 조작할 수 있다고 당연하게 여기지 말 것  
-- 완전 일치 도메인(EMD), 기생 SEO, 프라이빗 블로그 네트워크(PBN)를 평가하되 스팸 방지 정책과 잠재적 위험을 중시할 것  
-- siteQualityStddev를 연구 단서로 삼아 웹사이트 내 서로 다른 섹션 간 콘텐츠 품질 차이 점검  
-- AI가 생성한 답변에서 인용한 정보 출처를 분석해 자사 콘텐츠의 정보 공백을 메울 것  
-- Google 알고리즘에만 전적으로 의존하지 말고 Bing과 DuckDuckGo를 통해 자연 트래픽 채널을 확대할 것  
-- 돈을 벌지 못하는 순위에 자만하지 말고, 각 자연 검색 랜딩 페이지가 가져오는 매출, 영업 리드, 전환을 측정할 것  
-
-그런데 말이에요, SEO는 아주 간단해요. 사용자에게 도움이 되는 콘텐츠만 올리면 돼요.  
 
 </details>
 
@@ -1619,26 +1491,6 @@ LLM도 stateless입니다. 모든 호출은 새로 시작되며, 모델은 프�
 
 ---
 
-<!-- devtrack-draft-id: 6928a0d8-c6b7-4d75-ab56-b8249a33ec1a -->
-<details>
-<summary><strong> 새로운 단어를 배워라. 상상할 수 있는 것만 요구할 수 있다</strong></summary>
-
-- **코요테 타임**: 발판에서 떨어진 직후 짧은 유예 시간 동안 점프 입력을 허용해 조작감을 보완하는 기법.  
-- **히트스톱**: 타격이나 충돌이 발생한 순간 짧은 시간 동안 애니메이션과 움직임을 멈춰 타격감을 강조하는 연출.  
-- **임팩트 프레임**: 타격이나 폭발 순간에 한두 프레임의 강한 플래시, 색 반전, 정지 화면 등을 삽입해 충격을 극대화하는 기법.  
-- **체감 지연 시간**: 실제 측정된 응답 대기 시간이 아니라 사용자가 인터페이스나 시스템 반응을 느리거나 빠르다고 주관적으로 인지하는 시간.  
-- **낙관적 UI**: 서버 요청이 완료되기 전에 성공을 가정하고 화면 상태를 먼저 갱신해 즉각적인 반응성을 제공하는 UI 패턴.  
-- **우아한 성능 저하**: 일부 기능이나 구성 요소에 장애가 발생해도 시스템 전체가 중단되지 않고 핵심 기능을 유지하며 단계적으로 기능을 축소하는 설계 속성.  
-- **점진적 정보 공개**: 초기 화면에는 필수 정보만 보여주고 사용자의 탐색이나 요청에 따라 세부·고급 정보를 단계적으로 노출하는 설계 방식.  
-- **정보 단서**: 별도의 긴 설명 없이도 시각적 형태, 배치, 상태 변화 등으로 가능한 조작이나 기능의 맥락을 암시하는 요소.  
-- **활성성**: 동시성·분산 시스템에서 진행이 영구적으로 막히지 않고 결국 유의미한 상태 변화나 작업을 수행한다는 속성.  
-- **교착 상태 부재**: 둘 이상의 작업이나 주체가 서로가 점유한 자원을 기다리느라 무한 대기하는 상태가 발생하지 않는 성질.  
-- **선형 가능성**: 동시적으로 실행되는 연산들이 전역 실시간 순서와 모순되지 않는 단일 순차 이행처럼 관측되는 강한 일관성 모델.  
-- **공허하게 참인 명제**: 전칭 명제에서 조건부(전건)를 만족하는 원소가 아예 존재하지 않아 함축 명제가 논리적으로 참이 되는 경우.  
-
-</details>
-
----
 <!-- devtrack-draft-id: b0a8ceba-af14-44d7-b866-2bfdf2f87ba3 -->
 <details>
 <summary><strong>대부분의 엔지니어는 이것저것 모으며 시스템 설계를 배우려 합니다.</strong></summary>
@@ -1785,20 +1637,6 @@ https://newsletter.systemdesignclassroom.com/p/good-saga-design-starts-with-the-
 </details>
 
 ---
-<!-- devtrack-draft-id: 16cca7e9-40a3-476c-8b56-ec84a684c61b -->
-<details>
-<summary><strong>모든 테스트는 테스트 대상 모델(암묵적이든 명시적이든)의 성능에 따라 그 결과가 달라집니다.</strong></summary>
-
-단위 테스트 = "이 작은 조각들은 버그가 없다"  
-통합 테스트 = "이 목 객체들은 버그가 없다"  
-PBT = "이 속성들은 무작위 입력에서 버그가 없다"  
-E2E = "이 특정 경로들은 실제 환경에서 버그가 없다"  
-형식 검증 = "이 명세는 버그가 없다"  
-MBT = "모델링된 모든 경로는 실제 환경에서 버그가 없다"
-
-</details>
-
----
 <!-- devtrack-draft-id: a6465b3d-5c2f-466f-a0f8-42d8a7ccaed9 -->
 <details>
 <summary><strong>좋은 모델을 고르는 것은 AI로 애플리케이션을 만들 때 내려야 할 결정 중 하나에 불과합니다.</strong></summary>
@@ -1858,8 +1696,6 @@ AI 애플리케이션을 설계할 때 겪는 어려움 중 하나는 비용, �
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 33ce49b8-df5a-4202-83f4-25c57a874a01 -->
 <details>
 <summary><strong>API 게이트웨이 vs 로드 밸런서 vs 리버스 프록시.</strong></summary>
@@ -1869,6 +1705,163 @@ AI 애플리케이션을 설계할 때 겪는 어려움 중 하나는 비용, �
 API 게이트웨이는 인증, 속도 제한 및 할당량과 같은 API 관련 문제를 관리합니다. 
 
 <a href="../assets/drafts/5708047a-400d-43d0-b37f-e9bdd8781372.png"><img src="../assets/drafts/5708047a-400d-43d0-b37f-e9bdd8781372.png" alt="image.png" width="551"></a>
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<details>
+<summary><strong>SaaS Full Stack Architecture</strong></summary>
+
+
+### **1. Frontend (프론트엔드)**
+
+- React
+- NextJS
+- Vue
+- TailwindCSS
+- Shadcn UI
+
+### **2. Backend (백엔드)**
+
+- NodeJS
+- Django
+- Laravel
+- FastAPI
+- Express
+
+### **3. Database (데이터베이스)**
+
+- PostgreSQL
+- MySQL
+- MongoDB
+- Redis
+- Supabase
+
+### **4. Auth (인증)**
+
+- Clerk
+- Auth0
+- Firebase Auth
+- Supabase Auth
+- NextAuth
+
+### **5. Payments (결제)**
+
+- Stripe
+- Paddle
+- Dodo Payments
+- Lemon Squeezy
+- Polar
+
+### **6. Emails (이메일)**
+
+- Resend
+- SendGrid
+- Mailgun
+- Postmark
+- Amazon SES
+
+### **7. Storage (스토리지)**
+
+- AWS
+- Cloudflare
+- Google Cloud Storage
+- Supabase Storage
+- Uploadcare
+
+### **8. Deployment (배포)**
+
+- Vercel
+- Netlify
+- Railway
+- Render
+- AWS
+
+### **9. Domains and DNS (도메인 및 DNS)**
+
+- Namecheap
+- Hostinger
+- Cloudflare DNS
+- Google Domains
+- SiteGround
+
+### **10. Analytics (분석)**
+
+- Google Analytics
+- Plausible
+- PostHog
+- Mixpanel
+- DataFast
+
+### **11. Monitoring (모니터링)**
+
+- Sentry
+- LogRocket
+- Datadog
+- NewRelic
+- UptimeRobot
+
+### **12. DevOps (데브옵스)**
+
+- Docker
+- Kubernetes
+- GitHub Actions
+- CI/CD
+- Terraform
+
+### **13. Search (검색)**
+
+- Algolia
+- Meilisearch
+- Elasticsearch
+- Typesense
+- OpenSearch
+
+### **14. AI Integration (AI 통합)**
+
+- OpenAI API
+- Anthropic API
+- Replicate
+- HuggingFace
+- Gemini API
+
+### **15. Integrations (연동 및 자동화)**
+
+- Zapier
+- Make
+- n8n
+- Pabbly
+- Webhooks
+
+### **16. Security (보안)**
+
+- SSL
+- Cloudflare
+- WAF
+- Rate Limiting
+- Secrets Management
+
+### **17. Marketing (마케팅)**
+
+- Search Console
+- Outrank
+- Buffer
+- Analytics
+- Kit
+
+### **18. Customer Support (고객 지원)**
+
+- Intercom
+- Crisp
+- Zendesk
+- Tawk
+- HelpScout
+
+---
+
 
 </details>
 

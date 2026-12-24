@@ -3,7 +3,7 @@
 # Claude
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **169**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **170**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · **Claude** · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5216,8 +5216,6 @@ auto mode는 Claude가 하려는 작업이 위험한지 자동으로 검사해�
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 6a093215-6df4-4377-937f-537f3481db88 -->
 <details>
 <summary><strong>Opus 5.6을 사용하기 전에 에이전트에게 이 프롬프트를 주세요:</strong></summary>
@@ -5233,6 +5231,20 @@ https://claude.dev/blog/getting-the-most-out-of-opus-5-6/ 참조
 Opus 5.6과 최신 Claude Code 버전에 대한 모범 사례를 따르고 있는지 확인하기 위해 
 CLAUDE.md, 스킬, 모든 규칙(필요하면 코드 주석도 포함)을 포함한 저장소를 감사하세요.
 ```
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 7036a5df-793b-4fae-a1ad-78168eb6d3f1 -->
+<details>
+<summary><strong>한 사람이 레딧에서 클로드 코드가 편집하는 파일은 메모장에서 열어서 수정할 수 있다는 걸 알아냈어</strong></summary>
+
+토큰 하나도 안 쓰고 버튼 색을 바꾸는 거  
+
+우린 이걸 프로그래밍이라고 불렀어  
 
 </details>
 
