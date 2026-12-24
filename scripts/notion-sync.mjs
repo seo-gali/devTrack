@@ -41,12 +41,12 @@ function inline(source, style = {}, link = null) {
     if (last && last.link === link && JSON.stringify(last.annotations) === JSON.stringify(annotations)) last.content += content;
     else items.push({ content, annotations, link });
   };
-  const token = /\\([\\`*_~\[\]()#+\-.!|<>{}$])|(`+)([\s\S]*?[^`])\2(?!`)|\*\*(?=\S)([\s\S]+?)(?<=\S)\*\*|~~(?=\S)([\s\S]+?)(?<=\S)~~|(?<![\w*])\*(?=[^\s*])([^*\n]+?)(?<=\S)\*(?!\*)|\[((?:\\.|[^\[\]\\])+)\]\((\S+?)(?:\s+"[^"]*")?\)|<(https?:\/\/[^\s>]+)>|(https?:\/\/[^\s<>"「」]+)|<br\s*\/?>/gi;
+  const token = /\\([\\`*_~\[\]()#+\-.!|<>{}$])|(`+)([\s\S]*?[^`])\2(?!`)|\*\*(?=\S)([\s\S]+?)(?<=\S)\*\*|~~(?=\S)([\s\S]+?)(?<=\S)~~|(?<![\w*])\*(?=[^\s*])([^*\n]+?)(?<=\S)\*(?!\*)|\[((?:\\.|[^\[\]\\])+)\]\((\S+?)(?:\s+"[^"]*")?\)|<(https?:\/\/[^\s>]+)>|(https?:\/\/[^\s<>"「」]+)|(?<![\w@.\/:-])((?:[a-z0-9-]+\.)+(?:com|org|net|io|dev|app|ai|kr|me|co|xyz|gg)(?:\/[^\s<>"「」]*)?)(?![\w.-])|<br\s*\/?>/gi;
   let end = 0;
   for (const match of source.matchAll(token)) {
     push(source.slice(end, match.index));
     end = match.index + match[0].length;
-    const [all, escaped, , code, bold, strike, italic, label, target, angle, bare] = match;
+    const [all, escaped, , code, bold, strike, italic, label, target, angle, bare, domain] = match;
     if (escaped) push(escaped);
     else if (code !== undefined) push(code, { code:true });
     else if (bold) items.push(...inline(bold, { ...style, bold:true }, link));
@@ -66,6 +66,14 @@ function inline(source, style = {}, link = null) {
       if (!link && linkUrl(url)) items.push({ content:url, annotations:{ ...style }, link:url });
       else push(url);
       push(rest);
+    } else if (domain) {
+      // 글 속의 제품 이름이나 파일 이름과 헷갈리지 않게, 경로가 있거나 한 줄에 주소만 있을 때만 링크로 바꾼다.
+      const url = domain.replace(/[.,;:!?'"*~\])}…]+$/, ''), rest = domain.slice(url.length);
+      const line = source.slice(source.lastIndexOf('\n', match.index) + 1).split('\n')[0].trim();
+      if (!link && !rest.includes('…') && (url.includes('/') || line === all) && linkUrl('https://'+url)) {
+        items.push({ content:url, annotations:{ ...style }, link:'https://'+url });
+        push(rest);
+      } else push(all);
     } else push('\n');
   }
   push(source.slice(end));
