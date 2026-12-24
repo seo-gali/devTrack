@@ -3,7 +3,7 @@
 # Infrastructure
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **7**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **8**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **인프라 일반** · [클라우드](cloud/notes.md) · [Kubernetes](kubernetes/notes.md) · [Docker](docker/notes.md) · [리눅스](linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · [데이터 엔지니어링](../data-engineering/notes.md) · [오픈소스](../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -106,8 +106,6 @@ os-visualized.vercel.app
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: c815c031-6d0b-415b-980e-b0f8af3bb422 -->
 <details>
 <summary><strong>코딩은 확실히 끝났다 하지만 이제 뭘 해야 하지? 전기기사나 배관공이 되라고?</strong></summary>
@@ -124,6 +122,28 @@ os-visualized.vercel.app
 우리 대부분이 겨우 표면만 살짝 건드려 본 공학의 세계가 아직 무궁무진하다.
 
 우리는 CRUD 앱을 만드는 법을 배웠고, AI가 그걸 30초 만에 하는 걸 보고, 공학의 한 분야 전체가 끝났다고 결론 내렸다
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: c8a63f67-125b-49a5-9317-dcff11eff0a1 -->
+<details>
+<summary><strong>AI 데이터센터의 “신경계 모니터링 시스템”</strong></summary>
+
+RELIANT가 하는 일
+
+데이터센터 전체 인터커넥트를 실시간으로 모니터링하는 플랫폼
+
+광모듈, 전기모듈, PCIe 리타이머까지 랙 내부 + 랙 간 연결 전체를 커버
+
+Fleet 대시보드 — 네트워크 전체 건강 상태를 한눈에 파악, 개별 링크까지 드릴다운 가능
+
+토폴로지 뷰 — 랙 간 시스템 연결 구조를 시각화, 성능 저하 전에 문제 지점 사전 식별
+
+Marvell이 칩 회사에서 AI 인프라 플랫폼 회사로 진화하고 있다는 신호입니다.
 
 </details>
 

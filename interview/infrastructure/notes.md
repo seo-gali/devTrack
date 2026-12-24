@@ -3,7 +3,7 @@
 ## 인프라 / 운영 / DevOps (실제 운영 환경 대응)
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **37**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **40**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [시스템 설계 / 아키텍처](../architecture/notes.md) · [성능 / 트러블슈팅 / 병목 분석](../performance/notes.md) · [데이터베이스 / 데이터 처리](../database/notes.md) · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · **인프라 / 운영 / DevOps** · [언어 / 런타임 / 기본 CS](../languages-cs/notes.md) · [메타 / 사고력 / 태도](../mindset/notes.md)
 <!-- /devtrack-header -->
@@ -995,8 +995,6 @@
 ---
 
 
-<a name="devtrack-latest"></a>
-
 <details>
 <summary><strong>37. [오픈소스 API 도구 선정] 오픈소스 프로젝트를 위해 어떤 API 도구를 선택하시겠어요? (Postman, Insomnia, Bruno, Hoppscotch, Swagger)</strong></summary>
 
@@ -1026,7 +1024,72 @@
 
 ---
 
+<details>
+<summary><strong>15. [디스크 관리 개념] 리눅스에서 디스크 관리는 무엇인가?</strong></summary>
 
+15. [디스크 관리 개념] 리눅스에서 디스크 관리는 무엇인가?
+    
+    ```
+    A. 파티션 분할, 파일 시스템 포맷, 그리고 마운트(Mount)를 통해 저장 장치를 준비하는 과정입니다.
+    
+    이유
+    물리 장치를 OS가 인식할 수 있는 구조로 변환하고 특정 경로에 연결해야 
+    데이터를 저장하고 읽을 수 있기 때문입니다.
+    
+    확장
+    LVM(Logical Volume Manager)을 활용하면 운영 중에도 디스크 용량을 
+    유연하게 확장하거나 축소할 수 있는 가용성을 확보합니다.
+    ```
+    
+
+</details>
+
+---
+
+<details>
+<summary><strong>16. [용량 및 메모리 확인] 리눅스에서 디스크 사용량과 메모리 사용량을 확인하는 방법은 무엇인가?</strong></summary>
+
+16. [용량 및 메모리 확인] 리눅스에서 디스크 사용량과 메모리 사용량을 확인하는 방법은 무엇인가?
+    
+    ```
+    A. 디스크는 df 및 du, 메모리는 free 및 top 명령어를 사용합니다.
+    
+    이유
+    df는 파일 시스템 전체 잔량을, du는 특정 디렉토리 점유율을 확인하며, 
+    free는 전체/사용/여유 메모리 양을 직관적으로 보여줍니다.
+    
+    확장
+    -h(Human-readable) 옵션을 사용하여 단위를 최적화하고, 
+    메모리의 경우 캐시(Cache) 영역의 활용도를 파악하여 실제 가용량을 진단합니다.
+    ```
+    
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<details>
+<summary><strong>17. [파일 시스템 비교] ext4, xfs, btrfs 파일 시스템의 차이점은 무엇인가?</strong></summary>
+
+17. [파일 시스템 비교] ext4, xfs, btrfs 파일 시스템의 차이점은 무엇인가?
+    
+    ```
+    A. 확장성, 성능, 그리고 복구 기능의 차이입니다.
+    
+    이유
+    ext4는 안정성이 검증된 범용 시스템이며, xfs는 대용량 파일과 고성능 I/O에 유리합니다. 
+    btrfs는 스냅샷과 데이터 무결성 검사 등 고급 기능을 제공합니다.
+    
+    확장
+    서버의 용도(일반 웹 서버 vs 데이터베이스 서버)에 따라 최적의 파일 시스템을 선택합니다.
+    ```
+    
+
+</details>
+
+---
 
 <!-- devtrack-footer -->
 [↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인터뷰 목차](../README.md)　|　[← 이전 · 보안](../security/notes.md)　|　[다음 · 언어 / 런타임 / 기본 CS →](../languages-cs/notes.md)

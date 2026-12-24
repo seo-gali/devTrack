@@ -410,24 +410,6 @@ AI: JavaScript(Tensorflow.js,DeepLearn.js)
 
 
 <details>
-<summary><strong>엔지니어가 &quot;결국 사용하는 도구&quot; 5선</strong></summary>
-
-
-- "VS Code" → 안정적
-- "Git" → 필수
-- "Docker" → 환경 편함
-- "Postman" → API 확인
-- "Chrome DevTools" → 최강
-
----
-
-
-</details>
-
----
-
-
-<details>
 <summary><strong>주석</strong></summary>
 
 
@@ -836,89 +818,6 @@ WHERE를 빼먹은 UPDATE로 평생 잊지 못하게 됨.
 </details>
 
 ---
-<!-- devtrack-draft-id: 04c353d0-7f70-4071-9a97-36eb29df3ebf -->
-<details>
-<summary><strong>자바 스프링 부트 개발자이신가요? 데이터베이스 엔티티를 REST API를 통해 직접 노출하지 마세요.</strong></summary>
-
-엔티티를 REST API에서 직접 반환하면 비밀번호 해시, 내부 계정 플래그 및 기타 기밀 필드 같은 민감한 정보가 노출될 위험이 있습니다.
-
-대신 응답 DTO(데이터 전송 객체)를 사용해 클라이언트가 의도한 정보만 받도록 하세요.
-
-하지만 보안은 DTO의 유일한 장점이 아닙니다.
-
-1. 무단 필드 수정 방지
-    
-    회원가입 API가 User 엔티티를 직접 받는다고 가정해 보세요. 악의적인 사용자가 다음과 같이 전송할 수 있습니다:
-    
-    ```
-    {
-        "email": "user@example.com",
-        "password": "Password@123",
-        "isAdmin": true,
-        "enabled": true
-    }
-    ```
-    
-    이 필드들이 자동으로 저장되면 대량 할당(Mass Assignment)이라는 취약점을 통해 권한 상승으로 이어질 수 있습니다.
-    
-    대신 요청 DTO를 사용하세요:
-    
-    ```
-    public record SignUpRequest(
-        String firstName,
-        String lastName,
-        String email,
-        String password
-    ) {}
-    ```
-    
-    관리자 권한과 계정 상태는 서버가 제어하도록 하세요.
-    
-2. 관심사 분리
-    
-    데이터베이스 구조가 API 구조를 좌우해서는 안 됩니다.
-    
-    DTO는 영속성 계층과 API 계약을 분리해 주어, 데이터베이스 엔티티를 수정하더라도 프론트엔드 애플리케이션이 반드시 깨지지는 않도록 합니다.
-    
-3. 요청 검증
-    
-    DTO를 사용하면 개별 작업에 특화된 검증 규칙을 정의할 수 있습니다.
-    
-    ```
-    public record SignUpRequest(
-        @NotBlank
-        String firstName,
-    
-        @Email
-        @NotBlank
-        String email,
-    
-        @NotBlank
-        @Size(min = 8, max = 16)
-        String password
-    ) {}
-    ```
-    
-    컨트롤러에서 "@Valid"만 사용하면 검증이 실행됩니다.
-    
-4. 성능 최적화
-    
-    엔티티 전체와 그 관계를 직렬화하는 대신 필요한 필드만 전송하세요.
-    
-    페이로드가 작아집니다. 대역폭 사용이 줄어듭니다. 불필요한 직렬화가 감소합니다.
-    
-
-기억하세요:
-
-엔티티는 애플리케이션이 데이터를 저장하는 방식을 정의합니다.
-
-DTO는 애플리케이션이 데이터를 주고받는 방식을 정의합니다.
-
-DTO는 불필요한 보일러플레이트가 아닙니다. 안전하고 확장 가능하며 유지보수가 쉬운 애플리케이션을 구축하기 위한 중요한 아키텍처 경계입니다.
-
-</details>
-
----
 <!-- devtrack-draft-id: 0e27d9d7-5ab3-4316-8b3c-b6bbd2c6f9a6 -->
 <details>
 <summary><strong>아무도 더 이상 코드를 읽지 않으면 프로그래밍 언어는 중요하지 않다</strong></summary>
@@ -963,8 +862,6 @@ AI가 실수 없이 코드를 만들고, 자체 테스트를 통해 모든 예�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 085caaae-6f3b-4deb-99aa-ee8e3281f8ff -->
 <details>
 <summary><strong>에이전트가 모든 코드를 작성하는 시대에도 서버 측 JavaScript가 여전히 관련성을 유지하려면 다음이 필요합니다:</strong></summary>
@@ -978,6 +875,38 @@ AI가 실수 없이 코드를 만들고, 자체 테스트를 통해 모든 예�
 저는 몇 년 동안 백엔드에 Node를 써 왔는데, 사람들이 JavaScript를 쓰는 이유는 배우기 쉽고 프론트엔드 개발자들도 백엔드 코드를 작성하고 유지보수하기 쉽게 해 주기 때문이라고만 생각했어요.
 
 이제 AI가 모든 걸 작성하다 보니, 백엔드에 JavaScript를 쓸 이유가 없어 보여요. 제가 놓친 게 있을지도 모르겠네요.
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 52d88dae-bb02-4164-b124-7c92170142ed -->
+<details>
+<summary><strong>코드 품질 팁, 나처럼 여전히 코드에 신경 쓰는 사람들을 위해.</strong></summary>
+
+삼항 연산자 중첩을 멈춰라. 그건 보기 흉하고 따라가기 매우 어렵다. run과 조기 반환을 대신 사용해라.
+
+run()은 한 줄짜리 도우미로, 전달된 함수를 호출한다. 한 줄당 하나의 조건, 그리고 TypeScript가 각 분기를 좁혀준다.
+
+여기 React 예제지만, 값을 할당하는 모든 곳에서 작동한다. 이걸 스킬로 저장하고 린터에서 강제 적용해라.
+
+<a href="../assets/drafts/39469b39-3773-4cd8-ae65-583c9d10edc3.png"><img src="../assets/drafts/39469b39-3773-4cd8-ae65-583c9d10edc3.png" alt="image.png" width="600"></a>
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: fe650a9a-cb16-4257-b740-a1d1cfac0dfb -->
+<details>
+<summary><strong>AI에 가장 적합한 프로그래밍 언어가 안 나오면 이상하다고 생각하고 있었어.</strong></summary>
+
+Anthropic이 프로그래밍 언어 “Rattle”을 공개했습니다.  
+AI가 코드의 대부분을 작성하는 시대를 내다보고, 프로그램이 명세대로 동작한다는 것을 수학적으로 증명할 수 있는 언어입니다.  
+Rust의 10배 디버그 빌드 속도를 목표로 하고 있다고 합니다. 현재는 연구 프리뷰입니다!
+
+https://github.com/anthropics/rattle
 
 </details>
 

@@ -3,7 +3,7 @@
 # 데이터 엔지니어링
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **10**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **9**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../infrastructure/notes.md) · [클라우드](../infrastructure/cloud/notes.md) · [Kubernetes](../infrastructure/kubernetes/notes.md) · [Docker](../infrastructure/docker/notes.md) · [리눅스](../infrastructure/linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · **데이터 엔지니어링** · [오픈소스](../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -176,26 +176,6 @@ The Data Engineering Handbook은
 열심히 일하는 사람을 넘어, 내가 했기 때문에 만들어진 가치가 있는 사람.
 
 직장인으로서 갈수록 그게 참 어렵고도 중요하게 느껴진다.
-
-</details>
-
----
-
-<!-- devtrack-draft-id: c8a63f67-125b-49a5-9317-dcff11eff0a1 -->
-<details>
-<summary><strong>AI 데이터센터의 “신경계 모니터링 시스템”</strong></summary>
-
-RELIANT가 하는 일
-
-데이터센터 전체 인터커넥트를 실시간으로 모니터링하는 플랫폼
-
-광모듈, 전기모듈, PCIe 리타이머까지 랙 내부 + 랙 간 연결 전체를 커버
-
-Fleet 대시보드 — 네트워크 전체 건강 상태를 한눈에 파악, 개별 링크까지 드릴다운 가능
-
-토폴로지 뷰 — 랙 간 시스템 연결 구조를 시각화, 성능 저하 전에 문제 지점 사전 식별
-
-Marvell이 칩 회사에서 AI 인프라 플랫폼 회사로 진화하고 있다는 신호입니다.
 
 </details>
 

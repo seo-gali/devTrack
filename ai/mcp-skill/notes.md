@@ -3,7 +3,7 @@
 # MCP&Skill
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **51**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **55**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · **MCP&Skill** · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1598,8 +1598,6 @@ AI 에이전트를 회사 데이터베이스에 연결한다고 상상해 보세
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: c7b4ff7a-6cf4-4b22-8a34-b8e56c836c4c -->
 <details>
 <summary><strong>AI 쓰면서 스킬 잘 몰라서 사용 못하는 분들 필독</strong></summary>
@@ -1623,6 +1621,102 @@ AI 에이전트를 회사 데이터베이스에 연결한다고 상상해 보세
 개인 상황에 맞게 적합한 스킬 찾아서 영상 제작이든, 뭐든 실생활 삶의 질 높이시길
 
 https://skillsdirectory.app/ko/
+
+</details>
+
+---
+
+<details>
+<summary><strong>Archify라는 멋진 프로젝트를 발견했어요.</strong></summary>
+
+
+큰 프로젝트의 아키텍처를 구축하기 위해 이 스킬 세트를 사용할 수 있습니다.
+
+예를 들어 웹 랜딩 페이지, 관리자 패널, 사용자 패널, 그리고 모바일 앱으로 구성된 큰 시스템을 만들 거라고 해보죠. 이 시스템을 처음에 잘 분석하고 구상해야 해요.
+
+Archify 스킬 세트를 바로 이 지점에서 사용하게 되는 거예요.
+
+시스템을 설명하면, 백엔드-프론트엔드-데이터베이스-클라우드-보안 시스템들과 그들 사이의 연결을 시각화해서 설명해 줍니다.
+
+그 다음에 이 출력을 LLM에 주고 계획을 세우게 할 수 있어요.
+
+<a href="../../assets/agents/image-095.png"><img src="../../assets/agents/image-095.png" alt="image.png" width="600"></a>
+
+---
+
+
+</details>
+
+---
+
+<details>
+<summary><strong>CloudFlare, AI 에이전트들을 위한 보안 기술을 출시했어. 바로 붙여넣자</strong></summary>
+
+
+[https://github.com/cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
+
+---
+
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 4e1493ce-41d2-4817-a3c9-d89379868b3c -->
+<details>
+<summary><strong>스킬 깔기 전에 한 번 의심해주는 보안 도구</strong></summary>
+
+스킬 하나 깔았다가 내 AI 설정이 통째로 바뀌어 있으면 어떡하지, 하는 생각이 든 건 퇴근하고 스킬 목록을 구경하던 밤이었다.
+
+클로드 쓰다 보면 남이 만든 스킬(앱 스토어에서 앱 깔듯 AI에 붙이는 기능 묶음)을 받아 쓰게 되잖아. 나는 설명 한 줄 읽고 바로 깔던 쪽이다. 그게 은근히 찜찜했는데, 그걸 정면으로 다루는 저장소(코드 저장 폴더)를 발견했다. 이름은 clawsec.
+
+한 줄로 정의하면 'AI 에이전트용 보안 스킬 모음'이다. README 말로는 스킬 파일이 진짜인지 확인하고, 설정이 몰래 바뀌었는지 잡아내고, 환경을 점검하고, 위험한 설치는 승인을 받고 진행하게 해준다. 서명된 보안 공지(위조 못 하게 도장 찍힌 경고문)도 같이 쓴다. 만든 곳은 Prompt Security, 별은 1,129개.
+
+여기서 하나는 짚고 간다. README에 적힌 대상은 OpenClaw, Hermes, PicoClaw, NanoClaw 쪽이다. 클로드 코드에서 바로 돌아간다는 말은 없다. 그래서 나도 내가 써봤다고는 못 쓴다. 이 글은 어디까지나 README를 읽고 상상해본 장면이다.
+
+예전엔 이랬다. 스킬이 마음에 들면 바로 깔고, 뭘 건드리는지는 나중 문제였다.
+
+이런 도구를 붙이면 이렇게 바뀐다. 새 스킬을 깔려는 순간 파일이 진짜인지 먼저 확인하고, 위험해 보이는 설치는 나한테 허락을 받는다. 깔고 나서 내 설정이 슬쩍 바뀌면 그것도 잡아준다. 집 현관에 도어락 하나 다는 느낌이다.
+
+설치도 두 단계로 나뉘어 있다. 먼저 패키지를 추가하고, 그다음 항상 켜두는 자동 점검 장치를 켜는 건 따로 내가 확인하고 켠다. 켜기 전에 뭘 바꿀지 미리 보여준다고 적혀 있다. 이 부분이 마음에 들었다. 보안 도구가 말없이 내 설정을 건드리면 그게 더 무섭잖아.
+
+스킬을 얼마나 편하게 깔 수 있느냐보다, 깔기 전에 한 번 의심해주는 장치가 있느냐가 더 오래 간다.
+
+클로드 코드 쪽에도 이런 게 나오면 제일 먼저 깔 것 같다. 지금은 스킬 받을 때 내용 열어보고 깔던 사람 있나? 아니면 나처럼 설명 한 줄 읽고 바로 설치하나? 솔직하게 궁금하다.
+
+출처: GitHub — prompt-security/clawsec
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 26914d9b-f9ed-480d-990d-518fb5a5aca7 -->
+<details>
+<summary><strong>pstack은 /poteto-mode·Playbook·Principles·Skill로 구성되어 있으며, Skill의 개수에 놀랄 수도 있지만 기억해야 할 주요 설계 원칙은 딱 두 가지입니다</strong></summary>
+
+1. 고품질 작업의 절차 정의  
+2. 컨텍스트 윈도우 보호  
+
+기본적으로 Playbook과 Principles는 우리가 의식할 필요도, 기억할 필요도 없습니다  
+
+`/poteto-mode`가 라우터 역할을 하며 요청에 맞는 Playbook을 선택해 주기 때문입니다  
+요청에 맞는 Playbook이 없으면 `/figure-it-out`이라는 Playbook을 설계하는 Skill로 넘깁니다  
+
+Principles는 에이전트의 판단 자료로, “이럴 때는 어떻게 할까?”를 정의한 Skill들의 모음입니다  
+
+여기에 엔지니어로서 중요한 사고방식이 담겨 있어, 에이전트가 갈피를 못 잡아도 일류 수준의 작업 방향을 잡아 줄 수 있습니다  
+
+`/poteto-mode`는 이 Playbook·Principle의 인덱스와 실행 조건, 공통 작업 정의를 담당하는 Skill이므로, 우리는 기본적으로 `/poteto-mode`와 대화만 하면 됩니다. “이럴 때는 뭘 쓰면 되지?” 같은 인지적 부담이 없다는 점이 훌륭합니다  
+
+그리고 중요한 점은 각 Skill이 간결하면서도 처음부터 모든 내용을 읽어 들이지 않도록 설계되어 있다는 것입니다  
+
+이것이 Guard the Context Window입니다. 컨텍스트 윈도우가 압박을 받으면 추론 품질이 뚜렷이 떨어지기 때문에, `/poteto-mode` 같은 통합형 Skill은 가능한 한 가볍게 정의해야 합니다  
+
+하지만 pstack은 밀도 높은(엄격한) 부분과 가벼운 부분의 균형이 매우 뛰어나므로, 추론 품질도 유지하면서 작업을 할 수 있습니다  
+
+저도 Skill을 만들 때는 이 `/poteto-mode`를 컨텍스트 중 하나로 참조하도록 하고 있습니다  
 
 </details>
 

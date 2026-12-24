@@ -3,7 +3,7 @@
 # 시스템 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **54**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **52**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · **시스템 디자인** · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1422,28 +1422,6 @@ AI로 소프트웨어를 만드는 것은 한 가지 역량이고, 소프트웨�
 
 ---
 
-<!-- devtrack-draft-id: d432c245-d78b-453c-8317-0bdb124df595 -->
-<details>
-<summary><strong>SSH는 원격 컴퓨터나 서버에 안전하게 로그인할 수 있게 해주는 도구입니다.</strong></summary>
-
-보통 이 서비스는 포트 22에서 실행되는데, 이는 서버의 주요 정문과 같은 역할을 합니다.  
-
-모두가 이것이 기본 문임을 알기 때문에, 해커들은 자동화된 봇을 사용해 인터넷을 끊임없이 스캔하며 포트 22에 침입을 시도합니다.  
-
-실제 SSH 서비스를 무작위의 높은 포트로 옮김으로써, 실제 정문을 숨겨 기본 봇들이 쉽게 찾지 못하게 할 수 있습니다.  
-
-다음으로, 포트 22에 가짜 리스너를 설정해 디지털 함정 역할을 하도록 합니다.  
-
-실제 로그인이 다른 곳에 숨겨져 있으므로, 합법적인 사용자가 포트 22를 두드릴 이유가 전혀 없습니다.  
-
-포트 22에 연결을 시도하는 누구든지 자동으로 스캐너나 공격자로 표시됩니다.  
-
-리스너는 그들의 IP 주소를 기록하고 방화벽에 그들을 완전히 차단하라고 지시하여, 서버를 무차별 대입 공격으로부터 훨씬 더 안전하게 지킵니다.  
-
-</details>
-
----
-
 <!-- devtrack-draft-id: 823637cd-224d-433e-a0dc-dfc7ec6a404e -->
 <details>
 <summary><strong>좋은 엔지니어와 위대한 엔지니어의 차이:</strong></summary>
@@ -1465,22 +1443,6 @@ AI로 소프트웨어를 만드는 것은 한 가지 역량이고, 소프트웨�
 당신의 가치는 아는 기술의 양으로 측정되지 않는다.  
 
 그것은 당신이 해결할 수 있는 문제들로 측정된다.  
-
-</details>
-
----
-
-<!-- devtrack-draft-id: 12dd52ed-7e21-4f14-937b-f5c97f018123 -->
-<details>
-<summary><strong>시스템 개발에서 "정말로 뛰어난 엔지니어"를 가려내는 가장 쉬운 질문.</strong></summary>
-
-"이 입력 폼, SQL 인젝션 대책은 어떻게 하고 있나요?"  
-
-- 초급자: "정규식으로 위험한 문자를 걸러내고 있어요!"  
-- 중급자: "플레이스홀더(바인드 기구)를 사용하고 있어요!"  
-- 상급자: "앱은 플레이스홀더 필수. 그 위에 전단에 WAF, 웹 서버는 DMZ에 직배치하지 않고 프라이빗 네트워크에 숨기고, DB 연결 사용자의 권한도 최소화하고 있어요"  
-
-단일 코드로 100점을 노리는 게 아니라, "1곳이 뚫려도 치명상이 되지 않는 구조(다층 방어)"를 처음부터 그릴 수 있는지가, 프로와 아마의 결정적인 경계선.  
 
 </details>
 
@@ -1541,24 +1503,6 @@ LLM도 stateless입니다. 모든 호출은 새로 시작되며, 모델은 프�
 - 우아한 저하를 설계함.  
 
 마이크로서비스가 단순한 시스템을 불필요하게 복잡하게 만들 수 있다는 것을 안다.  
-
-</details>
-
----
-
-<!-- devtrack-draft-id: efd345bf-0da4-4012-a378-ca8a0904355d -->
-<details>
-<summary><strong>모니터링이 없을 때, 시스템 내장 명령이 마지막 모니터링이다.</strong></summary>
-
-① CPU 급등: top으로 프로세스 PID 찾기 → top -Hp PID로 가장 바쁜 스레드 찾기 → printf '%x' 스레드ID로 16진수 변환 → jstack PID에서 이 nid 검색해 코드 확인. Arthas 있으면 직접 thread -n 3.  
-
-② 메모리: jstat -gcutil PID 1000으로 GC 빈도와 오래된 세대 점유율 확인, Full GC 후에도 안 떨어지면 대개 누수; jmap으로 힙 스냅샷 내보내 MAT 분석, dump 시 애플리케이션 일시 중지 주의.  
-
-③ 디스크: df -h로 어느 파티션 꽉 찼는지 확인, du -sh *로 계층별로 큰 파일 찾기; 파일 삭제 후 공간 안 풀리면 lsof | grep deleted로 핸들 아직 잡고 있는 프로세스 찾기. IO 높으면 top의 wa, iostat -x와 iotop 확인.  
-
-④ 네트워크: ping으로 연결 확인, nc로 포트 테스트, ss -s로 연결 상태 확인(대량 TIME_WAIT, CLOSE_WAIT), tcpdump로 패킷 캡처.  
-
-인터뷰 때 이렇게 답할 수 있음: 먼저 현상별로 분류, CPU는 top -Hp와 jstack으로 스레드 위치 파악, 메모리는 jstat과 힙 스냅샷, 디스크는 df, du, lsof, 네트워크는 ss와 tcpdump; Arthas와 모니터링 있을 때 우선 그쪽 사용.  
 
 </details>
 
@@ -1872,8 +1816,6 @@ MBT = "모델링된 모든 경로는 실제 환경에서 버그가 없다"
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: a6465b3d-5c2f-466f-a0f8-42d8a7ccaed9 -->
 <details>
 <summary><strong>좋은 모델을 고르는 것은 AI로 애플리케이션을 만들 때 내려야 할 결정 중 하나에 불과합니다.</strong></summary>
@@ -1907,6 +1849,29 @@ AI 애플리케이션을 설계할 때 겪는 어려움 중 하나는 비용, �
 그리고 많은 경우 모델을 바꾸지 않고도 이 세 가지를 모두 개선할 수 있습니다.
 
 <a href="../assets/drafts/11c31621-f058-4ce4-ace6-fceabe1042a2.png"><img src="../assets/drafts/11c31621-f058-4ce4-ace6-fceabe1042a2.png" alt="clip-20261218-223459-177.png" width="600"></a>
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: d62865d5-7874-4e71-8c22-bb1eff6ed015 -->
+<details>
+<summary><strong>“당시 왜 이 타협을 선택했는가”라는 의사결정의 맥락만큼은, 사람이 메모 한 장으로 남기지 않는 한 영원히 사라진다.</strong></summary>
+
+시스템 운영이 2~3년 이어진 현장에서, 새로운 멤버가 들어올 때마다 “왜 이런 이상한 DB 설계가 된 건가요? 그냥 다시 만들죠”라는 논의가 여러 번 재점화되는 회사가 있다.
+
+게다가 당시 담당자가 이미 퇴사했다면, 누구도 “왜 그 설계를 했는가”라는 이유를 설명할 수 없다.  
+그 결과, 좋게 생각해서 깔끔하게 다시 만든 직후, 당시 일부러 피했던 ‘외부 API의 기묘한 사양 제한’이나 ‘특수한 법규제의 지뢰’를 그대로 밟아 대형 장애를 일으킨다.
+
+소스 코드나 최신 사양서에는 “지금 어떻게 되어 있는가(What)”는 적혀 있어도, “왜 다른 안을 버리고 이것을 선택했는가(Why)”가 남아 있지 않기 때문이다.
+
+이를 막는 전문가의 습관이 ADR(Architecture Decision Record: 아키텍처 결정 기록)이다.
+
+- 중요한 기술 선정이나 업무 사양의 큰 분기점이 발생했을 때, 
+“①당시의 전제와 제약 ②검토한 A안·B안·C안 ③왜 B안을 선택했고 어떤 트레이드오프를 받아들였는가”를 마크다운 텍스트 1장(A4 반 페이지 정도)으로 정리해 Git 리포지토리에 남긴다
+- 과거의 ADR은 절대 다시 쓰지 않고, 방침이 바뀌면 “ADR-001을 폐지하고 ADR-015로 대체한다”고 이력으로 쌓아 간다
 
 </details>
 

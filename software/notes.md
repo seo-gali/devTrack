@@ -3,7 +3,7 @@
 # 소프트웨어
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **39**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **41**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · **소프트웨어** · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1014,8 +1014,6 @@ CRUD와 기본적인 에이전트 루프는 이미 범용 기술이다.
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: f691791f-3fe2-4288-9857-ff2d2bcc4c6c -->
 <details>
 <summary><strong>윈도우 소프트웨어 자체를 Rust로 만들어서 쓰는 시대가 왔다</strong></summary>
@@ -1023,6 +1021,56 @@ CRUD와 기본적인 에이전트 루프는 이미 범용 기술이다.
 이게 특이점이 아니고 뭐란 말인가  
 기존의 소프트웨어를 다 갈아엎어버리는게 매우 쉬워졌고  
 불편함과 비효율의 원인이 하드웨어가 아니었다는게 증명되는 특이점
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: d085f4a7-1c48-4b9f-8b8d-37e6361b45e3 -->
+<details>
+<summary><strong>Google이 방금 Search Console의 주요 업데이트를 발표했습니다.</strong></summary>
+
+1. AI 노출 점유율이 이제 Google의 공식 지표가 되었습니다.  
+
+특정 주제의 AI 생성 응답 중 내 웹사이트 링크가 포함된 응답의 비율을 확인할 수 있습니다. Google은 이를 0–20%부터 80–100%까지 다섯 단계의 범위로 표시합니다.  
+
+2. AI 검색 클릭 수와 CTR을 이제 확인할 수 있습니다.  
+
+노출 수뿐 아니라 Google의 생성형 AI 경험에서 발생하는 실제 트래픽도 측정할 수 있습니다.  
+
+3. Google이 사람들이 AI에게 묻는 내용을 공개합니다.  
+
+개별 프롬프트 대신, Google은 상승세 또는 하락세에 있는 검색어를 포함해 의미적으로 유사한 검색어를 주제별로 묶을 예정입니다.  
+
+4. 소셜 미디어가 AI 검색 리포트의 일부가 되고 있습니다.  
+
+YouTube, Instagram, TikTok, X에서 내 콘텐츠의 AI 검색 노출 현황을 Search Console에서 직접 측정할 수 있습니다. Reddit은 현재 포함되지 않습니다.  
+
+5. 브랜드 단위 노출 현황 리포트가 도입됩니다.  
+
+Google은 조건을 충족하는 인증된 웹사이트와 소셜 미디어 계정을 자동으로 묶어 브랜드 성과를 한눈에 볼 수 있도록 할 예정입니다.  
+Google for Developers  
+
+일부 기능은 순차적으로 출시되므로 모든 사용자가 즉시 이용할 수 있는 것은 아닙니다.  
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<details>
+<summary><strong>엔지니어가 &quot;결국 사용하는 도구&quot; 5선</strong></summary>
+
+
+- "VS Code" → 안정적
+- "Git" → 필수
+- "Docker" → 환경 편함
+- "Postman" → API 확인
+- "Chrome DevTools" → 최강
+
+---
+
 
 </details>
 

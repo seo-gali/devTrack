@@ -3,7 +3,7 @@
 ## 메타 / 사고력 / 태도 (개발자 역할 이해)
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **14**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **11**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [시스템 설계 / 아키텍처](../architecture/notes.md) · [성능 / 트러블슈팅 / 병목 분석](../performance/notes.md) · [데이터베이스 / 데이터 처리](../database/notes.md) · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · [인프라 / 운영 / DevOps](../infrastructure/notes.md) · [언어 / 런타임 / 기본 CS](../languages-cs/notes.md) · **메타 / 사고력 / 태도**
 <!-- /devtrack-header -->
@@ -308,6 +308,8 @@
 ---
 
 
+<a name="devtrack-latest"></a>
+
 <details>
 <summary><strong>2. 당신은 실시간 채팅 앱을 만들어야 합니다. 어떤 스택을 선택하시겠어요?</strong></summary>
 
@@ -325,67 +327,6 @@
 </details>
 
 ---
-
-
-<details>
-<summary><strong>3. 파일 업로드를 허용하는 API를 구축하고 있습니다. 악성 파일이 서버를 손상시키지 않도록 어떻게 처리하나요?</strong></summary>
-
-3. 파일 업로드를 허용하는 API를 구축하고 있습니다. 악성 파일이 서버를 손상시키지 않도록 어떻게 처리하나요?
-    
-    ```markdown
-    파일 이름, 확장자 또는 Content-Type을 절대 신뢰하지 마세요. 
-    매직 바이트를 확인하고, 무작위 이름으로 이름을 변경하며, 웹 루트 외부나 객체 스토리지에 저장하고,
-     동일한 오리진에서 실행하거나 제공하지 마세요. 또한 메타데이터를 제거하세요. 
-     ImageMagick은 사람들이 소유당하는 긴 역사를 가지고 있기 때문입니다.
-    ```
-    
-
-</details>
-
----
-
-
-<details>
-<summary><strong>4. CORS vs CSRF 둘 다 웹 보안과 관련이 있지만, 매우 다른 문제를 해결합니다. CORS와 CSRF의 차이점을 간단한 용어로 설명해 줄 수 있나요?</strong></summary>
-
-4. CORS vs CSRF 둘 다 웹 보안과 관련이 있지만, 매우 다른 문제를 해결합니다. CORS와 CSRF의 차이점을 간단한 용어로 설명해 줄 수 있나요?
-    
-    ```markdown
-    CORS는 크로스 오리진 페이지가 읽을 수 있는 것을 제한합니다. 
-    CSRF는 브라우저가 자동으로 보내는 쿠키를 악용합니다. 
-    실질적으로: CORS 설정은 CSRF를 절대 해결하지 못합니다. 
-    토큰과 SameSite가 필요합니다.
-    
-    CORS와 CSRF는 서로 다른 문제를 해결합니다.
-    CORS: 다른 웹사이트의 JavaScript가 API 응답을 읽을 수 있는지 제어합니다.
-    CSRF: 다른 웹사이트가 사용자의 로그인 쿠키를 사용하여 애플리케이션에 요청을 보내는 것을 방지합니다.
-    
-    CORS는 응답 액세스를 제어합니다.
-    CSRF는 무단 요청을 제어합니다.
-    ```
-    
-
-</details>
-
----
-
-
-<a name="devtrack-latest"></a>
-
-<details>
-<summary><strong>5. 인덱스를 추가하면 읽기 속도가 빨라지지만 쓰기 속도가 느려집니다. 테이블의 데이터 양이나 쓰기-읽기 비율에서 언제 인덱스가 더 이상 그 트레이드오프를 가치 있게 하지 않는다고 판단하시나요?</strong></summary>
-
-5. 인덱스를 추가하면 읽기 속도가 빨라지지만 쓰기 속도가 느려집니다. 테이블의 데이터 양이나 쓰기-읽기 비율에서 언제 인덱스가 더 이상 그 트레이드오프를 가치 있게 하지 않는다고 판단하시나요?
-    
-    ```
-    인덱스를 사용되지 않는다고 단정 짓기 전에 전체 비즈니스 사이클에 걸쳐 측정하겠습니다. 
-    월말 쿼리 하나만으로도 그것을 정당화할 수 있습니다. 
-    PostgreSQL에서는 유니크를 강제하는 인덱스와 선택적 읽기 최적화를 분리한 후에 쓰기 비용을 쿼리 지연 시간과 비교하겠습니다.
-    ```
-</details>
-
----
-
 
 
 <!-- devtrack-footer -->

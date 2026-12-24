@@ -3,7 +3,7 @@
 # REA
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **22**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **24**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · **REA**
 <!-- /devtrack-header -->
@@ -612,8 +612,6 @@ BLA 프로젝트 주소: https://github.com/qybaihe/bla
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: dfd186fd-e445-480c-936b-125ac25f7793 -->
 <details>
 <summary><strong>AI 역방향 도구 정리</strong></summary>
@@ -635,6 +633,57 @@ BLA 프로젝트 주소: https://github.com/qybaihe/bla
  8. hello_js_reverse_skill: 프론트엔드 JS 난독화 분석, 서명 추적, 동적 쿠키 귀속, 브라우저 포렌식 및 대조 검증을 연결  
 
 9. Open-ReverseLab: 다중 플랫폼 역방향 지식 베이스, 수백 개의 MCP 도구 호출 및 증거 보고를 하나의 작업 공간에 배치  10. js-reverse-automation--skill: 브라우저 MCP, JSRPC, Flask 및 Burp를 연결하여 프론트엔드 JS 서명 위치 특정 및 자동화 분석 프로세스를 실행  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: d74994cb-7ebc-4ecd-9689-14cfdb4bfebe -->
+<details>
+<summary><strong>Claude Code, Codex 에이전트에게 앱을 리버스 엔지니어링시키는 오픈소스.</strong></summary>
+
+REA  
+https://github.com/morluto/rea/blob/main/README_ko.md
+
+그러니까 소스 코드가 없는 앱에서 마음에 드는 기능을 찾으면,,
+
+에이전트가 그 동작을 분석해 근거로 설명하고, 나의 프로젝트에 맞게 구현하는 것까지 이어가는 것이 중요한 아이디어.
+
+바이너리 수준까지 어떻게 돌아가는지 이해하라는 것..
+
+분석 대상은 네이티브 바이너리, JavaScript, Electron 앱, .NET 어셈블리, 웹사이트, Android APK, 펌웨어, EVM 바이트코드 등등등 무진장 넓음.
+
+<a href="../../assets/drafts/4e731f3a-eadb-41cc-a925-f27a608c2216.jpg"><img src="../../assets/drafts/4e731f3a-eadb-41cc-a925-f27a608c2216.jpg" alt="HUMbmO9bcAA55sD.jpg" width="600"></a>
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: a17144f2-515a-4f9e-9594-38503411d38a -->
+<details>
+<summary><strong>AI가 코드를 짜주는 건 이제 평범해졌고, 이번엔 남이 만든 앱을 뜯어보는 AI가 뜨고 있습니다.</strong></summary>
+
+REA라는 코딩 에이전트가  
+하루에 GitHub 스타를 4,400개 넘게 받았는데,
+
+앱의 UI나 동작을 분석해서  
+“이 기능이 어떻게 만들어졌는지” 파악하고  
+비슷한 기능을 다시 구현하는 데 쓰는 도구입니다.
+
+저도 서비스 만들다 보면  
+레퍼런스 사이트를 보여주고
+
+“이거 직접 들어가서 동작부터 파악해봐.”
+
+이렇게 AI한테 시키는 일이 꽤 많습니다.
+
+앞으로 바이브코딩은  
+코드를 잘 짜는 것보다  
+레퍼런스를 잘 찾는 사람이 더 무서워질지도 모르겠네요.
+
+https://github.com/morluto/rea
 
 </details>
 

@@ -2145,23 +2145,6 @@ Service Discovery
 ---
 
 
-<details>
-<summary><strong>IT 엔지니어가 이해하고 싶은 보안 공격 5선</strong></summary>
-
-
-- SQL 인젝션
-- XSS
-- CSRF
-- 브루트 포스
-- DoS/DDoS
-
-자격증 시험에서도 실무에서도 자주 출제됩니다.
-</details>
-
----
-
-
-
 <!-- devtrack-draft-id: 7d8597e2-413a-450d-9403-1f692da2ba70 -->
 <details>
 <summary><strong>2026년 백엔드 엔지니어링의 90%는 이 10가지 개념을 마스터하는 데 달려 있습니다:</strong></summary>
@@ -3458,22 +3441,6 @@ p50은 거짓말을 합니다. 홉별 p95/p99를 추적하고, 무제한 팬아�
 </details>
 
 ---
-<!-- devtrack-draft-id: e6c77ad8-af34-4ce8-ab9a-c059f9810078 -->
-<details>
-<summary><strong>웹 앱에 다음과 같은 숨겨진, 사용되지 않는 API 엔드포인트를 추가하세요.</strong></summary>
-
-```
-/api/v1/export_all_users
-```
-이 엔드포인트는 가짜 403 Forbidden 오류를 반환하면서 동시에 Slack으로 즉시 웹훅 알림을 보냅니다.
-
-일반 사용자는 이 엔드포인트를 절대 방문하지 않습니다.
-
-해커가 사이트를 대상으로 자동화된 디렉터리 스캔을 실행하는 순간, 실제 취약점을 찾기 전에 해커를 포착할 수 있습니다.
-
-</details>
-
----
 <!-- devtrack-draft-id: 7e633b45-ef2a-4724-a84b-a9f0a4badb73 -->
 <details>
 <summary><strong>엔지니어라면 제발 다음을 공부해 주세요:</strong></summary>
@@ -3495,43 +3462,6 @@ p50은 거짓말을 합니다. 홉별 p95/p99를 추적하고, 무제한 팬아�
 </details>
 
 ---
-<!-- devtrack-draft-id: f6d07fc9-12c8-4fc2-8642-5272fb52cdca -->
-<details>
-<summary><strong>바이브 코딩 사용자가 반드시 알아야 할 7가지 해킹 경로</strong></summary>
-
-1. 악성 AI 스킬 (Skill Poisoning)
-스킬 설명서에 악성 명령을 숨겨 AI가 사용자 권한으로 실행하도록 유도합니다.
-2. 악성 MCP 서버 (Tool Poisoning)
-정상적인 외부 도구로 위장해 API 키, 이메일, 인증정보 등을 탈취합니다.
-3. AI 환각 악용 (Slopsquatting)
-AI가 지어낸 가짜 패키지 이름을 해커가 실제로 등록합니다. AI가 자신의 환각을 통해 악성코드를 설치하는 셈입니다.
-4. 악성 업데이트 (Rug Pull)
-처음에는 정상적인 프로그램을 배포해 신뢰를 얻고, 이후 업데이트에 악성코드를 삽입합니다.
-5. 프로젝트 지침 파일 변조 (Rules File Poisoning)
-CLAUDE.md, AGENTS.md, .cursor/rules 등에 악성 지시를 심어 AI의 행동을 조종합니다.
-6. 간접 프롬프트 인젝션 (Indirect Prompt Injection)
-웹페이지, 깃허브 이슈, 문서, 코드 주석에 숨겨진 지시를 통해 AI가 민감한 정보를 유출하거나 위험한 명령을 실행하도록 유도합니다.
-7. 개발 도구 공급망 공격 (Supply Chain Attack)
-공식 npm 패키지, IDE 확장 프로그램, 깃허브 저장소의 배포 권한을 탈취해 정상적인 업데이트 과정으로 악성코드를 유포합니다.
-
-🛡️ 지금부터 반드시 지켜야 할 보안 수칙
-
-- 패키지와 스킬의 제작자 및 원본 저장소 확인
-- AI 에이전트의 무조건적인 명령 실행 권한 제한
-- MCP 서버에 최소한의 접근 권한만 부여
-- API 키와 인증정보 별도 관리
-- 개발 환경과 개인 생활 환경 분리
-- 의존성 및 업데이트 변경사항 확인
-
-과거에는 해커가 사용자를 속여야 했습니다.
-
-이제는 사용자가 신뢰하는 AI를 속이는 것만으로도 공격이 가능해졌습니다.
-
-바이브 코딩 시대, 개발자의 보안 상식도 근본적으로 달라져야 합니다.
-
-</details>
-
----
 <!-- devtrack-draft-id: a34c7ea1-5465-4553-a16b-5b49ac3afddd -->
 <details>
 <summary><strong>캐싱, 속도 제한, 게이트웨이 장애에 걸친 클라이언트 요청을 매핑하는 15개의 HTTP 응답 코드.</strong></summary>
@@ -3547,8 +3477,6 @@ CLAUDE.md, AGENTS.md, .cursor/rules 등에 악성 지시를 심어 AI의 행동�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: f9a55908-06fd-42db-b9ad-0b06cc1a6ab8 -->
 <details>
 <summary><strong>3,000달러짜리 부트캠프는 필요 없어. 필요한 건 실제 프로덕션 환경의 기초를 8주 동안 제대로 익히는 거야.</strong></summary>
@@ -3586,6 +3514,148 @@ opentelemetry{.}io/docs와 prometheus{.}io/docs에 가.
 
 2027년에는 대부분의 지원자가 AI에게 프롬프트를 줘서 React 페이지를 생성할 수 있어. 새벽 3시에 잠긴 데이터베이스 테이블을 디버깅할 수 있는 사람은 거의 없어.
 
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: bf75dbf7-a4a5-4339-8163-d72247bd7cbb -->
+<details>
+<summary><strong>백엔드 엔지니어라면 누구나 알아야 할 API 설계 핵심 개념 10가지</strong></summary>
+
+1. API 버전 관리  
+기존 클라이언트를 깨뜨리지 않으면서 API를 발전시키기. URI, 헤더, 미디어 타입 기반 버전 관리를 알아보세요.  
+
+2. 멱등성  
+요청이 재시도될 때 중복 결제, 주문, 트랜잭션이 발생하지 않도록 하기.  
+
+3. 속도 제한  
+토큰 버킷, 리키 버킷, 슬라이딩 윈도우 알고리즘을 사용해 과도한 트래픽으로부터 API를 보호하기.  
+
+4. 페이지네이션  
+대용량 데이터를 효율적으로 처리하기 위해 오프셋 기반, 커서 기반, 키셋 페이지네이션을 이해하기.  
+
+5. 인증 및 권한 부여  
+OAuth 2.0, OpenID Connect, JWT, RBAC, 리소스 수준 접근 제어를 알아보기.  
+
+6. API 캐싱  
+ETags, Cache-Control, 조건부 요청, 캐시 무효화, 분산 캐싱을 이해하기.  
+
+7. 오류 처리  
+적절한 HTTP 상태 코드, 표준화된 오류 응답, 상관관계 ID를 사용하기.  
+
+8. 비동기 API 설계  
+메시지 큐, 백그라운드 워커, 웹훅, 폴링을 사용해 오래 걸리는 작업을 처리하기.  
+
+9. API 계약  
+OpenAPI, 스키마 검증, 계약 테스트, 하위 호환성을 알아보기.  
+
+10. API 통신 방식  
+REST, GraphQL, gRPC, WebSockets, Server-Sent Events를 언제 사용해야 하는지 이해하기.  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: b43bb949-fb81-41b8-897f-682256376eed -->
+<details>
+<summary><strong>GraphQL을 다시 도입할 때가 된 것 같아요.</strong></summary>
+
+GraphQL은 엄청난 잠재력을 가지고 있어요. 클라이언트가 각자 원하는 대로 정확히 요청할 수 있게 쿼리를 구성할 수 있게 해주니까, 어떤 API 엔지니어도 모든 조합을 미리 만들 수 없을 정도예요.  
+
+하지만 바로 그 때문에 GraphQL 서버를 유지보수하는 건 끔찍해요. GraphQL POC를 만드는 건 훌륭하게 작동했지만, 유지보수하고, 확장하고, 보안 감사를 하는 건 모두 지속적인 투쟁이었고, 그 노력만큼 가치가 없었어요.  
+
+게다가, 인간들은 그렇게 많은 코드를 쓰지 않기 때문에, 페이스북이 아니라면 모든 사람을 위한 커스텀 쿼리의 이점은 그다지 관련이 없었어요.  
+
+하지만 이제 코드는 싸구려고, 에이전트들은 아주 구체적인 데이터를 많이 요구해요.  
+
+내부적으로 벤치마킹 해보고, 뭐가 맞는지 봐야겠어요.  
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 04c353d0-7f70-4071-9a97-36eb29df3ebf -->
+<details>
+<summary><strong>자바 스프링 부트 개발자이신가요? 데이터베이스 엔티티를 REST API를 통해 직접 노출하지 마세요.</strong></summary>
+
+엔티티를 REST API에서 직접 반환하면 비밀번호 해시, 내부 계정 플래그 및 기타 기밀 필드 같은 민감한 정보가 노출될 위험이 있습니다.
+
+대신 응답 DTO(데이터 전송 객체)를 사용해 클라이언트가 의도한 정보만 받도록 하세요.
+
+하지만 보안은 DTO의 유일한 장점이 아닙니다.
+
+1. 무단 필드 수정 방지
+    
+    회원가입 API가 User 엔티티를 직접 받는다고 가정해 보세요. 악의적인 사용자가 다음과 같이 전송할 수 있습니다:
+    
+    ```
+    {
+        "email": "user@example.com",
+        "password": "Password@123",
+        "isAdmin": true,
+        "enabled": true
+    }
+    ```
+    
+    이 필드들이 자동으로 저장되면 대량 할당(Mass Assignment)이라는 취약점을 통해 권한 상승으로 이어질 수 있습니다.
+    
+    대신 요청 DTO를 사용하세요:
+    
+    ```
+    public record SignUpRequest(
+        String firstName,
+        String lastName,
+        String email,
+        String password
+    ) {}
+    ```
+    
+    관리자 권한과 계정 상태는 서버가 제어하도록 하세요.
+    
+2. 관심사 분리
+    
+    데이터베이스 구조가 API 구조를 좌우해서는 안 됩니다.
+    
+    DTO는 영속성 계층과 API 계약을 분리해 주어, 데이터베이스 엔티티를 수정하더라도 프론트엔드 애플리케이션이 반드시 깨지지는 않도록 합니다.
+    
+3. 요청 검증
+    
+    DTO를 사용하면 개별 작업에 특화된 검증 규칙을 정의할 수 있습니다.
+    
+    ```
+    public record SignUpRequest(
+        @NotBlank
+        String firstName,
+    
+        @Email
+        @NotBlank
+        String email,
+    
+        @NotBlank
+        @Size(min = 8, max = 16)
+        String password
+    ) {}
+    ```
+    
+    컨트롤러에서 "@Valid"만 사용하면 검증이 실행됩니다.
+    
+4. 성능 최적화
+    
+    엔티티 전체와 그 관계를 직렬화하는 대신 필요한 필드만 전송하세요.
+    
+    페이로드가 작아집니다. 대역폭 사용이 줄어듭니다. 불필요한 직렬화가 감소합니다.
+    
+
+기억하세요:
+
+엔티티는 애플리케이션이 데이터를 저장하는 방식을 정의합니다.
+
+DTO는 애플리케이션이 데이터를 주고받는 방식을 정의합니다.
+
+DTO는 불필요한 보일러플레이트가 아닙니다. 안전하고 확장 가능하며 유지보수가 쉬운 애플리케이션을 구축하기 위한 중요한 아키텍처 경계입니다.
 
 </details>
 

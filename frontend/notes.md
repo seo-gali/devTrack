@@ -3,7 +3,7 @@
 # 프론트엔드
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **9**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **11**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **프론트엔드** · [디자인](../design/notes.md)
 <!-- /devtrack-header -->
@@ -365,8 +365,6 @@ AI에게 "더 예쁘게 만들어 줘"라고 시키는 건 그만하세요.
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 3a59d22c-2318-4145-89b9-71ed49b2d60d -->
 <details>
 <summary><strong>프론트엔드 엔지니어링은 끝났다</strong></summary>
@@ -382,6 +380,55 @@ AI에게 "더 예쁘게 만들어 줘"라고 시키는 건 그만하세요.
 시스템 엔지니어 - 단순히 풀스택 개발자인 데 그치지 않고, 시스템 전체(백엔드, 프론트엔드, 인프라)를 안다. 어느 부분이든 뛰어들어 어디서 문제가 생길지 파악할 수 있다
 
 보안 엔지니어 - 새로운 사이버 보안 공격이 잇따르면서 중요성이 더욱 커지고 있다. AI는 실수를 한다 -> 시스템의 보안상 예외 상황을 놓친다. 시스템을 침투하는 방법도, 더 중요하게는 자신의 시스템을 방어하는 방법도 안다
+
+</details>
+
+---
+
+<details>
+<summary><strong>웹사이트 출시 전 Claude를 위한 20개 작업</strong></summary>
+
+
+- 개인정보 보호정책
+- 이용약관
+- 프론트엔드 시크릿 제거
+- HTTPS 강제 적용
+- 쿠키 동의 배너
+- 메타 제목/설명
+- 소셜 미리보기 이미지
+- 파비콘
+- 사이트맵 및 robots.txt
+- 이미지 대체 텍스트
+- 이미지 압축
+- 페이지 로드 속도 확인
+- 색상 대비 수정
+- 모바일 반응형
+- 맞춤 404 페이지
+- 깨진 링크 수정
+- 폼 유효성 검사
+- 스팸 보호
+- 분석 도구 설정
+- 단일 명확한 CTA
+
+빠르게 출시하되 사소한 세부 사항이 출시 후 주요 문제로 번지지 않도록 방지하세요.
+
+---
+
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: fc45a9c6-83ff-45af-8f34-2653e2fdf369 -->
+<details>
+<summary><strong>디자인 엔지니어링 팁</strong></summary>
+
+- 모달이 스크롤을 잠그면 스크롤바가 사라지고 페이지 전체가 옆으로 튀어 버림  
+- `html에 scrollbar-gutter: stable`을 추가하면 공간이 계속 확보되어 아무것도 움직이지 않음  
+
+<a href="../assets/drafts/8ff955cd-dd9b-4ff6-8eb8-e210c6c72cb1.gif"><img src="../assets/drafts/8ff955cd-dd9b-4ff6-8eb8-e210c6c72cb1.gif" alt="SaveTwitter.Net_eY_ccpVknBGlnsdX_(374p).gif" width="400"></a>
 
 </details>
 
