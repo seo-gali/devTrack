@@ -3,7 +3,7 @@
 # AX
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **40**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **41**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · **AX** · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1269,8 +1269,6 @@ AI 자동화도 마찬가지다. 모델이 얼마나 똑똑한지보다, 같은 
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d5b402d8-5eb3-402c-9517-05e92e6ee8fa -->
 <details>
 <summary><strong>AI를 쓰면 일 못하는 사람도 일을 잘하게 될까?</strong></summary>
@@ -1295,6 +1293,28 @@ AI 자동화도 마찬가지다. 모델이 얼마나 똑똑한지보다, 같은 
 </details>
 
 ---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: efdde89e-b154-4bea-bb49-8dd75a7fb125 -->
+<details>
+<summary><strong>내가 팀원들에게 1인 1앱 개발 시킨 이유. (개발자 직군 아닙니다)</strong></summary>
+
+1. AI한테 앱 개발 시켜보고 그걸 배포하게 하보는 경험 쌓기
+2. 자기 업무 A를 하기 위해 필요한 기능이 뭔지 생각해보기
+3. 그동안 습관적으로 하던 업무들을 구체화 하기
+4. 내가 봤을때 직관적으로 업무 하는데 도움이 되려면 뭐가 필요한지 생각하기
+5. 내가 직접 하지 않고 앱에서 자동으로 할 수 있는것들을 구현하기
+6. 내 업무에 연결되어있는 전후의 관계자들이 이 앱을 통해 할 수 있는 업무를 연결하기
+7. 팀장이 들어와서 봤을때 별도의 보고 자료나 설명을 위한 미팅이 없이도 이해할 수 있는 구조와 그림을 만들기
+
+이 모든 것이 어마어마한 배움의 과정이 됩니다.  
+비슷한거 해보고 싶은 팀장님들 계신다면 어떤 업무 앱을 만들지는 정해서 줘야됩니다.
+
+</details>
+
+---
+
 <!-- devtrack-footer -->
 [↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[AI 목차](../README.md)　|　[← 이전 · 바이브코딩](../vibe-coding/notes.md)　|　[다음 · AI 에이전트 →](../agents/notes.md)
 <!-- /devtrack-footer -->

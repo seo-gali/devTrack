@@ -3,7 +3,7 @@
 # Claude
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **173**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **169**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · **Claude** · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1607,52 +1607,6 @@ Shift Tab을 누를 때마다 아래 4가지 모드를 선택 가능합니다
 
 ---
 
-<!-- devtrack-draft-id: d9a94da7-7d00-4ade-a3b0-c3b5f2b6b52f -->
-<details>
-<summary><strong>Anthropic 에이전트 시대에 맞춰 다시 설계한 소스 컨트롤</strong></summary>
-
-Scion 만든 얘기는 오늘 내게 너무 크게 다가옴. 패러다임을 바꾸는 얘기이기 때문..
-
-PDF 자료 만들었으니 참고하시고 이해에 도움이 되시길
-
-https://drive.google.com/file/d/1ZVGqstyUE8ACmr2rwSit_gvQXRU2eGDM/view
-
-anthropic-scion-새로운소스컨트롤-20261014.pdf
-
-자 앤트로픽은 어떤 얘기를 했는가.
-
-Claude 덕분에 앤트로픽의 하루 코드 머지가 2,500건에서 3만 건 이상으로 폭증함 ㄷㄷ
-
-그런데 우리의 친구 git 기반 소스 관리가 가장 큰 병목이 된거임.
-
-git은 오프라인 분산 작업용인데 실제 사용자는 대부분 항상 온라인인 에이전트라는 점에 착안함.
-
-그래서 자체 버전 관리 시스템 Scion을 만들게 된 것.
-
-커밋 대신 changeset 이라고 부르는 단위를 씀.
-
-부모 대비 바뀐 파일 목록과 콘텐츠 주소 포인터만 저장해서 잠금이나 서버간에 조율 없이 빠르게 받아들일 수 있음..(!!!)
-
-blame이나 경로 히스토리처럼 changeset만으로 답하기 어려운 정보는 "파생 데이터"라는 공통 메커니즘으로 따로 계산하는거고.
-
-부담없이 PDF 만들었으니 거길 읽어보시길. 오늘 하루에 몇번의 충격을 받는건지
-
-<details>
-<summary>🖼️ 첨부 이미지 3장 보기</summary>
-
-<a href="../../assets/drafts/f57b9dbf-427a-4d04-be6d-9580c81032c7.png"><img src="../../assets/drafts/f57b9dbf-427a-4d04-be6d-9580c81032c7.png" alt="image.png" width="600"></a>
-
-<a href="../../assets/drafts/9c7e4447-56f6-4e9e-a7e7-dbfef5f32dc3.png"><img src="../../assets/drafts/9c7e4447-56f6-4e9e-a7e7-dbfef5f32dc3.png" alt="image.png" width="600"></a>
-
-<a href="../../assets/drafts/c04877e2-9bd1-4d05-a066-e976fa92cab1.png"><img src="../../assets/drafts/c04877e2-9bd1-4d05-a066-e976fa92cab1.png" alt="image.png" width="600"></a>
-
-</details>
-
-
-</details>
-
----
-
 <!-- devtrack-draft-id: 0ecc8a53-bd24-44ad-abdd-f168157eb111 -->
 <details>
 <summary><strong>Claude의 리드 엔지니어의 블로그가 흥미롭다</strong></summary>
@@ -2094,23 +2048,6 @@ UX 전문가처럼 디자인하세요.
 
 ---
 
-<!-- devtrack-draft-id: f4b0e80e-ace0-4224-927a-098e5b3c4198 -->
-<details>
-<summary><strong>유사시에 지피티 보다는 클로드 구독 후</strong></summary>
-
-- 법령: legalize-kr/legalize-kr  
-- 판례: legalize-kr/precedent-kr  
-두 깃허브를 주고 질문하시면 많은 비용을 아끼실 수 있음.  
-
-법령: https://github.com/legalize-kr/legalize-kr  
-판례: https://github.com/legalize-kr/precedent-kr  
-
-업무에 참고? 바랍니다
-
-</details>
-
----
-
 <!-- devtrack-draft-id: 361c7453-f855-482b-8112-3c46dca6047f -->
 <details>
 <summary><strong>Claude Code에서 가장 짜증 나는 일: 같은 프로젝트인데, 밟았던 함정 다음번에도 다시 밟아야 함.</strong></summary>
@@ -2130,49 +2067,6 @@ CLAUDE.md를 자동으로 검토해서, 오래된 거나 누락된 프로젝트 
 
 GitHub: https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-md-management  
 
-
-</details>
-
----
-
-<!-- devtrack-draft-id: cb4731b0-6261-46e2-b6ce-1df674fed1e9 -->
-<details>
-<summary><strong>Anthropic이 서브에이전트 여러 개 두지 말고 에이전트 하나에 스킬이랑 툴 붙여 쓰라고 하네요.</strong></summary>
-
-서브에이전트 덕을 꽤 보았는데 좀 의외였습니다.  
-모델이 좋아져서 생긴 변화 같아요.
-
-저는 Claude Code에서 코드베이스 여기저기 뒤질 때 서브에이전트로 나눠 돌리면 확실히 도움 많이 됐어요.
-
-메인 쪽 컨텍스트가 지저분해지지 않으니까.  
-근데 그건 모델이 긴 맥락을 잘 못 버티던 시절 얘기이기도 해요.
-
-지금은 하나가 다 들고 가도 크게 안 무너지니까 굳이 나눌 이유가 줄어든 거죠.
-
-다른 곳에서 테스트한 결과도 비슷해요.  
-팀으로 돌리면 비용은 1.8~5.1배 드는데,  
-품질이 의미 있게 오른 건 4개 조건 중 1개뿐이었다고.
-
-서브에이전트는 모델 한계를 메우던 장치였던 거고,  
-그 한계가 줄어드니까 빼도 되는 경우가 생기네요.
-
-모델이 더 좋아지면 지금 쓰는 하네스도 하나씩  
-걷어내게 될 것 같네요.  
-이미 그런 이야기가 나온지 한참 되기도 했지요.
-
-
-자전거 배울 때 보조 바퀴 다는 것처럼 AI한테도 보조 장치를 많이 달았음 대표적인 게 AI 여러 명한테 일 나눠주기임
-
-근데 앤트로픽이 이제 하나로도 충분하다고 함  
-여러 명 돌리면 비용 최대 5배  
-품질은 4번 중 1번만 확 좋아짐
-
-AI가 긴 일을 혼자 못 버티던 시절의 보조 바퀴였던 것
-
-그렇다고 완전히 제거하는 건 아님  
-서로 관련 없는 큰 일은 여전히 나누는 게 빠름
-
-<a href="../../assets/drafts/c74fedf5-adfd-4e3b-a05a-46a40e5b98f9.png"><img src="../../assets/drafts/c74fedf5-adfd-4e3b-a05a-46a40e5b98f9.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -2821,41 +2715,6 @@ SUBAGENT(작업 및 구독 상황, 정보 종류에 따른 에이전트 작동�
 터미널 설정에서 Option을 Meta로 바꿔주면 돼요.  
 
 1번이 진짜 편한게 아 방금 프롬프트 요청한거 다 무시해줘!! 이런 걸 쓸 일이 없어 좋습니다 ㅋㅋㅋㅋ  
-
-</details>
-
----
-
-<!-- devtrack-draft-id: 75e0d5a5-48d0-4462-b622-57fda719addc -->
-<details>
-<summary><strong>만약 Claude로 애플리케이션을 처음 시작하고 있다면, 애플리케이션이 어떻게 구성되는지에 대한 몇 가지 기본 개념을 이해하는 것을 추천해.</strong></summary>
-
-1) 프론트엔드 -> 사용자가 보고 사용하는 모든 것. 화면, 버튼, 폼과 네비게이션.  
-
-2) 백엔드 -> 서버의 로직이 실행되는 곳. 예를 들어, 결제를 처리하거나, 권한을 검증하거나, 정보를 저장하는 것.  
-
-3) API -> 애플리케이션의 다양한 부분들이 서로 소통할 수 있게 해줌. 예를 들어, 프론트엔드가 정보를 조회해야 할 때 백엔드의 엔드포인트로 요청을 보낼 수 있음.  
-
-4) 데이터베이스 -> 사용자, 제품 또는 주문처럼 유지해야 할 정보를 저장함.  
-
-5) 보안 -> 프론트엔드에서 오는 데이터는 절대 신뢰하지 마. 입력을 검증하고, 서버에서 권한을 확인하며, 개인 키를 보호해. Supabase를 사용한다면 RLS가 어떻게 작동하는지 배워.  
-
-6) GitHub -> 코드를 리포지토리에 저장하고, 변경 이력을 유지하며, 문제가 생기면 이전 버전을 복구할 수 있게 해줌.  
-
-7) 배포 -> 다른 사람들이 사용할 수 있도록 애플리케이션을 공개하는 것. 환경 변수를 설정하고, 리포지토리를 연결하며, 문제가 생기면 로그를 확인하는 방법을 배워.  
-
-시작하기 위해 꽤 간단한 스택을 사용할 수 있어:  
-
--> 프론트엔드와 백엔드에 Next.js.  
--> 데이터베이스와 인증에 Supabase.  
--> 코드를 저장하고 버전 관리하는 데 GitHub.  
--> 애플리케이션을 공개하는 데 Vercel.  
-
-게다가 Claude와 MCP를 사용하면 대부분의 작업을 자동화할 수 있어: Supabase 설정, GitHub에서 코드 관리, Vercel에서 배포.  
-
-Claude가 대부분의 작업을 하더라도, 만들면서 이 개념들을 점차 배우는 것을 추천해. 모든 것이 어떻게 작동하는지 더 많이 이해할수록 더 나은 애플리케이션을 만들 수 있을 거야.  
-
-<a href="../../assets/drafts/4e0e828e-8c9e-434e-b27f-ee46ee7afed4.png"><img src="../../assets/drafts/4e0e828e-8c9e-434e-b27f-ee46ee7afed4.png" alt="image.png" width="600"></a>
 
 </details>
 
@@ -3679,85 +3538,6 @@ Claude Code v2.1.334부터 적용되는 변경사항이니 혹시 안된다면 �
 </details>
 
 ---
-
----
-
-<!-- devtrack-draft-id: 22700920-d63a-484c-965e-40eed1e0ea39 -->
-<details>
-<summary><strong>내가 클로드 프로 쓰는 직장인이면 이번 업데이트 바로 켜봄</strong></summary>
-
-스킬을 이제 따로 설치 안 해도 됨  
-MCP 서버에 붙어서 같이 따라오고  
-업데이트도 서버 쪽에서 알아서 된다고 함
-
-지난달 24일 앤트로픽이 'MCP를 통한 스킬'을 공개 베타로 풀었음  
-클로드랑 클로드 코드 둘 다 해당
-
-스킬 하나하나 깃허브에서 받아서 폴더 올리던 거 생각하면  
-이건 꽤 큰 변화라고 봄
-
-용어부터 짧게 정리하면  
-MCP는 AI가 바깥 도구·데이터에 붙는 연결 규격이고  
-스킬은 "이 일은 이 순서로 이렇게 해라"를 담은 지침 묶음임
-
-1. 도구 목록에서 일하는 법까지
-예전 MCP 서버는 "이런 도구 쓸 수 있음"까지만 알려줬음  
-이제는 그 도구 잘 쓰는 법, 단계별 절차,  
-회사·조직 전용 업무 지침까지 같이 넘겨줄 수 있음
-
-신입한테 툴 계정만 주는 거랑  
-업무 매뉴얼까지 같이 쥐여주는 거 차이 생각하면 됨
-
-2. 필요할 때만 꺼내 씀
-클로드가 스킬을 늘 들고 있는 게 아니라  
-필요한 순간에만 불러와서 토큰을 덜 먹는다고 함  
-사용량 제한 자주 걸리는 형들한텐 은근 중요한 부분
-
-3. 쇼피파이 예시
-쇼핑몰 플랫폼 쇼피파이는  
-판매자 온라인 스토어 설계·업데이트하는 업무 지침을 스킬로 줌  
-스토어 만지는 법을 클로드가 플랫폼한테 직접 배워오는 셈
-
-국내 쇼핑몰 플랫폼들도 이렇게 붙기 시작하면  
-쇼핑몰 부업러는 진짜 편해질듯
-
-4. 태스크: 오래 걸리는 일 맡겨두기
-이번에 같이 정식 출시된 기능  
-MCP 서버가 오래 걸리는 작업을 뒤에서 돌리는 동안  
-클로드는 다른 일을 계속 할 수 있음
-
-5. 엘리시테이션: 중간에 묻고 허락받기
-작업하다 필요한 정보가 있으면 사용자한테 물어봄  
-결제나 데이터 삭제 같은 중요한 일 앞에선 승인부터 받고
-
-AI한테 일 맡길 때 제일 무서운 게  
-혼자 결제 누르거나 파일 날려버리는 거잖아  
-개인적으로 이게 제일 반가움 ㄷㄷ
-
-6. 어떤 요금제에서 되냐
-프로·맥스·울트라는 기본으로 켜져 있음  
-팀 요금제는 관리자 승인이 필요하고  
-엔터프라이즈는 나중에 적용 예정이라고
-
-PDF·스프레드시트·이미지를  
-컨텍스트 창 안 거치고 서버로 바로 넘기는 파일 업로드도 나올 예정
-
-MCP 자체는 2024년 11월에 앤트로픽이 처음 내놨는데  
-오픈AI, MS까지 붙으면서 사실상 표준이 돼버림  
-SDK 월간 다운로드가 7억 회를 넘었다고 함
-
-게다가 이번 기능들도 개방형 규격에 들어가서  
-지원하는 다른 AI 서비스에서도 쓸 수 있음  
-클로드 전용 장난감이 아니라는 거
-
-그래서 나라면 스킬 따로 찾아다니기 전에  
-회사에서 쓰는 툴이 MCP 서버 냈는지부터 볼 거 같음
-
-참고로 클로드용 MCP 커넥터가 벌써 1만 개 넘는다고 함
-
-<a href="../../assets/drafts/3f536b6c-d7f1-48d9-b397-fa0e840ece7c.png"><img src="../../assets/drafts/3f536b6c-d7f1-48d9-b397-fa0e840ece7c.png" alt="image.png" width="600"></a>
-
-</details>
 
 ---
 
@@ -4689,47 +4469,6 @@ CLAUDE.md는 Claude Code가 세션을 시작할 때마다 읽는 지시 파일�
 </details>
 
 ---
-<!-- devtrack-draft-id: 49b69e6d-6ddb-43c6-9bcd-d1ee7e782399 -->
-<details>
-<summary><strong>에어비앤비 몰카 잡는 데 클로드가 마법을 부린 건 아니네요</strong></summary>
-
-1. 숙소 와이파이에 노트북 물리고 nmap으로 연결 기기 스캔함
-2. 본인들 기기 4개 빼고 남은 IP 카메라 칩셋에 영상 전송 포트(554, 8000) 열려 있는 걸 클로드한테 해석시킴
-3. 신호 세기 제일 강한곳 따라가 보니 침대 위 연기 감지기였음
-
-참고로 와이파이 쓰는 IP 캠이라 잡힌 거지 SD카드만 쓰는 오프라인 몰카는 못잡지 싶습니다
-
-2026년에 클로드가 에어비앤비 숙소 침대 위 연기 감지기 안에 카메라가 있는 걸 찾아냈다. 숙소 설명에는 "실내 카메라 없음"이라고 적혀 있었다
-
-침실 1개, 4박. 뭔가 수상해서 짐을 풀기 전에 노트북을 켰다:
-
-→ nmap으로 확인하니 Wi-Fi에 기기 9개가 연결돼 있었다. 그중 4개는 우리 것  
-→ 클로드에게 질문 하나: "여기 카메라 같은 게 있어?"  
-→ 정체 불명의 기기 1개: 저가형 IP 카메라에 쓰이는 Wi-Fi 칩  
-→ 열린 포트: 554 rtsp(실시간 영상) + 8000 onvif(카메라 제어)  
-→ 24시간 내내 업로드 속도 1.4Mbps, 하루 약 15GB를 클라우드 서버로 전송  
-→ 우리가 저녁 먹으러 나가 있는 동안에도 계속 업로드하고 있었다  
-→ 신호가 가장 강한 곳: 침실 천장, 침대 바로 위
-
-그 "연기 감지기"는 내내 영상을 스트리밍하고 있었다.
-
-건드리지 않았다. 제자리에 두고 사진을 찍고, 렌즈를 가린 뒤 나왔고, 에어비앤비와 경찰에 신고했다.
-
-핵심은 "와이파이에 몰래 붙어있는 기기를 컴퓨터로 찾아낸 뒤, AI(클로드)한테 분석시켜서 위치를 좁혀나가는 방법"입니다.
-
-1. 기기 목록 뽑기: 노트북에 무료 프로그램(nmap)을 깔아, 현재 숙소 와이파이에 연결된 모든 기기 목록을 스캔합니다.
-
-2. 정체 파악하기: 스캔 결과를 클로드(AI)에게 복붙해서 *"이 중에 카메라나 수상한 기기가 있는지 제조사 좀 찾아줘"*라고 시킵니다.
-
-3. 카메라 특징 확인: 수상한 기기가 영상 전송용 포트(554번)를 쓰고 있는지, 사람이 없는데도 데이터를 계속 업로드하고 있는지 확인합니다.
-
-4. 위치 좁히기: 집 평면도(대충 그린 그림도 가능)와 방별 와이파이 신호 세기를 클로드에게 알려주면, 클로드가 카메라가 숨겨진 구역을 찍어줍니다.
-
-5. 직접 찾아서 신고하기: 클로드가 알려준 구역에서 불을 끄고 폰 카메라로 적외선(IR) 불빛이나 작은 구멍을 찾습니다. 발견하면 뽑지 말고 사진부터 찍어 경찰/숙소 플랫폼에 신고합니다.
-
-</details>
-
----
 <!-- devtrack-draft-id: c8c20bb3-eabc-4d52-a9bb-b9ee8a7b53d5 -->
 <details>
 <summary><strong>🚨 Claude Code 사용자 여러분, Anthropic이 방금 Claude Code를 사용하는 방식을 바꿔 놓을 38분짜리 가이드를 공개했습니다.</strong></summary>
@@ -5430,8 +5169,6 @@ auto mode는 Claude가 하려는 작업이 위험한지 자동으로 검사해�
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 3e80a78a-075f-4d9d-92de-1702b32dbf09 -->
 <details>
 <summary><strong>솔직히 말해서 프로덕션에 배포되기 전에 보안 버그를 잡는 건 빠르게 출시할 때 가장 큰 골칫거리 중 하나야.</strong></summary>
@@ -5457,6 +5194,45 @@ auto mode는 Claude가 하려는 작업이 위험한지 자동으로 검사해�
 
 1. Claude Code에서 플러그인 설치: /plugin install claude-security@claude-plugins-official  
 2. 터미널에서 /claude-security 실행하거나 GitHub Actions 워크플로에 추가  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 720228ad-ac42-4324-9e39-10960ff97fcf -->
+<details>
+<summary><strong>클로드 PPT가 촌스러웠던 거, 딱 한마디로 해결됨</strong></summary>
+
+"HTML로 작업해줘"  
+디자인이 마음에 들면 그때 PPT로 변환
+
+캔바랑 미리캔버스까지 다 연결해 보고 실패한 사람이 찾아낸 방법  
+북마크만 5천 개 넘게 찍힘
+
+발표 자료 만드는 직장인들 살았음  
+잘하는 걸 시키면 되는 거였다니 허무할 정도로 간단함
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 6a093215-6df4-4377-937f-537f3481db88 -->
+<details>
+<summary><strong>Opus 5.6을 사용하기 전에 에이전트에게 이 프롬프트를 주세요:</strong></summary>
+
+```
+이 링크에 제공된 내용을 읽고, 내 업무에 어떻게 적용할 수 있을지 생각한 다음, 우리가 함께 일하는 방식을 조정하기 위해 나에게 질문해 주세요. 링크는 여기 있습니다: 
+https://claude.dev/blog/getting-the-most-out-of-opus-5-6/
+```
+
+```markdown
+https://claude.dev/blog/rethinking-claude-code-best-practices/ 및 
+https://claude.dev/blog/getting-the-most-out-of-opus-5-6/ 참조
+Opus 5.6과 최신 Claude Code 버전에 대한 모범 사례를 따르고 있는지 확인하기 위해 
+CLAUDE.md, 스킬, 모든 규칙(필요하면 코드 주석도 포함)을 포함한 저장소를 감사하세요.
+```
 
 </details>
 

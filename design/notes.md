@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **118**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **119**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -2809,8 +2809,6 @@ https://github.com/nexu-io
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 0c3b4054-b35b-40e0-95e6-1e68308bc83c -->
 <details>
 <summary><strong>바이브 코더라면 알아야 할 UX 용어 50개</strong></summary>
@@ -2870,6 +2868,486 @@ https://github.com/nexu-io
     - 명암비: 본문 텍스트는 최소 4.5:1
     - 터치 타깃: 아이폰에서 최소 44 x 44 pt
     - 키보드 탐색: 모든 것이 Tab과 Enter로 작동한다
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 721010d4-6ed3-4d72-8243-5d4139818f06 -->
+<details>
+<summary><strong>스타일 가이드(Style Guide) 작성 프롬프트</strong></summary>
+
+> 색상 토큰, 시맨틱 역할, 테마 전환, 타이포그래피, 컴포넌트 상태, 접근성까지 일관된 규칙으로 관리하는 디자인 시스템(Design System)
+핵심은 특정 화면의 외형을 복제하는 것이 아니라, 새로운 페이지와 기능이 추가되더라도 동일한 디자인 품질을 유지할 수 있는 규칙을 만드는 데 있습니다.
+
+```
+# UI Style Guide
+
+## 1. Design Principles
+
+- Minimal, Functional, Information-first
+- 무채색 기반의 인터페이스와 단일 Cyan 브랜드 컬러
+- 명확한 정보 위계와 정제된 타이포그래피
+- 여백, 구분선, 표면 색상 차이를 활용한 콘텐츠 구분
+- Light/Dark Theme 공통 디자인 시스템
+- 재사용 가능한 디자인 토큰과 컴포넌트
+- 콘텐츠 및 기능 확장에도 유지되는 레이아웃
+
+불필요한 Gradient, Glassmorphism, Glow, Shadow, 대형 Hero, 카드 중첩, 장식적 애니메이션을 금지합니다.
+
+## 2. Color System
+
+### Neutral Palette
+
+| Scale | Dark | Light |
+|---|---|---|
+| 100 | #080809 | #E4E4E5 |
+| 200 | #0E0E0F | #EBEBED |
+| 300 | #131314 | #F5F5F6 |
+| 400 | #161617 | #DFDFE0 |
+| 500 | #1C1C1D | #D3D3D4 |
+| 600 | #333334 | #D5D5D7 |
+| 700 | #4B4B4C | #C4C4C6 |
+| 800 | #656566 | #B9B9BA |
+| 900 | #808081 | #79797B |
+| 1000 | #9B9B9D | #4A4A4B |
+| 1100 | #B8B8BA | #323233 |
+| 1200 | #D6D6D8 | #1C1C1D |
+| 1300 | #F5F5F6 | #080809 |
+
+Neutral Scale은 밝기가 아닌 인터페이스의 깊이와 역할을 기준으로 사용합니다.
+
+### Hue Families
+
+| Scale | Brand | Success | Warning | Danger |
+|---|---|---|---|---|
+| 100 | #E6F8F8 | #AEEFBB | #FFDFAE | #FFCDC6 |
+| 200 | #19D3D3 | #44D171 | #FFBA4F | #FF8276 |
+| 300 | #00A5AE | #00B843 | #FF9800 | #FF0012 |
+| 400 | #007A88 | #007C35 | #B06800 | #C50006 |
+| 500 | #01545B | #0D3D1C | #543308 | #610D0D |
+
+### Color Roles
+
+| Role | Family |
+|---|---|
+| Primary | Brand |
+| Secondary | Neutral |
+| Accent | Brand |
+| Info | Brand |
+| Success | Success |
+| Warning | Warning |
+| Danger | Danger |
+| Tertiary | 사용하지 않음 |
+
+### Semantic Tokens
+
+| Token | Value |
+|---|---|
+| background.page | Neutral 100 |
+| surface.raised | Neutral 200 |
+| surface.overlay | Neutral 300 |
+| surface.hover | Neutral 400 |
+| surface.active | Neutral 500 |
+| border.base | Neutral 600 |
+| border.strong | Neutral 700 |
+| text.faint | Neutral 1000 |
+| text.muted | Neutral 1100 |
+| text.secondary | Neutral 1200 |
+| text.primary | Neutral 1300 |
+
+### Theme Mapping
+
+| Family | Role | Dark | Light |
+|---|---|---|---|
+| Brand | Text | 300 | 500 |
+| Brand | Quiet Text | 200 | 500 |
+| Brand | Mark | 300 | 400 |
+| Brand | Fill | 500 | 200 |
+| Success | Text | 300 | 500 |
+| Success | Quiet Text | 200 | 500 |
+| Success | Mark | 300 | 400 |
+| Success | Fill | 500 | 200 |
+| Warning | Text | 300 | #934F00 |
+| Warning | Quiet Text | 200 | #934F00 |
+| Warning | Mark | 300 | 400 |
+| Warning | Fill | 500 | 200 |
+| Danger | Text | 300 | 400 |
+| Danger | Quiet Text | 200 | 400 |
+| Danger | Mark | 300 | 400 |
+| Danger | Fill | 500 | 200 |
+
+- Primary Action은 두 테마에서 Brand 300 사용
+- Info는 Brand Family 재사용
+- 브랜드 색상은 주요 액션, 선택, 강조, 포커스에 제한적으로 사용
+- Light/Dark Theme는 동일한 Hue Family 공유
+- 테마 전환 시 Semantic Token 매핑만 변경
+- 실제 명도 대비 기준을 색상 매핑보다 우선
+
+## 3. Typography
+
+### Font Family
+
+| Role | Font |
+|---|---|
+| English | Manrope |
+| Korean | Pretendard |
+| Code / Log / Metrics | JetBrains Mono |
+| Fallback | System Sans-serif |
+
+기본 Font Stack은 `Manrope, Pretendard, sans-serif`를 사용합니다.
+
+### Font Weight
+
+| Token | Weight | Usage |
+|---|---:|---|
+| Regular | 400 | 본문, 설명 |
+| Medium | 500 | 라벨, 메뉴 |
+| Semibold | 600 | 버튼, 섹션 제목 |
+| Bold | 700 | 페이지 제목, 주요 수치 |
+
+### Typography Scale
+
+| Token | Size | Line Height | Tracking |
+|---|---:|---:|---:|
+| textXs | 10px | 14px | 0.14em |
+| textSm | 12px | 18px | 0.08em |
+| textMd | 14px | 20px | 0.02em |
+| textLg | 16px | 24px | 0.02em |
+| textXl | 18px | 28px | 0 |
+| text2xl | 20px | 30px | 0 |
+| displayXs | 24px | 32px | -0.02em |
+| displaySm | 30px | 38px | -0.02em |
+| displayMd | 36px | 44px | -0.02em |
+| displayLg | 48px | 60px | -0.02em |
+| displayXl | 60px | 72px | -0.02em |
+| display2xl | 72px | 90px | -0.02em |
+
+### Text Roles
+
+| Role | Size | Weight |
+|---|---|---:|
+| Caption | 12px | 400 |
+| Label | 12~14px | 500 |
+| Body | 14~16px | 400 |
+| Button | 14px | 600 |
+| Card Title | 16px | 600 |
+| Section Title | 18~20px | 600 |
+| Page Title | 24~36px | 700 |
+| Display Title | 48~72px | 700 |
+
+- 한글 자간은 영문과 별도로 관리
+- 한글 기본 자간은 -0.02em~0 범위에서 가독성에 맞게 적용
+- 숫자 정렬에는 `font-variant-numeric: tabular-nums` 사용
+- 10px 텍스트는 필수 정보가 아닌 보조 표시에만 사용
+
+## 4. Spacing & Shape
+
+### Spacing Scale
+
+4px 기반의 공통 간격 체계를 사용합니다.
+
+| Token | Value | Usage |
+|---|---:|---|
+| space-0 | 0px | 여백 없음 |
+| space-1 | 4px | 미세 간격 |
+| space-2 | 8px | 아이콘, 텍스트 간격 |
+| space-3 | 12px | 입력 필드 내부 |
+| space-4 | 16px | 기본 컴포넌트 |
+| space-5 | 20px | 중형 컴포넌트 |
+| space-6 | 24px | 콘텐츠 그룹 |
+| space-8 | 32px | 섹션 구분 |
+| space-10 | 40px | 콘텐츠 영역 구분 |
+| space-12 | 48px | 주요 섹션 |
+| space-16 | 64px | 페이지 영역 |
+| space-20 | 80px | 대형 레이아웃 |
+| space-24 | 96px | 대형 섹션 |
+
+### Radius Scale
+
+| Token | Value | Usage |
+|---|---:|---|
+| radius-none | 0px | 평면 영역 |
+| radius-xs | 4px | 작은 상태 요소 |
+| radius-sm | 6px | 버튼, 입력 필드 |
+| radius-md | 8px | 기본 컴포넌트 |
+| radius-lg | 12px | 카드, 패널 |
+| radius-xl | 16px | 다이얼로그 |
+| radius-2xl | 24px | 특수 컨테이너 |
+| radius-full | 9999px | 원형 요소 |
+
+### Border & Elevation
+
+| Property | Value |
+|---|---|
+| Border Width | 1px |
+| Border Base | Neutral 600 |
+| Border Strong | Neutral 700 |
+| Focus Ring | 1px Brand, 대비 부족 시 보강 |
+| Invalid Ring | Danger |
+| Default Shadow | None |
+| Overlay Shadow | 제한적 적용 |
+
+기본 표면은 그림자 없이 배경색, 테두리, 여백으로 구분합니다.
+
+## 5. Component System
+
+### Button
+
+| Size | Height | Padding X | Font | Icon |
+|---|---:|---:|---:|---:|
+| XS | 28px | 10px | 12px | 12px |
+| SM | 32px | 12px | 12px | 14px |
+| MD | 36px | 16px | 14px | 16px |
+| LG | 40px | 20px | 14px | 20px |
+| XL | 48px | 24px | 16px | 20px |
+
+기본 버튼은 MD, Radius는 6px, Font Weight는 600을 사용합니다.
+
+| Variant | Background | Foreground |
+|---|---|---|
+| Primary | Brand 300 | Dark Ink |
+| Secondary | Neutral Surface | Text Primary |
+| Outline | Transparent | Brand Text |
+| Ghost | Transparent | Text Secondary |
+| Destructive | Danger 400 | Light Ink |
+
+| State | Style |
+|---|---|
+| Default | Brand 300 |
+| Hover | Brand 200 |
+| Pressed | Brand 300 + 조작 피드백 |
+| Focus | Brand Ring |
+| Disabled | Neutral Surface |
+| Loading | 기존 크기 및 Variant 유지 |
+
+### Form
+
+| Property | Value |
+|---|---|
+| Height | 32 / 36 / 40 / 48px |
+| Default Height | 36px |
+| Padding X | 12px |
+| Radius | 6px |
+| Border | 1px |
+| Font Size | 14px |
+| Label Gap | 8px |
+| Field Gap | 16px |
+| Helper Text | 12px |
+
+- Label과 Placeholder 분리
+- Hover는 Border Strong
+- Focus는 Brand Ring
+- Invalid는 Danger Ring과 오류 메시지
+- Disabled와 Read-only 상태 구분
+
+### Card & Panel
+
+| Property | Value |
+|---|---|
+| Background | Surface Raised |
+| Border | 1px Border Base |
+| Radius | 8 / 12px |
+| Padding | 16 / 20 / 24px |
+| Content Gap | 12 / 16 / 24px |
+| Shadow | None |
+
+모든 콘텐츠를 카드로 감싸지 않습니다. 독립적인 정보 그룹에만 카드를 사용합니다.
+
+### Table
+
+| Property | Value |
+|---|---|
+| Header Height | 40px |
+| Compact Row | 36px |
+| Default Row | 44px |
+| Comfortable Row | 52px |
+| Cell Padding X | 12 / 16px |
+| Header Font | 12px / 600 |
+| Body Font | 14px / 400 |
+| Divider | 1px Border Base |
+| Hover | Surface Hover |
+| Selected | 별도 Semantic Selected Token |
+
+수치는 우측 정렬, 일반 텍스트는 좌측 정렬을 기본으로 합니다.
+
+### Status & Badge
+
+| Status | Family | Icon |
+|---|---|---|
+| Success | Success | Check |
+| Warning | Warning | Alert Triangle |
+| Danger | Danger | X |
+| Info | Brand | Info Circle |
+| Neutral | Neutral | Dot / Dash |
+
+| Property | Value |
+|---|---|
+| Height | 20 / 24 / 28px |
+| Padding X | 8px |
+| Font Size | 12px |
+| Font Weight | 500 |
+| Icon Gap | 4px |
+| Radius | 4 / 6px |
+
+상태는 색상과 함께 텍스트 또는 아이콘으로 구분합니다. 상태 배경 위의 텍스트 색상은 별도 대비 검증을 적용합니다.
+
+### Iconography
+
+| Token | Size |
+|---|---:|
+| icon-xs | 12px |
+| icon-sm | 14px |
+| icon-md | 16px |
+| icon-lg | 20px |
+| icon-xl | 24px |
+| icon-2xl | 32px |
+
+- Lucide 계열의 일관된 Outline Icon
+- 기본 Stroke Width: 1.5px
+- 강조 아이콘 Stroke Width: 2px
+- `currentColor` 기반 색상 관리
+- 아이콘과 텍스트 간격: 4 / 8px
+- Emoji를 일반 UI 아이콘으로 사용하지 않음
+
+### Chart
+
+| Role | Family |
+|---|---|
+| Live | Brand |
+| Context | Neutral |
+| Threshold | Danger |
+| Compare | Warning |
+| Positive | Success |
+
+| Property | Value |
+|---|---|
+| Axis Label | 12px |
+| Legend | 12px |
+| Tooltip | 12~14px |
+| Line Width | 1.5 / 2px |
+| Grid Width | 1px |
+| Grid Color | Neutral |
+
+차트 색상은 데이터 순번이 아닌 의미를 기준으로 지정합니다. 범례, 마커, 선 유형을 함께 사용합니다.
+
+## 6. Layout & Responsive
+
+### Layout Tokens
+
+| Property | Value |
+|---|---|
+| Header Height | 56 / 64px |
+| Sidebar Width | 240px |
+| Collapsed Sidebar | 64px |
+| Toolbar Height | 48px |
+| Mobile Page Padding | 16px |
+| Desktop Page Padding | 24 / 32px |
+| Content Gap | 16 / 24px |
+| Section Gap | 32 / 48px |
+| Grid Columns | 12 |
+| Grid Gutter | 16 / 24px |
+| Readable Content Width | 720px |
+| Standard Content Width | 1280px |
+| Wide Content Width | 1440px |
+
+관리자 화면과 데이터 중심 페이지는 필요에 따라 전체 너비를 사용합니다.
+
+### Breakpoints
+
+| Token | Width |
+|---|---:|
+| xs | 0px |
+| sm | 640px |
+| md | 768px |
+| lg | 1024px |
+| xl | 1280px |
+| 2xl | 1536px |
+
+- Grid 및 Flexbox 기반 레이아웃
+- 공통 Header, Sidebar, Toolbar의 일관된 규격 유지
+- 콘텐츠 추가에도 변경되지 않는 공통 레이아웃
+- 고정 높이보다 콘텐츠 기반 높이 우선
+- 모바일과 데스크톱에서 동일한 디자인 토큰 사용
+- 화면 너비에 따른 탐색 및 콘텐츠 배치 조정
+- 데이터 테이블의 필요한 수평 스크롤 허용
+- 중요 데이터의 임의 숨김 금지
+
+## 7. Motion
+
+### Duration
+
+| Token | Value | Usage |
+|---|---:|---|
+| motion-instant | 0ms | 즉시 변경 |
+| motion-fast | 100ms | Hover, Pressed |
+| motion-normal | 150ms | 상태 전환 |
+| motion-medium | 200ms | Dropdown, Popover |
+| motion-slow | 300ms | Dialog, Drawer |
+
+### Easing
+
+| Token | Value |
+|---|---|
+| ease-default | ease-in-out |
+| ease-enter | cubic-bezier(0, 0, 0.2, 1) |
+| ease-exit | cubic-bezier(0.4, 0, 1, 1) |
+| ease-linear | linear |
+
+- Hover, Focus, Pressed 등 상태 피드백 중심
+- 필요한 CSS 속성만 Transition 적용
+- `transition: all` 사용 금지
+- 불필요한 페이지 등장 효과, Parallax, Glow, Pulse, Floating 금지
+- 사용자 입력을 지연시키는 애니메이션 금지
+- `prefers-reduced-motion` 지원
+
+## 8. Accessibility
+
+| Target | Requirement |
+|---|---|
+| Normal Text Contrast | 4.5:1 이상 |
+| Large Text Contrast | 3:1 이상 |
+| Meaningful UI Contrast | 3:1 이상 |
+| Meaningful Graphic Contrast | 3:1 이상 |
+| Default Touch Target | 40px 이상 |
+| Compact Touch Target | 32px 이상 |
+| Focus Indicator | 1px 이상, 가시성 확보 |
+
+- WCAG 2.2 AA 기준 적용
+- 키보드 탐색 및 Focus Visible 지원
+- Tab, Arrow, Home, End, Escape 지원
+- Dialog 내부 포커스 관리 및 종료 후 복원
+- 색상만으로 상태와 의미를 전달하지 않음
+- 아이콘 전용 버튼에 접근 가능한 이름 제공
+- 명도 대비 미달 시 색상 단계와 Semantic Token 조정
+- Light/Dark Theme 모두 실제 명도 대비 검증
+
+## 9. Implementation Rules
+
+디자인 토큰은 세 계층으로 관리합니다.
+
+**Primitive → Semantic → Component**
+
+- Primitive: 색상, 폰트, 크기, 여백의 원시 값
+- Semantic: 배경, 표면, 텍스트, 상태, 액션의 역할
+- Component: 버튼, 입력 필드, 카드 등의 스타일 매핑
+
+모든 UI는 공통 CSS Custom Properties를 참조합니다.
+
+- 컴포넌트 내부 색상 하드코딩 금지
+- 임의의 Spacing, Radius, Font Size 생성 금지
+- 테마별 컴포넌트 중복 구현 금지
+- 페이지별 독립적인 디자인 규칙 생성 금지
+- 기존 기술 스택 및 공통 컴포넌트 우선 활용
+- 신규 디자인 토큰 추가 전 기존 토큰 재사용 검토
+- 정적 표현과 동적 기능의 분리
+- 콘텐츠와 표현 컴포넌트의 분리
+- 불필요한 라이브러리 및 애니메이션 의존성 추가 금지
+
+모든 페이지와 컴포넌트는 본 스타일 가이드를 공통 기준으로 사용합니다. 기능 및 콘텐츠가 확장되더라도 시각적 일관성, 가독성, 접근성, 유지보수성을 유지합니다.
+```
 
 </details>
 

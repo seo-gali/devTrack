@@ -3,39 +3,12 @@
 # LLM
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **31**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **29**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · **LLM** · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
 
 속성: AI
-
-<!-- devtrack-draft-id: c0f541e0-fe89-4fcc-abca-6923eec8e9cf -->
-<details>
-<summary><strong>마이크로소프트가 Claude Code, Codex 비용 절감을 위한 오픈소스 플러그인을 만들었어요. </strong></summary>
-
-실제 테스트 결과 비용이 18.4%~30.9% 줄었어요.  
-프로젝트 이름은 TokenEconomizer로, 모델을 바꾸지 않아도 되고 Agent 자체를 수정할 필요도 없어요.
-
-주로 세 가지를 해요:
-
-경험 기억: 같은 프로젝트에서 밟았던 함정은 다음번에 반복하지 않기  
-도구 간소화: 오랫동안 안 쓰는 도구를 자동으로 제거해서 Token 소비 줄이기  
-데드루프 중단: Agent가 반복적으로 오류를 내는 걸 발견하면, 다른 접근 방식을 제안해요
-
-Claude Code, Codex, Copilot CLI, Pi를 지원해요.
-
-마이크로소프트가 277개 SWE-Bench 작업에서 테스트했는데, 5개 모델 구성 모두 평균 비용이 줄었고, 그중 4개는 작업 성공률도 올라갔어요.
-
-개인적으로 데드루프 중단 기능이 제일 유용할 것 같아요. AI가 가끔 하나의 버그 때문에 수십 라운드나 헤매면서 Token을 다 태워버리거든요.
-
-Agent가 Token을 아끼는 걸 더 원하시나요, 아니면 돈 좀 더 써서라도 작업을 한 번에 제대로 끝내는 걸 선호하시나요?
-
-https://github.com/microsoft/TokenEconomizer
-
-</details>
-
----
 
 <!-- devtrack-draft-id: d17117fc-07dd-465d-b4ad-ce200f7c1f94 -->
 <details>
@@ -121,24 +94,6 @@ Ternary Bonsai 2 27B는 오늘 Apache 2.0 라이선스 하에 제공됩니다.
 
 딥싴은 별에별거 다하고  
 GLM flash는 안시키면 안함
-
----
-
-
-</details>
-
----
-
-<details>
-<summary><strong>요즘 제일 핫한 건 Meta Muse인 듯</strong></summary>
-
-
-근데 ChatGPT·Work·Codex랑 뭐가 다른지 헷갈려서 정리해봄  
-ChatGPT = 머리 / Work = 사무직원  
-Codex = 개발자 / Muse = 개인비서  
-기능은 겹쳐도 주력 역할은 꽤 다름
-
-<a href="../../assets/ai/image-070.png"><img src="../../assets/ai/image-070.png" alt="image.png" width="600"></a>
 
 ---
 
@@ -397,30 +352,6 @@ oMLX는 내 맥에서 이 AI 직원을 켜고 끄는 관리 프로그램입니�
 
 ---
 
-<!-- devtrack-draft-id: df319b55-48f6-47b3-990e-6489c24a9b62 -->
-<details>
-<summary><strong>10페이지짜리 파워포인트 슬라이드를 AI로 만들면 토큰이 얼마나 들까요?</strong></summary>
-
-직접 확인해 봤는데 대략 100만 토큰입니다.  
-수정 대화를 10번 정도 주고받으면 총 300만 토큰. 
-
-Claude API 비용(Opus)으로 환산하면, 10번 수정해서 10페이지짜리 파워포인트를 완성하는 데 1,500~2,000엔 정도 듭니다.  
-회사 경비나 야근수당과 마찬가지로, “토큰을 아끼자!” 같은 대화는 내년의 주요 화제 중 하나가 될 겁니다.
-
-토큰이 바닥난 뒤에는 역시 PC 조작 실력이 중요해지므로, 단축키 마스터 여러분께는 아직 살아남을 희망이 있습니다.
-
-파워포인트를 AI로 직접 만지게 하면 수정할 때마다 토큰 요금이 어마어마하게 나오는 이유는 간단해. pptx 안의 내용이 뒤죽박죽인 XML 덩어리이기 때문이야.
-
-레이아웃이나 도형을 정밀하게 지정하려 할수록 그만큼 토큰이 늘어나고, 수정 요청을 주고받을 때마다 매번 다시 읽기 때문에 그게 쌓여.
-
-토큰 관리 관점에서 보면 처음부터 HTML로 만들게 하는 게 포맷을 재활용하기도 좋고, 내용은 그냥 텍스트+CSS라서 같은 내용이라도 압도적으로 싸고 빨라. Claude라면 최근에 나온 Artifacts로 AI와 함께 미리보기를 보면서 자료를 만들 수도 있고, 그쪽도 추천해.
-
-AI 덕분에 사람이 쓰는 시간은 줄었지만 토큰 요금 비용은 고스란히 돌아오니까, 어떻게 싸게 효율적으로 작업을 끝낼지가 중요해.
-
-</details>
-
----
-
 <details>
 <summary><strong>AI 엔지니어로서 Top-k와 Top-p의 차이를 아시나요?</strong></summary>
 
@@ -448,55 +379,6 @@ Top-k는 몇 개를 남길지 미리 정하고, Top-p는 분포를 보고 몇 �
 
 ---
 
-<!-- devtrack-draft-id: efa46ae0-194d-49ab-b1d8-ed8b5a772ca0 -->
-<details>
-<summary><strong>AI 사용 한도에 걸려 멈추는 분들을 위한, 사용량을 줄이고 측정하는 GitHub 도구 9선.</strong></summary>
-
-Claude Code·Codex용. 스타 28만 개 이상(12/6 기준).
-
-■줄이기
-
-01 / JuliusBrussee/caveman(12.5만 스타)  
-AI의 답변을 짧게 만들어, 읽어 들이는 출력도 줄인다. 작성자의 측정에 따르면, Claude Code의 작업 전반에서 비용이 42.9% 줄었다(32개 작업).  
-https://github.com/JuliusBrussee/caveman
-
-02 / rtk-ai/rtk(8.9만 스타)  
-테스트 결과·변경 사항·로그를 AI가 읽기 전에 압축한다. README에 따르면 명령 출력이 최대 90% 줄어든다. git status라면 40줄이 3줄 요약으로 바뀐다.  
-https://github.com/rtk-ai/rtk
-
-03 / oraios/serena(3.2만 스타)  
-코드를 문자 검색이 아니라 함수나 클래스 단위로 찾아 수정할 수 있게 한다. 파일을 넘나드는 이름 변경처럼 여러 단계가 필요한 작업도 한 번에 끝낼 수 있다.  
-https://github.com/oraios/serena
-
-04 / drona23/claude-token-efficient(6,242스타)  
-CLAUDE.md 파일을 하나 두고, 서두나 요청하지 않은 제안을 줄이도록 한다. 작성자가 질문 5개만으로 간단히 측정한 결과 출력이 63% 줄었다. 이 파일 자체도 매번 읽히므로, 출력이 많은 작업에 적합하다.  
-https://github.com/drona23/claude-token-efficient
-
-■측정하기
-
-05 / getagentseal/codeburn(1.2만 스타)  
-npx codeburn 한 줄로, Claude Code·Codex·Cursor의 로컬 기록에서 도구별·모델별·작업별 사용 금액을 산출한다. 가입 불필요.  
-https://github.com/getagentseal/codeburn
-
-06 / junhoyeo/tokscale(5,953스타)  
-여러 AI 코딩 도구의 토큰 사용량과 비용을 터미널과 대시보드에서 한눈에 추적할 수 있다.  
-https://github.com/junhoyeo/tokscale
-
-07 / Javis603/token-monitor(4,131스타)  
-56개 이상의 AI 코딩 도구 사용량과 한도를 한 화면에. 여러 PC에서 동기화할 수 있고, 메뉴 막대나 화면 가장자리에도 표시할 수 있다.  
-https://github.com/Javis603/token-monitor
-
-08 / matt1398/claude-devtools(4,060스타)  
-Claude Code의 기록에서 연 파일·도구 호출·한 번의 왕복마다 토큰 내역을 보여 준다. 무엇이 한도를 잡아먹고 있는지 파악하는 용도.  
-https://github.com/matt1398/claude-devtools
-
-09 / phuryn/claude-usage(2,342스타)  
-Claude Code와 Codex의 로컬 기록에서 토큰 수·세션·예상 API 요금을 표시한다. Python 표준 기능만으로 동작한다.  
-https://github.com/phuryn/claude-usage
-
-먼저 설치한다면 05로 ‘어디서 쓰고 있는지’를 확인한 뒤, 02와 01로 줄이는 순서를 권한다. 먼저 측정해 두지 않으면, 사용량을 줄이는 도구가 효과가 있었는지 알 수 없다.
-
-</details>
 <!-- devtrack-draft-id: 28f1e9b7-7309-493e-bbc4-6c8e0858db96 -->
 <details>
 <summary><strong>Local LLM을 잘 써보면 좋다. 라는건 퍼포먼스 적인 측면이 아니라 개인의 성장에 관련된 포인트가 더 강합니다.</strong></summary>
@@ -646,21 +528,6 @@ LiteLLM의 기능 세트는 요청 라우팅, 비용 통제, 신뢰성을 아우
 5. 웹서치가 필요 없다면 개인적으로 문서작업 로컬로도 어느정도 커버 가능하다.
 
 <a href="../../assets/drafts/33d38adb-8066-4bc4-90fc-c29bab6a08ae.png"><img src="../../assets/drafts/33d38adb-8066-4bc4-90fc-c29bab6a08ae.png" alt="clip-20261218-234225-825.png" width="600"></a>
-
-</details>
-
----
-<!-- devtrack-draft-id: 7f1c68c0-bc27-47b8-be3b-923e6069267b -->
-<details>
-<summary><strong>AI를 오래 쓰면 내 업무에 맞게 알아서 학습될 거라고 믿는 사람이 아직 많다.</strong></summary>
-
-특히 로컬 LLM을 깔고 꾸준히 대화하면 나만의 비서로 최적화될 거라고 기대한다.  
-하지만 일반 대화는 모델 가중치를 바꾸지 않는다.  
-메모리·커스텀 지침이나 규칙 파일처럼 따로 저장해 둔 기준이 없으면, 대화를 백 번 반복해도 매번 같은 설명을 다시 쳐야 한다.  
-내 업무에 맞게 만드는 건 대화 횟수가 아니라 대화 밖에 꺼내 둔 구조다.  
-자주 쓰는 출력 형식, 금지할 표현, 예시 문서 세 가지만 마크다운 파일 한 장에 모아 두면 결과가 바로 달라진다.  
-그 파일은 쓰는 모델이 바뀌어도 그대로 들고 갈 수 있다.  
-AI를 길들이려고 시간을 쏟기 전에, 내 업무 기준을 문서 한 장으로 고정하는 편이 훨씬 빠르다.
 
 </details>
 
@@ -1006,8 +873,6 @@ vLLM과 SGLang 같은 엔진은 이 중 거의 모든 기능을 기본으로 제
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: a294e8ef-9bce-41ab-8591-e87e81ffeaab -->
 <details>
 <summary><strong>저는 벌써 2년 넘게 LLM을 파인튜닝해 왔습니다!</strong></summary>
@@ -1079,6 +944,119 @@ OpenPipe의 ART(오픈소스)에 구현된 RULER가 이 문제를 해결합니�
 상대 순위는 절대 점수보다 더 안정적이고, GRPO는 어차피 그룹 내에서 정규화하므로 이 순위는 RLVR에서처럼 바로 파이프라인에 입력됩니다.
 
 <a href="../../assets/drafts/a5158b19-198e-4c55-89f1-97d63705ea5d.gif"><img src="../../assets/drafts/a5158b19-198e-4c55-89f1-97d63705ea5d.gif" alt="tweet_2135687200079827229.gif" width="480"></a>
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 38576d83-f955-4da4-b5d4-fb99891d6fff -->
+<details>
+<summary><strong>당신의 LLM은 당신의 프롬프트를 절대 보지 못합니다.</strong></summary>
+
+그것은 토큰을 봅니다.
+
+AI 엔지니어링으로 전환하는 대부분의 데이터 사이언티스트들은 이 부분을 완전히 건너뜁니다.
+
+그렇게 해서는 안 됩니다.
+
+에이전트, RAG, MCP, 또는 파인튜닝을 배우기 전에… LLM이 실제로 보는 것이 무엇인지 배우세요.
+
+왜냐하면 그것은 이것을 보지 않기 때문입니다:
+
+“나에게 머신러닝 모델을 만들어 줘.”
+
+그것은 토큰을 봅니다.
+
+그리고 토큰화는 실제 AI 시스템을 구축할 때 당신이 신경 쓰는 거의 모든 것에 조용히 영향을 미칩니다:
+
+→ 컨텍스트 윈도우 제한  
+→ API 비용  
+→ 코드 생성  
+→ 숫자 + 식별자  
+→ 다국어 성능  
+→ 임베딩  
+→ 채팅 템플릿  
+→ 모델 훈련
+
+이것은 구현 세부 사항처럼 보이는 주제 중 하나입니다…
+
+디버깅 중에 AI 시스템을 다루다가 모델이 당신이 생각한 방식으로 정보를 받지 않는다는 사실을 깨닫기 전까지는요.
+
+그리고 많은 오해가 있습니다.
+
+BPE는 자동으로 바이트 수준이 아닙니다.
+
+SentencePiece는 토큰화 알고리즘이 아닙니다.
+
+토큰 ID는 의미론적 좌표가 아닙니다.
+
+그리고 훈련된 모델의 토크나이저를 Scikit-Learn의 전처리 함수를 바꾸듯 캐주얼하게 교체할 수 없습니다.
+
+이것은 지금 일어나고 있는 변화의 훌륭한 예이기도 합니다:
+
+데이터 사이언스는 모델을 이해하도록 가르쳤습니다.
+
+AI 엔지니어링은 모델 주변의 전체 시스템을 이해하도록 요구합니다.
+
+프롬프트.  
+토큰.  
+컨텍스트.  
+검색.  
+도구.  
+에이전트.  
+메모리.  
+인프라.
+
+그것이 제가 점점 더 집중하고 있는 스킬 스택입니다.
+
+그래서 여기 첫 번째 원리부터 토큰화를 설명하는 기술 핸드북이 있습니다:
+
+토큰화 이해: 텍스트가 LLM이 실제로 보는 토큰으로 어떻게 변하는가
+
+유니코드와 BPE부터 채팅 템플릿, 코드, 다국어 텍스트, 컨텍스트 제한, 그리고 놀랍게도 중요한 실패 모드까지 모든 것을 다룹니다.
+
+만약 당신이 이런 전환을 하고 있다면:
+
+데이터 사이언티스트 → AI 엔지니어
+
+이것은 이해할 가치가 있습니다.
+
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 1d547665-6967-4f8a-940b-e76976acd3bc -->
+<details>
+<summary><strong>간단히 말해 '최적화' 문제는 LLM의 영역이 아니라는 것. 많은 제조업의 문제나, 경영상의 판단이 이 영역.</strong></summary>
+
+경영자들은 LLM이 최적화를 풀어줄거라고 '착각'들 하고 계심.  
+
+사람의 판단은 local minima여도 그냥 믿고 쓰면서, AI는 진짜 최적해가 아니면 안된다는 발상 때문에 앞으로도 쉽지 않을듯.  
+
+10번 사람보다 잘해도 1~2번 사람이 찍은 것보다 못하면 못 믿는다 할거니까. (어? 자율주행이랑 똑같은 상황이네?)  
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: e764f260-21e9-4040-8e6f-c1d38fc9f5f5 -->
+<details>
+<summary><strong>Q. 로컬 LLM은 외부로 정보를 전송하나요?</strong></summary>
+
+A. 절대 하지 않습니다.  
+LLM 자체는 텍스트를 생성하는 것밖에 할 수 없기 때문입니다.
+
+Q. 중국산 로컬 LLM을 써도 괜찮은가요?  
+A. 문제없습니다.  
+오픈 웨이트라는 것은 그 내용을 전부 살펴볼 수 있다는 뜻입니다. 누가 올렸는지도 알 수 없는 모델을 아무런 확인 없이 사용하는 경우에는 악의적인 기능이 심어져 있을 수 있지만, DeepSeek나 Qwen 공식 모델, 또는 지금까지 실적이 있는 단체가 내놓은 모델은 연구자들과 일반 로컬 LLM 사용자들에게 철저히 사용되고 분석되기 때문에, 악의적인 동작이 심어져 있었다면 반드시 철저히 외면당하고 악평이 퍼지게 됩니다. 그런 일이 일어나지 않았다는 것은 안전하다고 말해도 문제없습니다.
+
+Q. 악의적인 동작이나 악성코드가 심어져 있거나, 외부로 정보를 전송하는 것은 아닌가요?  
+A. 거의 불가능합니다.  
+앞서 말했듯이, 누가 올렸는지도 알 수 없는 모델을 아무런 확인 없이 사용하는 식의 일을 하지 않으면 악의적인 동작이나 악성코드가 심어져 있는 모델을 사용하게 되는 일을 막을 수 있습니다.  
+외부로 정보를 전송할 위험과 관련해서는, 하네스(LLM을 단순한 텍스트 생성기에서 다양한 작업을 처리할 수 있는 AI로 만들어 주는 시스템) 쪽에서 정보를 전송하는 기능을 없애 버리면 되는 것뿐입니다. 특정 작업을 시키기 위해 LLM을 사용하는 경우라면, 상당히 허술한 회사가 아닌 이상 그런 위험이 있는 기능을 배제한 하네스를 마련하기 때문에 우선 있을 수 없습니다.
 
 </details>
 

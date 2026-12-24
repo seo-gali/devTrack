@@ -3,7 +3,7 @@
 # CI/CD
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **34**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **35**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라 일반](../../infrastructure/notes.md) · [클라우드](../../infrastructure/cloud/notes.md) · [Kubernetes](../../infrastructure/kubernetes/notes.md) · [Docker](../../infrastructure/docker/notes.md) · [리눅스](../../infrastructure/linux/notes.md) · [데브옵스](../notes.md) · **CI/CD** · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -1346,8 +1346,6 @@ push하기 전까지는 아무것도 내 컴퓨터 밖으로 나가지 않습니
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 3684f128-e784-4aac-9c3a-8b3b5b92a477 -->
 <details>
 <summary><strong>코딩 에이전트로 개발 속도를 높이는 데 가장 효과가 큰 방법 중 하나가 CI/CD를 엄청나게 빠르게 만드는 거라고 생각해요</strong></summary>
@@ -1460,6 +1458,54 @@ push하기 전까지는 아무것도 내 컴퓨터 밖으로 나가지 않습니
 에이전트가 얼마나 빠르게 배포할 수 있게 할 것인지에 대해 야심 차게 구상하세요
 
 에이전트가 기다리는 시간을 얼마나 줄일 것인지에 대해서는 가차 없이 밀어붙이세요
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: d9a94da7-7d00-4ade-a3b0-c3b5f2b6b52f -->
+<details>
+<summary><strong>Anthropic 에이전트 시대에 맞춰 다시 설계한 소스 컨트롤</strong></summary>
+
+Scion 만든 얘기는 오늘 내게 너무 크게 다가옴. 패러다임을 바꾸는 얘기이기 때문..
+
+PDF 자료 만들었으니 참고하시고 이해에 도움이 되시길
+
+https://drive.google.com/file/d/1ZVGqstyUE8ACmr2rwSit_gvQXRU2eGDM/view
+
+anthropic-scion-새로운소스컨트롤-20261014.pdf
+
+자 앤트로픽은 어떤 얘기를 했는가.
+
+Claude 덕분에 앤트로픽의 하루 코드 머지가 2,500건에서 3만 건 이상으로 폭증함 ㄷㄷ
+
+그런데 우리의 친구 git 기반 소스 관리가 가장 큰 병목이 된거임.
+
+git은 오프라인 분산 작업용인데 실제 사용자는 대부분 항상 온라인인 에이전트라는 점에 착안함.
+
+그래서 자체 버전 관리 시스템 Scion을 만들게 된 것.
+
+커밋 대신 changeset 이라고 부르는 단위를 씀.
+
+부모 대비 바뀐 파일 목록과 콘텐츠 주소 포인터만 저장해서 잠금이나 서버간에 조율 없이 빠르게 받아들일 수 있음..(!!!)
+
+blame이나 경로 히스토리처럼 changeset만으로 답하기 어려운 정보는 "파생 데이터"라는 공통 메커니즘으로 따로 계산하는거고.
+
+부담없이 PDF 만들었으니 거길 읽어보시길. 오늘 하루에 몇번의 충격을 받는건지
+
+<details>
+<summary>🖼️ 첨부 이미지 3장 보기</summary>
+
+<a href="../../assets/drafts/f57b9dbf-427a-4d04-be6d-9580c81032c7.png"><img src="../../assets/drafts/f57b9dbf-427a-4d04-be6d-9580c81032c7.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/9c7e4447-56f6-4e9e-a7e7-dbfef5f32dc3.png"><img src="../../assets/drafts/9c7e4447-56f6-4e9e-a7e7-dbfef5f32dc3.png" alt="image.png" width="600"></a>
+
+<a href="../../assets/drafts/c04877e2-9bd1-4d05-a066-e976fa92cab1.png"><img src="../../assets/drafts/c04877e2-9bd1-4d05-a066-e976fa92cab1.png" alt="image.png" width="600"></a>
+
+</details>
+
 
 </details>
 

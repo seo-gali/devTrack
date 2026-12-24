@@ -3,7 +3,7 @@
 # MCP&Skill
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **54**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **57**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · **MCP&Skill** · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -946,29 +946,6 @@ https://github.com/EricJujianZou/rederive
 ---
 
 <details>
-<summary><strong>로그나 히스토리를 남기는 스킬</strong></summary>
-
-
-인공지능 쓸 때 처음 20%랑 마지막 20%의 일은 인간이 하라는 말을 들은 적이 있는데 정말 맞는 것 같음. 처음부터 인공지능을 막 시키면 그저그런 아이디어밖에 나오질 않고 또 인공지능의 답이 바이어스로 작용해서 사람들의 창의성을 제한한다
-
-마지막 20% 브러쉬업을 인간이 하지 않으면 인공지능 돌린 티가 뚝뚝 떨어지고 오류도 많음 편하자고 인공지능 쓰는 건 맞는데 앞뒤 20% 정도는 그래도 인간이 제대로좀 하자 이런 합의가 생겼으면 좋겠음
-
-프젝마다 필요한게 다르니까  
-뭐 시켜놓고 뭐했는지 확인이 안되면  
-보고를 할수가 없음  
-물론 혼자 일하면 상관이 없겠죠
-
-대부분의 일은 다같이 하기 때문에 과정 속에 생기는 문제는 항시 공유해야함  
-그래서 기록 남겨서 ai가 한걸 본인이 계속 따라가야하며 설명할줄알아야함
-
----
-
-
-</details>
-
----
-
-<details>
 <summary><strong>클로드 쓰는 사람 꼭 노션 연동해 놔</strong></summary>
 
 
@@ -1218,57 +1195,6 @@ https://github.com/docker/skills
 이 스킬들은 Docker 작업을 돕도록 설계되었으며, 컬렉션은 계속 성장할 예정입니다. 이것들이 무엇인지 그리고 설치 방법을 확인하세요:
 
 https://docs.docker.com/ai/skills
-
-</details>
-
----
-
-<!-- devtrack-draft-id: fea29d43-0b39-4047-8e86-8a718968ea2d -->
-<details>
-<summary><strong>AI 워크플로우, 자동화 시스템, 노코드 AI 애플리케이션을 구축하기 위한 10개의 오픈소스 GitHub 저장소.</strong></summary>
-
-이들은 도구를 연결하고, 작업을 자동화하며, AI 기반 워크플로우를 실행합니다.  
-
-1. Dify  
-시각적 개발 플랫폼으로 AI 애플리케이션과 에이전트 워크플로우를 구축하세요.  
-https://github.com/langgenius/dify  
-
-2. Flowise  
-시각적 드래그 앤 드롭 인터페이스를 사용하여 LLM 애플리케이션과 AI 에이전트를 구축하세요.  
-https://github.com/FlowiseAI/Flowise  
-
-3. Oxylabs Web API MCP  
-MCP 서버를 통해 AI 에이전트를 웹 데이터에 연결하여 연구 및 데이터 추출 워크플로우를 수행하세요.  
-https://github.com/oxylabs/web-api-mcp  
-
-4. Langflow  
-AI 에이전트와 LLM 기반 워크플로우를 시각적으로 구축하고 실험하세요.  
-https://github.com/langflow-ai/langflow  
-
-5. n8n  
-애플리케이션, API, AI 서비스를 연결하여 워크플로우를 자동화하세요.  
-https://github.com/n8n-io/n8n  
-
-6. Activepieces  
-통합 플랫폼으로 AI 기반 자동화를 구축하세요.  
-https://github.com/activepieces/activepieces  
-
-7. Kestra  
-선언적 자동화를 통해 워크플로우와 데이터 파이프라인을 오케스트레이션하세요.  
-https://github.com/kestra-io/kestra  
-
-8. Prefect  
-데이터 및 자동화 워크플로우를 생성, 예약 및 모니터링하세요.  
-https://github.com/PrefectHQ/prefect  
-
-9. Dagster  
-관찰 가능성과 자산 관리를 통해 데이터 파이프라인을 개발하고 오케스트레이션하세요.  
-https://github.com/dagster-io/dagster  
-
-10. Windmill  
-스크립트와 워크플로우를 내부 도구, 자동화 및 애플리케이션으로 전환하세요.  
-https://github.com/windmill-labs/windmill  
-
 
 </details>
 
@@ -1653,8 +1579,6 @@ Archify 스킬 세트를 바로 이 지점에서 사용하게 되는 거예요.
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 26914d9b-f9ed-480d-990d-518fb5a5aca7 -->
 <details>
 <summary><strong>pstack은 /poteto-mode·Playbook·Principles·Skill로 구성되어 있으며, Skill의 개수에 놀랄 수도 있지만 기억해야 할 주요 설계 원칙은 딱 두 가지입니다</strong></summary>
@@ -1680,6 +1604,153 @@ Principles는 에이전트의 판단 자료로, “이럴 때는 어떻게 할�
 하지만 pstack은 밀도 높은(엄격한) 부분과 가벼운 부분의 균형이 매우 뛰어나므로, 추론 품질도 유지하면서 작업을 할 수 있습니다  
 
 저도 Skill을 만들 때는 이 `/poteto-mode`를 컨텍스트 중 하나로 참조하도록 하고 있습니다  
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 6e3b22fd-2a9c-4bac-b5a4-a8d8c9a2f767 -->
+<details>
+<summary><strong>한 AI가 취약점을 찾으면, 다른 AI는 그 판단이 틀렸다는 증거부터 찾습니다.</strong></summary>
+
+Cloudflare가 이 보안 감사 과정을 오픈소스 Skill로 공개했습니다.
+
+먼저 프로젝트 구조와 외부 입력, 권한·신뢰 경계를 파악한 뒤 여러 에이전트에 점검을 나눠 맡깁니다.  
+인증·접근 권한, 프롬프트 인젝션, 공급망, 클라우드 설정 등을 살펴볼 가이드도 들어 있습니다.
+
+취약점 후보가 나오면, 발견한 에이전트와 별개의 새 에이전트가 검증합니다.  
+결론을 뒷받침하는 근거뿐 아니라 반박할 수 있는 증거도 찾는 방식입니다.
+
+결과는 ‘확인됨·추가 검증 필요·기각’으로 나눠 JSON과 Markdown 보고서로 남깁니다.  
+소스 코드 근거, 영향, 수정 제안도 함께 정리하고요. 전체 흐름은 공식 문서에서 볼 수 있습니다.
+
+🔗 https://github.com/cloudflare/security-audit-skill/blob/main/skills/security-audit/SKILL.md
+
+어디까지 점검했는지도 기록합니다.  
+다음 감사에서는 빠진 범위를 보완하고, 변경된 코드를 재검증하면서 이전 결과를 이어갈 수 있습니다. 
+
+설치는 아래 명령어로.
+
+```
+npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit
+```
+
+설치 후 점검할 저장소에서 코딩 에이전트에 이렇게 요청하면 됩니다.
+
+```
+security audit this codebase
+```
+
+병렬 서브 에이전트를 지원하는 코딩 도구와 Node.js가 필요하고, 코드를 실행하는 동적 검증에는 격리된 샌드박스도 필요합니다.
+
+MIT 라이선스로 공개됐지만 실행에는 모델 사용량이 들고, 한 번의 감사로 모든 취약점을 찾는다고 보장하진 않습니다.  
+프로젝트와 설치 안내는 여기서 확인할 수 있습니다.
+
+https://github.com/cloudflare/security-audit-skill
+
+<a href="../../assets/drafts/bc36f19c-9d6b-4792-ae1d-10d9e7e43850.png"><img src="../../assets/drafts/bc36f19c-9d6b-4792-ae1d-10d9e7e43850.png" alt="image.png" width="600"></a>
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: f3b7989a-cb60-440b-8622-23e0db652350 -->
+<details>
+<summary><strong>《Clean Code》 저자가 방금 자신의 에이전트들이 코드를 작성할 때 따르는 𝘁𝗵𝗲 𝗿𝘂𝗹𝗲𝘀를 공개했습니다.</strong></summary>
+
+- 충돌을 숨기기만 하는 가드는 수정이 아닙니다.  
+- 모든 함수가 아무것도 반환하지 않아도 테스트가 여전히 통과한다면, 버리세요.  
+- 문제를 해결하는 가장 작은 수정만 배포하세요.  
+- 코드를 변경하기 전에 실패하는 테스트를 작성하세요.
+
+이걸 설치하면 당신의 에이전트 코드가 𝗯𝘂𝗴𝘀를 숨길 수 없고, 그 𝘁𝗲𝘀𝘁𝘀가 당신을 𝗳𝗼𝗼𝗹할 수 없습니다:
+
+```
+"uncle bob/ub-mode의 GitHub에서 ub-mode 스킬을 내 스킬 폴더에 설치하고, 다음 변경을 위해 /ub-mode를 사용하세요. crapper, dryer 또는 mutator가 설치되지 않았다면 해당 단계를 건너뛰세요."
+```
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: e7c384c1-1af0-47fc-9bb7-651e44d370fd -->
+<details>
+<summary><strong>AI 티 나는 한글 85가지 잡아주는 스킬이 별 6천 개</strong></summary>
+
+숫자랑 주장은 안 건드리고 번역투, 첫째·둘째 나열, '시사하는 바가 크다' 같은 말투만 사람 글처럼 고쳐준다고 함. 클로드 코드에선 /humanize-korean 치면 끝 ㄷㄷ
+
+보고서 AI로 뽑는 형들은 내기 전에 이거 한 번만 돌려보셈
+
+https://github.com/epoko77-ai/im-not-ai
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: 53834c61-e516-493b-8641-fcfb652ab14d -->
+<details>
+<summary><strong>글·문서 쓸 때 AI한테 시키는 사람들 이거 보셈</strong></summary>
+
+README 쓰고 RFC 다듬고 기술 문서를 외국인이 읽히게 고치느라 시간 다 쓰는 사람들, 그거 손으로 다 할 필요 없음  
+
+AI한테 SKILL.md만 붙여넣으면 문서 구조 잡는 법부터  
+문장 다듬는 법까지 통째로 알려주는 거임  
+
+기술 문서 작성·검토·간결한 영어 교정까지  
+글 쓸 때마다 반복하는 작업을 AI가 대신 해줌  
+
+어떤 AI든 붙여넣기만 하면 되니까  
+문서 바뀔 때마다 처음부터 설명할 필요도 없음  
+
+이 4개만 붙여두면 문서 작업은 바로 시킬 수 있음  
+
+1. Technical Writing (dafaalz)  
+개발자 문서·RFC·README·기술 가이드를 한 번에 이해되는 글로 써주고 검토까지 해줌 새 문서 처음부터 쓰거나 기존 문서 다시 정리해야 할 때 씀 구조 잡고 문장 고치고 빠진 설명 찾던 작업을 대신 해주니까 문서 완성 속도가 붙음  
+🔗 https://agentlefs.com/context/dafaalz/agent-skills/skills/technical-writing/SKILL.md  
+
+2. Simple English  
+기술 문장을 항공 매뉴얼식 간결한 영어로 다듬어서 외국인이 한 번에 읽히게 해줌 영어 문서가 길고 꼬여서 전달이 안 될 때 씀 문장 쪼개고 어려운 표현 쉬운 말로 바꾸던 작업을 대신 해주니까 문서가 바로 읽힘  
+🔗 https://github.com/aiqinghaiwork163/haishui-agent/blob/HEAD/optional-skills/creative/simple-english/SKILL.md  
+
+3. STE100 Writing  
+ASD-STE100 규칙으로 기술 문서를 명확하게 쓰고 AI 티 나는 문장까지 잡아줌 매뉴얼·기술 문서를 규칙대로 정확하게 써야 할 때 씀 규칙 대조하고 어색한 문장 골라내던 작업을 대신 해주니까 문서 품질이 일정하게 유지됨  
+🔗 https://github.com/faizshaikh22/faizshaikh22.github.io/blob/HEAD/.agents/skills/ste100-writing/SKILL.md  
+
+4. Technical Writing (christofferbergj)  
+문서·RFC·README·PR 설명을 독자랑 목적에 맞게 쓰고 다듬어줌 읽는 사람에 따라 문서 톤이랑 깊이를 바꿔야 할 때 씀  
+독자 수준 맞추고 목적에 맞게 문장 손보던 작업을 대신 해주니까 문서 전달력이 올라감  
+🔗 https://agentlefs.com/context/christofferbergj/agent-skills/skills/communication/technical-writing/SKILL.md  
+
+문서 작성부터 영어 교정까지 글쓰기 한 번에 챙기셈  
+링크 다 남겨뒀으니 저장해두고 써먹으셈  
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: d517c43c-eac5-44e3-88fe-db0b25939fb3 -->
+<details>
+<summary><strong>Claude Code나 Codex에서 파일 찾기가 느린 사람들을 위해 Google이 SpannerCG를 공개했다</strong></summary>
+
+AI는 코드를 작성하기 전 파일 검색에 토큰 예산의 40~60%를 쓰기도 한다  
+SpannerCG는 함수와 호출 경로, 저장소 간 의존 관계를 그래프로 만들어 Spanner에 저장하고, MCP를 통해 직접 조회할 수 있는 구조인 듯하다
+
+1 무엇이 달라졌나  
+사내 A/B 테스트에서는 일반 검색과 비교해 입력 토큰이 최대 50%, 도구 호출이 최대 65% 줄었다  
+한 번 인덱스를 만들면 팀에서 공유할 수 있고, 클론하지 않은 저장소도 가로질러 조회할 수 있다
+
+2 설치 방법(Node.js 22.16 이상)  
+Claude Code, Codex, Google Antigravity용 공식 플러그인이 준비되어 있다  
+GitHub의 cloudspannerecosystem/spannercg에서 각 에이전트에 추가할 수 있다
+
+3 놓치기 쉬운 부분  
+공유 운영에는 Spanner 인스턴스와 권한이 필요하며, 한 대의 PC에서 시험해 보려면 로컬용 Spanner Omni도 선택할 수 있다
+
+rtk, Pony Tail, Headroom 같은 토큰 절감 도구는 입출력에 영향을 주지만
+
+Serena나 CodeGraph처럼 코드 자체를 이해하는 데 드는 토큰을 줄이는 걸 Google이 내놓았다는 건 흥미롭다
 
 </details>
 

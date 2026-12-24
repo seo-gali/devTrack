@@ -3,7 +3,7 @@
 # RAG
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **49**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **47**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · **RAG** · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1378,20 +1378,6 @@ KAG는 복잡한 지식 간의 엔티티 관계, 논리 제약, 그리고 다단
 
 ---
 
-<!-- devtrack-draft-id: 1d547665-6967-4f8a-940b-e76976acd3bc -->
-<details>
-<summary><strong>간단히 말해 '최적화' 문제는 LLM의 영역이 아니라는 것. 많은 제조업의 문제나, 경영상의 판단이 이 영역.</strong></summary>
-
-경영자들은 LLM이 최적화를 풀어줄거라고 '착각'들 하고 계심.  
-
-사람의 판단은 local minima여도 그냥 믿고 쓰면서, AI는 진짜 최적해가 아니면 안된다는 발상 때문에 앞으로도 쉽지 않을듯.  
-
-10번 사람보다 잘해도 1~2번 사람이 찍은 것보다 못하면 못 믿는다 할거니까. (어? 자율주행이랑 똑같은 상황이네?)  
-
-</details>
-
----
-
 <!-- devtrack-draft-id: 9f217210-747f-4dce-83dd-ee3ceeb4fe7c -->
 <details>
 <summary><strong>RAG 시스템이 잘못된 답변을 내놓았을 때, 가장 쓸모없는 해결 방법은 종종 더 강력한 대형 모델로 바로 갈아타는 것이다.</strong></summary>
@@ -1598,25 +1584,6 @@ RAG, 파인튜닝도 되게 흥미로워서 알아봐야 할 듯
 진화: 검색 → 행동 → 워크플로.
 
 <a href="../../assets/drafts/7d29719b-cfaf-4228-bbd0-9c8d418a734f.png"><img src="../../assets/drafts/7d29719b-cfaf-4228-bbd0-9c8d418a734f.png" alt="clip-20261207-220911-759.png" width="600"></a>
-
-</details>
-
----
-<!-- devtrack-draft-id: e764f260-21e9-4040-8e6f-c1d38fc9f5f5 -->
-<details>
-<summary><strong>Q. 로컬 LLM은 외부로 정보를 전송하나요?</strong></summary>
-
-A. 절대 하지 않습니다.  
-LLM 자체는 텍스트를 생성하는 것밖에 할 수 없기 때문입니다.
-
-Q. 중국산 로컬 LLM을 써도 괜찮은가요?  
-A. 문제없습니다.  
-오픈 웨이트라는 것은 그 내용을 전부 살펴볼 수 있다는 뜻입니다. 누가 올렸는지도 알 수 없는 모델을 아무런 확인 없이 사용하는 경우에는 악의적인 기능이 심어져 있을 수 있지만, DeepSeek나 Qwen 공식 모델, 또는 지금까지 실적이 있는 단체가 내놓은 모델은 연구자들과 일반 로컬 LLM 사용자들에게 철저히 사용되고 분석되기 때문에, 악의적인 동작이 심어져 있었다면 반드시 철저히 외면당하고 악평이 퍼지게 됩니다. 그런 일이 일어나지 않았다는 것은 안전하다고 말해도 문제없습니다.
-
-Q. 악의적인 동작이나 악성코드가 심어져 있거나, 외부로 정보를 전송하는 것은 아닌가요?  
-A. 거의 불가능합니다.  
-앞서 말했듯이, 누가 올렸는지도 알 수 없는 모델을 아무런 확인 없이 사용하는 식의 일을 하지 않으면 악의적인 동작이나 악성코드가 심어져 있는 모델을 사용하게 되는 일을 막을 수 있습니다.  
-외부로 정보를 전송할 위험과 관련해서는, 하네스(LLM을 단순한 텍스트 생성기에서 다양한 작업을 처리할 수 있는 AI로 만들어 주는 시스템) 쪽에서 정보를 전송하는 기능을 없애 버리면 되는 것뿐입니다. 특정 작업을 시키기 위해 LLM을 사용하는 경우라면, 상당히 허술한 회사가 아닌 이상 그런 위험이 있는 기능을 배제한 하네스를 마련하기 때문에 우선 있을 수 없습니다.
 
 </details>
 
