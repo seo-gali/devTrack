@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **129**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **130**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -3624,8 +3624,6 @@ Heading에 이걸 적용한 결과:
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: fea5e48e-3435-447c-a441-7b67120ed50e -->
 <details>
 <summary><strong>AI에게 만들라고 시킬 수 있는 건 내가 상상할 수 있는 것뿐이다.  그래서 디자인 용어를 익히는 게 중요하다.</strong></summary>
@@ -3729,6 +3727,29 @@ Heading에 이걸 적용한 결과:
 AI에게 "더 예쁘게 만들어 줘"라고 시키는 건 그만하세요.
 
 용어를 익히세요. 프롬프트가 훨씬 좋아질 겁니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 84e75bf1-1091-49e0-ae3c-f97b9b0cd8f9 -->
+<details>
+<summary><strong>디자인 팁: 그림자를 겹쳐 쌓아라</strong></summary>
+
+박스 섀도우 하나만 쓰면 스티커처럼 보인다.  
+실제 빛은 여러 개의 그림자를 만든다.
+
+박스 섀도우:
+```
+  0 1px 2px #0000000f,
+  0 4px 8px #0000000f,
+  0 16px 32px #0000000f;
+```
+
+각 레이어는 더 부드러워지고 더 멀리 퍼진다. 카드가 실제로 떠오른다.
+
+<a href="../assets/drafts/00fba98b-db26-4ead-9a84-a6562d3514e6.gif"><img src="../assets/drafts/00fba98b-db26-4ead-9a84-a6562d3514e6.gif" alt="tweet_2136032131277013049.gif" width="480"></a>
 
 </details>
 
