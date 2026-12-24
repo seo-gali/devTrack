@@ -4,6 +4,7 @@ import { existsSync, lstatSync, mkdirSync, readFileSync, realpathSync, appendFil
 import { dirname, isAbsolute, relative, resolve, sep, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bodyOf, formatImages, markdownLines, navigation, withNavigation } from './note-layout.mjs';
+import { syncNotion } from './notion-sync.mjs';
 
 const decoder = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true });
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -137,7 +138,7 @@ export function readBatch() {
     if (!groups.has(target)) groups.set(target, []);
     groups.get(target).push({ id:draft.id, ...rendered });
   }
-  return { map, snapshot, digest:sha256(snapshot), ids, fingerprints, groups, images };
+  return { map, drafts, snapshot, digest:sha256(snapshot), ids, fingerprints, groups, images };
 }
 
 function baseFile(revision, path) {
@@ -316,7 +317,7 @@ function stagedPaths(from = 'HEAD', to = null) {
   return text(git(['diff','--name-only','-z',...(to?[from,to]:['--cached',from])])).split('\0').filter(Boolean).sort();
 }
 
-function publish(batch, plan, head, remote) {
+async function publish(batch, plan, head, remote) {
   const additions = [...plan].filter(([, item]) => !equal(item.committed,item.staged));
   const expected = additions.map(([path])=>path).sort();
   let commit = head;
@@ -361,12 +362,13 @@ function publish(batch, plan, head, remote) {
   git(['push',remote.remote,commit+':'+remote.ref]);
   check(remoteHead(remote)===commit, '푸시 후 원격 커밋이 일치하지 않습니다.');
   verify(plan);
+  await syncNotion(batch.drafts, batch.images);
   requireSnapshot(batch);
   unlinkSync('drafts.json');
   console.log('원격 반영 확인 · '+commit+' · drafts.json 삭제');
 }
 
-function main() {
+async function main() {
   const [mode='plan',...rest] = process.argv.slice(2);
   const base = mode==='verify' && rest.length===2 && rest[0]==='--base' ? rest[1] : null;
   const nav = mode==='layout' && (!rest.length || (rest.length===1 && rest[0]==='--write'));
@@ -397,7 +399,7 @@ function main() {
           check(item.after.equals(item.staged), difference(path,item.after,item.staged)+': 기준 커밋 이후 초안 외 변경이 있습니다.');
         }
       }
-      if (mode==='publish') publish(batch,plan,head,upstream());
+      if (mode==='publish') await publish(batch,plan,head,upstream());
       if (mode!=='plan') console.log('검증 완료 · '+batch.ids.size+'건 · SHA-256 '+batch.digest);
       return;
     } catch (error) {
@@ -409,6 +411,6 @@ function main() {
 }
 
 if (process.argv[1] && resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
-  try { main(); }
+  try { await main(); }
   catch (error) { console.error(error.message); process.exitCode=1; }
 }

@@ -17,7 +17,7 @@
     .view-tabs button[aria-selected="true"] { border-bottom-color:var(--blue); color:var(--blue); }
     h1 { font-size:25px; letter-spacing:-.8px; margin:0; }
     h1 span { color:var(--blue); }
-    .local { color:var(--muted); font-size:10px; font-weight:650; letter-spacing:1.8px; }
+    .doc-link { color:var(--blue); font-size:12px; font-weight:600; text-underline-offset:3px; }
     form { padding:27px 30px 30px; }
     label { display:block; margin-bottom:22px; }
     label span { display:block; margin-bottom:8px; font-size:12px; font-weight:650; }
@@ -51,6 +51,8 @@
     .category-tabs button { min-height:40px; padding:8px 5px; background:transparent; color:var(--ink); font-size:12px; }
     .category-tabs button:hover { background:#e7edf7; }
     .category-tabs button[aria-selected="true"] { background:white; color:var(--blue); box-shadow:0 1px 4px #263b5818; }
+    .category-panel { display:grid; gap:10px; }
+    .category-section-title { margin:0 0 5px; color:#53637b; font-size:12px; font-weight:650; }
     .category-chips { display:flex; flex-wrap:wrap; gap:8px; }
     .category-chip { position:relative; margin:0; cursor:pointer; }
     .category-chip input { position:absolute; width:100%; height:100%; margin:0; padding:0; opacity:0; cursor:pointer; }
@@ -58,21 +60,48 @@
     .category-chip:hover span { border-color:var(--blue); }
     .category-chip input:checked + span { border-color:var(--blue); background:#edf2fd; color:var(--blue); font-weight:650; }
     .category-chip input:focus-visible + span { outline:3px solid #b2c7fb; outline-offset:2px; }
+    .suggestions { margin-bottom:12px; }
+    .suggestions .category-chips button { padding:7px 12px; border:1px solid var(--line); border-radius:999px; background:white; color:var(--ink); font-size:12px; font-weight:500; }
+    .suggestions .category-chips button:hover { border-color:var(--blue); background:white; }
+    .suggestions .category-chips button[aria-pressed="true"] { border-color:var(--blue); background:#edf2fd; color:var(--blue); font-weight:650; }
+    #suggest-status { margin:0; color:var(--muted); font-size:12px; }
+    #suggest-status:not([hidden]) + .category-chips:not(:empty) { margin-top:8px; }
+    #category-note { display:inline-block; margin-top:10px; }
     #status { color:var(--muted); font-size:11px; overflow-wrap:anywhere; }
-    #status.error,#saved-status.error { color:#b23e4e; }
-    footer { padding:0 30px 22px; color:var(--muted); font-size:11px; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+    #status.error,#saved-status.error,#post-status.error { color:#b23e4e; }
+    footer { padding:0 30px 22px; display:flex; justify-content:flex-end; }
+    footer:has(#change-file[hidden]) { display:none; }
     #change-file { background:transparent; color:var(--muted); padding:0; font-size:11px; font-weight:400; }
     .hint { color:var(--muted); font-size:11px; font-weight:400; }
-    .attachments { margin:-6px 0 24px; }
+    .editor-tabs { margin-bottom:16px; border-bottom:1px solid var(--line); }
+    .post-controls,.content-field { margin-bottom:22px; }
+    .post-controls label { margin-bottom:0; }
+    .post-row,.post-heading,.field-heading,.output-heading { display:flex; align-items:center; gap:10px; }
+    .post-row input { min-width:0; }
+    .post-row button { flex:none; padding-inline:14px; }
+    .post-heading { justify-content:space-between; margin-bottom:8px; }
+    .post-heading label span { margin:0; }
+    .post-heading select { width:auto; padding:5px 8px; }
+    #post-translation { display:block; margin-top:8px; min-height:0; font-family:inherit; }
+    .field-heading,.output-heading { justify-content:space-between; }
+    .field-heading { margin-bottom:8px; font-size:12px; font-weight:650; }
+    .field-heading label { margin:0; }
+    .field-heading button { padding:3px 8px; font-size:11px; }
+    .note-output { margin-top:22px; border-top:1px solid var(--line); padding-top:10px; }
+    #note-result { display:block; margin-top:8px; min-height:118px; background:#f8faff; }
+    #post-status,#note-copy-status { margin:6px 0 0; color:var(--muted); font-size:11px; }
+    #post-status:empty,#note-copy-status:empty { display:none; }
+    .attachments { margin:-6px 0 24px; padding:12px; border:1px dashed var(--line); border-radius:7px; }
+    .attachments.drag-over { border-color:var(--blue); background:#f8faff; }
     #attach { background:#edf2fd; color:var(--blue); padding:8px 14px; }
     #images { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
+    #images:empty { display:none; }
     .image-card { width:130px; border:1px solid var(--line); border-radius:7px; padding:7px; }
     .image-card img { width:100%; height:80px; object-fit:contain; display:block; }
     .image-card span { display:block; font-size:11px; overflow-wrap:anywhere; margin:5px 0; }
     .image-card button { background:transparent; color:var(--muted); padding:0; font-size:11px; }
     .ai-request { border-top:1px solid var(--line); padding:24px 30px 28px; }
     .ai-request h2 { margin:0 0 6px; font-size:16px; }
-    .ai-request p { margin:0 0 14px; color:var(--muted); font-size:12px; }
     #ai-prompt { min-height:150px; background:#f8faff; font-family:inherit; }
     .ai-request .actions { margin-top:12px; }
     #copy-status { color:var(--muted); font-size:11px; }
@@ -83,7 +112,7 @@
 <body>
   <main>
     <header>
-      <div class="header-row"><h1>Dev<span>Track</span></h1><span class="local">LOCAL NOTES</span></div>
+      <div class="header-row"><h1>Dev<span>Track</span></h1><a id="notes-index" class="doc-link" href="README.md" target="_blank" rel="noopener">전체 목차</a></div>
       <div id="view-tabs" class="view-tabs" role="tablist" aria-label="자료 화면">
         <button id="input-tab" type="button" role="tab" aria-selected="true" aria-controls="input-panel" data-view="input">자료 입력</button>
         <button id="saved-tab" type="button" role="tab" aria-selected="false" aria-controls="saved-panel" data-view="saved" tabindex="-1">저장된 자료</button>
@@ -107,7 +136,7 @@
           <option value="interview">인터뷰 질문</option>
         </optgroup>
         <optgroup label="인프라 · 운영 · 도구">
-          <option value="infrastructure">인프라 (일반)</option>
+          <option value="infrastructure">인프라 일반</option>
           <option value="infrastructure/cloud">클라우드</option>
           <option value="infrastructure/kubernetes">Kubernetes</option>
           <option value="infrastructure/docker">Docker</option>
@@ -118,12 +147,16 @@
           <option value="open-source">오픈소스</option>
         </optgroup>
         <optgroup label="AI">
-          <option value="ai">AI</option>
-          <option value="ai/agents">AI 에이전트</option>
+          <option value="ai" data-section="기반·활용">AI 일반</option>
+          <option value="ai/llm-models">LLM</option>
+          <option value="ai/prompt-context">프롬프트·컨텍스트</option>
           <option value="ai/rag">RAG</option>
           <option value="ai/vibe-coding">바이브코딩</option>
+          <option value="ai/AX">AX</option>
+          <option value="ai/agents" data-section="에이전트·연동">AI 에이전트</option>
+          <option value="ai/mcp-skill">MCP&amp;Skill</option>
+          <option value="ai/codex" data-section="제품·프로젝트">Codex</option>
           <option value="ai/claude">Claude</option>
-          <option value="ai/codex">Codex</option>
           <option value="ai/jev">Jev</option>
           <option value="ai/rea">REA</option>
         </optgroup>
@@ -132,24 +165,62 @@
           <option value="design">디자인</option>
         </optgroup>
         </select>
+        <div class="suggestions" role="group" aria-labelledby="suggest-title">
+          <p id="suggest-title" class="category-section-title">추천 카테고리</p>
+          <p id="suggest-status" role="status">제목이나 내용을 입력하면 추천이 표시됩니다.</p>
+          <div id="suggest-chips" class="category-chips"></div>
+        </div>
         <div id="category-tabs" class="category-tabs" role="tablist" aria-label="카테고리 대분류"></div>
         <div id="category-panels"></div>
+        <a id="category-note" class="doc-link" target="_blank" rel="noopener">노트 파일</a>
       </fieldset>
-      <label><span>제목 <small class="hint">선택 사항</small></span><input id="title" type="text" autocomplete="off" placeholder="비워 두면 Codex가 정리할 때 본문에서 제목을 붙입니다."></label>
-      <label><span>내용</span><textarea id="content" spellcheck="false" aria-describedby="image-hint" placeholder="텍스트, 코드, URL을 그대로 붙여넣으세요. 캡처하거나 복사한 이미지도 Ctrl+V로 첨부할 수 있습니다."></textarea></label>
-      <div class="attachments">
+      <div id="editor-tabs" class="view-tabs editor-tabs" role="tablist" aria-label="입력 방식">
+        <button id="manual-tab" type="button" role="tab" aria-selected="true" aria-controls="editor-panel">직접 입력</button>
+        <button id="post-tab" type="button" role="tab" aria-selected="false" aria-controls="editor-panel" tabindex="-1">링크 변환</button>
+      </div>
+      <div id="editor-panel" role="tabpanel" aria-labelledby="manual-tab">
+        <div id="post-controls" class="post-controls" hidden>
+          <div class="post-heading">
+            <label for="post-url"><span>X 게시물 링크 <small class="hint">공개 게시물 · FxTwitter</small></span></label>
+            <select id="post-language" aria-label="불러올 언어"><option value="ko">한국어</option><option value="original">원문</option></select>
+          </div>
+          <div class="post-row"><input id="post-url" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://x.com/계정/status/…"><button id="load-post" class="secondary" type="button">불러오기</button></div>
+          <textarea id="post-translation" rows="1" spellcheck="false" aria-label="X 번역문 붙여넣기" placeholder="X에서 ‘번역 보기’를 누른 뒤 복사한 텍스트 붙여넣기"></textarea>
+          <p id="post-status" role="status"></p>
+        </div>
+        <label><span>제목 <small class="hint">선택 사항</small></span><input id="title" type="text" autocomplete="off" placeholder="비워 두면 Codex가 정리할 때 본문에서 제목을 붙입니다."></label>
+        <div class="content-field">
+          <div class="field-heading"><label for="content">내용</label><button id="split-title" class="secondary" type="button" disabled>첫 줄을 제목으로</button></div>
+          <textarea id="content" spellcheck="false" placeholder="텍스트, 코드, URL을 그대로 붙여넣으세요. 캡처하거나 복사한 이미지도 Ctrl+V로 첨부할 수 있습니다."></textarea>
+        </div>
+      </div>
+      <div id="image-drop" class="attachments">
         <button id="attach" type="button">이미지 첨부</button>
         <input id="image-input" type="file" accept="image/*" multiple hidden>
-        <span id="image-hint" class="hint">파일 선택 또는 내용 입력란에서 Ctrl+V · 여러 장 첨부 가능 · 원본 그대로 보관</span>
         <div id="images" aria-label="첨부할 이미지"></div>
       </div>
       <div class="actions"><span id="status" role="status" aria-live="polite">첫 저장에서 index.html이 있는 DevTrack 폴더를 한 번 선택하세요.</span><div class="save-buttons"><button id="cancel-edit" class="secondary" type="button" hidden>수정 취소</button><button id="save" type="submit">자료 저장</button></div></div>
+      <div class="note-output">
+        <div class="output-heading">
+          <div id="format-tabs" class="view-tabs" role="tablist" aria-label="복사 형식">
+            <button id="toggle-tab" type="button" role="tab" aria-selected="true" aria-controls="result-panel">DevTrack 토글</button>
+            <button id="markdown-tab" type="button" role="tab" aria-selected="false" aria-controls="result-panel" tabindex="-1">Markdown</button>
+          </div>
+          <button id="copy-note" class="secondary" type="button" disabled>복사</button>
+        </div>
+        <div id="result-panel" role="tabpanel" aria-labelledby="toggle-tab">
+          <textarea id="note-result" readonly spellcheck="false" aria-label="복사할 변환 결과" placeholder="제목이나 내용을 입력하면 변환 결과가 표시됩니다."></textarea>
+        </div>
+        <p id="note-copy-status" role="status"></p>
+      </div>
     </form>
     <section class="ai-request" aria-labelledby="ai-request-heading">
       <h2 id="ai-request-heading">AI에게 정리 요청</h2>
-      <p>자료를 저장한 뒤 아래 문구를 복사해 Codex에 붙여넣으세요.</p>
-      <textarea id="ai-prompt" readonly spellcheck="false" aria-label="AI에게 보낼 정리 요청">drafts.json을 읽고 각 항목을 기술 노트 형태로 정리해 category에 해당하는 디렉터리의 notes.md에 &lt;details&gt; Toggle로 추가해. 원본의 기술적 의미, 코드, URL은 유지하고 원문에 없는 내용을 추가하지 마. 모두 정상 반영됐는지 확인한 후 drafts.json의 내용을 삭제한 다음에 git에 commit 및 push 진행해.</textarea>
-      <div class="actions"><span id="copy-status" role="status" aria-live="polite">저장한 자료 전체를 정리하는 요청입니다.</span><button id="copy-prompt" type="button">요청 문구 복사</button></div>
+      <textarea id="ai-prompt" readonly spellcheck="false" aria-label="AI에게 보낼 정리 요청">AGENTS.md와 .codex/instructions/local-drafts.md를 읽어.
+카테고리나 제목의 판단이 필요한 항목만 Qwen4로 처리하고, 입력된 값은 보존해.
+node scripts/local-drafts.mjs plan을 실행하고, 통과하면 node scripts/local-drafts.mjs publish를 실행해.
+기존 notes.md 전체는 출력하지 말고, 명령 출력은 최대 2,000자로 제한해. 처리 건수, 검증 결과, 커밋·푸시 결과를 보고해.</textarea>
+      <div class="actions"><span id="copy-status" role="status" aria-live="polite"></span><button id="copy-prompt" type="button">요청 문구 복사</button></div>
     </section>
     </section>
     <section id="saved-panel" role="tabpanel" aria-labelledby="saved-tab" hidden>
@@ -161,7 +232,7 @@
         </table>
       </div>
     </section>
-    <footer><span>선택한 폴더의 drafts.json에 계속 누적됩니다.</span><button id="change-file" type="button" hidden>저장 폴더 변경</button></footer>
+    <footer><button id="change-file" type="button" hidden>저장 폴더 변경</button></footer>
   </main>
   <script>
   (() => {
@@ -169,24 +240,44 @@
     const $ = id => document.getElementById(id);
     const categories = new Map([...$('category').options].map(option => [option.value,option.textContent]));
     const categoryTabs = [], categoryPanels = [];
+    function selectCategory(value) {
+      $('category').value=value;
+      $('category-note').href=value+'/notes.md';
+      $('category-note').textContent=categories.get(value)+' 노트';
+      for(const chip of $('suggest-chips').querySelectorAll('[data-category]'))chip.setAttribute('aria-pressed',chip.dataset.category===value);
+    }
+    function pickCategory(value) {
+      const input=[...$('category-panels').querySelectorAll('input')].find(input=>input.value===value);
+      input.checked=true;showCategory(categoryPanels.indexOf(input.closest('[role="tabpanel"]')));
+    }
     function showCategory(index) {
       categoryTabs.forEach((tab,i)=>{
         tab.setAttribute('aria-selected',i===index);
         tab.tabIndex=i===index?0:-1;
         categoryPanels[i].hidden=i!==index;
       });
-      $('category').value=categoryPanels[index].querySelector('input:checked').value;
+      selectCategory(categoryPanels[index].querySelector('input:checked').value);
     }
     [...$('category').children].forEach((group,index)=>{
       const tab=document.createElement('button');tab.type='button';tab.role='tab';tab.id=`category-tab-${index}`;tab.textContent=group.label;
-      const panel=document.createElement('div');panel.id=`category-panel-${index}`;panel.role='tabpanel';panel.className='category-chips';
+      const panel=document.createElement('div');panel.id=`category-panel-${index}`;panel.role='tabpanel';panel.className='category-panel';
       tab.setAttribute('aria-controls',panel.id);panel.setAttribute('aria-labelledby',tab.id);
+      let chips;
       [...group.children].forEach((option,i)=>{
+        if(!chips||option.dataset.section){
+          const section=document.createElement('div');
+          if(option.dataset.section){
+            const heading=document.createElement('p');heading.className='category-section-title';heading.textContent=option.dataset.section;
+            section.append(heading);
+          }
+          chips=document.createElement('div');chips.className='category-chips';
+          section.append(chips);panel.append(section);
+        }
         const label=document.createElement('label');label.className='category-chip';
         const input=document.createElement('input');input.type='radio';input.name=`category-choice-${index}`;input.value=option.value;input.checked=option.selected||i===0;
         const text=document.createElement('span');text.textContent=option.textContent;
-        input.onchange=()=>{$('category').value=input.value;};
-        label.append(input,text);panel.append(label);
+        input.onchange=()=>selectCategory(input.value);
+        label.append(input,text);chips.append(label);
       });
       tab.onclick=()=>showCategory(index);
       categoryTabs.push(tab);categoryPanels.push(panel);
@@ -201,6 +292,7 @@
     };
     let fileHandle = null, rootHandle = null, saving = false, loadingDrafts = false, editingDraft = null;
     const attachments = [];
+    let importedPost = null, postAwaitingTranslation = null;
     const message = (text,error=false,id='status') => { $(id).textContent=text; $(id).classList.toggle('error',error); };
     function showView(view) {
       for(const tab of $('view-tabs').children){
@@ -213,6 +305,7 @@
     for(const tab of $('view-tabs').children)tab.onclick=()=>showView(tab.dataset.view);
     function resetEditor() {
       editingDraft=null;$('title').value='';$('content').value='';
+      importedPost=null;postAwaitingTranslation=null;$('post-url').value='';$('post-translation').value='';message('',false,'post-status');renderNote();
       for(const item of attachments)URL.revokeObjectURL(item.preview);
       attachments.length=0;renderImages();
       $('save').textContent='자료 저장';$('cancel-edit').hidden=true;$('change-file').disabled=saving||loadingDrafts;
@@ -222,9 +315,8 @@
       showView('input');
       if(editingDraft?.id===entry.id){$('title').focus();return;}
       if(editingDraft || $('title').value || $('content').value || attachments.length){message('입력 중인 자료를 먼저 저장하거나 비워 주세요.',true);return;}
-      editingDraft=entry;$('title').value=entry.title;$('content').value=entry.content;
-      const input=[...$('category-panels').querySelectorAll('input')].find(input=>input.value===entry.category);
-      input.checked=true;showCategory(categoryPanels.indexOf(input.closest('[role="tabpanel"]')));
+      editingDraft=entry;$('title').value=entry.title;$('content').value=entry.content;renderNote();
+      pickCategory(entry.category);
       $('save').textContent='수정 저장';$('cancel-edit').hidden=false;$('change-file').disabled=true;
       message('저장된 자료를 수정하고 있습니다.');$('title').focus();
     }
@@ -292,6 +384,7 @@
         try{await fileHandle.getFile();throw new Error('현재 drafts.json이 있는 DevTrack 폴더를 선택하세요.');}catch(error){if(error.name!=='NotFoundError')throw error;}
       }
       rootHandle=selected;fileHandle=drafts;$('change-file').hidden=false;
+      suggester=null;queueSuggestions();
       try{await cacheHandle('put',selected,'root');await cacheHandle('put',drafts);}catch(_){}
     }
     function renderImages() {
@@ -338,7 +431,7 @@
       if(!Array.isArray(drafts))throw new Error('drafts.json은 배열이어야 합니다. 기존 파일을 덮어쓰지 않았습니다.');
       const ids=new Set();
       for(const item of drafts){
-        if(!item || typeof item.id!=='string' || !item.id || ids.has(item.id) || !categories.has(item.category) || typeof item.title!=='string' || typeof item.content!=='string' || !item.content.trim() || !Number.isFinite(Date.parse(item.createdAt)))throw new Error('기존 자료의 형식을 확인하세요. 파일을 덮어쓰지 않았습니다.');
+        if(!item || typeof item.id!=='string' || !item.id || ids.has(item.id) || !categories.has(item.category) || typeof item.title!=='string' || typeof item.content!=='string' || !(item.title.trim() || item.content.trim()) || !Number.isFinite(Date.parse(item.createdAt)))throw new Error('기존 자료의 형식을 확인하세요. 파일을 덮어쓰지 않았습니다.');
         ids.add(item.id);
       }
       return drafts;
@@ -367,7 +460,7 @@
       event.preventDefault();if(saving)return;
       if(loadingDrafts){message('목록을 불러온 뒤 다시 저장해 주세요.',true);return;}
       if(!categories.has($('category').value)){message('카테고리를 선택하세요.',true);return;}
-      if(!$('content').value.trim() && !attachments.length){message('내용을 입력하거나 이미지를 첨부하세요.',true);return;}
+      if(!$('title').value.trim() && !$('content').value.trim() && !attachments.length){message('제목이나 내용을 입력하거나 이미지를 첨부하세요.',true);return;}
       const formContent=$('content').value, items=[...attachments], original=editingDraft;
       const entry={id:original?.id??crypto.randomUUID(),category:$('category').value,title:$('title').value,content:$('content').value,createdAt:original?.createdAt??new Date().toISOString()};
       let returnToList=false;
@@ -389,23 +482,357 @@
       } finally { saving=false;$('save').disabled=false;$('cancel-edit').disabled=false;$('change-file').disabled=loadingDrafts||!!editingDraft;$('attach').disabled=false;renderImages();if(returnToList)showView('saved');else if(!$('saved-panel').hidden)loadSavedDrafts(); }
     }
     $('draft-form').addEventListener('submit',save);
-    $('copy-prompt').onclick=async()=>{
-      const prompt=$('ai-prompt');$('copy-prompt').disabled=true;
+    function selectTab(tab) {
+      for(const sibling of tab.parentElement.children){
+        const selected=sibling===tab;
+        sibling.setAttribute('aria-selected',selected);
+        sibling.tabIndex=selected?0:-1;
+      }
+      $(tab.getAttribute('aria-controls')).setAttribute('aria-labelledby',tab.id);
+    }
+    for(const tab of $('editor-tabs').children)tab.onclick=()=>{
+      selectTab(tab);
+      $('post-controls').hidden=tab.id!=='post-tab';
+      $('split-title').hidden=tab.id==='post-tab';
+    };
+    for(const tab of $('format-tabs').children)tab.onclick=()=>{selectTab(tab);renderNote();};
+    function splitNote(text) {
+      const [title,...lines]=text.replace(/\r\n?/g,'\n').split('\n');
+      return {title,content:lines.join('\n')};
+    }
+    function renderNote() {
+      const title=$('title').value, content=$('content').value;
+      $('split-title').disabled=!!title.trim() || !content.split('\n',1)[0].trim();
+      $('note-result').value='';
+      if(title.trim() || content.trim()){
+        const heading=title.trim()?title:'제목 없음';
+        const body=content?(content.startsWith('\n')?'\n':'\n\n')+content:'';
+        if($('toggle-tab').getAttribute('aria-selected')==='true'){
+          const summary=heading.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+          $('note-result').value=`<details>\n<summary><strong>${summary}</strong></summary>\n\n#### ${summary}${body}\n\n</details>\n\n---`;
+        }else $('note-result').value=`#### ${heading}${body}`;
+      }
+      $('copy-note').disabled=!$('note-result').value;
+      message('',false,'note-copy-status');
+      queueSuggestions();
+    }
+    // 기존 메모와 낱말을 비교해 카테고리를 추천한다. 계산은 이 브라우저 안에서만 한다.
+    function suggestWorker() {
+      const strip=text=>text.replace(/<[^>]+>/g,' ').replace(/!?\[([^\]]*)\]\([^)]*\)/g,' $1 ').replace(/https?:\/\/(?:www\.)?([^\/\s)]+)\S*/g,' $1 ').replace(/&\w+;/g,' ').normalize('NFKC').toLowerCase();
+      const features=text=>{
+        const counts=new Map(), add=key=>counts.set(key,(counts.get(key)||0)+1);
+        for(const word of strip(text).match(/[a-z][a-z0-9+#.\-]*|[가-힣]+/g)||[]){
+          if(/^[a-z]/.test(word))add(word.replace(/[.\-]+$/,''));
+          else for(let size=2;size<=3;size++)for(let i=0;i+size<=word.length;i++)add(word.slice(i,i+size));
+        }
+        return counts;
+      };
+      const split=source=>{
+        const memos=[];let depth=0, start=0, fence=false;
+        source.split('\n').forEach((line,i,lines)=>{
+          if(/^\s*(```|~~~)/.test(line))fence=!fence;
+          if(fence)return;
+          if(/^<details/.test(line) && depth++===0)start=i;
+          if(/^<\/details>/.test(line) && --depth===0)memos.push(lines.slice(start,i+1).join('\n'));
+        });
+        return memos;
+      };
+      const named=labels=>labels.map(([category,label])=>[category,[...new Set([category.split('/').pop(),label])].map(name=>{
+        const word=name.toLowerCase();
+        return new RegExp(/^[a-z]/.test(word)?`(?<![a-z])${word.replace(/[^a-z0-9가-힣]/g,'.')}(?![a-z])`:word);
+      })]);
+      const train=(samples,labels)=>{
+        const words=new Map(named(labels));
+        const seen=new Map(), postings=new Map(), sums=new Map(), totals=new Map(), masses=new Map();let mass=0;
+        for(const {counts} of samples)for(const key of counts.keys())seen.set(key,(seen.get(key)||0)+1);
+        const vector=counts=>{
+          const items=[];let norm=0;
+          for(const [key,count] of counts){
+            const known=seen.get(key);if(!known || known<2)continue;
+            const weight=(1+Math.log(count))*Math.log(samples.length/known);
+            items.push([key,weight]);norm+=weight*weight;
+          }
+          norm=Math.sqrt(norm)||1;for(const item of items)item[1]/=norm;
+          return items;
+        };
+        samples.forEach(({category,counts},i)=>{
+          if(!sums.has(category)){sums.set(category,new Map());masses.set(category,0);}
+          const sum=sums.get(category);
+          for(const [key,weight] of vector(counts)){
+            sum.set(key,(sum.get(key)||0)+weight);totals.set(key,(totals.get(key)||0)+weight);
+            masses.set(category,masses.get(category)+weight);mass+=weight;
+            if(!postings.has(key))postings.set(key,[]);postings.get(key).push(i,weight);
+          }
+        });
+        const names=[...sums.keys()];
+        const scale=values=>{const mean=values.reduce((a,b)=>a+b,0)/values.length, spread=Math.sqrt(values.reduce((a,b)=>a+(b-mean)**2,0)/values.length)||1;return values.map(value=>(value-mean)/spread);};
+        return text=>{
+          const items=vector(features(text));if(!items.length)return [];
+          const usage=scale(names.map(name=>items.reduce((score,[key,weight])=>score-weight*Math.log((totals.get(key)-(sums.get(name).get(key)||0)+.3)/(mass-masses.get(name)+.3*seen.size)),0)));
+          const near=new Float64Array(samples.length);
+          for(const [key,weight] of items){const list=postings.get(key)||[];for(let i=0;i<list.length;i+=2)near[list[i]]+=weight*list[i+1];}
+          const votes=new Map(names.map(name=>[name,0]));
+          for(const i of [...near.keys()].sort((a,b)=>near[b]-near[a]).slice(0,15))votes.set(samples[i].category,votes.get(samples[i].category)+near[i]**2);
+          const similar=scale(names.map(name=>votes.get(name)));
+          // 메모가 적은 카테고리도 이름이 글에 나오면 추천에 들게 한다. 3은 기존 메모로 재서 정한 값이다.
+          const lower=text.toLowerCase(), mentioned=name=>(words.get(name)||[]).some(word=>word.test(lower))?3:0;
+          return names.map((name,i)=>[name,usage[i]+similar[i]+mentioned(name)]).sort((a,b)=>b[1]-a[1]).slice(0,5).map(([name])=>name);
+        };
+      };
+      let suggest=null;
+      self.onmessage=({data})=>{
+        if(data.notes){
+          const samples=data.notes.flatMap(({category,source})=>split(source).map(memo=>({category,counts:features(memo)})));
+          suggest=samples.length?train(samples,data.labels):()=>[];
+        }else self.postMessage({id:data.id,names:suggest(data.text)});
+      };
+    }
+    let suggester=null, suggestId=0, suggestTimer=0;
+    async function readNotes() {
+      const notes=[], tops=new Set([...categories.keys()].map(value=>value.split('/')[0]));
+      const walk=async(directory,path)=>{
+        for await(const handle of directory.values()){
+          const child=path+'/'+handle.name;
+          if(handle.kind==='directory')await walk(handle,child);
+          else if(handle.name==='notes.md'){
+            let category=path;while(!categories.has(category) && category.includes('/'))category=category.slice(0,category.lastIndexOf('/'));
+            if(categories.has(category))notes.push({category,source:await (await handle.getFile()).text()});
+          }
+        }
+      };
+      for(const top of tops){
+        try{await walk(await rootHandle.getDirectoryHandle(top),top);}catch(error){if(error.name!=='NotFoundError')throw error;}
+      }
+      return notes;
+    }
+    async function startSuggester() {
+      const notes=await readNotes();
+      const url=URL.createObjectURL(new Blob([`(${suggestWorker})()`],{type:'text/javascript'}));
+      const worker=new Worker(url);
+      worker.onmessage=({data})=>{if(data.id===suggestId)showSuggestions(data.names);};
+      worker.onerror=()=>showSuggestError();
+      worker.postMessage({notes,labels:[...categories]});
+      return worker;
+    }
+    function showSuggestions(names, note='') {
+      $('suggest-chips').replaceChildren(...names.map(name=>{
+        const chip=document.createElement('button');chip.type='button';chip.dataset.category=name;chip.textContent=categories.get(name);
+        chip.setAttribute('aria-pressed',$('category').value===name);chip.onclick=()=>pickCategory(name);
+        return chip;
+      }));
+      $('suggest-status').hidden=!!names.length;
+      $('suggest-status').textContent=note||(names.length?'':'기존 메모와 겹치는 낱말이 없습니다. 카테고리를 직접 선택해 주세요.');
+    }
+    function showSuggestError() {
+      suggester=null;showSuggestions([],'추천을 만들지 못했습니다. 카테고리를 직접 선택해 주세요.');
+    }
+    async function updateSuggestions(ask=false) {
+      const id=++suggestId, text=$('title').value+'\n'+$('content').value;
+      if(!text.trim()){showSuggestions([],'제목이나 내용을 입력하면 추천이 표시됩니다.');return;}
       try{
-        if(!navigator.clipboard?.writeText)throw new Error('Clipboard unavailable');
-        await navigator.clipboard.writeText(prompt.value);
-        $('copy-status').textContent='복사했습니다. Codex에 붙여넣으세요.';
+        if(!suggester){
+          if(ask && !rootHandle)await chooseRoot();
+          const granted=rootHandle && (await rootHandle.queryPermission({mode:'readwrite'})==='granted' || (ask && await rootHandle.requestPermission({mode:'readwrite'})==='granted'));
+          if(id!==suggestId)return;
+          if(!granted){
+            showSuggestions([],'기존 메모를 읽으려면 폴더 접근을 허용해 주세요.');
+            const allow=document.createElement('button');allow.type='button';allow.textContent='폴더 접근 허용';allow.onclick=()=>updateSuggestions(true);
+            $('suggest-chips').append(allow);
+            return;
+          }
+          showSuggestions([],'기존 메모 읽는 중');
+          suggester??=startSuggester();
+        }
+        const worker=await suggester;
+        if(id===suggestId)worker.postMessage({id,text});
+      }catch(error){
+        if(error.name==='AbortError')return;
+        showSuggestError();
+      }
+    }
+    function queueSuggestions() { clearTimeout(suggestTimer);suggestTimer=setTimeout(updateSuggestions,300); }
+    $('title').addEventListener('input',renderNote);
+    $('content').addEventListener('input',renderNote);
+    $('split-title').onclick=()=>{
+      if(saving)return;
+      const note=splitNote($('content').value);
+      $('title').value=note.title;$('content').value=note.content;renderNote();
+    };
+    function canImportPost() {
+      const title=$('title').value, content=$('content').value;
+      return !saving && !editingDraft && ((!title && !content) || (title===importedPost?.title && content===importedPost?.content));
+    }
+    function fillImportedPost(text) {
+      const note=splitNote(text);
+      if(!note.title.trim())note.title='X 게시물';
+      importedPost=note;
+      $('title').value=note.title;$('content').value=note.content;renderNote();
+    }
+    async function translatePostText(text, translator, signal) {
+      const lines=text.replace(/\r\n?/g,'\n').split('\n');
+      const protectedParts=/(\x60+[^\x60]+\x60+|https?:\/\/\S+|[\u{1D670}-\u{1D6A3}\u{1D7F6}-\u{1D7FF}][\u{1D670}-\u{1D6A3}\u{1D7F6}-\u{1D7FF}\t .,:;!?()[\]{}%+*/=_<>-]*)/gu;
+      let fence='',braces=0;
+      for(const [i,line] of lines.entries()){
+        const marker=line.match(/^ {0,3}(\x60{3,}|~{3,})(.*)$/);
+        if(fence){
+          if(marker && marker[1][0]===fence[0] && marker[1].length>=fence.length && !marker[2].trim())fence='';
+          continue;
+        }
+        if(marker){fence=marker[1];continue;}
+        if(braces || /\{\s*$/.test(line)){
+          braces=Math.max(0,braces+(line.match(/\{/g)?.length??0)-(line.match(/\}/g)?.length??0));
+          continue;
+        }
+        if(/^(?: {4}| {0,3}\t)/.test(line))continue;
+        const parts=line.split(protectedParts);
+        for(let j=0;j<parts.length;j+=2){
+          const [,before,prose,after]=parts[j].match(/^(\s*)(.*?)(\s*)$/s);
+          if(!/\p{L}/u.test(prose))continue;
+          const translated=await translator.translate(prose,{signal});
+          if(!translated.trim())throw new Error('Empty translation');
+          parts[j]=before+translated.trim()+after;
+        }
+        lines[i]=parts.join('');
+      }
+      return lines.join('\n');
+    }
+    async function loadPost() {
+      const button=$('load-post'), input=$('post-url'), language=$('post-language');
+      if(button.disabled)return;
+      const link=input.value.trim();
+      const url=URL.canParse(link)?new URL(link):null;
+      const postId=url?.pathname.match(/^\/(?:i\/web|[a-z0-9_]+)\/status\/(\d+)(?:\/(?:photo|video)\/\d+)?\/?$/i)?.[1];
+      if(!postId || !/^https?:$/.test(url.protocol) || !/^(?:(?:www|mobile|m)\.)?(?:x|twitter)\.com$/.test(url.hostname) || url.username || url.password || url.port || /\s/.test(link)){
+        message('X 또는 Twitter의 게시물 링크를 입력하세요.',true,'post-status');return;
+      }
+      if(!canImportPost()){
+        message('입력 중인 자료를 먼저 저장하거나 제목과 내용을 비워 주세요.',true,'post-status');return;
+      }
+      const target=language.value;
+      button.disabled=true;input.readOnly=true;language.disabled=true;
+      message('게시물을 불러오는 중입니다.',false,'post-status');
+      try{
+        let status=postAwaitingTranslation?.id===postId?postAwaitingTranslation:null;
+        postAwaitingTranslation=null;
+        if(!status){
+          const response=await fetch(`https://api.fxtwitter.com/2/status/${postId}`,{
+            credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(12000)
+          });
+          if([401,403,404].includes(response.status)){
+            message('게시물을 찾을 수 없습니다. 공개 게시물 링크를 확인하세요.',true,'post-status');return;
+          }
+          if(!response.ok)throw new Error('Post lookup failed');
+          ({status}=await response.json());
+        }
+        if(status?.id!==postId || typeof status.text!=='string')throw new Error('Invalid post');
+        if(!status.text.trim()){
+          message('이 게시물에는 가져올 텍스트가 없습니다.',true,'post-status');return;
+        }
+        let text=status.text, translated=false;
+        if(target==='ko' && !/^ko(?:-|$)/i.test(status.lang??'')){
+          const options={sourceLanguage:status.lang,targetLanguage:'ko'};
+          const Translator=globalThis.Translator;
+          const availability=Translator && status.lang && await Translator.availability(options).catch(()=> 'unavailable');
+          if(!availability || availability==='unavailable'){
+            message('이 게시물의 자동 번역을 사용할 수 없습니다. 원문을 선택하거나 X 번역문을 붙여넣으세요.',true,'post-status');return;
+          }
+          if(availability!=='available' && !navigator.userActivation?.isActive){
+            postAwaitingTranslation=status;
+            message('번역 모델을 준비하려면 불러오기를 한 번 누르세요.',false,'post-status');return;
+          }
+          const signal=AbortSignal.timeout(180000);
+          message(availability==='available'?'한국어로 번역하는 중입니다.':'브라우저 번역 모델을 준비하는 중입니다.',false,'post-status');
+          try{
+            const translator=await Translator.create({...options,signal,monitor(download){
+              download.addEventListener('downloadprogress',event=>{
+                if(event.total && event.loaded<event.total)message(`번역 모델 다운로드 중 · ${Math.round(event.loaded/event.total*100)}%`,false,'post-status');
+              });
+            }});
+            message('한국어로 번역하는 중입니다.',false,'post-status');
+            try{text=await translatePostText(text,translator,signal);translated=true;}
+            finally{translator.destroy();}
+          }catch(_){
+            postAwaitingTranslation=status;
+            message('한국어 번역을 완료하지 못했습니다. 다시 시도하거나 X 번역문을 붙여넣으세요.',true,'post-status');return;
+          }
+        }
+        if(!canImportPost() || $('post-controls').hidden || input.value.trim()!==link){
+          message('입력 화면이 변경되었습니다. 링크를 다시 불러올 수 있습니다.',true,'post-status');return;
+        }
+        fillImportedPost(text);
+        message(translated?'브라우저의 한국어 번역을 불러왔습니다.':'제목과 내용을 불러왔습니다.',false,'post-status');
       }catch(_){
-        prompt.focus();prompt.select();prompt.setSelectionRange(0,prompt.value.length);
-        let copied=false;try{copied=document.execCommand('copy');}catch(_){}
-        $('copy-status').textContent=copied?'복사했습니다. Codex에 붙여넣으세요.':'문구를 선택했습니다. Ctrl+C로 복사하세요.';
-      }finally{$('copy-prompt').disabled=false;}
+        message('게시물을 불러오지 못했습니다. 다시 시도하거나 직접 입력하세요.',true,'post-status');
+      }finally{button.disabled=false;input.readOnly=false;language.disabled=false;}
+    }
+    $('load-post').onclick=loadPost;
+    $('post-url').addEventListener('keydown',event=>{
+      if(event.key==='Enter'){event.preventDefault();loadPost();}
+    });
+    $('post-url').addEventListener('paste',event=>{
+      const link=event.clipboardData?.getData('text/plain').trim();
+      if(!link || $('post-url').readOnly)return;
+      event.preventDefault();$('post-url').value=link;loadPost();
+    });
+    $('post-translation').addEventListener('paste',event=>{
+      const text=event.clipboardData?.getData('text/plain');
+      if(!text)return;
+      event.preventDefault();
+      if(!text.trim() || /^https?:\/\/\S+$/i.test(text.trim())){
+        message('X에서 표시된 번역문 텍스트를 복사해 주세요.',true,'post-status');return;
+      }
+      if($('load-post').disabled){
+        message('게시물을 불러온 뒤 번역문을 붙여넣으세요.',true,'post-status');return;
+      }
+      if(!canImportPost()){
+        message('입력 중인 자료를 먼저 저장하거나 제목과 내용을 비워 주세요.',true,'post-status');return;
+      }
+      fillImportedPost(text);event.currentTarget.value='';
+      message('번역문을 제목과 내용으로 나눴습니다.',false,'post-status');
+    });
+    async function copyText(field) {
+      try{
+        await navigator.clipboard.writeText(field.value);
+        return true;
+      }catch(_){
+        field.focus();field.select();field.setSelectionRange(0,field.value.length);
+        try{return document.execCommand('copy');}catch(_){return false;}
+      }
+    }
+    $('copy-note').onclick=async()=>{
+      const copied=await copyText($('note-result'));
+      message(copied?'변환 결과를 복사했습니다.':'선택한 결과를 Ctrl+C로 복사하세요.',false,'note-copy-status');
+    };
+    $('copy-prompt').onclick=async()=>{
+      $('copy-prompt').disabled=true;
+      const copied=await copyText($('ai-prompt'));
+      $('copy-status').textContent=copied?'복사했습니다.':'문구를 선택했습니다. Ctrl+C로 복사하세요.';
+      $('copy-prompt').disabled=false;
     };
     $('attach').onclick=()=>{if(!saving)$('image-input').click();};
     $('image-input').onchange=()=>{
       addImages($('image-input').files);
       $('image-input').value='';
     };
+    const imageDrop=$('image-drop');
+    imageDrop.addEventListener('dragover',event=>{
+      if(!event.dataTransfer?.types.includes('Files'))return;
+      event.preventDefault();
+      event.dataTransfer.dropEffect=saving?'none':'copy';
+      imageDrop.classList.toggle('drag-over',!saving);
+    });
+    imageDrop.addEventListener('dragleave',event=>{
+      if(!imageDrop.contains(event.relatedTarget))imageDrop.classList.remove('drag-over');
+    });
+    imageDrop.addEventListener('drop',event=>{
+      imageDrop.classList.remove('drag-over');
+      const files=event.dataTransfer?.files;
+      if(!files?.length)return;
+      event.preventDefault();
+      if(saving)return;
+      const count=addImages(files);
+      if(count===files.length)message(`이미지 ${count}개 첨부됨 · 자료 저장을 누르면 함께 저장됩니다.`);
+    });
     $('draft-form').addEventListener('paste',event=>{
       const files=[...(event.clipboardData?.files||[])].filter(file=>file.type.startsWith('image/'));
       if(!files.length)return;
