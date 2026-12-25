@@ -3,7 +3,7 @@
 # 데이터베이스
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **68**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **71**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · **데이터베이스** · [Redis](redis/notes.md) · [Kafka](kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1741,8 +1741,6 @@ NoSQL이 미래였다.
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <details>
 <summary><strong>왜 DB 설계가 중요한가. 이유는 간단하다.</strong></summary>
 
@@ -1759,6 +1757,83 @@ NoSQL이 미래였다.
 
 ---
 
+
+</details>
+
+---
+<!-- devtrack-draft-id: 729b7b4a-c387-42e3-82ad-d878a2983eac -->
+<details>
+<summary><strong>Postgres Guy의 집 규칙</strong></summary>
+
+모든 데이터베이스:
+
+1. lock_timeout 없이 프로덕션에서 ALTER TABLE을 실행하지 마라.
+2. CONCURRENTLY 없이 프로덕션에서 CREATE INDEX를 실행하지 마라.
+3. 운영 중인 테이블에서 VACUUM FULL을 실행하지 마라.
+4. 모든 애플리케이션 역할에 idle_in_transaction_session_timeout을 설정하라.
+5. 모든 리포팅 및 AI 역할에 statement_timeout을 설정하라.
+
+연결 및 쿼리:
+
+1. max_connections를 올리기 전에 Postgres 앞에 PgBouncer를 배치하라.
+2. 첫날부터 pg_stat_statements를 활성화하라.
+3. 실행 시간만이 아니라 EXPLAIN (ANALYZE, BUFFERS)를 확인하라.
+4. 쿼리 하나가 느려졌다고 앱을 재시작하지 마라. 준비된 문장이 제네릭 플랜으로 바뀌었는지 확인하라.
+5. 프로덕션 코드에서 SELECT * 사용을 중단하라.
+
+AI 에이전트 및 안전:
+
+1. AI 에이전트에게 앱 연결 문자열을 넘기지 마라.
+2. 역할에 여전히 권한이 있으면 default_transaction_read_only = on이 쓰기를 막지 못한다.
+3. AI 에이전트에게는 마스킹된 뷰를 노출하고, 원본 PII 테이블은 절대 노출하지 마라.
+
+백업 및 업그레이드:
+
+1. 테스트하지 않은 백업은 백업이 아니다. 복구 훈련을 실시하라.
+2. autovacuum을 켜 둔 채로 두라. 그것과 싸우기보다 핫 테이블마다 튜닝하라.
+
+</details>
+
+---
+<!-- devtrack-draft-id: c0298fc3-b9d3-4510-aa71-9d605c3a784b -->
+<details>
+<summary><strong>프로덕션에서 어떤 조합을 쓰고 계신가요?</strong></summary>
+
+- Postgres + pgvector → 벡터 검색
+- Postgres + PostGIS → 지리공간 쿼리
+- Postgres + TimescaleDB → 시계열
+- Postgres + JSONB → 문서 저장소
+- Postgres + tsvector → 전문 검색
+- Postgres + pg_cron → 예약 작업
+- Postgres + pgmq → 메시지 큐
+- Postgres + LISTEN/NOTIFY → 실시간 이벤트
+- Postgres + 행 수준 보안 → 멀티 테넌트 격리
+- Postgres + pg_partman → 파티셔닝
+- Postgres + Citus → 샤딩
+- Postgres + PgBouncer → 커넥션 풀링
+- Postgres + pg_stat_statements → 느린 쿼리 찾기
+- Postgres + pgAudit → 감사 로깅
+- Postgres + Debezium → 변경 데이터 캡처
+- Postgres + Patroni → 고가용성
+- Postgres + pgBackRest → 백업 및 시점 복구
+- Postgres + PostgREST → 백엔드 코드 없이 제공하는 REST API
+
+사이드 프로젝트에 Redis, Kafka, Elasticsearch를 추가하기 전에, Postgres만으로도 이미 해결되는지 확인해 보세요.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 1287c85c-7277-4c84-bcce-a483a668e74d -->
+<details>
+<summary><strong>PostgreSQL은 프로세스 기반이라 커넥션을 무한정 맺으면 메모리가 고갈된다.</strong></summary>
+
+그러면 백엔드 프로세스 쪽의 메모리가 부족해져서 백엔드 프로세스가 죽는다.  
+백엔드 프로세스가 비정상적으로 죽으면 PostgreSQL이 죽는다.
+
+갑자기 PostgreSQL이 죽으면 곤란하거든요!!!  
+(MySQL과의 아키텍처 차이가 흥미롭네요)
 
 </details>
 

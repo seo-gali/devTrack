@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **130**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **131**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -3739,8 +3739,6 @@ AI에게 "더 예쁘게 만들어 줘"라고 시키는 건 그만하세요.
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: c3202c35-b5d8-4e81-97dd-aaf7fdbfd9a4 -->
 <details>
 <summary><strong>«화면 예쁘게 바꿔줘»라고 해도 AI는 알아듣지 못한다.</strong></summary>
@@ -3788,6 +3786,25 @@ Codex, Claude, Gemini 중 어느 걸 써도 괜찮아요.
 
 
 <a href="../assets/drafts/d8bf42e0-22da-48ea-bd5f-0e1a47830ca9.gif"><img src="../assets/drafts/d8bf42e0-22da-48ea-bd5f-0e1a47830ca9.gif" alt="tweet_2127825130403586335.gif" width="480"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: ea25b5c1-a15e-4ffe-b3c1-21c7f14a871c -->
+<details>
+<summary><strong>개인 개발하시는 분들은 UI 디자인을 어떻게 하고 계신지 궁금해요</strong></summary>
+
+0：톤앤매너 수립　사용할 색상 조합 결정　로고 디자인 등  
+1：기능에 필요한 UI 목록 정리  
+2：UI별 요구사항　달성해야 할 UX 확정  
+3：모아둔 컴포넌트를 선택하고 수정해서 배치  
+4：애니메이션 적용  
+5：실제로 작동시키면서 마음에 걸리는 부분을 개선
+
+이런 흐름입니다  
+이 워크플로우는 스킬로 만들어 두었습니다
 
 </details>
 

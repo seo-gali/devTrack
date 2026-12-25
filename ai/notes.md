@@ -3,7 +3,7 @@
 # AI
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **221**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **225**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **AI 일반** · [LLM](llm-models/notes.md) · [프롬프트·컨텍스트](prompt-context/notes.md) · [RAG](rag/notes.md) · [바이브코딩](vibe-coding/notes.md) · [AX](AX/notes.md) · [AI 에이전트](agents/notes.md) · [MCP&Skill](mcp-skill/notes.md) · [Codex](codex/notes.md) · [Claude](claude/notes.md) · [Jev](jev/notes.md) · [REA](rea/notes.md)
 <!-- /devtrack-header -->
@@ -5877,12 +5877,74 @@ CRUD와 기본적인 에이전트 루프는 이미 범용 기술이다.
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <details>
 <summary><strong>동네 치과의 AX전환기</strong></summary>
 
 [https://arca.live/b/aihomelab/185810092?p=1](https://t.co/jpnkRXJKjj)
+
+</details>
+
+---
+<!-- devtrack-draft-id: 763864de-16e2-4e55-be78-d364deef1f59 -->
+<details>
+<summary><strong>AI 뭐부터 써야 할지 모르겠는 분들 용도별로 묶어 둔 정리 하나 떴음</strong></summary>
+
+원글은 AI 쓰는 사람이랑 안 쓰는 사람 격차가 커질 거라며 할 일별로 툴을 정리해 둠
+
+1. 대화랑 아이디어 정리는 ChatGPT
+2. 글쓰기랑 문서 작성은 Claude
+3. 코딩은 Claude Code
+4. 이미지 생성은 Adobe Firefly
+
+전부 배울 필요는 없고 매일 귀찮은 일 하나만 맡겨 보라는 말이 제일 현실적이네
+
+</details>
+
+---
+<!-- devtrack-draft-id: a78207b4-69f3-4873-aded-55071c6ae316 -->
+<details>
+<summary><strong>제가 일하면서 만난 소프트웨어 엔지니어는 두 부류였고, AI 코딩에 대한 반응은 정반대였습니다.</strong></summary>
+
+1. 빌더: 무언가를 만들고 문제를 해결하려는 사람들입니다. 
+상황을 큰 그림으로 바라보며 해법과 시스템을 찾는 데 관심이 많습니다. 그중 상당수는 최종 사용자와 그 문제를 더 잘 이해하고 해법을 어떻게 구현할지 파악하고 싶어 자연스럽게 제품 직무로 옮겨 갔고, 사람 중심으로 사고하게 되었습니다. 이들은 AI가 업무의 지루한 부분을 모두 자동화하고 해법에 더 빨리 다가갈 수 있게 해 주니 무척 신나 합니다.
+
+2. 코더: 주로 코딩이라는 기술 자체에 관심이 있는 사람들입니다. 
+유지보수와 보안이 쉬운 완벽한 코드와 아름다운 아키텍처를 작성합니다. 해법을 직접 구현하고 싶어 하며, 다른 사람이 대신 구현하는 것을 원하지 않습니다. 그중 상당수는 AI 코딩에 적응해 대부분의 사람보다 더 능숙하게 AI 에이전트를 활용하고 있습니다. 하지만 이를 정말 좋아하는 사람은 거의 없습니다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 2f2e8da9-c315-4f55-8038-111346910989 -->
+<details>
+<summary><strong>AI를 쓴다고 해서 엔지니어로서 실력이 떨어지는 건 아니라는 생각을 버리라고 모두에게 당부하고 싶어요</strong></summary>
+
+그건 컴퓨터를 쓰면 회계사로서 실력이 떨어진다는 말이랑 같고, 손으로 숫자를 계산해야 한다는 말이랑 같아요. 그런 말은 컴퓨터를 효과적으로 쓰는 법을 배우지 않은 사람만 할 수 있죠
+
+“나는 AI보다 코드를 더 잘 짜”라고 생각하는 순간, 새 기술을 활용하는 게 아니라 새 기술과 경쟁하는 입장에 스스로 서게 되는 거예요
+
+이 사고방식은 발전의 혜택을 누리는 사람과 뒤처지는 사람을 갈라놓아요
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: bda22691-18b0-494f-837d-bf38ea1d2333 -->
+<details>
+<summary><strong>주니어 개발자가 Claude를 써서 60초 만에 마이크로서비스를 만드는 걸 봤다.</strong></summary>
+
+
+내가 질문 하나를 던졌다.  
+다른 서비스가 10분 동안 다운되면 데이터는 어떻게 되나요?
+
+그는 몰랐다.
+
+- AI는 백프레셔를 설명하지 않았다.
+- 멱등성을 설명하지 않았다.
+- 데드레터 큐를 설명하지 않았다.
+
+이제 코드 작성은 쉽다.  
+하지만 엔지니어링은 여전히 어렵다.
 
 </details>
 

@@ -3,7 +3,7 @@
 # 바이브코딩
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **173**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **175**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · **바이브코딩** · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5450,8 +5450,6 @@ CLAUDE.md가 README보다 긴 팀원에게 이걸 보내세요.
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 9c8b22ac-62aa-4ded-97ba-4630d4a330b3 -->
 <details>
 <summary><strong>바이브 코딩에서 변경 범위를 제한하고 싶을 때 쓸 수 있는 프롬프트 3가지.</strong></summary>
@@ -5463,6 +5461,39 @@ CLAUDE.md가 README보다 긴 팀원에게 이걸 보내세요.
 수정 범위를 먼저 정하고, AI가 고치기 전에 살펴보게 하는 방식임. 바이브 코딩 입문자가 저장해 두고 활용하기 좋음.  
 
 <a href="../../assets/drafts/8bb0612e-a92a-47b8-bc11-e6760f946593.png"><img src="../../assets/drafts/8bb0612e-a92a-47b8-bc11-e6760f946593.png" alt="clip-20261202-223856-327.png" width="600"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 814f6daa-feb5-47f1-9747-f5d60c4b37b7 -->
+<details>
+<summary><strong>바이브 코딩하는 사람은 크리스마스 저녁 식사 전에 다들 이걸 해 보세요:</strong></summary>
+
+제대로 구현하는 방법을 좀처럼 못 찾았던 기능이 하나 있다면, 클로드에게 이 프롬프트를 주고 가서 선물을 열어 보세요:
+
+```
+이 기능만 완벽하게 구현해. 다른 건 하지 마. 경쟁 제품 중 가장 잘 만든 것들이 어떻게 구현하는지 연구한 다음, 훌륭한 구현이 갖춰야 할 것과 실제 사용자들이 기능을 망가뜨리는 모든 상황(더블 클릭, 불안정한 와이파이, 새로고침, 탭 두 개)을 나열해. 새 브랜치에서 로컬로 작업해. 최대 50라운드까지 하고, 라운드마다 커밋한 다음 실패한 건 되돌려. 모든 버전에서 같은 목록을 몇 번씩 실행해. 원래 버전부터 시작해. 통과하는 항목이 더 많고 나빠지는 항목이 없을 때만 새 버전을 유지해. 같은 일을 반복하게 되면 멈춰. 원래 버전이 이길 수도 있어.
+```
+
+저는 간단한 메모 앱용으로 대충 만들어 둔 검색창에 오퍼스 5.6으로 이걸 해봤어요. 실제로 애플 노트, 구글 킵, 베어가 검색을 어떻게 구현하는지 연구하더라고요. 그러고는 좋은 검색창이 제대로 처리해야 할 항목 31개를 나열했어요. 우리 검색창은 그중 4개만 제대로 처리하고 있었죠. 6라운드 만에 31개 전부 완벽하게 구현했어요.
+
+덤으로 버그도 고쳐 줘요. 이런 식으로 반복하니 우리 사이트의 복사 버튼이 무려 실패 검사 28개에서 0개로 줄었어요.
+
+아, 그리고 자리를 뜨기 전에 권한도 정리해 두세요. 그래야 당신 응답을 기다리며 멈춰 버리지 않아요.
+
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 9a0e44fe-7ce3-4dfc-98dd-3e113841e87d -->
+<details>
+<summary><strong>바이브 코딩으로 만든 게임을 더 잘 만들고 싶다면 프롬프트로 생각하지 마세요. 그냥 반복으로 생각하세요.</strong></summary>
+
+❌ "이 게임 좀 개선해 줘"
+
+✅ "이 게임을 수백 번 플레이해. 네가 더 잘 만들 수 있는 부분을 전부 찾아. 고쳐. 다시 플레이해. 솔직하게 9.5/10을 줄 수 있을 때까지 멈추지 마"
 
 </details>
 
