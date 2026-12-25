@@ -44,4 +44,4 @@
 
 Before handling `index.html`, `drafts.json`, `assets/drafts/`, or any request to collect, save, import, organize or process local drafts, read `.codex/instructions/local-drafts.md` in full and follow it. Do not process or delete drafts without those instructions.
 
-자료 반영에는 `node scripts/local-drafts.mjs plan`으로 미리보기한 뒤 `apply`와 `verify`를 실행한다. 사용자가 커밋과 푸시를 요청한 경우 `publish`로 반영·검증·커밋·푸시를 수행한다. 노션을 연결했으면 푸시 뒤 같은 자료를 노션에도 추가한다. 원격 커밋, 노션 반영, 초안 스냅샷이 확인되면 `publish`가 `drafts.json`을 삭제한다. 각 명령과 실패 시 재실행 절차는 `.codex/instructions/local-drafts.md`를 따른다.
+자료 반영에는 `node scripts/local-drafts.mjs plan`으로 미리보기한 뒤 `apply`와 `verify`를 실행한다. 사용자가 커밋과 푸시를 요청한 경우 `publish`로 반영·검증·커밋·푸시를 수행한다. 노션 등록은 `index.html`의 [노션 자동 등록]이 맡으며, 켜져 있으면 `publish`가 아직 등록되지 않은 대상 자료만 마저 등록한다. 원격 커밋과 초안 스냅샷이 확인되고 남은 노션 등록이 없으면 `publish`가 `drafts.json`을 삭제한다. 각 명령과 실패 시 재실행 절차는 `.codex/instructions/local-drafts.md`를 따른다.

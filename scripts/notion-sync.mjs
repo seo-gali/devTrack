@@ -1,4 +1,6 @@
-import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { existsSync, lstatSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { posix, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseEnv } from 'node:util';
@@ -6,6 +8,9 @@ import { parseEnv } from 'node:util';
 // 페이지 대응표, 반영 기록, 토큰(.env)은 로컬에만 둔다.
 const pagesPath = '.notion/pages.json';
 const ledgerPath = '.notion/sync.json';
+const autoPath = '.notion/auto.json';
+const statusPath = '.notion/status.json';
+const lockPath = '.notion/sync.lock';
 const api = 'https://api.notion.com/v1/';
 const imageTypes = { png:'image/png', jpg:'image/jpeg', jpeg:'image/jpeg', gif:'image/gif', webp:'image/webp', svg:'image/svg+xml', tif:'image/tiff', tiff:'image/tiff', heic:'image/heic', ico:'image/vnd.microsoft.icon' };
 const singlePartLimit = 20 * 1024 * 1024;
@@ -266,7 +271,8 @@ async function children(call, id) {
 const payload = block => ({ object:'block', type:block.type, [block.type]:{ ...block.data,
   ...(block.type === 'table' ? { children:block.children.slice(0, 100).map(payload) } : {}) } });
 
-async function append(call, parent, blocks) {
+async function append(call, parent, blocks, after = null) {
+  const ids = [];
   for (let start = 0; start < blocks.length;) {
     const batch = [];
     let size = 0;
@@ -276,15 +282,18 @@ async function append(call, parent, blocks) {
       if (batch.length && size > 400_000) break;
       batch.push(value);
     }
-    const { results } = await call('PATCH', 'blocks/'+parent+'/children', { children:batch });
+    const { results } = await call('PATCH', 'blocks/'+parent+'/children', { children:batch, ...(after ? { position:{ type:'after_block', after_block:{ id:after } } } : {}) });
     check(results.length === batch.length && results.every((block, i) => block.type === batch[i].type), '노션이 돌려준 블록이 보낸 것과 다릅니다.');
     for (const [i, created] of results.entries()) {
       const block = blocks[start + i];
       const rest = block.type === 'table' ? block.children.slice(100) : block.children;
+      ids.push(created.id);
       if (rest.length) await append(call, created.id, rest);
     }
+    if (after) after = ids.at(-1);
     start += batch.length;
   }
+  return ids;
 }
 
 async function prepareImages(call, blocks, images, limit, notices, uploads = new Map()) {
@@ -345,45 +354,160 @@ async function removePartial(call, page, entry, me) {
   }
 }
 
-export async function syncNotion(drafts, images) {
-  const token = readToken();
-  if (!token) {
-    check(!existsSync(ledgerPath), 'NOTION_TOKEN이 없어 노션에 반영하지 못했습니다. .env 파일을 확인해 주세요.');
-    console.log('노션 설정 전이라 노션 반영은 제외했습니다.');
-    return;
-  }
-  const pages = readJson(pagesPath);
-  const ledger = existsSync(ledgerPath) ? readJson(ledgerPath) : {};
-  const call = client(token);
-  const me = await call('GET', 'users/me');
-  const limit = Math.min(singlePartLimit, me.bot?.workspace_limits?.max_file_upload_size_in_bytes ?? 5 * 1024 * 1024);
-  const notices = [], failures = [];
-  let added = 0, present = 0;
-  for (const draft of drafts) {
-    if (ledger[draft.id]?.state === 'done') { present++; continue; }
-    const note = splitDraft(draft);
-    try {
-      const page = pages[draft.category];
-      check(page, draft.category+'에 대응하는 노션 페이지가 없습니다. '+pagesPath+'에 추가해 주세요.');
-      if (ledger[draft.id]) await removePartial(call, ledger[draft.id].page, ledger[draft.id], me);
-      const body = await prepareImages(call, toBlocks(note.content), images, limit, notices);
-      const existing = await children(call, page);
-      const [heading] = textBlocks('heading_4', note.title, { is_toggleable:true });
-      const divider = existing.some(block => block.type === 'divider') && existing.at(-1).type !== 'divider';
-      ledger[draft.id] = { state:'started', page, title:heading.data.rich_text.map(item => item.text.content).join(''), startedAt:new Date().toISOString() };
-      writeLedger(ledger);
-      await append(call, page, [...(divider ? [{ type:'divider', data:{}, children:[] }] : []), { ...heading, children:body }]);
-      ledger[draft.id] = { state:'done', page, doneAt:new Date().toISOString() };
-      writeLedger(ledger);
-      added++;
-    } catch (error) {
-      failures.push(note.title.slice(0, 40)+' · '+error.message);
-      if ([401, 403].includes(error.status)) break;
+// index.html의 스위치가 켜진 시각을 적는다. 그 뒤에 저장한 자료만 노션에 등록한다.
+function enabledSince() {
+  return existsSync(autoPath) ? readJson(autoPath).since ?? null : null;
+}
+
+async function withLock(run) {
+  for (const end = Date.now() + 180_000;;) {
+    try { writeFileSync(lockPath, String(process.pid), { flag:'wx' }); break; }
+    catch (error) {
+      if (error.code !== 'EEXIST') throw error;
+      if (!alive(Number(readFileSync(lockPath, 'utf8')))) { rmSync(lockPath, { force:true }); continue; }
+      check(Date.now() < end, '다른 노션 등록이 끝나지 않았습니다. 잠시 뒤 다시 실행해 주세요.');
+      await new Promise(done => setTimeout(done, 500));
     }
   }
-  console.log('노션 반영 '+added+'건 · 기존 반영 '+present+'건 · 실패 '+failures.length+'건');
+  try { return await run(); }
+  finally { rmSync(lockPath, { force:true }); }
+}
+
+function alive(pid) {
+  try { process.kill(pid, 0); return true; }
+  catch (error) { return error.code === 'EPERM'; }
+}
+
+async function trash(call, id) {
+  // 노션에서 이미 지운 블록이면 할 일이 없다.
+  try { await call('DELETE', 'blocks/'+id); }
+  catch (error) { if (![400, 404].includes(error.status)) throw error; }
+}
+
+export async function syncNotion(drafts, images) {
+  const since = enabledSince();
+  if (!since) {
+    console.log('노션 자동 등록이 꺼져 있어 노션 반영은 제외했습니다.');
+    return;
+  }
+  const token = readToken();
+  check(token, 'NOTION_TOKEN이 없어 노션에 반영하지 못했습니다. .env 파일을 확인해 주세요.');
+  await withLock(() => syncDrafts(drafts, images, since, token));
+}
+
+async function syncDrafts(drafts, images, since, token) {
+  const pages = readJson(pagesPath);
+  const ledger = existsSync(ledgerPath) ? readJson(ledgerPath) : {};
+  const hashOf = draft => createHash('sha256').update(JSON.stringify([draft.category, draft.title, draft.content])).digest('hex');
+  const current = draft => {
+    const entry = ledger[draft.id];
+    return entry?.state === 'done' && !entry.trash && (!entry.hash || entry.hash === hashOf(draft));
+  };
+  const targets = drafts.filter(draft => ledger[draft.id] || Date.parse(draft.createdAt) >= Date.parse(since));
+  const pending = targets.filter(draft => !current(draft));
+  const notices = [], failures = [];
+  let added = 0, changed = 0;
+  if (pending.length) {
+    const call = client(token);
+    const me = await call('GET', 'users/me');
+    const limit = Math.min(singlePartLimit, me.bot?.workspace_limits?.max_file_upload_size_in_bytes ?? 5 * 1024 * 1024);
+    const save = (id, entry) => { ledger[id] = entry; writeLedger(ledger); };
+    const clear = async id => {
+      const { trash:ids = [], ...entry } = ledger[id];
+      for (const block of ids) await trash(call, block);
+      save(id, entry);
+    };
+    for (const draft of pending) {
+      const note = splitDraft(draft);
+      try {
+        const page = pages[draft.category];
+        check(page, draft.category+'에 대응하는 노션 페이지가 없습니다. '+pagesPath+'에 추가해 주세요.');
+        if (ledger[draft.id]?.trash) await clear(draft.id);
+        if (current(draft)) continue;
+        const entry = ledger[draft.id];
+        const old = entry?.state === 'done' ? { page:entry.page, block:entry.block, divider:entry.divider } : entry?.old;
+        if (entry?.state === 'started') await removePartial(call, entry.page, entry, me);
+        const body = await prepareImages(call, toBlocks(note.content), images, limit, notices);
+        const existing = await children(call, page);
+        const [heading] = textBlocks('heading_4', note.title, { is_toggleable:true });
+        // 등록한 뒤 고친 자료는 원래 자리 바로 뒤에 새로 만들고 이전 토글을 휴지통으로 옮긴다.
+        const after = old?.page === page && existing.some(block => block.id === old.block) ? old.block : null;
+        const divider = !after && existing.some(block => block.type === 'divider') && existing.at(-1).type !== 'divider';
+        save(draft.id, { state:'started', page, title:heading.data.rich_text.map(item => item.text.content).join(''), startedAt:new Date().toISOString(), ...(old ? { old } : {}) });
+        const ids = await append(call, page, [...(divider ? [{ type:'divider', data:{}, children:[] }] : []), { ...heading, children:body }], after);
+        save(draft.id, { state:'done', page, hash:hashOf(draft), block:ids.at(-1), divider:divider ? ids[0] : after ? old.divider : undefined, doneAt:new Date().toISOString(),
+          ...(old ? { trash:[old.block, ...(after ? [] : [old.divider])].filter(Boolean) } : {}) });
+        if (old) { await clear(draft.id); changed++; }
+        else added++;
+      } catch (error) {
+        failures.push(note.title.slice(0, 40)+' · '+error.message);
+        if ([401, 403].includes(error.status)) break;
+      }
+    }
+  }
+  console.log('노션 반영 '+added+'건 · 수정 '+changed+'건 · 기존 반영 '+(targets.length - pending.length)+'건 · 등록 대상 제외 '+(drafts.length - targets.length)+'건 · 실패 '+failures.length+'건');
   for (const notice of notices) console.log('노션 이미지 제외 · '+notice);
-  check(!failures.length, '노션에 반영하지 못한 자료가 있습니다. drafts.json은 그대로 두었습니다. 원인을 고친 뒤 publish를 다시 실행해 주세요.\n'+failures.join('\n'));
+  if (failures.length) throw Object.assign(new Error('노션에 반영하지 못한 자료가 있습니다. drafts.json은 그대로 두었습니다. 원인을 고친 뒤 다시 실행해 주세요.\n'+failures.join('\n')), { failures });
+}
+
+function readDrafts() {
+  if (!existsSync('drafts.json')) return { source:'', drafts:[], images:new Map() };
+  const source = readFileSync('drafts.json', 'utf8');
+  const drafts = source.trim() ? JSON.parse(source) : [];
+  const images = new Map();
+  for (const { content } of drafts) for (const [path] of content.matchAll(/assets\/drafts\/[A-Za-z0-9][A-Za-z0-9._-]*/g)) {
+    if (existsSync(path) && lstatSync(path).isFile()) images.set(path, readFileSync(path));
+  }
+  return { source, drafts, images };
+}
+
+async function watch() {
+  const readStatus = () => { try { return JSON.parse(readFileSync(statusPath, 'utf8')); } catch { return {}; } };
+  const running = readStatus();
+  if (running.pid !== process.pid && Date.now() - Date.parse(running.at) < 25_000 && alive(running.pid)) return;
+  let error = null, seen = null, retryAt = 0, activeAt = Date.now();
+  const beat = () => {
+    writeFileSync(statusPath+'.tmp', JSON.stringify({ pid:process.pid, at:new Date().toISOString(), error }));
+    renameSync(statusPath+'.tmp', statusPath);
+  };
+  beat();
+  const timer = setInterval(() => { try { beat(); } catch { /* 다음 차례에 다시 쓴다. */ } }, 5000);
+  try {
+    // 스위치가 꺼지거나 한 시간 동안 새로 저장한 자료가 없으면 끝낸다. 다음 저장 때 페이지가 다시 실행한다.
+    for (let since; (since = enabledSince()) && Date.now() - activeAt < 3_600_000 && readStatus().pid === process.pid;) {
+      try {
+        const { source, drafts, images } = readDrafts();
+        const now = since+source;
+        if (now !== seen || (error && Date.now() >= retryAt)) {
+          if (now !== seen) activeAt = Date.now();
+          seen = now;
+          await syncNotion(drafts, images);
+          if (error) { error = null; beat(); }
+        }
+      } catch (failure) {
+        error = (failure.failures ?? [failure.message]).join('\n');
+        retryAt = Date.now() + 60_000;
+        beat();
+      }
+      await new Promise(done => setTimeout(done, 1500));
+    }
+  } finally {
+    clearInterval(timer);
+    if (readStatus().pid === process.pid) rmSync(statusPath, { force:true });
+  }
+}
+
+function register(add) {
+  // 주소에 담긴 값은 명령에 넘기지 않으므로 다른 웹 페이지가 불러도 watch만 실행된다.
+  const key = 'HKCU\\Software\\Classes\\devtrack';
+  const command = 'conhost.exe --headless cmd.exe /d /c ""node" "'+fileURLToPath(import.meta.url)+'" watch"';
+  const steps = add ? [
+    ['add', key, '/ve', '/d', 'URL:DevTrack', '/f'],
+    ['add', key, '/v', 'URL Protocol', '/d', '', '/f'],
+    ['add', key+'\\shell\\open\\command', '/ve', '/d', command, '/f']
+  ] : [['delete', key, '/f']];
+  check(process.platform === 'win32' && steps.every(args => spawnSync('reg.exe', args, { stdio:['ignore', 'ignore', 'inherit'] }).status === 0), 'Windows에 등록 정보를 쓰지 못했습니다.');
+  console.log(add ? '노션 자동 등록 실행 주소 등록 완료' : '노션 자동 등록 실행 주소 해제 완료');
 }
 
 async function checkSetup() {
@@ -401,14 +525,14 @@ async function checkSetup() {
     }
   }
   check(!missing.length, '연결이 접근할 수 없는 노션 페이지가 있습니다: '+missing.join(', '));
-  if (!existsSync(ledgerPath)) writeLedger({});
-  console.log('노션 페이지 '+Object.keys(pages).length+'개 접근 확인. 다음 publish부터 노션에도 반영합니다.');
+  console.log('노션 페이지 '+Object.keys(pages).length+'개 접근 확인');
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   process.chdir(fileURLToPath(new URL('..', import.meta.url)));
+  const run = { check:checkSetup, watch, register:() => register(true), unregister:() => register(false) }[process.argv[2]];
   try {
-    check(process.argv.length === 3 && process.argv[2] === 'check', '사용법: node scripts/notion-sync.mjs check');
-    await checkSetup();
+    check(process.argv.length === 3 && run, '사용법: node scripts/notion-sync.mjs check | watch | register | unregister');
+    await run();
   } catch (error) { console.error(error.message); process.exitCode = 1; }
 }

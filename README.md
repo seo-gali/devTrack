@@ -110,15 +110,16 @@ flowchart TD
   B --> C["plan<br/>검사"]
   C --> D["publish<br/>반영 · 커밋 · 푸시"]
   D --> E["카테고리/notes.md"]
-  D --> F["노션 페이지<br/>연결한 경우"]
+  B --> F["노션 페이지<br/>자동 등록을 켠 경우"]
 ```
 
 1. 브라우저에서 `index.html`을 열고 카테고리를 골라 메모를 저장합니다. 기존 메모와 비교한 [추천 카테고리](CATEGORIES.md#카테고리-추천)가 5개까지 표시됩니다. 카테고리는 [분류 기준](CATEGORIES.md)을 따릅니다.
-2. 저장소 폴더에서 명령을 실행합니다.
+2. 「저장된 자료」 탭의 [노션 자동 등록]을 켜면 그 뒤에 저장한 메모가 노션에 바로 등록됩니다. Windows에서 `node scripts/notion-sync.mjs register`를 한 번 실행한 뒤 사용할 수 있습니다.
+3. GitHub에는 저장소 폴더에서 명령을 실행해 반영합니다.
 
 ```bash
 node scripts/local-drafts.mjs plan      # 반영할 내용 미리 확인
-node scripts/local-drafts.mjs publish   # 노트 반영, 검증, 커밋, 푸시, 노션 반영
+node scripts/local-drafts.mjs publish   # 노트 반영, 검증, 커밋, 푸시
 ```
 
 커밋 없이 반영하는 방법과 실패했을 때의 절차는 [로컬 자료 추가 안내](.codex/instructions/local-drafts.md)에 있습니다.

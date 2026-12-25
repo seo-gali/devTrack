@@ -36,12 +36,22 @@
     #saved-panel { padding:24px 30px; }
     .drafts-toolbar { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:14px; }
     #saved-status { color:var(--muted); font-size:12px; }
+    .drafts-toolbar { flex-wrap:wrap; }
+    .drafts-actions { display:flex; flex:none; gap:8px; margin-left:auto; }
+    .drafts-actions { align-items:center; }
+    #notion-switch { display:inline-flex; align-items:center; gap:8px; padding:11px 8px; background:transparent; color:var(--ink); white-space:nowrap; }
+    #notion-switch::before { content:''; width:34px; height:20px; border-radius:999px; background:radial-gradient(circle at 10px 50%,white 7px,transparent 7.5px) #c3cad6; transition:background-color .15s; }
+    #notion-switch[aria-checked="true"]::before { background:radial-gradient(circle at 24px 50%,white 7px,transparent 7.5px) var(--blue); }
+    #notion-status { margin:0 0 12px; color:#b23e4e; font-size:12px; white-space:pre-line; word-break:keep-all; }
+    #notion-status:empty { display:none; }
+    .notion-state { white-space:nowrap; }
     .drafts-table-wrap { overflow-x:auto; }
     .drafts-table { width:100%; min-width:480px; table-layout:fixed; border-collapse:collapse; font-size:12px; }
     .drafts-table th,.drafts-table td { padding:12px 8px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; overflow-wrap:anywhere; }
     .drafts-table th { color:var(--muted); font-size:11px; font-weight:650; }
     .drafts-table th:first-child { width:95px; }
     .drafts-table th:nth-child(2) { width:105px; }
+    .drafts-table th:nth-child(4) { width:72px; }
     .drafts-table th:last-child { width:52px; }
     .drafts-table button { padding:5px 0; background:transparent; color:var(--blue); font-size:12px; }
     .draft-preview { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; margin-top:4px; color:var(--muted); font-size:11px; white-space:pre-wrap; }
@@ -224,10 +234,11 @@ node scripts/local-drafts.mjs plan을 실행하고, 통과하면 node scripts/lo
     </section>
     </section>
     <section id="saved-panel" role="tabpanel" aria-labelledby="saved-tab" hidden>
-      <div class="drafts-toolbar"><span id="saved-status" role="status" aria-live="polite">저장된 자료를 불러옵니다.</span><button id="refresh-drafts" class="secondary" type="button">새로고침</button></div>
+      <div class="drafts-toolbar"><span id="saved-status" role="status" aria-live="polite">저장된 자료를 불러옵니다.</span><div class="drafts-actions"><button id="notion-switch" type="button" role="switch" aria-checked="false" disabled>노션 자동 등록</button><button id="refresh-drafts" class="secondary" type="button">새로고침</button></div></div>
+      <p id="notion-status" role="status"></p>
       <div class="drafts-table-wrap" role="region" aria-label="저장된 자료 표" tabindex="0">
         <table class="drafts-table">
-          <thead><tr><th scope="col">저장 시각</th><th scope="col">카테고리</th><th scope="col">제목 / 내용</th><th scope="col">관리</th></tr></thead>
+          <thead><tr><th scope="col">저장 시각</th><th scope="col">카테고리</th><th scope="col">제목 / 내용</th><th scope="col">노션</th><th scope="col">관리</th></tr></thead>
           <tbody id="saved-drafts"></tbody>
         </table>
       </div>
@@ -341,13 +352,62 @@ node scripts/local-drafts.mjs plan을 실행하고, 통과하면 node scripts/lo
           const preview=document.createElement('div');preview.className='draft-preview';preview.textContent=entry.content.slice(0,160);
           copy.append(title,preview);
           const actions=document.createElement('td'), edit=document.createElement('button');edit.type='button';edit.textContent='수정';edit.setAttribute('aria-label',title.textContent+' 수정');edit.onclick=()=>editDraft(entry);actions.append(edit);
-          row.append(date,category,copy,actions);$('saved-drafts').append(row);
+          const notion=document.createElement('td');notion.className='notion-state';
+          row.append(date,category,copy,notion,actions);$('saved-drafts').append(row);
         }
         message(drafts.length?`총 ${drafts.length}개 · 최근 저장 순`:'저장된 자료가 없습니다.',false,'saved-status');
+        await refreshNotion(true);
       }catch(error){message(error.name==='AbortError'?'폴더 선택을 취소했습니다.':error.message,true,'saved-status');}
       finally{loadingDrafts=false;$('refresh-drafts').disabled=false;$('change-file').disabled=saving||!!editingDraft;}
     }
     $('refresh-drafts').onclick=loadSavedDrafts;
+    // 노션 등록은 scripts/notion-sync.mjs가 맡는다. 페이지는 켠 시각을 적고, 실행 중이 아니면 Windows에 등록한 주소로 실행한다.
+    let notionTimer=0, launchedAt=0;
+    async function notionFile(name) {
+      try{return JSON.parse(await (await (await (await rootHandle.getDirectoryHandle('.notion')).getFileHandle(name)).getFile()).text());}
+      catch(error){if(error.name==='NotFoundError' || error instanceof SyntaxError)return {};throw error;}
+    }
+    const watcherAlive=status=>Date.now()-Date.parse(status.at)<25000;
+    async function startWatcher() {
+      if(!(await notionFile('auto.json')).since || watcherAlive(await notionFile('status.json')))return;
+      launchedAt=Date.now();location.href='devtrack:watch';
+    }
+    async function notionStates(drafts) {
+      const [auto,ledger,status]=await Promise.all(['auto.json','sync.json','status.json'].map(notionFile));
+      const states=await Promise.all(drafts.map(async draft=>{
+        const entry=ledger[draft.id];
+        const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify([draft.category,draft.title,draft.content]))))].map(byte=>byte.toString(16).padStart(2,'0')).join('');
+        if(entry?.state==='done' && !entry.trash && (!entry.hash || entry.hash===hash))return '등록 완료';
+        if(!auto.since)return '–';
+        if(!entry && Date.parse(draft.createdAt)<Date.parse(auto.since))return '제외';
+        return status.error?'등록 실패':'등록 중';
+      }));
+      return {auto,status,states};
+    }
+    async function refreshNotion(launch=false) {
+      clearTimeout(notionTimer);
+      if(!rootHandle || $('saved-panel').hidden || await rootHandle.queryPermission({mode:'readwrite'})!=='granted')return;
+      let drafts=[];
+      try{drafts=parseDrafts(await (await (await rootHandle.getFileHandle('drafts.json')).getFile()).text());}catch(error){if(error.name!=='NotFoundError')return;}
+      const {auto,status,states}=await notionStates(drafts);
+      $('notion-switch').setAttribute('aria-checked',!!auto.since);$('notion-switch').disabled=false;
+      drafts.forEach((draft,i)=>{const cell=$('saved-drafts').querySelector(`[data-id="${CSS.escape(draft.id)}"] .notion-state`);if(cell)cell.textContent=states[i];});
+      const pending=states.some(state=>state==='등록 중' || state==='등록 실패'), running=watcherAlive(status);
+      if(pending && !running && launch)await startWatcher();
+      const stopped=pending && !running && !launch && Date.now()-launchedAt>15000;
+      message(!auto.since?'':stopped?'노션 등록이 실행되지 않았습니다. 새로고침을 누르고 브라우저 확인 창에서 열기를 선택해 주세요.':pending && status.error?status.error:'',true,'notion-status');
+      if(pending)notionTimer=setTimeout(refreshNotion,2000);
+    }
+    $('notion-switch').onclick=async()=>{
+      const on=$('notion-switch').getAttribute('aria-checked')!=='true';
+      $('notion-switch').disabled=true;
+      try{
+        const writer=await (await (await rootHandle.getDirectoryHandle('.notion',{create:true})).getFileHandle('auto.json',{create:true})).createWritable();
+        await writer.write(JSON.stringify({since:on?new Date().toISOString():null})+'\n');await writer.close();
+        if(on)await startWatcher();
+        await refreshNotion();
+      }catch(error){message(error.message,true,'notion-status');$('notion-switch').disabled=false;}
+    };
     $('cancel-edit').onclick=()=>{if(saving)return;resetEditor();showView('saved');};
     function cacheHandle(action, handle, key='drafts') {
       return new Promise((resolve,reject) => {
@@ -476,6 +536,7 @@ node scripts/local-drafts.mjs plan을 실행하고, 통과하면 node scripts/lo
         if($('category').value===entry.category && $('title').value===entry.title && $('content').value===formContent){returnToList=!!original;resetEditor();}
         else if(original)editingDraft={...original,...entry};
         message(`자료 ${count}개 보관됨 · drafts.json`);$('title').focus();
+        await startWatcher().catch(()=>{});
       } catch(error) {
         if(error.name==='AbortError')message('저장을 취소했습니다. 입력한 내용은 유지됩니다.');
         else message(error.message||'저장하지 못했습니다. 입력한 내용은 유지됩니다.',true);
