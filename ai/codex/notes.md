@@ -3,7 +3,7 @@
 # Codex
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **58**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **60**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · **Codex** · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -559,24 +559,6 @@ Codex 대화 세션창에 `AGENTS.md`나 지침 파일 내용을 직접 첨부�
 
 > *"이 지침 파일(`AGENTS.md`)을 읽고 1) 서로 상충되는 규칙, 2) 존재하지 않는 파일 참조, 3) 불필요하게 중복된 구형 문구가 있는지 진단해서 수정안을 제시해줘."*
 >
-
-</details>
-
----
-
-<!-- devtrack-draft-id: d0bfa49a-9c22-487a-83c8-9e0df26dbada -->
-<details>
-<summary><strong>사용량 점검 프롬프트를 Codex용으로 옮겨봤습니다</strong></summary>
-
-하는 일은 단순한데요. 지난 7일 내 Codex 기록을 훑어서 사용량을 제일 많이 먹은 습관 3개를 찾고 그걸 막는 규칙을 AGENTS.md(Codex가 작업 전에 읽는 규칙 파일)에 넣어줍니다. 바로 고치지 않고 내가 좋다고 해야 넣는 구조라 부담도 적은 편
-
-Codex에 그대로 붙여넣을 문장
-
-내가 좋다고 하기 전까지는 아무것도 바꾸지 마. ~/.codex 폴더에 남은 최근 7일 세션 기록을 훑는 작은 스크립트를 만들어서 분석해줘. 기록 파일 원문을 대화에 통째로 읽어 오지는 말고, 기록에 토큰 수가 있으면 그걸 기준으로, 없으면 기록 길이로 어림잡아줘. 사용량을 가장 많이 잡아먹은 습관 3가지를 찾아줘. 예를 들면 파일 전체 읽기, 긴 테스트나 빌드 출력 그대로 받기, 서브에이전트 여러 개 띄우기, 세션 하나를 몇 시간씩 이어 쓰기 같은 것. 각각이 내 사용량에서 대략 몇 %였는지 적고, 그걸 막을 규칙을 한 줄씩 써줘. 내가 좋다고 하면 그 규칙을 이 프로젝트의 AGENTS.md에 추가해줘. 비밀번호나 키 같은 값은 절대 출력하지 마.
-
-첫 문장이 핵심입니다. 분석 결과만 먼저 받고 마음에 안 드는 규칙은 빼달라고 하면 됩니다
-
-Claude Code는 대화 기록이 ~/.claude/projects 폴더에 쌓이니까 경로만 그걸로 바꾸고 AGENTS.md 자리에 CLAUDE.md를 넣어 쓰면 돼요
 
 </details>
 
@@ -1888,8 +1870,6 @@ ChatGPT 구독료 뽕 뽑으려면 이 "예약" 기능을 잘 써보시는거 �
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 08868236-9ba8-4ea2-b686-3fd68bb53c3c -->
 <details>
 <summary><strong>월요일 아침마다 업계 소식부터 검색하고 있다면, 오늘 밤 ChatGPT에 예약 작업 하나만 걸어두면 됨.</strong></summary>
@@ -1925,6 +1905,68 @@ AI가 못 찾은 소식은 브리핑에 아예 안 나오니, 정말 중요한 �
 내일 아침 한 번 받아보고, 쓸모없는 항목이 섞이면 키워드를 하나씩 바꾸면 됨.
 
 무료는 활성 예약 작업 3개, Plus는 5개까지 걸 수 있음.
+
+</details>
+
+---
+
+<!-- devtrack-draft-id: b453d9fd-300e-405e-a6fc-d603d912ce45 -->
+<details>
+<summary><strong>코덱스가 멍청해졌다면 반드시 이 방법을 사용해보세요.</strong></summary>
+
+코덱스앱을 사용중이시라면 작업중인 쓰레드에서 사이드챗(첨부한 이미지 두번째에 단축키 있음)을 사용하여,"클로드 코드 CLI의 Opus 5.5를 사용하여 작업 중인 내용 점검해 줘.그리고 개선작업까지 진행하여 본 쓰레드에 전달해줘."  
+
+코덱스 CLI를 사용중이시라면 위에 프롬프트를 그대로 붙여넣기하시면 됩니다.  
+
+계속 고쳐줘.고쳐줘 하는것보다 10배는 효과 있습니다.  
+몇번해서 안되는건 그 모델이 못할 가능성이 많습니다.
+
+</details>
+
+---
+
+<details>
+<summary><strong>챗GPT 비밀코드, 굳이 외우지 마세요.</strong></summary>
+
+
+한국어로 그냥 말해도 됩니다.
+
+/decide → 조건을 보고 뭐가 나은지 골라줘  
+/risk → 내가 놓친 위험요소를 찾아줘  
+/simulate → 이대로 하면 어떤 일이 생길지 예상해줘  
+/question → 더 확인해야 할 질문을 뽑아줘  
+/reverse → 반대 입장에서는 어떻게 볼지 말해줘  
+/improve → 더 좋아지게 고칠 부분을 찾아줘  
+/priority → 뭐부터 해야 할지 순서를 정해줘
+
+중요한 건 코드를 외우는 게 아니라  
+“내가 뭘 원하는지 구체적으로 말하는 것.”
+
+챗GPT는 꼭 어려운 명령어를 써야 잘 쓰는 게 아닙니다.  
+그냥 한국말로  
+“이거 분석해줘.”  
+“문제점 찾아줘.”  
+“뭐부터 해야 해?”
+
+이렇게 말해도 충분합니다.
+
+---
+
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<details>
+<summary><strong>남은 적은 Codex 토큰을 절약하기 위한 필수 작업</strong></summary>
+
+① AGENT.md를 5〜10줄로 줄이기  
+이걸만 해도 토큰을 몇 배나 절약할 수 있었다는 보고가 다수
+
+② Agent Skills의 최적화  
+OpenAI 공식에서도 가이드가 나와 있으니, 전체를 복사해서 붙여넣고 지시하면 OK
 
 </details>
 

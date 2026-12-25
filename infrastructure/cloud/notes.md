@@ -5,7 +5,7 @@
 <!-- devtrack-header -->
 [전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **15**개　·　[최신 메모 ↓](#devtrack-latest)
 
-[인프라 일반](../notes.md) · **클라우드** · [Kubernetes](../kubernetes/notes.md) · [Docker](../docker/notes.md) · [리눅스](../linux/notes.md) · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
+[인프라](../notes.md) · **클라우드** · [Kubernetes](../kubernetes/notes.md) · [Docker](../docker/notes.md) · [리눅스](../linux/notes.md) · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
 
 속성: Infra
@@ -490,5 +490,5 @@ Claude 관리형 에이전트
 </details>
 
 <!-- devtrack-footer -->
-[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인프라 · 운영 · 도구 목차](../../README.md#operations)　|　[← 이전 · 인프라 일반](../notes.md)　|　[다음 · Kubernetes →](../kubernetes/notes.md)
+[↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인프라 · 운영 · 도구 목차](../../README.md#operations)　|　[← 이전 · 인프라](../notes.md)　|　[다음 · Kubernetes →](../kubernetes/notes.md)
 <!-- /devtrack-footer -->

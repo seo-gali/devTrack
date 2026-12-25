@@ -4771,23 +4771,6 @@ AI로 다른 사람들에게 천 단어짜리 글 벽을 들이붓기: 아주 �
 </details>
 
 ---
-<!-- devtrack-draft-id: 880f4581-94f6-4fe9-aa44-47582619c9f6 -->
-<details>
-<summary><strong>프로그래밍을 모르는 사람들이 바이브 코딩을 하는 데에는 사실 아주 큰 장점이 있다는 걸 깨달았다.</strong></summary>
-
-10년 동안 외식업에 종사한 사람은 프로그래머보다 식당에 어떤 소프트웨어가 필요한지 더 잘 안다.
-
-10년 동안 인테리어 일을 해온 사람은 프로그래머보다 인테리어 업계의 고충이 무엇인지 더 잘 안다.
-
-예전에는 아이디어를 소프트웨어로 구현하는 능력이 부족했지만, 이제는 AI가 그 부분을 채워주고 있다.
-
-앞으로 프로그래머의 경쟁자는 각 분야에서 십수 년간 일해 온 베테랑 장인들이 될지도 모른다.
-
-솔직히 말하면, 프로그래머들이 그동안 자부심을 가졌던 전문 지식이 AI에 대체된 거고, 오히려 업계를 제대로 아는 사람들이 요구사항을 더 잘 이해한다는 거야.
-
-</details>
-
----
 <!-- devtrack-draft-id: bb0f2597-50e2-48e3-bdf6-13bde11ff40d -->
 <details>
 <summary><strong>요즘 엔지니어의 업무 내용</strong></summary>
@@ -5872,8 +5855,6 @@ AI는 24/7 일할 수 있다. 당신은 그럴 수 없다.
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d7de2aea-f905-4874-960e-54baa11a4b9e -->
 <details>
 <summary><strong>전통적인 소프트웨어 엔지니어링의 대부분은 사실상 해결됐다. 남은 어려운 문제들은 이것이다:</strong></summary>
@@ -5891,6 +5872,17 @@ AI는 24/7 일할 수 있다. 당신은 그럴 수 없다.
 CRUD와 기본적인 에이전트 루프는 이미 범용 기술이다.
 
 하나를 골라 앞으로 3년 동안 깊이 파고들어라.
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<details>
+<summary><strong>동네 치과의 AX전환기</strong></summary>
+
+[https://arca.live/b/aihomelab/185810092?p=1](https://t.co/jpnkRXJKjj)
 
 </details>
 

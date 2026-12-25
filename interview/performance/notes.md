@@ -3,7 +3,7 @@
 ## 성능 / 트러블슈팅 / 병목 분석 (실제 장애 대응 능력)
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **39**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **40**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [시스템 설계 / 아키텍처](../architecture/notes.md) · **성능 / 트러블슈팅 / 병목 분석** · [데이터베이스 / 데이터 처리](../database/notes.md) · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · [인프라 / 운영 / DevOps](../infrastructure/notes.md) · [언어 / 런타임 / 기본 CS](../languages-cs/notes.md) · [메타 / 사고력 / 태도](../mindset/notes.md)
 <!-- /devtrack-header -->
@@ -1010,8 +1010,6 @@ DB/데이터
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <details>
 <summary><strong>1. 크론 잡이 오후 2시에 하루에 한 번 실행되도록 설정되어 있습니다. 어느 날, 그것이 두 번 실행되었습니다.</strong></summary>
 
@@ -1032,6 +1030,42 @@ DB/데이터
     그 분이 두 번 발생했고 cron이 일정을 다시 일치시켰습니다.
     
     덜 자주 발생하는 경우: 두 개의 crond 프로세스 또는 동일한 작업이 사용자 crontab과 /etc/cron.d에 모두 있는 경우.
+    ```
+    
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<details>
+<summary><strong>40. [디스크 부족 긴급 조사] 리눅스 서버의 디스크 공간이 부족해지고 있습니다. 사용자들이 오류를 보고하고 있습니다. 조사할 시간이 10분 있습니다. 먼저 어떤 명령어를 실행하시겠습니까?</strong></summary>
+
+40. [디스크 부족 긴급 조사] 리눅스 서버의 디스크 공간이 부족해지고 있습니다. 사용자들이 오류를 보고하고 있습니다. 조사할 시간이 10분 있습니다. 먼저 어떤 명령어를 실행하시겠습니까?
+    
+    ```
+    df -h then du -sh /* to spot the big dirs
+    
+    lsof +L1. 삭제된 파일이 여전히 열려 있는 상태로 유지되어, df가 계속해서 당신을 속입니다.
+    
+    A. df -h로 가득 찬 파일 시스템을 먼저 찾고, du로 큰 디렉토리를, lsof +L1로 삭제됐지만 열려 있는 파일을 확인합니다.
+    
+    이유
+    어느 파티션이 찼는지 알아야 조사 범위를 줄일 수 있습니다.
+    du 합계가 df 사용량보다 훨씬 작다면, 지워진 파일을 프로세스가 아직 열고 있어
+    공간이 반환되지 않은 경우를 의심합니다.
+    
+    확장
+    10분 안의 순서
+    1. df -h (용량), df -i (inode 고갈 여부. 용량이 남아도 inode가 차면 쓰기 실패)
+    2. du -xh --max-depth=1 /var | sort -h (가득 찬 파티션 안에서 큰 디렉토리 찾기)
+    3. lsof +L1 (삭제됐지만 열려 있는 파일과 해당 프로세스)
+    4. 공간 확보: journalctl --vacuum-size=500M, 오래된 압축 로그와 패키지 캐시 정리
+    
+    - 열려 있는 로그는 rm 대신 truncate -s 0 파일명으로 비웁니다. rm만 하면 공간이 바로 돌아오지 않습니다.
+    - 이미 삭제된 파일은 해당 프로세스를 재시작하거나 로그를 다시 열게 해야 공간이 반환됩니다.
+    - 재발 방지: logrotate 설정, 디스크 80% 경보, 로그 파티션 분리
     ```
     
 

@@ -3,9 +3,9 @@
 # 오픈소스
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **15**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [인프라 · 운영 · 도구 목차](../README.md#operations)　·　메모 **16**개　·　[최신 메모 ↓](#devtrack-latest)
 
-[인프라 일반](../infrastructure/notes.md) · [클라우드](../infrastructure/cloud/notes.md) · [Kubernetes](../infrastructure/kubernetes/notes.md) · [Docker](../infrastructure/docker/notes.md) · [리눅스](../infrastructure/linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · [데이터 엔지니어링](../data-engineering/notes.md) · **오픈소스**
+[인프라](../infrastructure/notes.md) · [클라우드](../infrastructure/cloud/notes.md) · [Kubernetes](../infrastructure/kubernetes/notes.md) · [Docker](../infrastructure/docker/notes.md) · [리눅스](../infrastructure/linux/notes.md) · [데브옵스](../devops/notes.md) · [CI/CD](../devops/ci-cd/notes.md) · [데이터 엔지니어링](../data-engineering/notes.md) · **오픈소스**
 <!-- /devtrack-header -->
 
 속성: Free
@@ -341,8 +341,6 @@ AI 에이전트용 llms.txt도 올려 두었으니, Cursor나 Claude Code에 URL
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d30a58f9-40a4-40c2-88c9-ae2f35326748 -->
 <details>
 <summary><strong>코딩하다 보면 몇 시간씩 자리에 앉아만 있게 돼서, 45분마다 가볍게 스트레칭을 챙길 수 있는 작은 데스크톱 위젯을 만들었습니다.</strong></summary>
@@ -353,6 +351,31 @@ textBuilt StretchQuest, a lightweight 45-minute break timer and comic-book stret
 ```
 
 <a href="../assets/drafts/7e0e2c8e-255c-4687-8570-d5b4ee5cf982.png"><img src="../assets/drafts/7e0e2c8e-255c-4687-8570-d5b4ee5cf982.png" alt="clip-20261214-201428-103.png" width="600"></a>
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<details>
+<summary><strong>드디어 누가 Windows 기본 제공 태스크 매니저 느려터진 걸 해결했네</strong></summary>
+
+GitHub에서 방금 별 5,000개 넘게 찍은 현대식 태스크 매니저 Argus
+
+개발자가 처음부터 끝까지 Rust로 짰고, 내부에서는 Windows 네이티브 API를 직접 호출하며 GPUI 기반으로 렌더링해
+
+그래프가 화면 주사율에 맞춰 매끄럽게 흘러가고, 전혀 버벅이지 않아
+
+UI가 기존 태스크 매니저보다 훨씬 세련됐다는 건 말할 것도 없고
+
+CPU, 메모리, 디스크, GPU 모니터링까지 전부 아주 명확하게 보여줘!!!
+
+서비스 잔뜩 켜놓고 어떤 프로세스가 메모리를 잡아먹는 건지 찾을 때마다, 이거 보면 한눈에 바로 찾아낼 수 있어
+
+아직도 시스템 기본 태스크 매니저에 시달리는 형님들, 그냥 이걸로 갈아타면 끝이야
+
+https://github.com/Ray-lea/Argus
 
 </details>
 

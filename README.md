@@ -48,7 +48,7 @@
 
 | 카테고리 | 담는 내용 |
 | --- | --- |
-| [인프라 일반](infrastructure/notes.md) | 서버 운영, 데이터센터, 인프라 엔지니어의 일 ([인프라 목차](infrastructure/README.md)) |
+| [인프라](infrastructure/notes.md) | 서버 운영, 데이터센터, 인프라 엔지니어의 일 ([인프라 목차](infrastructure/README.md)) |
 | [클라우드](infrastructure/cloud/notes.md) | AWS, Cloudflare 등 클라우드 서비스의 구성과 비용, 재해 복구 |
 | [Kubernetes](infrastructure/kubernetes/notes.md) | 클러스터 개념, Ingress, 컨테이너 네트워킹 |
 | [Docker](infrastructure/docker/notes.md) | Dockerfile, 이미지 크기 줄이기, 컨테이너 보안, 명령어 |

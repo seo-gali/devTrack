@@ -3,7 +3,7 @@
 ## 인프라 / 운영 / DevOps (실제 운영 환경 대응)
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **38**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **40**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [시스템 설계 / 아키텍처](../architecture/notes.md) · [성능 / 트러블슈팅 / 병목 분석](../performance/notes.md) · [데이터베이스 / 데이터 처리](../database/notes.md) · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · **인프라 / 운영 / DevOps** · [언어 / 런타임 / 기본 CS](../languages-cs/notes.md) · [메타 / 사고력 / 태도](../mindset/notes.md)
 <!-- /devtrack-header -->
@@ -1000,8 +1000,6 @@
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <details>
 <summary><strong>24. [프로세스 강제 종료] 리눅스에서 프로세스를 종료하거나 중단하는 방법은 무엇인가?</strong></summary>
 
@@ -1016,6 +1014,83 @@
     
     확장
     pkill이나 killall을 사용하면 PID 대신 이름으로 프로세스를 일괄 종료할 수 있습니다.
+    ```
+    
+
+</details>
+
+---
+
+<details>
+<summary><strong>38. [처음 보는 리눅스 서버 파악] 처음 보는 리눅스 서버에 SSH 액세스를 얻었어요. 문서가 없음. 그 안에 뭐가 실행 중인지 전혀 모름. 제일 먼저 확인하는 건 뭐예요?</strong></summary>
+
+38. [처음 보는 리눅스 서버 파악] 처음 보는 리눅스 서버에 SSH 액세스를 얻었어요. 문서가 없음. 그 안에 뭐가 실행 중인지 전혀 모름. 제일 먼저 확인하는 건 뭐예요?
+    
+    ```
+    “ls -la”와 “top”
+    뭐가 실행 중이고 기계에 뭐가 있는지 먼저 알아야 해, 다른 걸 하기 전에
+    
+    netstat -an
+    네트워크 연결부터 직행
+    
+    who
+    내가 누구인지 먼저 밝히고 나서 내가 실수로 깨뜨릴 허가를 받은 게 뭔지 알아내자
+    
+    A. 내 권한을 먼저 확인하고, 열린 포트와 실행 중인 서비스를 조회만 하면서 이 서버의 역할을 파악합니다.
+    
+    이유
+    문서가 없으면 어떤 프로세스가 중요한지 알 수 없으므로 변경 작업은 위험합니다.
+    열린 포트는 "외부에 무엇을 제공하는 서버인지"를 가장 빨리 알려 주고,
+    포트에서 프로세스, 서비스, 설정 파일, 로그 순으로 따라가면 역할이 드러납니다.
+    
+    확장
+    조회 순서
+    1. whoami, id, sudo -l : 내 계정과 권한
+    2. hostnamectl, uptime, cat /etc/os-release : 서버 이름, 가동 시간, OS
+    3. ss -tulpn : 열린 포트와 프로세스 (다른 사용자의 프로세스까지 보려면 sudo 필요)
+    4. systemctl list-units --type=service --state=running, ps auxf : 실행 중인 서비스
+    5. docker ps : 컨테이너 (설치된 경우)
+    6. crontab -l, /etc/cron.d, systemctl list-timers : 예약 작업
+    7. df -h, free -h, journalctl -p err -b : 자원 상태와 최근 오류
+    
+    - who는 현재 접속한 사용자 목록이므로, 다른 사람이 작업 중인지 확인할 때 사용합니다.
+    - 역할을 확인하기 전에는 재시작, 업데이트, 삭제를 하지 않습니다.
+    - 확인한 내용은 바로 문서로 남깁니다.
+    ```
+    
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<details>
+<summary><strong>39. [경로별 CORS 프리플라이트 실패] CORS는 /api/customers에 대해 작동하지만 같은 서버의 /api/orders에 대해서는 실패합니다. 둘 다 동일한 백엔드 코드를 사용합니다. 왜 그런가요?</strong></summary>
+
+39. [경로별 CORS 프리플라이트 실패] CORS는 /api/customers에 대해 작동하지만 같은 서버의 /api/orders에 대해서는 실패합니다. 둘 다 동일한 백엔드 코드를 사용합니다. 왜 그런가요?
+    
+    ```
+    대부분의 경우 /api/orders 경로는 다른 HTTP 메서드를 처리하며, 사전flight OPTION 요청을 트리거합니다.
+    정확히. 다른 메서드나 커스텀 헤더가 CORS 프리플라이트(OPTIONS)를 유발할 수 있습니다. /api/orders가 이를 올바르게 처리하지 않으면, 브라우저가 실제 요청을 차단합니다.
+    
+    A. /api/orders 요청만 프리플라이트(OPTIONS)가 필요한 형태이고, 그 OPTIONS 응답이 실패했을 가능성이 가장 큽니다.
+    
+    이유
+    GET, HEAD, POST이면서 허용된 헤더와 Content-Type(폼 두 종류와 text/plain)만 쓰면 프리플라이트 없이 전송됩니다.
+    PUT/DELETE, application/json, Authorization 헤더 중 하나라도 쓰면 브라우저가 OPTIONS를 먼저 보냅니다.
+    서버 코드가 같아도 요청의 형태가 다르면 결과가 달라집니다.
+    
+    확장
+    확인 순서
+    1. DevTools Network 탭에서 /api/orders의 OPTIONS 요청과 상태 코드를 확인합니다.
+    2. OPTIONS가 401/403/404/405이면 인증 미들웨어, 라우터, 프록시가 먼저 막은 것입니다.
+    3. 성공했다면 Access-Control-Allow-Methods와 Allow-Headers에 실제 메서드와 헤더가 있는지 확인합니다.
+    
+    - CORS 처리를 인증보다 앞에 두고, OPTIONS에는 인증을 요구하지 않습니다.
+    - 다른 원인: 서버가 500을 반환하면서 CORS 헤더를 빠뜨리면 실제 오류가 CORS 오류처럼 보입니다.
+      다른 주소로 리다이렉트되는 경우도 확인합니다.
+    - curl은 CORS를 검사하지 않으므로 curl 성공만으로는 정상이라고 판단할 수 없습니다.
     ```
     
 

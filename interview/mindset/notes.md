@@ -3,7 +3,7 @@
 ## 메타 / 사고력 / 태도 (개발자 역할 이해)
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **9**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인터뷰 목차](../README.md)　·　메모 **10**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [시스템 설계 / 아키텍처](../architecture/notes.md) · [성능 / 트러블슈팅 / 병목 분석](../performance/notes.md) · [데이터베이스 / 데이터 처리](../database/notes.md) · [백엔드 API 설계 / HTTP](../api-http/notes.md) · [보안](../security/notes.md) · [인프라 / 운영 / DevOps](../infrastructure/notes.md) · [언어 / 런타임 / 기본 CS](../languages-cs/notes.md) · **메타 / 사고력 / 태도**
 <!-- /devtrack-header -->
@@ -252,8 +252,6 @@
 ---
 
 
-<a name="devtrack-latest"></a>
-
 <details>
 <summary><strong>9. [GraphQL 도입 실패 원인] 왜 일부 팀은 1년 후에 GraphQL 도입을 후회하나요?</strong></summary>
 
@@ -276,6 +274,44 @@
     ```
 		
 
+
+</details>
+
+---
+
+<a name="devtrack-latest"></a>
+
+<details>
+<summary><strong>10. [AI 에이전트의 기술 스택 편향] Claude나 Codex가 백엔드로 Java를 제안한 적도 없고, 데이터베이스로 MongoDB를 제안한 적도 없습니다. 왜 그럴까요?</strong></summary>
+
+10. [AI 에이전트의 기술 스택 편향] Claude나 Codex가 백엔드로 Java를 제안한 적도 없고, 데이터베이스로 MongoDB를 제안한 적도 없습니다. 왜 그럴까요?
+    
+    ```
+    그들은 최소한의 보일러플레이트로 작동하는 프로토타입을 얻을 수 있는 어떤 스택으로 기본 설정을 하고,
+    그게 TypeScript나 Python 플러스 Postgres 쪽으로 치우치게 만드는 거야.
+    너희 팀이 Java나 Mongo를 쓰면, 프로젝트 지침에 넣어두고 그들은 잘 따를 거야.
+    
+    그들은 일반적으로 인기보다는 특정 요구 사항을 기준으로 추천하기 때문입니다.
+    자바와 몽고DB는 사용 사례에 적합하다면 훌륭한 선택이 될 수 있습니다.
+    
+    A. AI의 기본 추천은 우리 상황에 대한 평가가 아닙니다. 요구사항과 팀 조건을 알려 주고, 선택과 책임은 개발자가 져야 합니다.
+    
+    이유
+    조건 없이 물으면 AI는 자주 쓰이는 기본 조합으로 기울기 쉽습니다.
+    2026년 2월 Amplifying의 Claude Code 실험에서 데이터베이스 1순위 추천은
+    PostgreSQL이 125건 중 73건(73 ÷ 125 = 58.4%)이었고 MongoDB는 0건이었습니다.
+    다만 MongoDB는 대안으로 17번 언급되어 "제안한 적이 없다"는 말은 정확하지 않습니다.
+    
+    확장
+    - 이 실험은 TypeScript와 Python 프로젝트만 다뤘고 Codex는 포함하지 않았습니다.
+      따라서 Java와 Codex에 대한 주장은 이 자료로 확인되지 않습니다.
+    - 왜 이렇게 기우는지(학습 데이터, 짧은 코드 등)는 추정이며, 공개된 근거로 확정할 수 없습니다.
+    - 실무 대응: CLAUDE.md나 AGENTS.md에 사용할 스택과 이유를 적고,
+      "대안 2개와 각각의 단점"을 함께 요구합니다.
+    - 선택 기준은 팀 경험, 기존 시스템, 데이터 형태, 운영 비용입니다.
+      기존 시스템이 Java라면 AI가 TypeScript를 추천해도 Java가 합리적일 수 있습니다.
+    ```
+    
 
 </details>
 
