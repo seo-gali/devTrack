@@ -3,7 +3,7 @@
 # Backend
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **106**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **107**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **백엔드** · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -3689,8 +3689,6 @@ DTO는 불필요한 보일러플레이트가 아닙니다. 안전하고 확장 �
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: e2bb9a66-649b-416d-bd90-e4968db6bf50 -->
 <details>
 <summary><strong>한 사람이 바이브 코딩하는 사람인지, 평범한 개발자인지, 아니면 일을 제대로 아는 사람인지 평가하려면 다음 질문들을 해 보세요.</strong></summary>
@@ -3711,6 +3709,27 @@ DTO는 불필요한 보일러플레이트가 아닙니다. 안전하고 확장 �
 12. 단위 테스트, 통합 테스트, 엔드투엔드 테스트의 차이는 무엇인가요?
 13. 의존성 주입이란 무엇이며, 어떤 문제를 해결하려고 하나요?
 14. 상태 유지형 애플리케이션과 무상태 애플리케이션의 차이는 무엇인가요? 이 차이가 확장성에 어떤 영향을 미치나요?
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 9ed35fd9-e6e8-438b-87d6-1a1f476dddc2 -->
+<details>
+<summary><strong>주니어 개발자 시절, DELETE 대신 POST로 삭제 엔드포인트를 구현했다가 PR이 반려된 적이 있다</strong></summary>
+
+웃긴 건 당시 내가 있던 이전 개발팀에서는 삭제 엔드포인트 대부분에 POST를 썼고, 그 이후로도 Slack 같은 회사들의 API 문서를 여러 개 봤는데 실제로 리소스 삭제에 POST를 쓰는 곳들이 있다는 거다
+
+지금까지도 왜 일부 개발자들이 이 문제에 그렇게 엄격한지 이해가 안 된다
+
+예전의 HTTP 프록시나 방화벽 중 GET과 POST만 통과시키는 게 많았던 영향이 크다고 생각한다. HTML 폼도 GET과 POST만 보낼 수 있었고, Google이 X-HTTP-Method-Override를 만든 것도 그걸 우회하기 위해서였다.
+
+그리고 Slack은 REST가 아니라 RPC 스타일의 API라서, 애초에 전부 POST가 되는 건 자연스러운 일 같다. DELETE는 바디 처리가 정의되어 있지 않아 일괄 삭제나 조건부 삭제가 어렵다는 사정도 있다.
+
+그렇다고 해도 팀이 REST 규약을 따르고 있다면, 거기에 맞추라는 말은 일관성 차원에서 타당하다고 생각한다.
+
+
 
 </details>
 

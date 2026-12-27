@@ -3,7 +3,7 @@
 # 바이브코딩
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **175**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **177**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · **바이브코딩** · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5485,8 +5485,6 @@ CLAUDE.md가 README보다 긴 팀원에게 이걸 보내세요.
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 9a0e44fe-7ce3-4dfc-98dd-3e113841e87d -->
 <details>
 <summary><strong>바이브 코딩으로 만든 게임을 더 잘 만들고 싶다면 프롬프트로 생각하지 마세요. 그냥 반복으로 생각하세요.</strong></summary>
@@ -5494,6 +5492,58 @@ CLAUDE.md가 README보다 긴 팀원에게 이걸 보내세요.
 ❌ "이 게임 좀 개선해 줘"
 
 ✅ "이 게임을 수백 번 플레이해. 네가 더 잘 만들 수 있는 부분을 전부 찾아. 고쳐. 다시 플레이해. 솔직하게 9.5/10을 줄 수 있을 때까지 멈추지 마"
+
+</details>
+
+---
+<!-- devtrack-draft-id: a17b06f3-7b95-40af-9296-9338fc7db1da -->
+<details>
+<summary><strong>로그인 없이 트위터 글 가져오는 방법</strong></summary>
+
+1. 트위터 글을 가져오려고 AI한테 링크를 던지면 제대로 못 읽어오는 경우가 있음
+
+2. 이럴 때 fxtwitter API를 쓰면 로그인 없이 단일 포스트/긴 아티클/프로필/스레드 등을 가져올 수 있음
+
+3. 거기다 API v2는 IP당 분당 1000회까지 호출 가능함 ㄷㄷ
+
+저도 예전에 트위터 크롤링할 때 이 방법으로 다 가져왔었는데
+
+혹시 모르셨던 분들은 AI한테 이 글 링크 보내고  
+"fxtwitter API로 가져오게 해줘" 외치시면 됨다
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 6a5b35be-3751-47df-bec4-e79488f95913 -->
+<details>
+<summary><strong>바이브 코딩으로 웹사이트를 만들었다면, 서두르지 말고 출시하세요.</strong></summary>
+
+AI로 만든 웹사이트 중에는 모든 기능이 정상적으로 작동하는 것처럼 보이지만, 출시 전 가장 기본적인 점검조차 거치지 않은 경우가 많습니다.
+
+웹사이트를 출시하기 전에 다음 20가지 항목을 꼭 확인하세요:
+
+→ 개인정보 처리방침  
+→ 이용약관  
+→ 프론트엔드에 노출된 API 키와 비밀 정보 제거  
+→ HTTPS 적용  
+→ 쿠키 동의 팝업(해당되는 경우)  
+→ 메타 제목 및 설명  
+→ 소셜 미디어 공유 미리보기 이미지(OG 이미지)  
+→ 웹사이트 아이콘(파비콘)  
+→ 사이트맵 및 robots.txt 파일  
+→ 이미지 대체 텍스트(alt 속성)  
+→ 이미지 압축 및 용량 최적화  
+→ 페이지 로딩 속도 테스트  
+→ 페이지 색상 대비 최적화  
+→ 모바일 반응형 디자인  
+→ 맞춤형 404 페이지  
+→ 깨진 링크 확인 및 수정  
+→ 폼 데이터 유효성 검사  
+→ 스팸 및 악의적인 제출 방지  
+→ 웹사이트 분석 도구 설정  
+→ 전환을 유도하는 명확하고 일관된 CTA
 
 </details>
 

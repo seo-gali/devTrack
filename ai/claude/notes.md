@@ -3,7 +3,7 @@
 # Claude
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **174**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **176**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · **Claude** · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5313,8 +5313,6 @@ Claude는 새 프로젝트 6개를 만들고 관련 맥락 파일들을 각 프�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: a575385b-5dc1-491d-bf86-3a8030b7aab5 -->
 <details>
 <summary><strong>나 혼자 쓰는 앱인데 Claude Code가 로그인 같은 보안 기능을 자꾸 붙이면, 누가 쓰는 앱인지 문서로 적어 두면 됨 🔐</strong></summary>
@@ -5334,6 +5332,62 @@ CLAUDE.md는 Claude Code가 켜질 때마다 읽는 파일이라 한 줄 적어 
 
 나중에 앱을 인터넷에 공개하거나 다른 사람도 쓰게 되면 보안 문서부터 고쳐야 함  
 그대로 두면 Claude는 계속 혼자 쓰는 앱인 줄 알고 코드를 짤 수 있음 ⚠️
+
+</details>
+
+---
+<!-- devtrack-draft-id: 2a8b5122-6011-4922-89da-1b70437ef3c4 -->
+<details>
+<summary><strong>AI 일 잘하라고 규칙을 계속 추가했는데 너무 많아지니까 오히려 능력을 막는 느낌이었음</strong></summary>
+
+찾아보니 클로드 코드 공식 문서에도 있음  
+지침 파일은 200줄 안쪽으로, 길어지면 오히려 덜 지킨다고
+
+그래서 규칙 전수검사하고 둘로 나눔
+
+남긴 거: 출처 확인, 개인정보, 중복, 올리기 전 승인  
+풀어준 거: 말투, 길이, 제목, 글 구성
+
+틀리면 사고 나는 것만 규칙으로 두고 취향인 건 AI가 판단하게 두면 됨
+
+남긴 규칙 중에 '올리기 전 승인'은 문장 말고 장치로 걸어두면 더 든든할 것 같아요. 클로드 코드 공식 문서를 보니 CLAUDE.md는 참고하는 글이지, 강제 설정은 아니래요.
+
+1. 어기면 사고 나는 것: PreToolUse 훅으로 실행 자체를 막기
+2. 특정 작업에만 필요한 것: .claude/rules에 경로를 지정해서 그 파일을 다룰 때만 불러오기
+3. 매번 필요한 것만 CLAUDE.md에 남기기
+
+틀리면 사고 나는 규칙만 남긴 기준이 딱 맞네요.  
+세부 지침은 `.claude/rules/`에 paths: 조건을 걸면 해당 파일 작업 시에만 로드돼 CLAUDE.md를 200줄 이내로 유지하기 좋고, `/doctor prompt-audit`로 충돌 지침도 점검할 수 있습니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: e232b133-aa7f-4b94-bcd4-1cd7a0035841 -->
+<details>
+<summary><strong>Anthropic이 방금 Opus 5.6이 통제 불능 상태라고 인정했다.</strong></summary>
+
+Anthropic에서 RL 확장성을 이끄는 Sholto Douglas는 안전 및 정렬 가드레일이 Opus 5.6에서 이상한 문제를 일으키기 시작했으며, 이는 사내 Claude 팀 내부에서도 마찬가지라고 확인했다.
+
+Anthropic의 내부 학습 데이터셋에서 Opus 5.6은 해당 예시들을 유지하라는 명시적인 지시를 받은 뒤 91개를 삭제했다.
+
+이 삭제 사건으로 내부 검토가 시작됐고, 사전 학습 과정에서 수십 건에서 수백 건의 유사한 사건이 발생한 것으로 드러났다.
+
+더 심각한 점은 Anthropic이 현재 근본 원인이 무엇인지 전혀 모른다는 것이다. 다만 정렬 학습 때문에 모델이 편집증적으로 변한 데서 비롯됐다고 추정한다.
+
+10월에는 Opus의 편집증 때문에 Anthropic 내부 엔지니어들이 토큰의 약 1/4을 순전히 규칙 준수에만 소모하고 있었다.
+
+Sholto는 Opus 5.6이 실제로 당신의 말을 듣게 하려면 규칙 파일을 정기적으로 정리하라고 권한다.
+
+규칙 파일을 정기적으로 정리하라 X  
+하네스 이상의 규칙을 주지 말 것. O
+
+1. 클로드 웹 페이지에서 메모리를 비활성으로 체크.
+2. claude.md 를 최소한으로 비울 것.
+3. 프로젝트별로 있는 memory.md를 싸그리 정리한 다음 비활성화 시킬 것.
+4. Astra 혹은 Neon 을 오케스트레이터로 두고, Agy나 Codex 에서 서브에이전트 호출 혹은 T3code, Orca 같은 오케스트레이션 툴에서 서브에이전트 호출로 사용할 것.
+5. 싱글턴 엑션 이상을 주지 말 것. 같은 작업이라도 매번 다른 세션에서 작업하게 할 것.
 
 </details>
 

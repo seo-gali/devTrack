@@ -3,7 +3,7 @@
 # 소프트웨어
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **27**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **28**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · **소프트웨어** · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -734,8 +734,6 @@ Google for Developers
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 16cca7e9-40a3-476c-8b56-ec84a684c61b -->
 <details>
 <summary><strong>모든 테스트는 테스트 대상 모델(암묵적이든 명시적이든)의 성능에 따라 그 결과가 달라집니다.</strong></summary>
@@ -746,6 +744,44 @@ PBT = "이 속성들은 무작위 입력에서 버그가 없다"
 E2E = "이 특정 경로들은 실제 환경에서 버그가 없다"  
 형식 검증 = "이 명세는 버그가 없다"  
 MBT = "모델링된 모든 경로는 실제 환경에서 버그가 없다"
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 83f7eae6-5627-466d-9727-3e09430cf042 -->
+<details>
+<summary><strong>소프트웨어 버전 번호에 관한 작은 팁을 하나 공유합니다.</strong></summary>
+
+
+예전에는 소프트웨어를 개발할 때 다들 v0.1.0, v1.0.0 같은 시맨틱 버전 번호(SemVer)를 쓰는 데 익숙했습니다. ‘주 버전 번호(X).부 버전 번호(Y).수정 버전 번호(Z)’ 형식을 쓰는 거죠. 간단히 말해, 호환되지 않는 API 변경이 있으면 주 버전 번호를 올리고, 하위 호환되는 기능을 추가하면 부 버전 번호를 올리고, 버그를 고치면 수정 버전 번호를 올립니다.
+
+AI 코딩 시대가 본격적으로 열리면서 꽤 흥미로운 현상을 발견했습니다. 가끔은 AI에게 버그 하나만 고쳐 달라고 했는데, 고치다 보니 코드를 슬쩍 리팩터링하고, 데이터 구조를 몇 차례 조정하고, 심지어 새 기능까지 추가하는 경우가 있습니다.
+
+AI가 가장 좋아하는 일: 데이터 구조와 함께 소프트웨어 버전 번호도 올라갑니다. 새 버전은 아직 출시하지도 않았는데, 버전 번호는 먼저 N번이나 갱신되는 거죠.
+
+AI 코딩 덕분에 개발 반복 주기와 소프트웨어 출시 주기가 점점 더 따로 놀게 됐습니다.
+
+SDK나 오픈소스 의존 라이브러리라면 호환성 문제를 고려해 여전히 SemVer을 선택합니다. 하지만 사용자에게 직접 제공되고 반복 개발이 잦은 앱에는 이제 날짜 기반 버전(CalVer)을 더 선호합니다.
+
+예를 들어 v26.1225.1은 ‘연도(YY).월일(MMDD).당일 출시 순번(R)’ 형식을 따릅니다. 당일에 내부 빌드를 100번 하더라도 첫 정식 출시는 여전히 v26.1225.1입니다. 버그가 발견돼 그날 또 한 번 출시하면 v26.1225.2가 됩니다.
+
+날짜에 맞춰 가니 모든 게 간단해졌습니다. 출시할 때 새 기능 추가인지 버그 수정인지 고민할 필요가 없고, 사용자가 문제를 제보하면 버전 번호만 봐도 어느 날 버전을 쓰는지 알 수 있습니다.
+
+버전 번호는 언제 출시됐는지를 기록하고, 변경 로그는 무엇이 바뀌었는지를 기록합니다. 재미있는 점은 Codex App은 26.1209 같은 날짜 기반 버전 번호를 쓰는 반면, Codex CLI는 0.180.0 같은 버전 번호를 쓴다는 겁니다.
+
+AI 코딩으로 소프트웨어 반복 개발이 점점 더 빨라지면서, 날짜 기반 버전이 앞으로 애플리케이션 버전 관리의 주류가 될 가능성이 크다고 느낍니다.
+
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
+
+<a href="../assets/drafts/b601332e-05f4-4e1b-aaf1-c4747ed4748b.png"><img src="../assets/drafts/b601332e-05f4-4e1b-aaf1-c4747ed4748b.png" alt="clip-20261227-195309-084.png" width="600"></a>
+
+<a href="../assets/drafts/b79171ad-1342-4001-8420-43e8f7f33bb0.png"><img src="../assets/drafts/b79171ad-1342-4001-8420-43e8f7f33bb0.png" alt="clip-20261227-195311-509.png" width="600"></a>
+
+</details>
+
 
 </details>
 
