@@ -3,7 +3,7 @@
 # 리눅스
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **49**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **50**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라](../notes.md) · [클라우드](../cloud/notes.md) · [Kubernetes](../kubernetes/notes.md) · [Docker](../docker/notes.md) · **리눅스** · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -1648,8 +1648,6 @@ Linux는 여전히 사이버 보안의 핵심 역량이다.
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: efd345bf-0da4-4012-a378-ca8a0904355d -->
 <details>
 <summary><strong>모니터링이 없을 때, 시스템 내장 명령이 마지막 모니터링이다.</strong></summary>
@@ -1663,6 +1661,19 @@ Linux는 여전히 사이버 보안의 핵심 역량이다.
 ④ 네트워크: ping으로 연결 확인, nc로 포트 테스트, ss -s로 연결 상태 확인(대량 TIME_WAIT, CLOSE_WAIT), tcpdump로 패킷 캡처.  
 
 인터뷰 때 이렇게 답할 수 있음: 먼저 현상별로 분류, CPU는 top -Hp와 jstack으로 스레드 위치 파악, 메모리는 jstat과 힙 스냅샷, 디스크는 df, du, lsof, 네트워크는 ss와 tcpdump; Arthas와 모니터링 있을 때 우선 그쪽 사용.  
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: b8837672-aaf3-4e97-b90d-6f2a6764f213 -->
+<details>
+<summary><strong>리눅스 커널과 관련된 멋진 한국어 자료</strong></summary>
+
+https://www.minzkn.com/linuxkernel/pages/architecture.html
+
+목차만봐도 겁나 감동적임
 
 </details>
 

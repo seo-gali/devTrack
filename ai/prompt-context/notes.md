@@ -3,7 +3,7 @@
 # 프롬프트·컨텍스트
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **194**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **193**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · **프롬프트·컨텍스트** · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5545,17 +5545,6 @@ AI가 만들어 낸 저질 코드를 없애지는 못할 수도 있지만, 에�
 ```
 
 그러면 이상한 추상화나 비대한 UI가 PR에 반영되기 전에 걸러낼 수 있습니다.
-
-</details>
-
----
-<!-- devtrack-draft-id: b8837672-aaf3-4e97-b90d-6f2a6764f213 -->
-<details>
-<summary><strong>리눅스 커널과 관련된 멋진 한국어 자료</strong></summary>
-
-https://www.minzkn.com/linuxkernel/pages/architecture.html
-
-목차만봐도 겁나 감동적임
 
 </details>
 
