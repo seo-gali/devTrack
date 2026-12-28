@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **133**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **134**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -3865,8 +3865,6 @@ Codex, Claude, Gemini 중 어느 걸 써도 괜찮아요.
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d6b3eeab-6483-4659-abcd-2c18050e3da9 -->
 <details>
 <summary><strong>클로드코드의 '프로젝트 메모리' 감사하기.</strong></summary>
@@ -3879,6 +3877,30 @@ Codex, Claude, Gemini 중 어느 걸 써도 괜찮아요.
 2. (선택) 클로드코드가 만든 모든 md 문서에 다른 Ai 에이전트의 행동을 강제하는 내용이 들어가 있는지 감사해.
 
 <a href="../assets/drafts/2ef11472-99af-4e7a-a63c-344efc4b5f16.png"><img src="../assets/drafts/2ef11472-99af-4e7a-a63c-344efc4b5f16.png" alt="clip-20261227-194259-192.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: cd831f88-2f63-4bc6-a987-53c9e572197e -->
+<details>
+<summary><strong>해외에서 돌던 ‘AI 같은 촌스러운 UI를 고치는 10가지 원칙’을 같은 청구서 화면에 적용해 비교해 봤더니, 완전히 다른 수준으로 달라져서 웃었다</strong></summary>
+
+
+【UI를 고치는 10가지 원칙】  
+① 사진을 일러스트 등으로 그리지 않는다（‘가짜 사진’을 피한다）  
+② ‘반짝이 아이콘’을 사용하지 않는다  
+③ 날짜와 숫자의 표기 방식을 하나의 형식으로 통일한다  
+④ 색은 의미를 부여하기 위해서만 사용한다  
+⑤ 호버 시 행을 하이라이트 표시한다  
+⑥ 주요 버튼은 하나만 둔다  
+⑦ ‘AI 같은 과장된 말’을 삭제한다  
+⑧ 중첩된 테두리（‘중첩 테두리’）를 줄인다  
+⑨ 모든 요소·페이지의 가로폭을 같게 유지한다  
+⑩ 모든 요소와 숫자를 정확하게 정렬한다
+
+AI가 좋게 생각해서 넣어 오는 반짝이 아이콘과 보라색 그라데이션, 진짜 제일 먼저 지우고 싶어지더라
 
 </details>
 

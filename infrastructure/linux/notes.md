@@ -3,7 +3,7 @@
 # 리눅스
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **50**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **51**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라](../notes.md) · [클라우드](../cloud/notes.md) · [Kubernetes](../kubernetes/notes.md) · [Docker](../docker/notes.md) · **리눅스** · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -1665,8 +1665,6 @@ Linux는 여전히 사이버 보안의 핵심 역량이다.
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: b8837672-aaf3-4e97-b90d-6f2a6764f213 -->
 <details>
 <summary><strong>리눅스 커널과 관련된 멋진 한국어 자료</strong></summary>
@@ -1674,6 +1672,31 @@ Linux는 여전히 사이버 보안의 핵심 역량이다.
 https://www.minzkn.com/linuxkernel/pages/architecture.html
 
 목차만봐도 겁나 감동적임
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 9d9a2c7b-1d36-4a21-8f47-5d9469dff818 -->
+<details>
+<summary><strong>리눅스 컨테이너 이론만 외워서는 소용없다. 운영 환경에서 OOM이 나거나 좀비 프로세스가 꽉 차도 로그를 봐도 여전히 속수무책이다.</strong></summary>
+
+난이도 순으로 직접 밑바닥부터 구현하는 프로젝트 6개를 골라 봤다. 두꺼운 책을 파는 것보다 직접 돌려 보는 게 낫다:
+
+1、미니 셸: fork/exec/pipe로 파이프와 자식 프로세스 회수를 구현하고, 배치 작업 후 ps에서 좀비 프로세스가 0개가 되게 한다.
+
+2、네임스페이스 격리: clone으로 PID/NET를 분리하고 veth를 붙인다. 컨테이너 안에서는 PID 1만 남고 호스트에 ping이 되어야 한다.
+
+3、cgroups v2 리소스 제한: cpu.max/memory.max를 설정하고, stress-ng로 부하를 걸어 20% 제한과 OOM이 발생하는지 확인한다.
+
+4、OverlayFS 레이어: lowerdir/upperdir를 마운트하고, 삭제·수정 후에도 하위 레이어에 오염이 전혀 없으며 whiteout이 보이는지 확인한다.
+
+5、ptrace 기반 간단한 strace: PTRACE_SYSCALL로 레지스터를 읽고, ls에 붙어서 openat/read를 실시간으로 출력한다.
+
+6、150줄짜리 미니 도커: 격리, 리소스 제한, 레이어, pivot_root를 연결해 Alpine 컨테이너를 띄우고 부하 테스트가 적용되는지 확인한다.
+
+전부 구현할 필요는 없다. Go/C로 세 네 개만 골라 직접 돌려 보면 OS와 컨테이너 내부 동작이 전부 이해된다.
 
 </details>
 
