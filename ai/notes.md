@@ -3,7 +3,7 @@
 # AI
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **238**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **239**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **AI 일반** · [LLM](llm-models/notes.md) · [프롬프트·컨텍스트](prompt-context/notes.md) · [RAG](rag/notes.md) · [바이브코딩](vibe-coding/notes.md) · [AX](AX/notes.md) · [AI 에이전트](agents/notes.md) · [MCP&Skill](mcp-skill/notes.md) · [Codex](codex/notes.md) · [Claude](claude/notes.md) · [Jev](jev/notes.md) · [REA](rea/notes.md)
 <!-- /devtrack-header -->
@@ -6214,8 +6214,6 @@ vs
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: c28d9cc2-8ae2-4c07-bb30-2c735d1786e4 -->
 <details>
 <summary><strong>공공기관이 만든 AI 가이드를 모두 모으고, 질문할 수 있는 사이트 개발했습니다.</strong></summary>
@@ -6228,6 +6226,25 @@ https://guides.modernweblabs.com/
 
 https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762
 
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 71dd03a9-1b5e-4a27-a158-86621e081e0b -->
+<details>
+<summary><strong>AI 활용 역량을 높이려면 기존에 일은 회사에서 일로 배웠다는 접근법 자체를 뜯어고쳐야 함.</strong></summary>
+
+AI 워크플로우는 일보다 놀아야될때 더 필요하기 때문임.
+
+나도 DBOS, Pydantic 같은 발전된 워크플로우 관리에 필요한 라이브러리를 일할 때 쓰자고 하는 곳은 없었어.
+
+오히려 사람들하고 놀이로 소비해야 하는 과제에 더 강한 타입 체크와 내구성 실행(durable execution)이 필요했지.
+
+AI를 가지고 어떻게 일을 잘할까가 아니라 잘 놀까를 고민해야, AI 워크플로우를 어떻게 빌드해야할까라는 고민으로 연결돼.
+
+이 발전된 시스템을 일로 배워야 한다는 생각을 가지고 있다면 평생 하지도 못할거야.
 
 </details>
 
