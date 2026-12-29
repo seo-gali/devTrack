@@ -3,7 +3,7 @@
 # Claude
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **177**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **178**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · **Claude** · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5390,8 +5390,6 @@ Sholto는 Opus 5.6이 실제로 당신의 말을 듣게 하려면 규칙 파일�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 38bacf76-b6cd-4802-b06b-de4e7dec75ed -->
 <details>
 <summary><strong>AI 쓰시는 분들은 꼭 읽어보시길 저도 이렇게 하고 있는데 초기에는 느리지만 점점 계단식으로 속도가 늘어나는게 보임</strong></summary>
@@ -5465,6 +5463,27 @@ AI를 초기부터 써본 사람은 알겠지만, 처음엔 구체적인 역할 
 지금 모델은 워낙 똑똑해져서 예전처럼 하나하나 간섭하는 수동적인 지시서를 그대로 두면 오히려 모델 성능을 깎아먹는 걸림돌이 되는 상황이 벌어지고 있음.
 
 새 모델이 나올 때마다 CLAUDE․md나 AGENTS․md도 거기에 맞춰 덜어내고 고쳐줘야 제대로된 퍼포먼스가 나오는 거라, 아직 옛날 세팅 그대로 쓰고 있다면 지금이라도 한 번 싹 갈아엎어 보는 게 좋을 거임.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 6a536c53-3723-4e24-8a79-1df249cb437d -->
+<details>
+<summary><strong>Claude 데스크톱/CLI를 사용 중이라면 지금 당장 아래 작업을 하세요.</strong></summary>
+
+
+1. claude.ai → 설정 → 개인정보 보호에서 “Claude 개선에 도움 주기”를 끄세요.
+
+2. 원격 측정 기능을 비활성화하세요: 데스크톱: 개인정보 보호 선택 → 분석 거부
+```
+CLI: ~/.claude/settings.json에 DISABLE_TELEMETRY=1 + CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1을 설정하세요.
+```
+3. Claude에게 이렇게 물어보세요
+```
+내 Mac의 Claude Desktop에 Umber Finch 기기 확인 모듈이 있는지, 그리고 현재 활성화되어 있는지 비활성화되어 있는지 확인해 줘. 필요하면 앱 파일 내부를 살펴보고, 모듈이 있는지, 지금 켜져 있는지 꺼져 있는지 명확하게 알려 줘.
+```
 
 </details>
 
