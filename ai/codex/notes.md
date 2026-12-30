@@ -3,7 +3,7 @@
 # Codex
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **62**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **63**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · **Codex** · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -2006,8 +2006,6 @@ OpenAI 공식에서도 가이드가 나와 있으니, 전체를 복사해서 붙
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: a98429aa-6f67-4475-bffc-9c5d4ee5883a -->
 <details>
 <summary><strong>Codex 사용 한도가 곧 초기화되는데, 아직 많이 남아 있나요? 평소에 시간이 없어 미뤄 둔 코드베이스 점검에 활용해 보세요.</strong></summary>
@@ -2035,6 +2033,33 @@ OpenAI 공식에서도 가이드가 나와 있으니, 전체를 복사해서 붙
 10. 에이전트 자기 개선: 이전 대화에서 반복적으로 발생한 오류를 바탕으로 AGENTS.md, Skills, 자동 점검 규칙을 개선하세요.
 
 저는 먼저 Codex에 검토 보고서를 작성하게 한 뒤, 기대 효과와 변경 위험을 기준으로 순위를 매기고 확인한 다음 항목별로 처리하는 방식을 추천합니다. 앞으로 모델을 업그레이드할 때마다 다시 한 번 실행해 볼 수도 있습니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: b814b30a-c22a-4a8b-bb00-9adba46717f7 -->
+<details>
+<summary><strong>요즘 Codex 한도가 너무 빨리 줄어드는 건 새 모델이 너무 비싸거나, 내가 너무 무리해서 쓰는 줄만 알았어!</strong></summary>
+
+그런데 Plus 사용자 한 명이 올린 글을 보다가, 진짜 문제가 캐시일 수도 있다는 걸 알게 됐어 😱
+
+이분은 자기 7일간의 사용 기록을 전부 뒤져 비교해 봤어:  
+똑같이 44분 동안 자리를 비웠다가 돌아왔을 때,  
+12월 21일에는 이전 대화의 99%가 여전히 캐시에 남아 있었는데;  
+12월 28일에는 3%도 안 남았다는 거야.
+
+캐시가 날아가면 그 긴 대화 기록을 전부 정가로 다시 읽어야 해.  
+그래서 돌아와서 메시지 두 개만 보냈는데, 5시간 한도의 62%가 사라져 버렸다는 거지
+
+캐시가 왜 날아가는지는 새 버전의 Codex 버그인지, OpenAI 쪽에서 캐시 메커니즘을 바꿨는지 아직 알 수 없어.
+
+하지만 공식 수정이 나오기 전까지 댓글에는 두 가지 해결책이 올라왔어:
+1. 자리를 비우기 전에 진행 상황을 짧은 메모로 적게 해. 돌아와서 새 대화를 열고 그 메모를 먼저 읽게 해.
+2. 새 대화를 열고 싶지 않다면, 자리를 비우기 전에 /compact를 입력해 대화 기록을 압축해.
+
+그런데 분명 10월 28일 챌린지 때 Tibo가 직접 로그인 사용자의 캐시는 영구 보존되고, 몇 시간 뒤에 돌아와도 캐시 히트가 보장된다고 했잖아? 지금은 왜 그게 아닌 거야?
 
 </details>
 

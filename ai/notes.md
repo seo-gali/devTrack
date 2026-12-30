@@ -3,7 +3,7 @@
 # AI
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **239**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **243**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **AI 일반** · [LLM](llm-models/notes.md) · [프롬프트·컨텍스트](prompt-context/notes.md) · [RAG](rag/notes.md) · [바이브코딩](vibe-coding/notes.md) · [AX](AX/notes.md) · [AI 에이전트](agents/notes.md) · [MCP&Skill](mcp-skill/notes.md) · [Codex](codex/notes.md) · [Claude](claude/notes.md) · [Jev](jev/notes.md) · [REA](rea/notes.md)
 <!-- /devtrack-header -->
@@ -6230,8 +6230,6 @@ https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 71dd03a9-1b5e-4a27-a158-86621e081e0b -->
 <details>
 <summary><strong>AI 활용 역량을 높이려면 기존에 일은 회사에서 일로 배웠다는 접근법 자체를 뜯어고쳐야 함.</strong></summary>
@@ -6245,6 +6243,71 @@ AI 워크플로우는 일보다 놀아야될때 더 필요하기 때문임.
 AI를 가지고 어떻게 일을 잘할까가 아니라 잘 놀까를 고민해야, AI 워크플로우를 어떻게 빌드해야할까라는 고민으로 연결돼.
 
 이 발전된 시스템을 일로 배워야 한다는 생각을 가지고 있다면 평생 하지도 못할거야.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 8ac6a284-7d2e-4bb7-85de-bcb1caab1528 -->
+<details>
+<summary><strong>앞으로 제일 먼저밀려나는 건 시키는 것만 하는 사람일 듯</strong></summary>
+
+코드 짜는 건 이제 ai가 더 빠르고 더 싸고 밤새도 안 지침  
+그대로 만드는 걸 ai보다 더 싸고 빠르게 할 수 잇는 사람이 잇어?
+
+근데 뭘 만들지 생각하는 건 아직 아무도 대신 못 해주잖아  
+만드는 방법은 ai가 다 알려주는데 뭘 만들지는 아무도 안알려주고 설령 알려준다해도 다 뻔한 얘기뿐임
+
+만들 수 있는 게 무한대가 된 세상에서 제일 비싸지는 건 손이 아니라 원하는 걸 "정확히" 아는 머리/기획인듯
+
+</details>
+
+---
+<!-- devtrack-draft-id: 9e9f30ee-6884-4e3b-a0ed-efe71969bdb1 -->
+<details>
+<summary><strong>“AI 덕분에 사람들은 기초를 건너뛰고 있다.”</strong></summary>
+
+너는 네가 설명할 수 없는 네트워크에 연결된, 네가 작성할 수 없는 소프트웨어가 실행되는, 네가 만들 수 없는 기기로 이 글을 입력했다.
+
+AI는 똑똑한 사람은 더 똑똑하게, 멍청한 사람은 더 멍청하게 만들 것이다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 6c642419-b932-4658-a72a-6561ab3e6ade -->
+<details>
+<summary><strong>AI가 나온 뒤 정말 이상해졌어.</strong></summary>
+
+원래 코딩을 할 줄 알던 사람들은 점점 자기는 코딩을 못 한다고 느껴.  
+원래 코딩을 못 하던 사람들은 오히려 자기는 코딩을 잘한다고 느껴.
+
+AI가 끼어들자, 능숙함과 죄책감이 순식간에 자리를 맞바꿨다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: e279fa96-02a7-4961-80da-9f5c16c431b9 -->
+<details>
+<summary><strong>최근 사이드 프로젝트를 많이 했는데, 기본적으로 코드를 전혀 안 본다. </strong></summary>
+
+아키텍처를 대충 정해 주면 바로 스웜으로 돌리고, 간단한 프로젝트는 어떤 프레임워크를 쓸지도 신경 안 쓴다.
+
+그러다 보니 코드를 어떻게 쓰는지 신경 쓸수록 오히려 반복 개발 속도가 더 빨라진다는 걸 알게 됐다.
+
+코딩 경험이 거의 없는 주변 친구들 중에는 AI로 제품을 만드는 속도가 나보다 훨씬 빠른 사람들도 있다.
+
+이제는 기존 사용자가 있는 프로젝트에서 아키텍처 변경이나 데이터베이스 마이그레이션 같은 일이 생길 때만 코드를 한 번 살펴보고, 그 외에는 기본적으로 기능이 기대대로 동작하는지만 신경 쓴다.
+
+가끔은 내가 AI가 쓴 코드를 굳이 계속 보는 이유가 정말 그럴 필요가 있어서인지, 아니면 프로그래머로서 스스로에게 주는 일종의 심리적 위안인지 의문이 들기도 한다.
+
+여기서는 제 의견이 좀 다르네요
+
+코드는 그래도 봐야 하지만, 당장 한 줄 한 줄이 뭘 먼저 하고 뭘 나중에 하는지 직접 파고들 필요는 없어요
+
+다만 세부 사항이나 아키텍처 쪽 문제는 꽤 신경 쓰게 돼요. 예를 들어 어떤 부분에서 또 임시방편을 쓰고 있는 건 아닌지 같은 거죠. 이런 건 아주 주의해야 할 신호라서, 바로 skill을 써서 sub-agent들을 보내 비슷한 문제가 또 있는지 찾아보고, 그다음 해결 방안을 모색해요
+
+
 
 </details>
 

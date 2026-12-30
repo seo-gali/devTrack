@@ -3,7 +3,7 @@
 # 보안
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **123**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **125**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · **보안** · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -4131,8 +4131,6 @@ ports:
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 7767151d-a789-4aed-8178-e2f99ac7c6da -->
 <details>
 <summary><strong>〈개인정보는 안전하게, AI 에이전트 서비스는 편리하게, 통제권은 이용자에게〉</strong></summary>
@@ -4148,6 +4146,49 @@ AI 에이전트는 이용자를 대신해 스스로 판단하고 과업을 수�
 기존 생성형 AI 중심의 개인정보 리스크 관리모델도 개정했습니다. 외부 웹페이지나 문서에 숨겨진 악의적인 명령으로 AI 에이전트가 이용자의 의도와 다르게 행동하는 ‘간접 프롬프트 인젝션’ 등 새로운 위험을 반영해 기업이 이를 사전에 식별·관리할 수 있도록 했습니다.
 
 이번 안내서는 AI 에이전트를 개발·도입하는 기업들과의 인터뷰와 산업계·시민단체·법조계·학계 등 각계 전문가로 구성된 ‘AI 프라이버시 민·관 정책협의회’ 논의를 통해 폭넓게 의견을 수렴하여 마련했습니다. 앞으로도 현장과 지속적으로 소통하며 새롭게 등장하는 개인정보 보호 쟁점을 안내서에 반영하고, 현행 법체계만으로 대응하기 어려운 사항은 제도 개선도 병행해 나가겠습니다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 0e4447f1-e924-4c05-8039-21768a4cd7e8 -->
+<details>
+<summary><strong>나는 개인정보 어디 저장되는게 싫어서 그냥 깃헙을 경유해서 에이전트끼리 일시키게 하는데</strong></summary>
+
+앵간하면 저런거 깃헙쓰는게 정보보호관점에서 좋긴함
+
+깃에도 찾아보면 저런거 많아서 포크떠서 개인용 서버처럼 깃굴리시져  
+https://github.com/hichocho/muse-pickle-bridge
+
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: c8cb9db1-03fe-47fa-824a-72066c323a88 -->
+<details>
+<summary><strong>Mac mini를 상시 가동하고 Tailscale로 연결하는 구성.</strong></summary>
+
+초기 설정의 접근 제어를 방치하지 말고 ACL로 제한하라는 지적에는 동의합니다.
+
+다만 Tailscale 일본 공식 대리점으로서 설정을 검토하는 입장에서 기사의 설정 예시를 공식 문서와 대조해 보니, 맞지 않는 부분이 하나 있었습니다.
+
+로컬 노트북 PC에 tag:remote-client를 붙이는 예시입니다.  
+Tailscale 공식 문서는 노트북 PC 같은 최종 사용자 기기의 인증에 태그를 사용하지 말라고 명시하고 있습니다.  
+태그를 붙이면 사용자와의 연결이 끊어지고, 해당 사용자를 삭제해도 기기가 tailnet에 남습니다.  
+https://velumesh.jp/features/tags.html
+
+또한 태그가 붙은 기기에서 들어오는 SSH 접근 규칙은 check 모드로 설정할 수 없습니다.  
+https://velumesh.jp/features/tailscale_ssh.html
+
+보충: “초기 설정의 전체 허용 규칙(*:*)을 삭제하는” 절차에 대해  
+원문 예시처럼 대체할 grants를 작성해 두었다면, 전체 허용으로 되돌아가지는 않습니다.  
+주의할 점은 acls와 grants가 모두 없는 상태가 되면 초기 전체 허용 정책이 적용된다는 것입니다.  
+grants 등 다른 허용 규칙이 없는 경우, 전체 거부 상태로 만드는 작성법은 "acls": []입니다.
+
+근거와 공식 문서에 맞춘 설정 예시, 적용 절차는 여기에 정리했습니다.  
+https://velumesh.jp/blog/blog-2026-12-29.html
+
 
 </details>
 

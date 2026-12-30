@@ -3,7 +3,7 @@
 # LLM
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **30**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **31**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · **LLM** · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1060,8 +1060,6 @@ A. 거의 불가능합니다.
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: e56f283c-ec02-45e3-8c5d-cfb745b3760a -->
 <details>
 <summary><strong>예전에는 백엔드 개발자의 역량을 키우기 위한 개인 프로젝트로 본인이 주로 사용하는 데이터 스토어를 직접 만들어보는 걸 추천했다.</strong></summary>
@@ -1093,6 +1091,25 @@ RDBMS나 Key Value 스토어, 메시지 큐 중 더 깊이 이해하고 싶은 �
 
 데이터베이스를 직접 만들어보듯이 LLM도 한 번 직접 만들어보며 이해하고 싶은 백엔드 개발자분들께 추천드린다.  
 앞으로 LLM을 활용하는 시스템을 만들고 운영하는 일을 준비할 때, 작은 모델부터 차근차근 구현해볼 수 있는 가이드가 될 것 같다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: c7b685d6-28c3-40ca-ae43-988e6f63e74c -->
+<details>
+<summary><strong>너희가 코딩을 할 줄 안다면 이 LLM들이 너희를 얼마나 떠들어대며 헛소리하는지 알 텐데</strong></summary>
+
+글쎄요, 이게 진심인지 아닌지는 잘 모르겠습니다. LLM은 좋은 코드를 작성합니다. 최고의 코드는 아닐 수도 있지만, 대체로 좋은 코드를 작성하죠.
+
+그런데 숙련된 소프트웨어 개발자라면 AI 에이전트에게 아주 훌륭한 코드를 작성하게 할 수 있습니다.
+
+그러니까 AI 에이전트가 작성하는 코드는 여러분의 코딩 실력을 반영하는 셈입니다.
+
+그리고 공정하게 말하자면, 개인 생산성 도구를 만들고 싶은 취미 개발자나 프로토타입을 만들고 싶은 제품 관리자에게는 최상의 코드가 꼭 필요한 건 아닙니다. 그저 작동하는 무언가가 있으면 되죠.
+
+막연한 프롬프트로 나온 AI의 응답을 그 내용을 이해하지도 않은 채 무턱대고 프로덕션 환경에 투입할 때, 그 결과를 두려워해야 합니다.
 
 </details>
 

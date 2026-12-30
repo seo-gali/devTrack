@@ -3,7 +3,7 @@
 # MCP&Skill
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **58**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **59**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · **MCP&Skill** · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1754,8 +1754,6 @@ Serena나 CodeGraph처럼 코드 자체를 이해하는 데 드는 토큰을 줄
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 72e5ce33-7d8c-4f83-a829-25d8f575e41d -->
 <details>
 <summary><strong>AI PPT 다 좋은데, 회사 양식 맞추는 게 진짜 문제였음</strong></summary>
@@ -1811,6 +1809,27 @@ pptx 파일을 압축 풀듯 열어서
 매주 PPT 만드는 형들은 회사 템플릿 파일 하나 올려서 지난주 자료 숫자 바꾸는 것부터 시켜보셈
 
 https://github.com/anthropics/skills/tree/main/skills/pptx
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: b2f78c26-c83d-4dd5-83bd-0742e287c92e -->
+<details>
+<summary><strong>에이전트를 위해 만들어진 상태 없는 웹 브라우저</strong></summary>
+
+https://kitesurf.dev
+
+에이전트한테 사람용 크롬 억지로 쥐여 주던 거, 클플은 그냥 브라우저를 새로 만들어 버림
+
+8월에 공개돼서 지금까지 개발중인 cf의 에이전트 전용 서버리스 브라우저엔진임. 
+
+지난달에 오픈소스화 되었고 지속적으로 업데이트중인 상태인데, 기존 크로미움이랑 다른점은 애초에 ai전용으로 설계되었기때문에 사용성은 개나주고 에이전트에 실제로 중요한 비용,확장성에 몰빵한 설계임. 
+
+그래서 쓸 때랑 안 쓸 때가 꽤 명확하게 갈림  
+짧은 작업 수천 개를 동시에 돌리는 스크린샷, 데이터 추출이면 kitesurf  
+영상이나 WebGL, 로그인 유지하는 긴 세션, 아무 사이트나 다 열려야 하는 일이면 그냥 크로미움
 
 </details>
 

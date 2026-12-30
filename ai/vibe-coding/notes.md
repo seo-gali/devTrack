@@ -3,7 +3,7 @@
 # 바이브코딩
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **183**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **184**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · **바이브코딩** · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5685,8 +5685,6 @@ AI는 디버깅과 문제 해결에 도움을 줄 수 있지만, 기반 시스�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 44e673c8-933a-487a-b586-06fd1140af59 -->
 <details>
 <summary><strong>비전문가가 바이브코딩이라는 용어를 남용하니까 이런 문제가 발생하는구나</strong></summary>
@@ -5699,6 +5697,24 @@ AI는 디버깅과 문제 해결에 도움을 줄 수 있지만, 기반 시스�
 1. 완성된 코드를 읽거나 리뷰하지 않는다. AI의 코드변경을 무조건 채용한다
 2. AI에게 기술적으로 지시하지 않는다 (예: 알고리즘 지정)
 3. 처음에 완성된 명세를 던지는게 아니라 멀티턴으로 대화를 통해 완성해 간다
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 26056077-e50e-475b-8261-3bf48a80b9ae -->
+<details>
+<summary><strong>바이브코딩한 앱이 낯선 사람이 만져보기엔 아직 준비가 안 됐다는 신호:</strong></summary>
+
+
+- 관리자 페이지가 /admin에 있고 추가 확인 절차가 없음
+- API가 로그인 없이 응답함
+- 오류 페이지에 전체 스택 트레이스가 표시됨
+- https://yoursite. com/.env가 실제로 로드됨
+- 버그를 안전하게 신고할 방법이 없어 아무도 연락할 수 없음
+
+링크를 다시 공유하기 전에 클로드에게 이 5가지를 모두 확인해 달라고 해
 
 </details>
 

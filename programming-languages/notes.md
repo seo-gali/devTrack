@@ -3,7 +3,7 @@
 # Programming Languages
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **20**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **21**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · **프로그래밍 언어** · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -584,8 +584,6 @@ https://github.com/anthropics/rattle
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: d2f1b3ef-b783-4670-8c4b-38da9338cd0a -->
 <details>
 <summary><strong>요즘 Rust가 미친 듯이 뜨고 있는 이유</strong></summary>
@@ -636,6 +634,20 @@ Rust는 원래 배우기도 어렵고, 기존 프로젝트를 Rust로 통째로 
 (메모리 가격도 비싸고 하니.. 뭐 최적화가 중요한 사용자 입장에서도 좋은 것이지요)
 
 <a href="../assets/drafts/c65d4cb2-c866-4a5a-a553-55661e018095.png"><img src="../assets/drafts/c65d4cb2-c866-4a5a-a553-55661e018095.png" alt="image.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 374393d9-d0a9-4906-854f-4402d3f34067 -->
+<details>
+<summary><strong>우리도 Rust를 배우고 싶은데 어디서 배우지? 어떤 강의가 좋지? 생각이 들면</strong></summary>
+
+https://youtube.com/playlist?list=PLfllocyHVgsSJf1zO6k6o3SX2mbZjAqYE&si=rmP5JDMx_2OXTCdo
+
+이 강의 를 추천해요. 유튜브 강의인데다 무료예요.  
+신기한 건 이 분 외국인인데 한국어로 강의함
 
 </details>
 

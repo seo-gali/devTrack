@@ -3,7 +3,7 @@
 # RAG
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **47**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **48**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · **RAG** · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1991,8 +1991,6 @@ Ant Group은 정부 및 헬스케어 Q&A에 이를 사용합니다.
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: e1a256fd-26ec-4bab-bb3e-a00d611e946e -->
 <details>
 <summary><strong>많은 사람이 RAG를 언급하면 가장 먼저 떠올리는 것은 Embedding + Vector Database + LLM이다.</strong></summary>
@@ -2110,6 +2108,19 @@ Embedding, Chunking, Vector Search부터 Reranking, Graph Retrieval, 그리고 A
 이것이 바로 AI 도구를 쓸 줄 아는 단계에서, AI 시스템 엔지니어링을 진정으로 이해하는 단계로 넘어가는 차이다.
 
 <a href="../../assets/drafts/e883643c-ea8f-4316-a0c2-8ce7d66b02bc.png"><img src="../../assets/drafts/e883643c-ea8f-4316-a0c2-8ce7d66b02bc.png" alt="clip-20261216-184816-960.png" width="600"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: c4bf90c7-d684-4c81-af44-ca8d05d7c1f6 -->
+<details>
+<summary><strong>RAG 기억나?</strong></summary>
+
+너무 널리 퍼져서 더 이상 눈치채지 못하는 것들 중 하나인데, 모든 코딩 에이전트는 검색 증강 생성 시스템이다.
+
+그리고 검색은 대개 grep 명령어를 사용하고 파일을 읽는 것만으로 충분합니다. 검증을 위해 벡터 데이터베이스가 필요하지 않습니다. 따라서 파일 이름을 잘 지정하는 것은 이제 RAG 파이프라인의 일부가 되었습니다.
 
 </details>
 

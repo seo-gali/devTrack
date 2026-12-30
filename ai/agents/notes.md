@@ -3,7 +3,7 @@
 # AI 에이전트
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **174**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **179**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · **AI 에이전트** · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5452,8 +5452,6 @@ Lauren은 이 세 가지를 충분히 다듬고 검증해두면, 2027년쯤에�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 87b6b0f4-f4b2-48bf-a9db-4aa209117f58 -->
 <details>
 <summary><strong>어떻게 에이전트와 메모리를 관리하시나요?</strong></summary>
@@ -5471,6 +5469,107 @@ Lauren은 이 세 가지를 충분히 다듬고 검증해두면, 2027년쯤에�
 
 Grok 봇들은 공용 기본정보 파일 하나를 함께 읽고, 큰 작업이 끝나면 결과를 보관함에 메모로 남김. 이 메모를 모든 모델이 메모리로 씀.  
 무거운 코딩은 Grok 봇이 맥의 Claude code 나 Codex에 넘기고 결과를 받아 검토함.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 63680e86-b63b-4c5d-9b65-c635964d537c -->
+<details>
+<summary><strong>클로드 코드랑 GPT 코덱스랑 연결가능한거 알고 있었어요?!</strong></summary>
+
+-p 호출 방식스로 코덱스 cli를 클로드코드앱이 쓸 수 있죠. 제미나이도 같은 방식으로 쓸 수 있고. 아님 orca쓰셔도 되고요
+
+<a href="../../assets/drafts/b3cb302d-7415-4469-a89d-ae447afec2c1.png"><img src="../../assets/drafts/b3cb302d-7415-4469-a89d-ae447afec2c1.png" alt="clip-20261230-230910-040.png" width="600"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 19b3cbb6-2f01-4d72-aa79-86a2949932ec -->
+<details>
+<summary><strong>pi와 omp는 뭐가 다를까?</strong></summary>
+
+omp는 pi를 포크떠서 만든 플젝임  
+확장 몇 개 묶은 배포판이 아니라, 아예 갈라져서 따로 키운 거
+
+처음엔 작업 중에 모델 바꾸는 게 omp만 되는 줄 알았음  
+근데 코드 열어보니 pi도 다음 호출 전에 현재 모델을 다시 읽더라  
+진짜 차이는 작업자 관리 쪽이었다
+
+pi는 일부러 작게 만든 쪽  
+기본 도구가 read, bash, edit, write 4개뿐이고 서브에이전트도 없음  
+작업자를 어떻게 띄우고 끝낼지는 확장으로 내가 직접 정해야 함
+
+omp는 그걸 기본으로 다 해둔 쪽  
+일을 넘기면 작업자마다 ID가 생기고, 일이 끝나도 안 버림  
+분석 끝낸 작업자한테 "그럼 쿠키도 봐줘" 하고 같은 맥락에서 이어서 시킬 수 있다
+
+Alt+A 누르면 작업자 대화로 바로 들어가짐  
+거기서 추가 지시도 하고, /switch로 그 작업자 모델만 바꿀 수도 있음
+
+파일 고치는 방식도 다름  
+pi는 찾아 바꾸기라 같은 줄이 여러 개면 주변 코드를 길게 보내야 하고  
+omp는 파일 식별자랑 줄 번호로 위치를 찍는 방식을 모델별로 고를 수 있음
+
+내가 omp 쓰는 이유는 단순함  
+실행 코드보다 누구한테 뭘 맡길지를 훨씬 자주 바꿔서  
+그 판단만 내가 하고, 나머지 관리는 omp한테 맡기는 게 편하다
+
+
+<a href="../../assets/drafts/27125c14-1ccc-43be-955d-24b4e471f2ee.png"><img src="../../assets/drafts/27125c14-1ccc-43be-955d-24b4e471f2ee.png" alt="clip-20261230-231207-536.png" width="600"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: a79313a0-aac3-4d7b-b4cb-1e90eebd2b89 -->
+<details>
+<summary><strong>추론 노력 권장 사항</strong></summary>
+
+노력 슬라이더에서 널 구해 주는 거야
+
+<details>
+<summary>🖼️ 첨부 이미지 2장 보기</summary>
+
+<a href="../../assets/drafts/f7d36144-2ed6-48ac-96c7-e9945b57be13.png"><img src="../../assets/drafts/f7d36144-2ed6-48ac-96c7-e9945b57be13.png" alt="clip-20261230-235631-227.png" width="600"></a>
+
+<a href="../../assets/drafts/fe658abb-4c29-42ca-ab51-8757d43831dc.png"><img src="../../assets/drafts/fe658abb-4c29-42ca-ab51-8757d43831dc.png" alt="clip-20261230-235701-141.png" width="600"></a>
+
+</details>
+
+
+</details>
+
+---
+<!-- devtrack-draft-id: 3e80020c-7e5d-441d-8182-41482005936c -->
+<details>
+<summary><strong>AI 채팅에 대해 도무지 이해가 안 되는 게 있어.</strong></summary>
+
+너희 중 절반은 프롬프트 세 번 입력할 때마다 새 채팅을 눌러. 네 번째 프롬프트가 AI를 망가뜨릴 것처럼.
+
+나머지 절반은 메시지 400개까지 쌓였는데도 “내 프로젝트 전체를 다 알고 있잖아”라며 떠나지 않으려 해.
+
+난 한 달째 같은 채팅을 쓰고 있는데도 여전히 잘 돼.
+
+그럼 대체 언제 새 채팅을 시작해야 하는 거야?
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: a90e5974-b6d1-4ccb-ad23-73ba246e364c -->
+<details>
+<summary><strong>Claude Code나 Codex로 규모가 큰 프로젝트를 바이브 코딩하고 있다면, 모든 작업을 하나의 긴 채팅에서 계속 진행하는 건 그만하세요.</strong></summary>
+
+대신 밤새 돌아가는 이 루프를 시도해 보세요:
+- roadmap.md와 progress.md를 만들게 하세요
+- 새 세션을 반복해서 시작하는 간단한 스크립트를 작성하세요
+- 각 세션은 두 파일을 읽고, 작업 하나를 완료하고, 테스트를 실행한 뒤 progress.md를 업데이트합니다
+- 다음 세션은 컨텍스트가 전혀 오염되지 않은 상태로 깔끔하게 이어서 진행합니다
+
+창이 비대해지면서 작업 중간에 맥락을 놓치는 대신, 매 작업마다 신선한 컨텍스트를 확보할 수 있습니다.
+
+Anthropic의 하네스 테스트에서 여기서 큰 개선이 확인됐다. 체크리스트를 Markdown이 아니라 JSON으로 유지하라(모든 항목의 passes를 false로 시작).  
+모델이 JSON에서 명세를 다시 쓸 가능성이 훨씬 낮고, 작업마다 git 커밋을 하면 한 번의 잘못된 실행이 다음 실행을 망가뜨리는 것을 막을 수 있다.
 
 </details>
 
