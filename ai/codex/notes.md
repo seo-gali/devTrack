@@ -3,7 +3,7 @@
 # Codex
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **63**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **66**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · **Codex** · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -2037,8 +2037,6 @@ OpenAI 공식에서도 가이드가 나와 있으니, 전체를 복사해서 붙
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: b814b30a-c22a-4a8b-bb00-9adba46717f7 -->
 <details>
 <summary><strong>요즘 Codex 한도가 너무 빨리 줄어드는 건 새 모델이 너무 비싸거나, 내가 너무 무리해서 쓰는 줄만 알았어!</strong></summary>
@@ -2060,6 +2058,75 @@ OpenAI 공식에서도 가이드가 나와 있으니, 전체를 복사해서 붙
 2. 새 대화를 열고 싶지 않다면, 자리를 비우기 전에 /compact를 입력해 대화 기록을 압축해.
 
 그런데 분명 10월 28일 챌린지 때 Tibo가 직접 로그인 사용자의 캐시는 영구 보존되고, 몇 시간 뒤에 돌아와도 캐시 히트가 보장된다고 했잖아? 지금은 왜 그게 아닌 거야?
+
+</details>
+
+---
+<!-- devtrack-draft-id: 045802c5-b0e7-45fa-a53e-7483d914a817 -->
+<details>
+<summary><strong>중요한 조언 하나: GPT-6.3 Astra를 사용 중이라면 ChatGPT에서 메모리와 기록을 끄고, 개인화 설정은 전혀 하지 않은 채 처음부터 새로 사용하세요. </strong></summary>
+
+개인화 기능이 모델에 쓰레기 같은 정보를 잔뜩 쌓이게 하고, 라우팅은 성능을 약화시킵니다. 
+
+히스토리를 껐는데(이게 컨텍스트에 불필요한 잡동사니를 추가해서 모델을 더 멍청하게 만든다고 하더라고요), 이제 밤이 늦어서 그런지 사용량이 줄어든 듯하고 Astra 6.3이 다시 엄청 똑똑해졌어요.
+
+Claude Code와 Codex 모두에서 에이전트 “메모리”와 기록 기능은 대체로 단점이 많습니다. 저는 몇 달 전에 둘 다 꺼 두었고, 그 뒤로 한 번도 아쉬워한 적이 없습니다.
+
+2026년 프롬프트 엔지니어링 궁극의 오의: ChatGPT 재무장
+
+</details>
+
+---
+<!-- devtrack-draft-id: 83501ce6-dd66-4ea5-b302-ad5980b06e7b -->
+<details>
+<summary><strong>요즘 GPT가 쓸수록 멍청해진다고 느끼는 분들, 기억 기능을 꺼 보세요!!!</strong></summary>
+
+[구체적인 끄는 방법]
+
+① ChatGPT 웹 / 모바일
+
+설정 → 개인화 → 메모리
+
+아래 두 옵션을 끄세요:
+
+❌ 저장된 메모리 참조  
+❌ 채팅 기록 참조  
+메모리 마스터 스위치만 있다면 그냥 끄면 됩니다.
+
+② Codex 데스크톱
+
+설정 → 개인화(Personalization)
+
+Enable Codex memories를 끄세요.
+
+대화창에 /memories를 입력해 현재 세션의 메모리를 따로 제어할 수도 있습니다.
+
+③ 기존 메모리에 영향을 주고 싶지 않다면
+
+먼저 개인화되지 않은 임시 채팅을 켜고, 같은 문제로 비교 테스트를 하세요.
+
+정말 상상도 못 했는데, 언젠가 GPT의 지능을 살리려면 GPT의 기억을 지워야 할 줄이야.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 7b4555a0-a833-45ef-952c-d784c0137f6a -->
+<details>
+<summary><strong>어서 이 프롬프트로 내 GPT를 점검해 봐. 나도 직접 테스트해 봤는데 정말 문제가 꽤 많더라!</strong></summary>
+
+요즘 GPT가 멍청해진 것 같다면, 아래 프롬프트를 그대로 복사해서 AI에게 주고 전반적인 점검과 최적화를 한 번 해 봐.
+
+```
+답변 품질에 장기적으로 영향을 줄 수 있는 메모리, 추론 강도, 사용자 지정 지시문, Skills, 전역 설정을 전반적으로 점검하라. 
+오래되어 쓸모없거나 중복되거나 서로 충돌하는 내용을 찾아내고, 구체적인 근거와 장기적인 해결책을 제시하라. 
+점검할 수 없는 항목은 어떻게 확인해야 하는지 알려 주고, 결과를 지어내지 말며, 확인되지 않은 설정은 어떤 것도 변경하지 마라.
+```
+
+나도 직접 점검해 보니 Skills가 잘못 실행되거나 이전 요구 사항이 방해가 되는 등의 문제가 있었어.
+
+프롬프트 복사하기 귀찮으면, 이 트윗 링크를 그대로 복사해서 내 AI에게 보내고 스스로 한 번 건강검진을 해 보라고 해.
 
 </details>
 

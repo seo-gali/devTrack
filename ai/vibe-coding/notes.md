@@ -3,7 +3,7 @@
 # 바이브코딩
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **184**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **185**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · **바이브코딩** · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5701,8 +5701,6 @@ AI는 디버깅과 문제 해결에 도움을 줄 수 있지만, 기반 시스�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 26056077-e50e-475b-8261-3bf48a80b9ae -->
 <details>
 <summary><strong>바이브코딩한 앱이 낯선 사람이 만져보기엔 아직 준비가 안 됐다는 신호:</strong></summary>
@@ -5715,6 +5713,24 @@ AI는 디버깅과 문제 해결에 도움을 줄 수 있지만, 기반 시스�
 - 버그를 안전하게 신고할 방법이 없어 아무도 연락할 수 없음
 
 링크를 다시 공유하기 전에 클로드에게 이 5가지를 모두 확인해 달라고 해
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 97ae42ea-e2c4-402e-83fa-d1ea0113d6ab -->
+<details>
+<summary><strong>2027년을 위한 내 조언:</strong></summary>
+
+```
+지금 네 실력으로는 도저히 감당할 수 없을 만큼 터무니없이 어려운 프로젝트를 골라라. 
+그걸 끝내려면 완전히 다른 사람이 될 수밖에 없도록.
+```
+
+미리 말씀드리지만, 이 일을 하려면 엄청난 야망, 규율, 그리고 비전이 필요합니다.
+
+
 
 </details>
 

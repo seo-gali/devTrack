@@ -3,7 +3,7 @@
 # 시스템 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **47**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **48**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · **시스템 디자인** · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1710,8 +1710,6 @@ API 게이트웨이는 인증, 속도 제한 및 할당량과 같은 API 관련 
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <details>
 <summary><strong>SaaS Full Stack Architecture</strong></summary>
 
@@ -1862,6 +1860,38 @@ API 게이트웨이는 인증, 속도 제한 및 할당량과 같은 API 관련 
 
 ---
 
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: fb152b1a-834b-43bf-83f5-b69ff2c2c65f -->
+<details>
+<summary><strong>대부분의 개발자는 시스템 설계를 거꾸로 배운다.</strong></summary>
+
+그들은 이런 것부터 시작한다: Kafka. Redis. Kubernetes. 마이크로서비스.  
+하지만 진짜 순서는 이렇다:
+
+1) 일단 작동하게 만들기
+단일 서버. 단일 데이터베이스. 배포하기.
+
+2) 정확하게 만들기
+캐싱 추가하기. 느린 쿼리 고치기. 오류 처리하기.
+
+3) 빠르게 만들기
+인덱스. 커넥션 풀링. CDN.
+
+4) 확장 가능하게 만들기
+로드 밸런서. 읽기 전용 복제본. 샤딩.
+
+5) 장애에 견디게 만들기
+서킷 브레이커. 재시도. 페일오버.
+
+대부분의 시스템은 4단계나 5단계가 전혀 필요 없다.  
+그런데도 대부분의 개발자는 바로 그 단계로 뛰어든다.  
+복잡함이 아키텍처는 아니다.  
+그냥 복잡할 뿐이다.
 
 </details>
 

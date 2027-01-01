@@ -3,7 +3,7 @@
 # Networking
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **26**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **27**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · [데이터베이스](../database/notes.md) · [Redis](../database/redis/notes.md) · [Kafka](../database/kafka/notes.md) · **네트워크** · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -696,8 +696,6 @@ VPC + LB 패턴 반복해서 얘기하는 게, 들어오는 문이 단 하나로
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <details>
 <summary><strong>포트 포워딩</strong></summary>
 
@@ -711,6 +709,59 @@ VPC + LB 패턴 반복해서 얘기하는 게, 들어오는 문이 단 하나로
     <a href="../assets/cloud/image-018.png"><img src="../assets/cloud/image-018.png" alt="image.png" width="600"></a>
     
 
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 2648c755-1a21-4004-b672-f37fc7190bb0 -->
+<details>
+<summary><strong>기술 업계에서 바보처럼 느껴지지 않으려면 반드시 알아야 할 네트워킹 개념 35가지.</strong></summary>
+
+
+① OSI 모델 → 네트워킹의 7개 계층  
+② TCP/IP 모델 → 인터넷 통신  
+③ IPv4 vs IPv6 → 네트워크 주소 지정  
+④ 서브넷팅 → IP 네트워크 분할  
+⑤ CIDR → IP 주소 범위  
+⑥ MAC 주소 → 2계층 식별자  
+⑦ DNS → 도메인을 IP로 변환  
+⑧ DHCP → 자동 IP 구성  
+⑨ ARP → IPv4를 MAC으로 변환  
+⑩ 기본 게이트웨이 → 네트워크 밖으로 나가는 출구
+
+⑪ 라우터 → 서로 다른 네트워크를 연결  
+⑫ 스위치 → LAN 트래픽 전달  
+⑬ TCP → 신뢰성 있고 순서대로 전달  
+⑭ UDP → 연결 없이 최선을 다해 전달  
+⑮ TCP 핸드셰이크 → SYN, SYN-ACK, ACK  
+⑯ 포트 → 애플리케이션 엔드포인트 식별  
+⑰ HTTP vs HTTPS → 웹 vs 보안 웹  
+⑱ TLS → 연결 암호화  
+⑲ NAT → IP 주소 변환  
+⑳ VLAN → 논리적 네트워크 분리
+
+㉑ 라우팅 테이블 → 다음 홉 결정  
+㉒ OSPF → 네트워크 내부 라우팅  
+㉓ BGP → 네트워크 간 라우팅  
+㉔ 방화벽 → 네트워크 트래픽 필터링  
+㉕ VPN → 암호화된 네트워크 터널  
+㉖ ICMP → 진단 및 오류 메시지  
+㉗ Ping → 호스트 도달 가능성 테스트  
+㉘ Traceroute → 네트워크 경로 탐색  
+㉙ MTU → 링크당 최대 패킷 크기  
+㉚ 로드 밸런서 → 트래픽 분산
+
+㉛ CDN → 사용자에게 더 가까운 곳에서 콘텐츠 제공  
+㉜ 지연 시간 → 통신 지연  
+㉝ 대역폭 → 링크의 최대 용량  
+㉞ 처리량 → 실제 데이터 전송 속도  
+㉟ 패킷 손실 → 전송 중 손실되는 패킷
+
+이 정의들을 단순히 외우지 마세요.  
+이 요소들이 어떻게 함께 작동하는지 이해하세요.  
+그래야 네트워킹이 비로소 이해되기 시작합니다.
 
 </details>
 

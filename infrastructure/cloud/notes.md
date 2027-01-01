@@ -3,7 +3,7 @@
 # Cloud
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **15**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **16**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라](../notes.md) · **클라우드** · [Kubernetes](../kubernetes/notes.md) · [Docker](../docker/notes.md) · [리눅스](../linux/notes.md) · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -460,8 +460,6 @@ SaaS 운영에 필요한 인프라의 대부분이 Cloudflare만으로 거의 �
 
 ---
 
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 9dff0b43-af0c-4783-83a0-2641f00139a0 -->
 <details>
 <summary><strong>Anthropic이 Claude Platform용 Terraform 프로바이더를 공개 베타로 출시했습니다</strong></summary>
@@ -488,6 +486,24 @@ Claude 관리형 에이전트
 <a href="../../assets/drafts/bb0e3a32-f540-4ed9-9cdd-33fec410a93f.gif"><img src="../../assets/drafts/bb0e3a32-f540-4ed9-9cdd-33fec410a93f.gif" alt="tweet_2128621163396088106.gif" width="480"></a>
 
 </details>
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: ff3593db-511e-46c9-ade6-28a79920a5b0 -->
+<details>
+<summary><strong>하루 만에 VPC, Subnet, EC2, SSH 인증, GitHub 배포, systemd 기반 상시 실행 및 프로세스 장애 자동 복구까지 구축하고 검증 완료.</strong></summary>
+
+오늘은
+
+GitHub App 기반 인증 및 복수 저장소 조회  
+Windows·AWS 인증 키 분리  
+systemd LoadCredential 기반 자격 증명 관리  
+Workspace Manager 구현 및 AWS 배포  
+저장소별 단기 읽기 토큰 발급  
+테스트용 리포지토리의 AWS Clone 성공
+
+</details>
+
+---
 
 <!-- devtrack-footer -->
 [↑ 맨 위로](#devtrack-top)　|　[전체 목차](../../README.md)　|　[인프라 · 운영 · 도구 목차](../../README.md#operations)　|　[← 이전 · 인프라](../notes.md)　|　[다음 · Kubernetes →](../kubernetes/notes.md)
