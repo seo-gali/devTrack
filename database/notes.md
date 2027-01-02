@@ -3,7 +3,7 @@
 # 데이터베이스
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **71**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [개발 · 설계 목차](../README.md#development)　·　메모 **72**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [백엔드](../backend/notes.md) · [프로그래밍 언어](../programming-languages/notes.md) · **데이터베이스** · [Redis](redis/notes.md) · [Kafka](kafka/notes.md) · [네트워크](../networking/notes.md) · [보안](../security/notes.md) · [시스템 디자인](../system-design/notes.md) · [소프트웨어](../software/notes.md) · [인터뷰 질문](../interview/notes.md)
 <!-- /devtrack-header -->
@@ -1823,8 +1823,6 @@ AI 에이전트 및 안전:
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 1287c85c-7277-4c84-bcce-a483a668e74d -->
 <details>
 <summary><strong>PostgreSQL은 프로세스 기반이라 커넥션을 무한정 맺으면 메모리가 고갈된다.</strong></summary>
@@ -1834,6 +1832,30 @@ AI 에이전트 및 안전:
 
 갑자기 PostgreSQL이 죽으면 곤란하거든요!!!  
 (MySQL과의 아키텍처 차이가 흥미롭네요)
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: de0f4b2c-885c-42ac-b90c-79b9e7d77cce -->
+<details>
+<summary><strong>애플리케이션 개발에 참여하는 엔지니어분들, 들어주세요 DB는 꼭 공부하는 게 좋아요</strong></summary>
+
+앱을 만들 때 DB는 가장 중요하다고 해도 될 만큼 중요한데, 제대로 이해하고 있는 사람은 적은 것 같아요  
+오랫동안 앱 개발을 해왔는데도 테이블 설계가 잘 모르겠다는 사람, 인덱스가 뭔지 모른다는 사람이 주변에 있어요
+
+실제로 후배가 아무것도 모른 채 테이블 설계의 안티패턴에 빠질 뻔한 걸 보고 놀랐어요
+
+잘못된 설계를 하면 테이블 수정이 애플리케이션에도 영향을 미치거든요. 그렇기 때문에 DB를 공부했으면 해요.
+
+이제 AI에게 코드를 짜게 하는 만큼, DB 공부는 미루지 않는 편이 좋습니다. 화면은 나중에 얼마든지 다시 만들 수 있지만, 데이터가 쌓인 테이블은 그렇게 쉽게 고칠 수 없습니다.
+
+저도 1년 넘게 코드는 거의 전부 Claude Code나 Codex에 짜 달라고 하고 있습니다. 테이블 안도 부탁하면 바로 나옵니다. 다만 업무 사정을 알려 주지 않았다면, 그 사정이 빠진 채로 나온 안이 됩니다.
+
+예를 들어 주소는 한 사람에게 하나라는 전제로 만든 뒤에, 배송지를 여러 개 등록하고 싶다는 말을 들었다고 합시다. 테이블을 나누는 것만으로는 끝나지 않고, 화면이나 검색 처리까지 고쳐야 합니다. 앱을 오래 만들어 왔어도 테이블 설계나 인덱스를 모르는 사람이 있다는 이야기는, AI에게 맡길수록 남의 일이 아니게 됩니다.
+
+앞으로 공부할 사람은 자기 앱의 테이블을 왜 그렇게 나눴는지 AI에게 물어보는 것부터 시작하면 진입하기 쉽습니다. 제가 면접관이라면 사용한 기술의 이름보다 그 이유를 듣고 싶어집니다.
 
 </details>
 

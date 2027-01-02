@@ -3,7 +3,7 @@
 # Docker 🐳
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **31**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [인프라 · 운영 · 도구 목차](../../README.md#operations)　·　메모 **32**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [인프라](../notes.md) · [클라우드](../cloud/notes.md) · [Kubernetes](../kubernetes/notes.md) · **Docker** · [리눅스](../linux/notes.md) · [데브옵스](../../devops/notes.md) · [CI/CD](../../devops/ci-cd/notes.md) · [데이터 엔지니어링](../../data-engineering/notes.md) · [오픈소스](../../open-source/notes.md)
 <!-- /devtrack-header -->
@@ -792,13 +792,22 @@ Claude Code 이외의 어떤 Coding Agent든 사용하길 권장합니다. 이 �
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 976066c1-28d4-40fb-bda4-29b1708b0906 -->
 <details>
 <summary><strong>Docker 필수 명령어</strong></summary>
 
 <a href="../../assets/drafts/1610e804-4566-49d7-98ee-763d81286ef1.png"><img src="../../assets/drafts/1610e804-4566-49d7-98ee-763d81286ef1.png" alt="clip-20261223-205505-301.png" width="598"></a>
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 3727db11-73df-415f-9cc8-d26bfe7a1bf4 -->
+<details>
+<summary><strong>역시 CLI를 docker나 podman에 가둬 두고 절대 home을 보여 주지 않는 구성이 정답이다. 데스크톱 앱 따위는 쓰면 안 된다.</strong></summary>
+
+프로그래밍을 할 때는 도구와 의존성을 컨테이너에 담아 두어야 합니다.
 
 </details>
 

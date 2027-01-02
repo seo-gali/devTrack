@@ -3,7 +3,7 @@
 # MCP&Skill
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **59**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **60**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · **MCP&Skill** · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1813,8 +1813,6 @@ https://github.com/anthropics/skills/tree/main/skills/pptx
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: b2f78c26-c83d-4dd5-83bd-0742e287c92e -->
 <details>
 <summary><strong>에이전트를 위해 만들어진 상태 없는 웹 브라우저</strong></summary>
@@ -1830,6 +1828,44 @@ https://kitesurf.dev
 그래서 쓸 때랑 안 쓸 때가 꽤 명확하게 갈림  
 짧은 작업 수천 개를 동시에 돌리는 스크린샷, 데이터 추출이면 kitesurf  
 영상이나 WebGL, 로그인 유지하는 긴 세션, 아무 사이트나 다 열려야 하는 일이면 그냥 크로미움
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 2f7d106c-c95c-4361-ad9f-61200c206160 -->
+<details>
+<summary><strong>챗GPT나 클로드가 쓴 한국어에서 '다양한', '핵심적인', '~라고 할 수 있다' 같은 티를 골라 고쳐주는 무료 스킬 3개</strong></summary>
+
+1. korean-report-skills
+보고서용. '반토막 넘게 늘었습니다'를 '4.2시간에서 9.1시간으로 증가하였다'로 바꿔줌  
+직접 잰 숫자랑 어림잡은 숫자를 나눠서 표시해줌  
+github.com/JangHyun-bin/korean-report-skills
+
+2. humanizer-ko
+블로그나 메일 같은 글용. 한국어에서만 나오는 티까지 40가지를 봄  
+'진행되어졌다'나 '~습니다'랑 '~해요'가 섞인 것도 잡고, 본인이 쓴 글을 두세 문단 같이 주면 그 말투에 맞춰줌  
+https://github.com/IsaacEryn/humanizer-ko
+
+3. korean-prose
+번역투용. '파일 손잡이를 들고 있습니다'를 '파일 핸들을 소유하고 있습니다'로 고침  
+이건 기본 설정이 제미나이를 불러 쓰는 방식이라 API 키가 따로 있어야 됨
+
+https://github.com/JellyBrick/korean-prose-skill
+
+
+<details>
+<summary>🖼️ 첨부 이미지 3장 보기</summary>
+
+<a href="../../assets/drafts/fe1dba20-2c4c-4f09-9893-a78bf1ab4d81.png"><img src="../../assets/drafts/fe1dba20-2c4c-4f09-9893-a78bf1ab4d81.png" alt="clip-20270102-205948-201.png" width="600"></a>
+
+<a href="../../assets/drafts/839476db-06c0-4667-9ceb-7f73c3d7c7f2.png"><img src="../../assets/drafts/839476db-06c0-4667-9ceb-7f73c3d7c7f2.png" alt="clip-20270102-205951-478.png" width="600"></a>
+
+<a href="../../assets/drafts/650aef95-f7a5-4b44-803e-937995d4f4b4.png"><img src="../../assets/drafts/650aef95-f7a5-4b44-803e-937995d4f4b4.png" alt="clip-20270102-205954-602.png" width="600"></a>
+
+</details>
+
 
 </details>
 

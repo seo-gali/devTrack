@@ -3,7 +3,7 @@
 # Codex
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **66**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **67**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · **Codex** · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -2110,8 +2110,6 @@ Enable Codex memories를 끄세요.
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 7b4555a0-a833-45ef-952c-d784c0137f6a -->
 <details>
 <summary><strong>어서 이 프롬프트로 내 GPT를 점검해 봐. 나도 직접 테스트해 봤는데 정말 문제가 꽤 많더라!</strong></summary>
@@ -2127,6 +2125,23 @@ Enable Codex memories를 끄세요.
 나도 직접 점검해 보니 Skills가 잘못 실행되거나 이전 요구 사항이 방해가 되는 등의 문제가 있었어.
 
 프롬프트 복사하기 귀찮으면, 이 트윗 링크를 그대로 복사해서 내 AI에게 보내고 스스로 한 번 건강검진을 해 보라고 해.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: d0c3c580-e301-4c4a-8dcb-2f0c24e78ff8 -->
+<details>
+<summary><strong>2027년 전에 바꿔야 할 ChatGPT 설정 7가지:</strong></summary>
+
+1. 설정 → 광고 제어: 맞춤형 광고 끄기
+2. 설정 → 데이터 제어: "모두를 위해 모델 개선" 끄기. 그래야 내 대화가 모델 학습에 쓰이지 않음
+3. 설정 → 데이터 제어 → 위치: 지역 검색 결과가 필요 없다면 끄기
+4. 설정 → 플러그인 → 권한: 사용하지 않는 앱은 모두 제거
+5. 설정 → 개인화 → 메모리: 나에 대해 저장된 내용을 읽고, 잘못된 내용은 삭제
+6. 설정 → 개인화 → 사용자 지정 지침: "먼저 답하고, 그다음 설명하세요. 제가 틀렸을 때는 알려주세요. 확실하지 않을 때는 그렇게 말하세요."를 붙여넣기
+7. 새 채팅 → 임시 채팅 → 개인화 없음: 사적인 내용은 이걸로 대화
 
 </details>
 

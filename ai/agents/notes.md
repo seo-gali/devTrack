@@ -3,7 +3,7 @@
 # AI 에이전트
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **182**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **183**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · **AI 에이전트** · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -5616,8 +5616,6 @@ Anthropic의 하네스 테스트에서 여기서 큰 개선이 확인됐다. 체
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 65e0c9cf-e264-4bf4-b93f-1684d8ff7d00 -->
 <details>
 <summary><strong>대규모 바이브 코딩에서 가장 큰 실수는 AI 코딩 에이전트를 챗봇처럼 대하는 것이다. </strong></summary>
@@ -5632,6 +5630,26 @@ Claude Code나 Codex로 개발하고 있다면, 모든 작업을 끝없이 이�
 다음 세션은 비대해진 대화를 이어받지 않고 깨끗한 컨텍스트로 시작한다.  
 사실상 지속적인 상태, 작업 오케스트레이션, 자동화된 검증을 갖춘 경량 하네스 엔지니어링 시스템을 구축하는 것이다.  
 컨텍스트가 많다고 항상 좋은 것은 아니다. AI 에이전트가 규모를 확장할 수 있게 하는 것은 더 나은 컨텍스트 관리다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: b728d0a6-5286-4500-a574-2c71d105927f -->
+<details>
+<summary><strong>2027년에 가장 과소평가되는 스킬 중 하나는 언제 채팅을 끊고 새로 시작해야 하는지 아는 것</strong></summary>
+
+코덱스와 클로드 코드의 세션은 오래 이어질수록 성능이 떨어진다.  
+예전에 저지른 실수가 컨텍스트에 남아 모델이 계속 거기에 걸려 넘어진다
+
+이럴 때 새로 시작하세요:
+
+- 같은 버그를 두 번 고칠 때
+- AGENTS.md나 CLAUDE.md에 있는 규칙을 잊어버릴 때
+- 새로운 기능으로 넘어갈 때
+
+사용량도 아낄 수 있어요
 
 </details>
 

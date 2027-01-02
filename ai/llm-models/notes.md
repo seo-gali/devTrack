@@ -3,7 +3,7 @@
 # LLM
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **31**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **32**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · **LLM** · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1095,8 +1095,6 @@ RDBMS나 Key Value 스토어, 메시지 큐 중 더 깊이 이해하고 싶은 �
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: c7b685d6-28c3-40ca-ae43-988e6f63e74c -->
 <details>
 <summary><strong>너희가 코딩을 할 줄 안다면 이 LLM들이 너희를 얼마나 떠들어대며 헛소리하는지 알 텐데</strong></summary>
@@ -1110,6 +1108,32 @@ RDBMS나 Key Value 스토어, 메시지 큐 중 더 깊이 이해하고 싶은 �
 그리고 공정하게 말하자면, 개인 생산성 도구를 만들고 싶은 취미 개발자나 프로토타입을 만들고 싶은 제품 관리자에게는 최상의 코드가 꼭 필요한 건 아닙니다. 그저 작동하는 무언가가 있으면 되죠.
 
 막연한 프롬프트로 나온 AI의 응답을 그 내용을 이해하지도 않은 채 무턱대고 프로덕션 환경에 투입할 때, 그 결과를 두려워해야 합니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 2d2615fb-5f9a-48fe-9630-da7b969441ed -->
+<details>
+<summary><strong>난 너무 가난한(?) 나머지 AI를 이렇게 씀.</strong></summary>
+
+(최저 요금제로 가입한) 프론티어 모델 군 + (추측적 디코딩, KV 캐시 양자화, Q4 양자화를 먹인) 로컬 12B 모델 + (Q4 양자화를 먹인) 로컬 4B 모델
+
+이 3가지를 가지고 워크플로우를 만들어 사용하면
+
+답변 품질 손실은 최소화하고 비용 절감과 속도를 최고로 챙길 수 있음.
+
+이렇게하면 다른 사람과도 AI를 공유할 여유도 생기는데 써본 사람들은 답변 품질이 좋다고 평가함.
+
+이게 제일 잘 쓰는 것.
+
+설계는 무조건 프론티어 모델로  
+(돈 여유 되면 유료로 구현까지 빠르게 마치는게 '나의 시간당 비용'을 고려해 판단할 요소)
+
+결정론적 코드로 구현할 부분과 LLM의 도움을 받아야 하는 부분을 철저하게 구분하고, 안 똑똑한 LLM도 높은 정확도로 판단할 수 있게 만드는 것이 찐 실력.
+
+* 실력 없고 돈 많으면 그냥 비싼 토큰값 활활 태워가며 처리하면 됨.
 
 </details>
 

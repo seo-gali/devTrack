@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **143**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **148**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -4144,8 +4144,6 @@ AI한테 사이트 맡기면 맨날 비슷한 'AI 템플릿 느낌' 나는 것�
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 9d8692a4-1e5e-4699-a014-41e7dcca5d53 -->
 <details>
 <summary><strong>프롬프트: 이 UI의 시각적 정렬을 고쳐라. 상자가 아니라 눈에 보이는 것을 맞춰라.</strong></summary>
@@ -4160,6 +4158,94 @@ AI한테 사이트 맡기면 맨날 비슷한 'AI 템플릿 느낌' 나는 것�
 기존 간격 토큰을 사용하라. 브라우저에서 왼쪽 가장자리를 측정하고, 모바일에서도 측정한 뒤, 몇 픽셀만 어긋난 것도 고쳐라.
 
 <a href="../assets/drafts/29322809-9d33-4515-872a-9525044fd0b6.gif"><img src="../assets/drafts/29322809-9d33-4515-872a-9525044fd0b6.gif" alt="tweet_2138673907339039179.gif" width="480"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: ee4ce37a-55b7-44df-835a-2b2f8f19b53f -->
+<details>
+<summary><strong>클로드로 만든 대시보드가 너무 밤티날 때 대시보드 디자인 규칙이 있는 스킬인데 훨씬 깔끔해지네요</strong></summary>
+
+1. 간격이 들쭉날쭉한지, 색이 너무 많진 않는지 다양한 문제를 진단함
+2. 간격, 색, 글자, 차트 순서대로 고침
+3. 360px 화면까지 대응하고 hover, focus 상태도 대응
+4. 전체 점검 후 보고
+
+AI 티 나는 걸 없애는 내 작업 과정을 무료 Claude 스킬로 만들었어요
+
+바이브코딩으로 만든 어떤 대시보드에도 쓸 수 있어요
+
+여러분의 대시보드도 AI 티 없애보세요: https://github.com/yasirnoori/unslop-dashboard
+
+</details>
+
+---
+<!-- devtrack-draft-id: 2f8283a6-58be-42e1-91f4-ac22026672fc -->
+<details>
+<summary><strong>배달의민족은 디자인 시스템을 만들기 전에 2주 동안 기획자, 디자이너, 개발자가 함께 원칙을 정하는 데 시간을 썼음.</strong></summary>
+
+이후 디자인 라이브러리를 구축하고 개발자 6명이 React 컴포넌트를 구현해 일주일 만에 시스템을 만들었다는 게 흥미로움.
+
+화면을 만들기 전에 합의한 것들 중에는 이런 게 있었음.
+
+1. 정보를 조회하는 화면과 편집하는 화면은 어떻게 구분할지
+2. 중요도가 높은 요소가 겹치면 무엇을 강조할지
+3. 입력 오류, 장애 상황은 어떻게 표현할지
+4. 모바일과 데스크톱에서 같은 요소가 어떻게 변형될지
+
+덕분에 디자이너가 모든 화면을 그리지 않아도 개발을 진행할 수 있게 됨. 피그마 파일을 예쁘게 정리하는 것보다 팀 전체가 같은 판단을 내릴 수 있도록 만드는 게 진짜 고능한 디자인 시스템인 듯!
+
+<a href="../assets/drafts/afbb3cfd-0f17-4871-8032-4c9c06c63c95.png"><img src="../assets/drafts/afbb3cfd-0f17-4871-8032-4c9c06c63c95.png" alt="clip-20270102-204357-045.png" width="600"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: ddda13b5-8492-49de-a0f3-938e65ff911f -->
+<details>
+<summary><strong>모든 노하우는 KRDS 코리아 디자인 시스템에 있음.</strong></summary>
+
+이거 없으면 이제 큰 작업 안함. 못함.
+
+https://guides.modernweblabs.com/docs/krds-site
+
+<a href="../assets/drafts/6bbbab6d-18ec-403a-b251-836ee84ccfd5.png"><img src="../assets/drafts/6bbbab6d-18ec-403a-b251-836ee84ccfd5.png" alt="clip-20270102-204520-462.png" width="600"></a>
+
+</details>
+
+---
+<!-- devtrack-draft-id: 4f0a809b-2601-4acb-9fbd-06d8adb35f59 -->
+<details>
+<summary><strong>AI로 만든 알약 버튼의 99%는 Apple의 버튼만큼 보기 좋지 않아요</strong></summary>
+
+10초 만에 고칠 수 있어요. Apple이 이걸 어떻게 디자인할지 확인해 보세요
+
+[prompt]
+```
+모든 알약형 버튼, 태그, 칩을 애플의 다이내믹 아일랜드처럼 동심원 구조로 고치세요.
+아이콘 쪽: 패딩 = (높이 - 아이콘 크기) / 2, 그래서 아이콘이 둥근 끝의 중심에 놓입니다.
+텍스트 쪽: 일반 패딩 + 0.21 × 반지름.
+변수를 사용해서 어떤 크기로 바꿔도 스스로 중심이 맞춰지게 하세요.
+```
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 3b083178-4293-4325-adf0-edbbeb4fcc99 -->
+<details>
+<summary><strong>AI로 뭔가를 개발하신다면.. 편집디자인 기초 정도는 공부하고 하시길 바랍니다. </strong></summary>
+
+폰트의 성격과 문단스타일에 따른 행자간, 마진에 대한 기본적인 지식도 없이 만들면 사용자들이 불편함을 느낄 수 밖에 없습니다.  
+이런건 AI에게 명확하게 값을 지정해 주어야 합니다. AI로 해결이 안되는 부분이죠.
+
+현업니 교육담당이라 교안 제작이나 썸네일 제작할 일이 많는데 교안에 AI스러움이 묻어나면 사용자 시청자들이 불편감 거부감을 바로 얘기하더라고요
+
+그래서 섬네일 작업 때 유용한게 완본 제작후 배경과 폰트 분리해줘 명령하고 배경에 폰트 개별로 리사이징하면 좀 더 자연스럽더라고요
+
+
+
+
 
 </details>
 

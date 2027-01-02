@@ -3,7 +3,7 @@
 # AX
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **54**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **57**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · [LLM](../llm-models/notes.md) · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · **AX** · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1622,8 +1622,6 @@ AI가 생각하지않는 축까지 하나하나 다 잡아야 하지만 축이 1
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 386d8610-afb7-43b4-895c-f43225162a2f -->
 <details>
 <summary><strong>FDE를 목표로 한다면, 2027년은 꽤 좋은 타이밍이라고 생각한다</strong></summary>
@@ -1649,6 +1647,51 @@ FDE 자체가 새로운 직군이라 모든 경험을 갖춘 뒤에 FDE가 되�
 ・SA나 프리세일즈라면 샌드박스 환경이라도 고객의 PoC를 지원한 경험이 있다. 부족한 실제 서비스 배포 경험은 FDE에서 보완하면 된다.
 
 직함보다 지금 무엇을 할 수 있고, 무엇을 키우고 싶은지, 그것이 자신의 커리어에 도움이 되는지를 기준으로 생각하는 게 좋다고 생각한다.
+
+</details>
+
+---
+<!-- devtrack-draft-id: 2a3c6aa0-8292-4880-a218-aa0a8fd514ab -->
+<details>
+<summary><strong>호텔 로컬 LLM AX 사례</strong></summary>
+
+개인정보 처리 때문에 로컬 LLM을 쓸 수 밖에 없었다고 하네
+
+야놀자, 여기어때 예약 정보를 자동 반영하고 체크인, 폰키 발송, 마감 처리 등을 AI가 맡아 약 80%를 처리하고, 체크인 전화 응대, CCTV로 미성년자 확인 같은 20%는 직접 처리하심
+
+https://youtu.be/Z7dFlKMw9Vc
+
+</details>
+
+---
+<!-- devtrack-draft-id: 9eebf0e3-6e8e-4092-be30-7c0432934189 -->
+<details>
+<summary><strong>FDE로서 가장 큰 배움은 고객의 과제를 찾아내는 것만큼이나, 그 과제를 해결할 권한을 가진 사람을 찾아내는 것이 중요하다는 점이다. </strong></summary>
+
+상대가 대표라고 해서 충분한 권한을 가진 것은 아니다.  
+그래서 Discovery 단계에서 확인하고 싶은 것은,
+
+- 누가 투자에 대한 최종 의사결정을 하는가
+- 어떤 경영 지표를 개선하면 성공인가
+- 부서를 넘나드는 업무 혁신을 누가 추진하는가. 이른바 챔피언
+- PoC가 성공하면, 누가 본격적인 도입을 결정하는가
+
+FDE에게는 현장 직원들과 업무 흐름에 대해 이야기할 수 있는 능력과 경영진과 P&L에 대해 논의할 수 있는 능력, 이 두 가지가 모두 요구된다.
+
+AI 도입이 깊어질수록 해결하는 것은 기술적 과제만이 아니라, 경영 과제나 사내 정치까지 얽히게 되기 때문에 재미있다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 04851cc4-43b2-43ec-99ba-5cb35fe2fc43 -->
+<details>
+<summary><strong>좋은 FDE가 되려면 제품, 기술, 비즈니스, 인간 본성, 조직 내 정치를 이해해야 합니다. </strong></summary>
+
+불리한 상황에서도 사람들과 소통하는 법과 전략적으로 목표를 달성하는 법을 알아야 하죠.
+
+그런 능력을 갖췄다면, 사실 당신이 해야 할 일은 FDE가 아니라 대통령 선거에 출마하는 겁니다.
 
 </details>
 
