@@ -3,7 +3,7 @@
 # 디자인
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **148**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [프론트엔드 · 디자인 목차](../README.md#frontend-design)　·　메모 **149**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [프론트엔드](../frontend/notes.md) · **디자인**
 <!-- /devtrack-header -->
@@ -4230,8 +4230,6 @@ https://guides.modernweblabs.com/docs/krds-site
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 3b083178-4293-4325-adf0-edbbeb4fcc99 -->
 <details>
 <summary><strong>AI로 뭔가를 개발하신다면.. 편집디자인 기초 정도는 공부하고 하시길 바랍니다. </strong></summary>
@@ -4246,6 +4244,19 @@ https://guides.modernweblabs.com/docs/krds-site
 
 
 
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 4e2a2331-a07b-4802-9ca8-fde098438045 -->
+<details>
+<summary><strong>개인용 데이터 대시보드, 현황판 같은거 만들 때 UIUX가 좀 애매하다 싶으면</strong></summary>
+
+"그라파나 스타일로 만들어 줘"
+
+라고 하면 가장 깔끔하게 구현해줍니다.
 
 </details>
 

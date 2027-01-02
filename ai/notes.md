@@ -3,7 +3,7 @@
 # AI
 
 <!-- devtrack-header -->
-[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **264**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../README.md) › [AI 목차](README.md)　·　메모 **268**개　·　[최신 메모 ↓](#devtrack-latest)
 
 **AI 일반** · [LLM](llm-models/notes.md) · [프롬프트·컨텍스트](prompt-context/notes.md) · [RAG](rag/notes.md) · [바이브코딩](vibe-coding/notes.md) · [AX](AX/notes.md) · [AI 에이전트](agents/notes.md) · [MCP&Skill](mcp-skill/notes.md) · [Codex](codex/notes.md) · [Claude](claude/notes.md) · [Jev](jev/notes.md) · [REA](rea/notes.md)
 <!-- /devtrack-header -->
@@ -6849,8 +6849,6 @@ AI로 “만드는 문턱”이 낮아졌기 때문에, 뭐든 직접 만드는 
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: fcb5080a-aff8-40fd-8590-f979dfd93968 -->
 <details>
 <summary><strong>지금 SNS에서 "AI로 나만의 앱 만들었어요!", "3D 게임 뚝딱!" 하고 자랑하는 글들 넘쳐나는데, 정작 그걸 한 달 뒤에 열어보는 사람은 거의 없는 듯 </strong></summary>
@@ -6860,6 +6858,58 @@ AI로 “만드는 문턱”이 낮아졌기 때문에, 뭐든 직접 만드는 
 ​게다가 지금 AI 기업들이 투자금 태워서 출혈 경쟁하느라 정액제 요금을 사실상 공짜 수준으로 뿌리고 있으니까 장난감처럼 굴리는 거지, 나중에 진짜 원가 반영해서 종량제 청구하기 시작하면 저런 취미용 자작 툴은 99% 다 사라질지도 😇
 
 ​결국 살아남는 건 'AI로 만들었다'는 쇼잉이 아니라, 내 업무나 현장에서 실제로 귀찮은 수고를 줄여주고 돈값 하는 도구뿐인 듯
+
+</details>
+
+---
+<!-- devtrack-draft-id: 1c982e1b-4f88-4e64-b280-33032c417a90 -->
+<details>
+<summary><strong>AI는 사용자의 일머리를 레버리지하는 도구임</strong></summary>
+
+그래서 일을 명확하게 위임하고 피드백하는 능력이 중요
+
+- 핵심 문제의 인지 및 정확한 context 입력
+- AI가 처리할 수 있는 적재소 및 한계치를 파악하고, 해당 부분을 단계적으로 지시
+- AI의 산출물을 검토할 수 있는 지식 함유 및 판단(verify)
+
+</details>
+
+---
+<!-- devtrack-draft-id: 42d69a5a-ef17-41a1-8b24-126467baf682 -->
+<details>
+<summary><strong>Ai 시대에도 '현실의 폐급이었던 내가 Ai씬에선 세계최강?' 은 사실 좀 성립이 어렵다 생각해요. </strong></summary>
+
+Ai는 도구니까요. 결국 현실 일잘러들이 Ai도 잘 쓰게 되는거죠. 
+
+가끔씩 '외눈박이 마을의 두눈박이'들이 Ai를 만나서 날아오르는 경우가 있긴 한데... 그게 마냥 좋은 일일지는 잘 모르겠네요. 
+
+</details>
+
+---
+<!-- devtrack-draft-id: 3ec641b3-8222-421f-a8f8-2c7f942204b5 -->
+<details>
+<summary><strong>바이브 크리에이터 선생님들. 사실 선생님도 뭘 만들고 싶으신지 본인은 잘 알고 계신다고 생각하지만, 선생님도 저도 감만 있지 실제론 잘 모릅니다.</strong></summary>
+
+선생님이 뭘 만들고 싶은지가 희미하면, Ai들도 결과물이 희미하거나 지들 마음대로 만들어 버려요. 
+
+그럴때 사용할만한 것이 '이미지를 바탕으로 한 기준점 생성'입니다.
+
+Ai와 한바탕 만들고 싶었던 것에 대한 계획을 세우셨으면 Gemini 나 gpt 에게 제작하려는 결과물의 이미지를 만들어 보라고 하세요. 기준점으로 삼으려 하니 각 부분별로 여러장 만들어 보라 하세요. 그리고  만들어 온 이미지에다가 그림판이든 뭐든 이용해서 '빨간펜 공격'을 하세요. 이건 이렇게 저런 저렇게 바꾸자고. 
+
+그렇게 만들어진 "계획수정_최종_최최종"_(2).md 로 제작을 하면 원하던 결과물에 빠르게 다가갈 수  있습니다.
+
+현실에서도 일 잘 하려면 서로 뭐하고 싶은지 소통이 중요한 것처럼 Ai들이랑 일하는 것도 마찬가지랍니다.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: c155b214-5846-4867-8863-78307f7342b3 -->
+<details>
+<summary><strong>"AI 쓰레기"는 "AI로 만든 것"이 아니다. 쓰레기는 아무도 결정을 내리지 않았을 때 나오는 것이다.</strong></summary>
+
+내 게임의 모든 에셋은 내가 골랐다. 모든 게임 메커니즘은 내가 테스트했다. AI는 인턴이고, 나는 감독이다.
 
 </details>
 

@@ -3,7 +3,7 @@
 # LLM
 
 <!-- devtrack-header -->
-[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **32**개　·　[최신 메모 ↓](#devtrack-latest)
+[전체 목차](../../README.md) › [AI 목차](../README.md)　·　메모 **33**개　·　[최신 메모 ↓](#devtrack-latest)
 
 [AI 일반](../notes.md) · **LLM** · [프롬프트·컨텍스트](../prompt-context/notes.md) · [RAG](../rag/notes.md) · [바이브코딩](../vibe-coding/notes.md) · [AX](../AX/notes.md) · [AI 에이전트](../agents/notes.md) · [MCP&Skill](../mcp-skill/notes.md) · [Codex](../codex/notes.md) · [Claude](../claude/notes.md) · [Jev](../jev/notes.md) · [REA](../rea/notes.md)
 <!-- /devtrack-header -->
@@ -1112,8 +1112,6 @@ RDBMS나 Key Value 스토어, 메시지 큐 중 더 깊이 이해하고 싶은 �
 </details>
 
 ---
-<a name="devtrack-latest"></a>
-
 <!-- devtrack-draft-id: 2d2615fb-5f9a-48fe-9630-da7b969441ed -->
 <details>
 <summary><strong>난 너무 가난한(?) 나머지 AI를 이렇게 씀.</strong></summary>
@@ -1134,6 +1132,39 @@ RDBMS나 Key Value 스토어, 메시지 큐 중 더 깊이 이해하고 싶은 �
 결정론적 코드로 구현할 부분과 LLM의 도움을 받아야 하는 부분을 철저하게 구분하고, 안 똑똑한 LLM도 높은 정확도로 판단할 수 있게 만드는 것이 찐 실력.
 
 * 실력 없고 돈 많으면 그냥 비싼 토큰값 활활 태워가며 처리하면 됨.
+
+</details>
+
+---
+<a name="devtrack-latest"></a>
+
+<!-- devtrack-draft-id: 78a46009-d2dd-4682-babc-73fa1b8e67ac -->
+<details>
+<summary><strong>21줄로 정리한 LLM 개념:</strong></summary>
+
+1. 텍스트 생성 → LLM 사용
+2. 텍스트 처리 → 토큰화 사용
+3. 학습된 모델 실행 → 추론 사용
+4. 기반 모델 구축 → 사전 학습 사용
+5. 비공개 지식 접근 → RAG 사용
+6. 의미 표현 → 임베딩 사용
+7. 환각 줄이기 → 그라운딩 사용
+8. 무작위성 제어 → 온도 조절
+9. 모델 행동 정의 → 시스템 프롬프트 사용
+10. 안전하지 않은 응답 줄이기 → 가드레일 사용
+11. 특정 작업에 맞게 모델 적응 → 파인튜닝 사용
+12. 모델 성능 비교 → 벤치마크 사용
+13. 복잡한 문제 해결 → 추론 모델 사용
+14. 인간 선호도에 맞게 모델 정렬 → RLHF 사용
+15. 텍스트, 이미지 및 오디오 처리 → 멀티모달 모델 사용
+16. 예측 가능한 작업 자동화 → 사전 정의된 워크플로 사용
+17. 동적 의사결정이 필요한 작업 자동화 → AI 에이전트 사용
+18. 예시로 작업 시연 → 퓨샷 프롬프팅 사용
+19. 예시 없이 지시 제공 → 제로샷 프롬프팅 사용
+20. 개방형 응답을 대규모로 평가 → LLM을 심사자로 사용
+21. 리소스 제약이 있는 기기에서 모델 실행 → 소형 언어 모델 사용
+
+여기서 시작하세요...나머지는 그저 세부 사항일 뿐입니다.
 
 </details>
 
